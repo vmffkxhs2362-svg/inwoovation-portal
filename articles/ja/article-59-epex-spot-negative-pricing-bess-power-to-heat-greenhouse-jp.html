@@ -46,7 +46,7 @@
       "description": "欧州 Venlo 温室における EPEX SPOT マイナス電力価格を利用した Power-to-Heat (20 kV 電極ボイラ・ヒートポンプ)、高リチャードソン数 (Ri 5超) 温度成層蓄熱槽、LFP ハイブリッド BESS (LCOS)、24時間 MILP 最適運用および Straelen 10 ha 実証と独蘭日補助金比較の精密工学解説。",
       "inLanguage": "ja",
       "datePublished": "2026-11-27",
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-11-28",
       "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse-jp.html",
       "image": "https://inwoovation.com/og-cover.jpg",
       "author": {
@@ -167,7 +167,7 @@
 <!-- INW-LANG-SWITCHER-END -->
     <div class="meta-bar">
       <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
-      <span>📅 Last Updated: November 27, 2026</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: November 28, 2026</span> &nbsp;|&nbsp;
       <span>⏱️ 14 min read</span>
     </div>
 
@@ -340,13 +340,13 @@ min &sum;<sub>t=1..24</sub> [ P<sub>spot</sub>(t) &middot; ( P<sub>imp</sub>(t) 
     <section style="margin-bottom: 34px;">
       <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
         <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
-          <p style="margin: 0;"><strong>Q1: Q1: EPEX SPOT マイナス電力価格とドイツ EEG 第 51 条は、温室の CHP (WKK) と P2H 運用をどのように変化させますか？</strong><br>ドイツ再生可能エネルギー法 (§ 51 EEG) では連続マイナス電力価格時間帯の売電支援金が停止されるため、ガス CHP の稼働は純損失となります。ダイナミック EMS は直ちに CHP を停止し、負価格の系統電力を 20 kV 電極ボイラ (効率 99.5%) やヒートポンプへ吸収させて系統からキャッシュを受け取りつつ、蓄熱槽と LFP-BESS を充電します。</p>
+          <p style="margin: 0;"><strong>Q1: EPEX SPOT マイナス電力価格とドイツ EEG 第 51 条は、温室の CHP (WKK) と P2H 運用をどのように変化させますか？</strong><br>ドイツ再生可能エネルギー法 (§ 51 EEG) では連続マイナス電力価格時間帯の売電支援金が停止されるため、ガス CHP の稼働は純損失となります。ダイナミック EMS は直ちに CHP を停止し、負価格の系統電力を 20 kV 電極ボイラ (効率 99.5%) やヒートポンプへ吸収させて系統からキャッシュを受け取りつつ、蓄熱槽と LFP-BESS を充電します。</p>
         </div>
         <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
-          <p style="margin: 0;"><strong>Q2: Q2: 大流量 P2H 充電時に大気開放型蓄熱バッファ槽でリチャードソン数 Ri > 5 を維持しなければならない工学理由は何ですか？</strong><br>Ri = (g · β · ΔT · H_diff) / v_in² > 5.0 を満たすことで浮力がラジアルディフューザー噴流の乱流運動量に打ち勝ち、上部 90〜95 °C 高温層と下部 35〜40 °C 還水層の温度境界 (サーモクライン) を 30 cm 未満に維持できます。成層が崩壊すると有効蓄熱容量が半減し、翌日ヒートポンプや排ガス凝縮器の効率が著しく低下します。</p>
+          <p style="margin: 0;"><strong>Q2: 大流量 P2H 充電時に大気開放型蓄熱バッファ槽でリチャードソン数 Ri > 5 を維持しなければならない工学理由は何ですか？</strong><br>Ri = (g · β · ΔT · H_diff) / v_in² > 5.0 を満たすことで浮力がラジアルディフューザー噴流の乱流運動量に打ち勝ち、上部 90〜95 °C 高温層と下部 35〜40 °C 還水層の温度境界 (サーモクライン) を 30 cm 未満に維持できます。成層が崩壊すると有効蓄熱容量が半減し、翌日ヒートポンプや排ガス凝縮器の効率が著しく低下します。</p>
         </div>
         <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
-          <p style="margin: 0;"><strong>Q3: Q3: 24 時間混合整数線形計画法 (MILP) は、温水蓄熱槽とハイブリッド LFP-BESS の役割をどのように最適分離しますか？</strong><br>MILP ソルバーは翌日 15 分/時間単位の電力価格、日射予測、DIN V 18599 熱負荷と LFP セルのサイクル劣化コスト (€/MWh) を同時に評価します。低エクセルギーの暖房負荷は CAPEX が極めて低い蓄熱バッファ槽 (< 3.5 €/kWhth) へ優先配分し、高価値な BESS 容量は夜間高騰帯の補光 LED 給電およびデマンドピーク抑制へ温存します。</p>
+          <p style="margin: 0;"><strong>Q3: 24 時間混合整数線形計画法 (MILP) は、温水蓄熱槽とハイブリッド LFP-BESS の役割をどのように最適分離しますか？</strong><br>MILP ソルバーは翌日 15 分/時間単位の電力価格、日射予測、DIN V 18599 熱負荷と LFP セルのサイクル劣化コスト (€/MWh) を同時に評価します。低エクセルギーの暖房負荷は CAPEX が極めて低い蓄熱バッファ槽 (< 3.5 €/kWhth) へ優先配分し、高価値な BESS 容量は夜間高騰帯の補光 LED 給電およびデマンドピーク抑制へ温存します。</p>
         </div>
     </section>
 

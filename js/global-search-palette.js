@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 398 live pages, 42 calculators, 192 global agricultural grants (v7.0), 215 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 398 live pages 42 calculators 192 global agricultural grants v7 0 215 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 399 live pages, 42 calculators, 192 global agricultural grants (v7.0), 216 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 399 live pages 42 calculators 192 global agricultural grants v7 0 216 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 215 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 215 monographs"
+    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 216 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 216 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -546,8 +546,8 @@
     "cat": "article",
     "url": "articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html",
     "icon": "📚",
-    "desc": "Engineering principles of real-time multi-ion sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nicolsky-Eisenman interference correction, Davies activity.",
-    "tags": "articles article 60 potentiometric ion selective electrode ise closed loop hydroponics html real time ion selective electrode ise arrays engineering principles of real time multi ion sensing"
+    "desc": "Engineering principles of real-time multi-ion ISE sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nikolsky-Eisenman matrix inversion, Davies activity correction.",
+    "tags": "articles article 60 potentiometric ion selective electrode ise closed loop hydroponics html real time ion selective electrode ise arrays engineering principles of real time multi ion ise sen"
   },
   {
     "title": "Dynamic Thermal Screen Gap Control, Evaporative",
@@ -698,8 +698,8 @@
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 215 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 215 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 216 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 216 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1178,7 +1178,7 @@
     "cat": "article",
     "url": "articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurwissenschaftliche Analyse potentiometrischer ionenselektiver Elektroden (ISE: NO3-, K+, Ca2+, Na+, Cl-), Nernst-Gleichung.",
+    "desc": "Ingenieurwissenschaftliche Analyse potentiometrischer ionenselektiver Elektroden (ISE: NO3-, K+, Ca2+, Na+, Cl-), Nikolsky-Eisenman-Korrektur.",
     "tags": "articles de article 60 potentiometrische ionenselektive elektroden ise geschlossene hydroponik html potentiometrische ionenselektive elektroden ise ingenieurwissenschaftliche analyse potenti"
   },
   {
@@ -1806,12 +1806,20 @@
     "tags": "articles ja article 59 epex spot negative pricing bess power to heat greenhouse jp html vol 59 epex spot マイナス電力価格と p2h bess 蓄熱設計 欧州 venlo 温室における epex spot マイナス電力価格を利用した power to heat 20 kv 電"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (59 論文)",
+    "title": "Vol. 60: イオン選択性電極 (ISE) と閉鎖型養液自動制御",
+    "cat": "article",
+    "url": "articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html",
+    "icon": "🇯🇵",
+    "desc": "商業 Venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 (ISE: NO3-, K+, Ca2+, Na+, Cl-) アレイ、ニコルスキー・アイゼンマン交差干渉行列逆算、デービス活量係数補正、自動二点校正および Straelen 5 ha 実証 ROI の精密工学解説。",
+    "tags": "articles ja article 60 potentiometric ion selective electrode ise closed loop hydroponics jp html vol 60 イオン選択性電極 ise と閉鎖型養液自動制御 商業 venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 ise no3 k ca2 na cl ア"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (60 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 59 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 59 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 59 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 60 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 60 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 60 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2274,8 +2282,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 78 volumes (215 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 78 volumes 215 en de ja editions 42 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 78 volumes (216 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 78 volumes 216 en de ja editions 42 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3180,13 +3188,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 393 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 394 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (393)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (394)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (49)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (221)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (222)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3200,7 +3208,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (393 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (394 Indexed Pages)</div>
         </div>
       </div>
     `;

@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 78 Volumes (215 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 78 Volumes (216 Multilingual Editions) & 42 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-11-27`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-11-28`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **78 English engineering monographs** (**215 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **78 English engineering monographs** (**216 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -432,8 +432,9 @@ This open-access technical compendium organizes all **78 English engineering mon
 <a id="chapter-60-article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics"></a>
 - **EN Monograph**: [../articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html](../articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html)
 - **DE Edition**: [../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html](../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html)
+- **JA Edition**: [../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html](../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering principles of real-time multi-ion sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nicolsky-Eisenman interference correction, Davies activity.
+- **Synopsis**: Engineering principles of real-time multi-ion ISE sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nikolsky-Eisenman matrix inversion, Davies activity correction, and NNLS closed-loop hydroponic dosing.
 
 ## Volume 73: Closed-Loop Hydroponic Drainage Recirculation: Davies Chemical Speciation, Multi-Cycle Ballast Ion (Na⁺/Cl⁻) Accumulation Kinetics, and German DüV Zero-Discharge Economics
 <a id="chapter-73-article-73-closed-loop-nutrient-recirculation-davies-ion-balance"></a>

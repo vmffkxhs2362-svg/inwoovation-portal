@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Vol. 60: イオン選択性電極 (ISE) と閉鎖型養液自動制御 | Inwoovation</title>
+  <meta name="description" content="商業 Venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 (ISE: NO3-, K+, Ca2+, Na+, Cl-) アレイ、ニコルスキー・アイゼンマン交差干渉行列逆算、デービス活量係数補正、自動二点校正および Straelen 5 ha 実証 ROI の精密工学解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Vol. 60: イオン選択性電極 (ISE) と閉鎖型養液自動制御 | Inwoovation">
+  <meta property="og:description" content="商業 Venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 (ISE: NO3-, K+, Ca2+, Na+, Cl-) アレイ、ニコルスキー・アイゼンマン交差干渉行列逆算、デービス活量係数補正、自動二点校正および Straelen 5 ha 実証 ROI の精密工学解説。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Vol. 60: イオン選択性電極 (ISE) と閉鎖型養液自動制御 | Inwoovation",
+      "description": "商業 Venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 (ISE: NO3-, K+, Ca2+, Na+, Cl-) アレイ、ニコルスキー・アイゼンマン交差干渉行列逆算、デービス活量係数補正、自動二点校正および Straelen 5 ha 実証 ROI の精密工学解説。",
+      "inLanguage": "ja",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 60: イオン選択性電極 (ISE) ＆ 閉鎖型養液制御",
+          "item": "https://inwoovation.com/articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ニコルスキー・アイゼンマン選択係数行列は、養液 ISE アレイの交差イオン干渉をどのようにリアルタイム補正しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PVC イオノフォア膜は同符号の類似イオン（硝酸電極に対する塩化物イオン Cl⁻、マグネシウム電極に対するカルシウムイオン Ca²⁺ など）に対数的な交差感度を示します。NO₃⁻・K⁺・Ca²⁺・Mg²⁺・Na⁺・Cl⁻ を同時計測し、既知の選択係数行列を用いた多変量ニュートン・ラフソン法を PLC 上で数ミリ秒で解くことで、干渉を除去した真の単一イオン活量を分離算出します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ロックウール循環排液ループにおいて、自動二点校正とデービス (Davies) 活量係数補正が不可欠な理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "電位差 ISE はバイオファウリング等により 1 日 0.5〜3.0 mV の標準電位ドリフトを生じるため、6〜8 時間ごとの低・高濃度標準液による自動二点校正なしでは 8% 超の濃度誤差が発生します。また ISE はモル濃度ではなく化学活量 aᵢ を計測するため、EC 3.0 dS/m 付近で活量係数 γᵢ が約 0.51〜0.55 まで低下する 2 価イオン (Ca²⁺・Mg²⁺) に対してデービス式補正を行わないと 32〜45% の過大追肥を招きます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ISE 個別イオン単肥制御と選択的 Na⁺ ブリードオフは、どのように水と硝酸態窒素の廃棄を削減しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "従来の総 EC 制御は有用な K⁺・NO₃⁻ と蓄積する Na⁺ を区別できず早期の排液廃棄を強いられます。ISE 単肥制御は不足した必須イオンのみを非負最小二乗法 (NNLS) で精密補充し、実測 Na⁺ 濃度が作物の許容上限（トマトで 5〜6 mmol/L 等）に達するまで 98.6% 以上の完全閉鎖循環を維持するため、水・肥料損失を 24〜27%、硝酸排出を 94% 削減できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">🇯🇵 Vol. 60 · 電気化学センシング &amp; 閉鎖型養液制御工学 (日本語版)</span>
+    <h1>電位差測定型イオン選択性電極 (ISE) アレイ、ニコルスキー・アイゼンマン交差干渉補正および商業ハイワイヤー閉鎖型養液栽培の自律個別イオン施肥制御</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 60 Editions:</span>
+  <a href="/articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: November 28, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 15 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 水枠組み指令 (WFD・WHG・DüV) と総電気伝導度 (総 EC) 制御の熱力学的破綻</h2>
+        
+<p>高軒高 Venlo 型連棟ガラス温室における高密度施設園芸では、ロックウールやココピート培地を用いた<strong>完全閉鎖型循環式養液栽培 (Closed-Loop Recirculating Hydroponics)</strong> が環境規制と資源効率の絶対基準となっています。欧州水枠組み指令 (2000/60/EC)、ドイツ水収支法 (<strong>&sect; 57 WHG</strong>) および強化されたドイツ肥料令 (<strong>D&uuml;V</strong>)、オランダのゼロエミッション温室規制 (<em>Nullozing Glastuinbouw</em>)、さらには日本農林水産省の「みどりの食料システム戦略」において、硝酸態窒素やリン酸を含む排液の系外廃棄 (かけ流し / Run-to-Waste) は段階的な制限・禁止の対象となっています。</p>
+<p>しかし商業生産の現場では、UV-C 低圧殺菌やオゾン・限外濾過によって病原菌リスクを解決した後も、真の「排液ゼロ (Zero Liquid Discharge)」運用が長らく阻まれてきました。その根本原因は、既存の施肥制御盤が<strong>総電気伝導度 (総 EC: Bulk Electrical Conductivity, mS/cm)</strong> と pH という非特異的なスカラー指標のみに依存している点にあります。コールラウシュ (Kohlrausch) の独立イオン移動の法則が示す通り、総 EC は溶液中の全荷電粒子の加重総和に過ぎません。</p>
+<div class="formula-box">
+EC<sub>total</sub> = &sum;<sub>i=1..N</sub> &lambda;<sub>i</sub>(I, T) &middot; |z<sub>i</sub>| &middot; C<sub>i</sub>
+</div>
+<p>ここで、&lambda;<sub>i</sub>(I, T) はイオン強度 I と液温 T に依存するイオン i のモル当量伝導度、|z<sub>i</sub>| はイオン価数、C<sub>i</sub> は分析モル濃度 (mmol/L) です。混合タンクの総 EC が目標値 <strong>2.8 mS/cm</strong> で一定であっても、その導電率が必須多量要素である硝酸イオン (NO<sub>3</sub><sup>&minus;</sup>) やカリウム (K<sup>+</sup>) に由来するのか、あるいは浸透圧ストレスを引き起こすナトリウム (Na<sup>+</sup>)・塩化物イオン (Cl<sup>&minus;</sup>)・過剰硫酸イオン (SO<sub>4</sub><sup>2&minus;</sup>) に由来するのかを総 EC センサは一切識別できません。</p>
+<p>トマト、パプリカ、キュウリ等のハイワイヤー果菜類は、飽差 (VPD)・日積算光量 (DLI)・根圏温度の日周変動に応じて蒸散吸水速度 &Delta;V<sub>w</sub> と能動的イオン吸収速度 &Delta;M<sub>i</sub> を独立に変化させます。この比率は無次元の<strong>養分吸収濃度係数 CF<sub>i</sub>(t)</strong> で定義されます。</p>
+<div class="formula-box">
+CF<sub>i</sub>(t) = [ &Delta;M<sub>i</sub>(t) / &Delta;V<sub>w</sub>(t) ] / C<sub>slab,i</sub>(t)
+</div>
+<p>同一の 24 時間サイクル内でも CF<sub>i</sub>(t) はイオン種ごとに <strong>0.05 から 2.6 超</strong> まで大きく乖離するため、固定 A/B 2 液タンクと総 EC フィードバックのみで閉鎖循環を続けると、以下の 3 つの深刻な化学量論的崩壊が発生します。</p>
+<ul>
+  <li><strong>ナトリウムおよび塩化物イオンの漸進的濃縮 (CF<sub>Na</sub> &lt; 0.12)</strong>: 雨水や逆浸透 (RO) 処理水であっても 0.15〜0.70 mmol/L の微量 Na<sup>+</sup>・Cl<sup>&minus;</sup> が混入します。作物は根皮層の SOS1 アンチポータにより Na<sup>+</sup> を能動排除するため、閉鎖ループ内で Na<sup>+</sup> が指数関数的に蓄積します。1 mmol/L の NaCl 蓄積は約 0.12〜0.13 mS/cm の EC 枠を占有し、総 EC 一定制御下ではその分だけ K<sup>+</sup> や NO<sub>3</sub><sup>&minus;</sup> の追肥が自動抑制され、「見かけの EC は正常であるにもかかわらず作物が飢餓状態に陥る」現象を招きます。</li>
+  <li><strong>K<sup>+</sup> / Ca<sup>2+</sup> / Mg<sup>2+</sup> 陽イオン拮抗と尻腐れ果 (BER)</strong>: 強日射・果実肥大期には K<sup>+</sup> 吸収が急増 (CF<sub>K</sub> &approx; 1.8〜2.4) する一方、木部蒸散流に依存する受動的な Ca<sup>2+</sup> 吸収は高湿度・曇天時に停滞 (CF<sub>Ca</sub> &approx; 0.4〜0.7) します。A/B 固定比率での追肥は石膏 (CaSO<sub>4</sub> &middot; 2H<sub>2</sub>O) 飽和近傍までの Ca<sup>2+</sup> 蓄積と K<sup>+</sup> 欠乏、あるいは逆に過剰 K<sup>+</sup> による根面 Ca<sup>2+</sup> チャネル競合阻害を引き起こし、トマト・パプリカの致命的な<strong>尻腐れ果 (Blossom-End Rot: BER)</strong> を誘発します。</li>
+  <li><strong>リン酸化学種シフトと点滴ドリッパー閉塞</strong>: NO<sub>3</sub><sup>&minus;</sup> / NH<sub>4</sub><sup>+</sup> 吸収バランスに伴う根圏 pH ドリフトで排液 pH が 6.3 を超えると、リン酸平衡 (H<sub>2</sub>PO<sub>4</sub><sup>&minus;</sup> &harr; HPO<sub>4</sub><sup>2&minus;</sup> + H<sup>+</sup>, pK<sub>a2</sub> = 7.20) が HPO<sub>4</sub><sup>2&minus;</sup> 側へ移動し、蓄積した Ca<sup>2+</sup> と反応して難溶性のリン酸水素カルシウム (Brushite) 沈殿を圧力補償ドリッパー内部に形成します。</li>
+</ul>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 電位差測定型 ISE アレイの電気化学物理とネルンスト熱力学</h2>
+        
+<p>2 週間周期の外部ラボ分析 (イオンクロマトグラフィ IC や ICP-OES) は事後的な診断に留まり、時間単位で変動する根圏イオン収支のリアルタイム制御には対応できません。この時間ギャップを埋める中核技術が、高入力インピーダンス電位計 (R<sub>in</sub> &ge; 10<sup>13</sup> &Omega;) を用いたゼロ電流<strong>電位差測定型イオン選択性電極 (Potentiometric Ion-Selective Electrode: ISE) アレイ</strong>です。</p>
+<p>産業用園芸 ISE では、高分子ポリ塩化ビニル (PVC) マトリクスに約 64 wt% の脂溶性可塑剤 (DOS または <em>o</em>-NPOE) と標的イオン特異的ホスト分子である<strong>イオノフォア (Ionophore)</strong> を分散させた選択透過膜を使用します。従来の内部液封入型電極は配管脈動や設置姿勢に脆弱でしたが、最新の商業スキッドでは導電性高分子 (PEDOT:PSS) または多層カーボンナノチューブ (MWCNT) をイオン-電子トランスデューサ層とする<strong>全固体接触型電極 (All-Solid-State ISE: SCISE)</strong> が採用され、膜背面の薄い水膜形成 (Water-Layer Effect) による電位ドリフトを物理的に抑制しています。</p>
+<p>対極となる参照電極には<strong>二重液絡型 (Double-Junction Ag/AgCl) 構造</strong>が必須です。内部液に 3.0 M KCl を保持しつつ、外部ブリッジ電解液には陽・陰イオン輸率が等しい <strong>1.0 M 酢酸リチウム (CH<sub>3</sub>COOLi)</strong> を充填します。これにより、一般的な KCl 単一液絡電極で問題となるマイクロ流路内への K<sup>+</sup>・Cl<sup>&minus;</sup> 漏出汚染を完全に遮断します。</p>
+<p>理想的な単一イオン系において、選択膜界面に生じるガルバニ相境界電位差 E (mV) は古典的な<strong>ネルンストの式 (Nernst Equation)</strong> に厳密に従います。</p>
+<div class="formula-box">
+E = E<sup>0'</sup> + [ (2.303 &middot; R &middot; T) / (z<sub>i</sub> &middot; F) ] &middot; log<sub>10</sub>(a<sub>i</sub>) = E<sup>0'</sup> + S(T) &middot; log<sub>10</sub>(a<sub>i</sub>)
+</div>
+<ul>
+  <li><strong>E<sup>0'</sup></strong>: 参照電極電位および一定液間電位を含む標準セル電位 (mV)。</li>
+  <li><strong>R, F</strong>: 気体定数 (8.31446 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>) およびファラデー定数 (96,485.3 C&middot;mol<sup>&minus;1</sup>)。</li>
+  <li><strong>T</strong>: クラス AA Pt1000 測温抵抗体で同時計測される養液絶対温度 (K)。</li>
+  <li><strong>z<sub>i</sub>, a<sub>i</sub></strong>: 対象イオンの符号付き価数 (+1, +2, &minus;1) および熱力学的化学活量 (無次元)。</li>
+  <li><strong>S(T)</strong>: 理論ネルンスト勾配。標準温度 25.0 &deg;C (298.15 K) では、1 価陽イオンで <strong>+59.16 mV/decade</strong>、1 価陰イオンで <strong>&minus;59.16 mV/decade</strong>、Ca<sup>2+</sup> 等の 2 価陽イオンで <strong>+29.58 mV/decade</strong> となります。</li>
+</ul>
+<p>冬季の夜間還水 (15.0 &deg;C) と日中の日射昇温排液 (25.0 &deg;C) の間ではネルンスト勾配自体が 3.4 % 変化し、特に勾配が半減する 2 価 Ca<sup>2+</sup> 電極ではわずか <strong>1.0 mV の未補償誤差が約 8.1 % の濃度誤差</strong>に拡大するため、等電位点 (Isopotential Point) 基準のリアルタイム温度補償が不可欠です。</p>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 交差選択性と多変量ニコルスキー・アイゼンマン行列逆算アルゴリズム</h2>
+        
+<p>実環境の循環養液には数十種類の競合イオンが共存するため、いかなるイオノフォア膜も単独では完全に特異的ではありません。例えば第 4 級アンモニウム塩系の硝酸イオン交換膜は、親油性ホフマイスター系列 (ClO<sub>4</sub><sup>&minus;</sup> &gt; NO<sub>3</sub><sup>&minus;</sup> &gt; Br<sup>&minus;</sup> &gt; Cl<sup>&minus;</sup> &gt; HCO<sub>3</sub><sup>&minus;</sup> &gt; H<sub>2</sub>PO<sub>4</sub><sup>&minus;</sup> &gt; SO<sub>4</sub><sup>2&minus;</sup>) に従って塩化物イオン (Cl<sup>&minus;</sup>) や重炭酸イオン (HCO<sub>3</sub><sup>&minus;</sup>) の交差干渉を受けます。同様に、水和イオン半径が極めて近い NH<sub>4</sub><sup>+</sup> はバリノマイシン系 K<sup>+</sup> 電極に干渉します。妨害イオン j が共存する多成分系における電極 i の応答電位 E<sub>i</sub> は、拡張された<strong>ニコルスキー・アイゼンマン (Nikolsky-Eisenman) 式</strong>で記述されます。</p>
+<div class="formula-box">
+E<sub>i</sub> = E<sub>i</sub><sup>0'</sup> + [ (2.303 &middot; R &middot; T) / (z<sub>i</sub> &middot; F) ] &middot; log<sub>10</sub>[ a<sub>i</sub> + &sum;<sub>j &ne; i</sub> K<sub>i,j</sub><sup>pot</sup> &middot; (a<sub>j</sub>)<sup>(z<sub>i</sub> / z<sub>j</sub>)</sup> ]
+</div>
+<p>ここで K<sub>i,j</sub><sup>pot</sup> は電位差選択係数であり、log K<sub>i,j</sub><sup>pot</sup> = &minus;2.0 (すなわち K<sub>i,j</sub><sup>pot</sup> = 0.01) は主イオン i に対する感度が妨害イオン j の 100 倍高いことを意味します。商業 Venlo 温室向け 6 チャンネル ISE アレイの膜組成と選択係数パラメータを以下に整理します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>測定対象イオン</th>
+      <th>主要イオノフォア / 感応膜マトリクス</th>
+      <th>実測勾配 (25 &deg;C)</th>
+      <th>循環排液の標準帯域</th>
+      <th>主な妨害イオン種</th>
+      <th>選択係数指標 (log<sub>10</sub> K<sub>i,j</sub><sup>pot</sup>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>硝酸 (NO<sub>3</sub><sup>&minus;</sup>)</strong></td>
+      <td>TDMAN (テトラドデシルアンモニウム硝酸塩) / <em>o</em>-NPOE-PVC</td>
+      <td>&minus;56.8 &plusmn; 1.0 mV/dec</td>
+      <td>8.0 &ndash; 22.0 mmol/L</td>
+      <td>Cl<sup>&minus;</sup>, HCO<sub>3</sub><sup>&minus;</sup>, SO<sub>4</sub><sup>2&minus;</sup></td>
+      <td>log K<sub>NO3,Cl</sub> &approx; &minus;1.85, log K<sub>NO3,SO4</sub> &approx; &minus;3.60</td>
+    </tr>
+    <tr>
+      <td><strong>カリウム (K<sup>+</sup>)</strong></td>
+      <td>Valinomycin (環状デプシペプチド) / DOS-PVC</td>
+      <td>+58.3 &plusmn; 0.7 mV/dec</td>
+      <td>4.0 &ndash; 12.5 mmol/L</td>
+      <td>NH<sub>4</sub><sup>+</sup>, Na<sup>+</sup>, Ca<sup>2+</sup></td>
+      <td>log K<sub>K,NH4</sub> &approx; &minus;1.90, log K<sub>K,Na</sub> &approx; &minus;3.85</td>
+    </tr>
+    <tr>
+      <td><strong>カルシウム (Ca<sup>2+</sup>)</strong></td>
+      <td>ETH 129 (カルシウムイオノフォア II) / <em>o</em>-NPOE-PVC</td>
+      <td>+28.6 &plusmn; 0.6 mV/dec</td>
+      <td>3.5 &ndash; 9.5 mmol/L</td>
+      <td>Mg<sup>2+</sup>, K<sup>+</sup>, Na<sup>+</sup></td>
+      <td>log K<sub>Ca,Mg</sub> &approx; &minus;4.15, log K<sub>Ca,Na</sub> &approx; &minus;3.95</td>
+    </tr>
+    <tr>
+      <td><strong>ナトリウム (Na<sup>+</sup>)</strong></td>
+      <td>Sodium Ionophore X (カリックス[4]アレーン誘導体)</td>
+      <td>+57.4 &plusmn; 0.9 mV/dec</td>
+      <td>0.2 &ndash; 8.0 mmol/L</td>
+      <td>K<sup>+</sup>, NH<sub>4</sub><sup>+</sup>, Ca<sup>2+</sup></td>
+      <td>log K<sub>Na,K</sub> &approx; &minus;2.65, log K<sub>Na,Ca</sub> &approx; &minus;3.40</td>
+    </tr>
+    <tr>
+      <td><strong>塩化物 (Cl<sup>&minus;</sup>)</strong></td>
+      <td>多結晶 Ag<sub>2</sub>S / AgCl 固体膜センサ</td>
+      <td>&minus;56.2 &plusmn; 1.1 mV/dec</td>
+      <td>0.2 &ndash; 6.5 mmol/L</td>
+      <td>Br<sup>&minus;</sup>, S<sup>2&minus;</sup> (NO<sub>3</sub><sup>&minus;</sup> 非干渉)</td>
+      <td>log K<sub>Cl,NO3</sub> &lt; &minus;4.0 (硝酸干渉ゼロ基準軸)</td>
+    </tr>
+    <tr>
+      <td><strong>マグネシウム (Mg<sup>2+</sup>)</strong></td>
+      <td>ETH 5234 (マグネシウムイオノフォア IV)</td>
+      <td>+27.3 &plusmn; 1.0 mV/dec</td>
+      <td>1.5 &ndash; 4.5 mmol/L</td>
+      <td>Ca<sup>2+</sup>, K<sup>+</sup></td>
+      <td>log K<sub>Mg,Ca</sub> &approx; &minus;1.15 (強干渉のため行列補正必須)</td>
+    </tr>
+  </tbody>
+</table>
+<p>単一センサではなく<strong>多チャンネル同時センサフュージョン</strong>を組むことで交差干渉は数学的に完全消去できます。例えば多結晶 AgCl 電極は NO<sub>3</sub><sup>&minus;</sup> の影響をほとんど受けずに真の Cl<sup>&minus;</sup> 活量を出力するため、その値を TDMAN 硝酸電極の干渉項へ代入でき、同様に ETH 129 の高精度 Ca<sup>2+</sup> 値が ETH 5234 の Mg<sup>2+</sup> 交差感度を補正します。産業用エッジ PLC (IEC 61131-3) 上では、非線形残差ベクトル F<sub>i</sub>(<strong>a</strong>) = 0 を減衰<strong>多変量ニュートン・ラフソン法 (Newton-Raphson)</strong> で反復計算します。</p>
+<div class="formula-box">
+F<sub>i</sub>(<strong>a</strong>) = a<sub>i</sub> + &sum;<sub>j &ne; i</sub> K<sub>i,j</sub><sup>pot</sup> &middot; (a<sub>j</sub>)<sup>(z<sub>i</sub> / z<sub>j</sub>)</sup> &minus; 10<sup>[ (E<sub>i</sub> &minus; E<sub>i</sub><sup>0'</sup>) / S<sub>i</sub>(T) ]</sup> = 0 &nbsp;&rArr;&nbsp; <strong>a</strong><sup>(k+1)</sup> = <strong>a</strong><sup>(k)</sup> &minus; [ <strong>J</strong>(<strong>a</strong><sup>(k)</sup>) ]<sup>&minus;1</sup> &middot; <strong>F</strong>(<strong>a</strong><sup>(k)</sup>)
+</div>
+<p>ヤコビ行列 <strong>J</strong>(<strong>a</strong>) は K<sub>i,j</sub><sup>pot</sup> &ll; 1 により厳密な対角優位行列となるため、PLC 演算周期内で 4〜6 回反復 (<strong>8 ミリ秒未満</strong>) で収束し、真の単一イオン活量ベクトル <strong>a</strong> がリアルタイムに確定します。</p>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. 化学活量から分析モル濃度への変換：拡張デバイ・ヒュッケルおよびデービス (Davies) モデル</h2>
+        
+<p>ISE 導入における最大の設計ミスの一つは、電極が出力する<strong>熱力学的化学活量 a<sub>i</sub></strong> をそのまま<strong>分析モル濃度 C<sub>i</sub> (mmol/L)</strong> とみなして追肥量を計算してしまうことです。総 EC が 2.5〜4.2 mS/cm に達する高濃度園芸養液では、溶液の有効<strong>イオン強度 I</strong> が <strong>0.028 〜 0.058 mol/L</strong> の領域に入り、周囲の対イオン雲 (デバイ長 &kappa;<sup>&minus;1</sup> &approx; 1.3〜1.8 nm) による静電遮蔽効果によって活量係数 &gamma;<sub>i</sub> が 1 より大幅に低下します。</p>
+<div class="formula-box">
+a<sub>i</sub> = &gamma;<sub>i</sub>(I, T) &middot; C<sub>i</sub>, &nbsp;&nbsp; I = 0.5 &middot; &sum;<sub>k=1..M</sub> C<sub>k</sub> &middot; z<sub>k</sub><sup>2</sup>
+</div>
+<p>イオン強度 I &le; 0.10 mol/L の水耕養液領域では、温度補正付きの拡張<strong>デービス式 (Davies Equation)</strong> を内部固定小数点ループで解くことで各イオンの活量係数 &gamma;<sub>i</sub> を精密算出します。</p>
+<div class="formula-box">
+log<sub>10</sub>(&gamma;<sub>i</sub>) = &minus; A &middot; z<sub>i</sub><sup>2</sup> &middot; [ (&radic;I / (1 + &radic;I)) &minus; 0.30 &middot; I ] &middot; ( T / 298.15 )<sup>&minus;1.5</sup>
+</div>
+<p>25 &deg;C 水溶液において A = 0.5092 (mol/L)<sup>&minus;0.5</sup> です。価数の二乗 z<sub>i</sub><sup>2</sup> が掛かるため、I = 0.040 mol/L の標準的なトマト循環液では以下の顕著な抑制が生じます。</p>
+<ul>
+  <li><strong>1 価イオン (z<sub>i</sub><sup>2</sup> = 1: NO<sub>3</sub><sup>&minus;</sup>, K<sup>+</sup>, Na<sup>+</sup>, Cl<sup>&minus;</sup>)</strong>: 活量係数は <strong>&gamma;<sub>1</sub> &approx; 0.825〜0.835</strong> へ低下し、無補正では実濃度を約 <strong>17 % 過小評価</strong>します。</li>
+  <li><strong>2 価イオン (z<sub>i</sub><sup>2</sup> = 4: Ca<sup>2+</sup>, Mg<sup>2+</sup>, SO<sub>4</sub><sup>2&minus;</sup>)</strong>: 活量係数は <strong>&gamma;<sub>2</sub> &approx; 0.51〜0.55</strong> まで急落します。さらに硫酸イオンが豊富な循環液では全カルシウムの 8〜14 % が電気的に中性のイオン対 (CaSO<sub>4</sub><sup>0</sup>, log K<sub>ass</sub> = 2.31) を形成して ISE から不可視となるため、デービス活量補正と化学種 (Speciation) 補正を省略すると ICP-OES 実測値に対して <strong>32〜45 % もの壊滅的な過大追肥エラー</strong>を引き起こします。</li>
+</ul>
+<p>実装上は、並列計測した総 EC<sub>25</sub> からマリオン・バブコック (Marion-Babcock) 経験式 (I &approx; 0.0127 &middot; EC<sub>25</sub>) により初期イオン強度を与え、電気的中性条件と連立させて数ミリ秒で真のモル濃度ベクトル C<sub>measured</sub> へ変換します。</p>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. バイパス流体工学スキッドと自動二点校正 (Two-Point Autocalibration)</h2>
+        
+<p>1990〜2000 年代の初期 ISE が商業温室で普及しなかった理由は、主配管 (最大 4.5 bar) への直接挿入による水撃破損、根由来多糖類・フミン酸によるバイオファウリング、および可塑剤溶出に伴う <strong>0.5〜3.0 mV/日のゼロ点ドリフト (&Delta;E<sup>0'</sup>)</strong> にありました。現代の産業用マルチイオン分析スキッドは、主系統から水理学的に分離された無圧バイパス構造を採用しています。</p>
+<ol>
+  <li><strong>多段前濾過と脱気層流セル</strong>: 130 &mu;m ディスクフィルタ下流から電磁弁で少量のサンプルを分取し、自己洗浄型 <strong>5 &mu;m 焼結金属/セラミッククロスフロー膜</strong>と気泡トラップを通過させた後、一定流速 (v = 0.12 m/s) で平面 SCISE チップ群へ供給します。</li>
+  <li><strong>6〜8 時間周期の自動二点校正</strong>: 早朝の主灌水開始前 (例: 05:30) および午後の 1 日 2〜4 回、ロータリーバルブが検水流路を遮断し、アルミ遮光バッグに密封されたイオン強度調整済みの <strong>2 種類の多成分標準液 (Std A: 低濃度基準、Std B: 高濃度基準)</strong> をステッピングペリスタルティックポンプで順次送液します。</li>
+</ol>
+<div class="formula-box">
+S<sub>i</sub>(t) = [ E<sub>i,CalB</sub>(t) &minus; E<sub>i,CalA</sub>(t) ] / [ log<sub>10</sub>(a*<sub>i,StdB</sub>) &minus; log<sub>10</sub>(a*<sub>i,StdA</sub>) ], &nbsp;&nbsp; E<sub>i</sub><sup>0'</sup>(t) = E<sub>i,CalA</sub>(t) &minus; S<sub>i</sub>(t) &middot; log<sub>10</sub>(a*<sub>i,StdA</sub>)
+</div>
+<p>この自動二点校正により長期オフセットドリフトは完全にゼロリセットされます。さらに予知保全 (Condition Monitoring) 機能として、有効勾配比 |S<sub>i</sub>(t) / S<sub>i,theor</sub>(T)| が <strong>85 % 未満</strong> (K<sup>+</sup> で 50.3 mV/dec 未満、Ca<sup>2+</sup> で 25.1 mV/dec 未満) に低下した際やドリフト速度 |dE<sup>0'</sup>/dt| が <strong>1.2 mV/h</strong> を超えた際には、自動的に 90 秒間の超音波キャビテーション洗浄および酵素系界面活性剤パルス洗浄を実行します。カートリッジ寿命は商業連続運転で <strong>6〜12 ヶ月</strong>、標準液消費量は月間 1.8 L 未満に抑えられます。</p>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 単肥多液タンク非負最小二乗法 (NNLS) 施肥行列と選択的 Na+ ブリードオフ制御</h2>
+        
+<p>個別イオンの実測モル濃度ベクトル <strong>C</strong><sub>measured</sub> = [C<sub>NO3</sub>, C<sub>H2PO4</sub>, C<sub>K</sub>, C<sub>Ca</sub>, C<sub>Mg</sub>]<sup>T</sup> が確定すると、従来の硬直的な A/B 2 液混合から脱却し、5〜6 系統の単肥・二元塩濃厚原液タンクを定量ポンプで独立制御する<strong>マルチコンポーネント・シングルソルト施肥アーキテクチャ</strong>が可能になります。</p>
+<ul>
+  <li><strong>Tank 1 (硝酸カルシウム Ca(NO<sub>3</sub>)<sub>2</sub> &middot; 4H<sub>2</sub>O)</strong>: Ca<sup>2+</sup> および NO<sub>3</sub><sup>&minus;</sup> 供給。</li>
+  <li><strong>Tank 2 (硝酸カリウム KNO<sub>3</sub>)</strong>: Cl<sup>&minus;</sup>・SO<sub>4</sub><sup>2&minus;</sup> フリーでの K<sup>+</sup> および NO<sub>3</sub><sup>&minus;</sup> 供給。</li>
+  <li><strong>Tank 3 (第一リン酸カリウム KH<sub>2</sub>PO<sub>4</sub>)</strong>: H<sub>2</sub>PO<sub>4</sub><sup>&minus;</sup> および K<sup>+</sup> の精密補給。</li>
+  <li><strong>Tank 4 (硫酸カリウム K<sub>2</sub>SO<sub>4</sub>)</strong>: 生殖成長・果実成熟期の低窒素条件下での K<sup>+</sup> 単独強化。</li>
+  <li><strong>Tank 5 (硫酸マグネシウム MgSO<sub>4</sub> &middot; 7H<sub>2</sub>O ＋ キレート微量要素 Fe-DTPA/EDDHA, Mn, Zn, B, Cu, Mo)</strong>: Mg<sup>2+</sup> と微量要素の安定供給。</li>
+  <li><strong>Tank 6 (硝酸 HNO<sub>3</sub> 38% または 水酸化カリウム KOH)</strong>: 炭酸水素塩中和と目標 pH (5.5〜5.8) 制御。</li>
+</ul>
+<p>各塩は陽イオンと陰イオンを固定化学量論行列 <strong>A</strong> の比率で同時に投入し、かつ負の注入量 (v<sub>k</sub> &lt; 0) は物理的に不可能であるため、混合タンク容積 V<sub>mix</sub> に対する最適原液注入ベクトル <strong>v</strong> は L<sub>1</sub> 正則化および沈殿防止制約付きの<strong>非負最小二乗法 (Constrained Non-Negative Least Squares: NNLS)</strong> として毎サイクル解かれます。</p>
+<div class="formula-box">
+min<sub><strong>v</strong></sub> &nbsp; &Vert; <strong>W</strong><sup>1/2</sup> &middot; [ <strong>A</strong> &middot; <strong>v</strong> &minus; V<sub>mix</sub> &middot; ( <strong>C</strong><sub>target</sub>(DLI, VPD) &minus; <strong>C</strong><sub>measured</sub> ) ] &Vert;<sub>2</sub><sup>2</sup> + &lambda; &middot; &Vert; <strong>v</strong> &Vert;<sub>1</sub> &nbsp;&nbsp; s.t. &nbsp; 0 &le; v<sub>k</sub> &le; v<sub>k,max</sub>, &nbsp; IAP &lt; 0.75 &middot; K<sub>sp</sub>
+</div>
+<p>同時に Na<sup>+</sup>・Cl<sup>&minus;</sup> チャンネルが閉鎖ループの排出弁を統括します。実測 Na<sup>+</sup> 濃度が作物の浸透圧許容上限 (バラ・イチゴで 1.5 mmol/L、パプリカ・キュウリで 2.5 mmol/L、ハイワイヤートマトで <strong>5.0〜6.0 mmol/L</strong>) の 90 % に達するまで循環系は <strong>100 % 完全閉鎖</strong>を維持し、上限接近時のみ必要最小限の排液を低圧逆浸透 (RO) 脱塩ユニットまたは耐塩性二次作物ラインへ選択移송します。</p>
+
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">7. Straelen 5.0 ha ハイワイヤートマト温室実証収支および独・蘭・日 導入 ROI 比較</h2>
+        
+<p>ドイツ・ノルトライン＝ヴェストファーレン州 <strong>Straelen の 5.0 ha 商業 Venlo 型トマト温室</strong> (ロックウール培地・雨水貯留・UV-C 殺菌完備) において、従来の A/B 総 EC 制御から 6 チャンネル ISE 自律単肥制御スキッドへ更新した年間実証データを示します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>経営・環境パフォーマンス指標</th>
+      <th>従来型 総 EC 制御 (A/B 2液基準)</th>
+      <th>自律型 リアルタイム ISE 行列単肥制御</th>
+      <th>純改善インパクト</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>排液再循環率 (Recirculation Ratio)</strong></td>
+      <td>72.0 % (Na<sup>+</sup>/SO<sub>4</sub><sup>2&minus;</sup> 蓄積による定期廃棄)</td>
+      <td><strong>98.6 % (準ゼロエミッション達成)</strong></td>
+      <td>+26.6 ポイント向上 (WHG / D&uuml;V 完全適合)</td>
+    </tr>
+    <tr>
+      <td><strong>年間淡水消費量 (5.0 ha 合計)</strong></td>
+      <td>38,500 m<sup>3</sup> / 年</td>
+      <td><strong>28,100 m<sup>3</sup> / 年</strong></td>
+      <td><strong>年間 10,400 m<sup>3</sup> 節水 (&minus;27.0 %)</strong></td>
+    </tr>
+    <tr>
+      <td><strong>系外硝酸態窒素排出量 (NO<sub>3</sub>-N)</strong></td>
+      <td>142 kg N / (ha&middot;年)</td>
+      <td><strong>&lt; 8.5 kg N / (ha&middot;年)</strong></td>
+      <td><strong>&minus;94.0 % 削減</strong> (地下水汚染リスク解消)</td>
+    </tr>
+    <tr>
+      <td><strong>年間水溶性肥料コスト</strong></td>
+      <td>&euro;94,200 / 年</td>
+      <td><strong>&euro;71,600 / 年</strong></td>
+      <td><strong>&euro;22,600 / 年 削減 (&minus;24.0 %)</strong></td>
+    </tr>
+    <tr>
+      <td><strong>尻腐れ果 (BER)・カリ欠乏廃棄率</strong></td>
+      <td>総収穫量の 3.8 %</td>
+      <td><strong>総収穫量の 0.4 %</strong></td>
+      <td>A 品出荷率 +3.4 pt (+85 トン増収)</td>
+    </tr>
+    <tr>
+      <td><strong>品質・糖度安定化による増収効果</strong></td>
+      <td>基準線</td>
+      <td><strong>+&euro;119,000 / 年</strong></td>
+      <td>K<sup>+</sup>/Ca<sup>2+</sup> 比最適化による果実硬度・Brix 向上</td>
+    </tr>
+    <tr>
+      <td><strong>スキッド設備投資 (CAPEX) と回収期間</strong></td>
+      <td>外部水質分析費 &euro;3,600 / 年</td>
+      <td>CAPEX &euro;68,500 (OPEX 試薬・電極 &euro;5,400/年)</td>
+      <td><strong>単純投資回収期間: 5.9 ヶ月</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>ドイツ連邦・州の資源効率型園芸投資補助 (BMLEH / Rentenbank 環境枠)、オランダのゼロエミッション温室税制優遇 (MIA/Vamil)、および日本国内における農林水産省「みどりの食料システム戦略」推進交付金・スマート農業技術導入支援 (化学肥料 20〜30 % 低減要件) のいずれにおいても、ISE 閉鎖型個別イオン制御は極めて高い採択適合性を持ち、1 シーズン未満での早期投資回収と環境法令遵守を同時に実現します。</p>
+
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: ニコルスキー・アイゼンマン選択係数行列は、養液 ISE アレイの交差イオン干渉をどのようにリアルタイム補正しますか？</strong><br>PVC イオノフォア膜は同符号の類似イオン（硝酸電極に対する塩化物イオン Cl⁻、マグネシウム電極に対するカルシウムイオン Ca²⁺ など）に対数的な交差感度を示します。NO₃⁻・K⁺・Ca²⁺・Mg²⁺・Na⁺・Cl⁻ を同時計測し、既知の選択係数行列を用いた多変量ニュートン・ラフソン法を PLC 上で数ミリ秒で解くことで、干渉を除去した真の単一イオン活量を分離算出します。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: ロックウール循環排液ループにおいて、自動二点校正とデービス (Davies) 活量係数補正が不可欠な理由は何ですか？</strong><br>電位差 ISE はバイオファウリング等により 1 日 0.5〜3.0 mV の標準電位ドリフトを生じるため、6〜8 時間ごとの低・高濃度標準液による自動二点校正なしでは 8% 超の濃度誤差が発生します。また ISE はモル濃度ではなく化学活量 aᵢ を計測するため、EC 3.0 dS/m 付近で活量係数 γᵢ が約 0.51〜0.55 まで低下する 2 価イオン (Ca²⁺・Mg²⁺) に対してデービス式補正を行わないと 32〜45% の過大追肥を招きます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: ISE 個別イオン単肥制御と選択的 Na⁺ ブリードオフは、どのように水と硝酸態窒素の廃棄を削減しますか？</strong><br>従来の総 EC 制御は有用な K⁺・NO₃⁻ と蓄積する Na⁺ を区別できず早期の排液廃棄を強いられます。ISE 単肥制御は不足した必須イオンのみを非負最小二乗法 (NNLS) で精密補充し、実測 Na⁺ 濃度が作物の許容上限（トマトで 5〜6 mmol/L 等）に達するまで 98.6% 以上の完全閉鎖循環を維持するため、水・肥料損失を 24〜27%、硝酸排出を 94% 削減できます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Bakker, E., Bühlmann, P., &amp; Pretsch, E. (1997 / IUPAC Update). Carrier-Based Ion-Selective Electrodes and Bulk Optodes: Ionophores and Potentiometric Selectivity Coefficients. Chemical Reviews, 97(8), 3083–3132.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Sonneveld, C., &amp; Voogt, W. (2009). Plant Nutrition of Greenhouse Crops: Closed-Loop Substrate Systems, Uptake Concentration Factors, and Sodium Thresholds. Springer.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Bamsey, M., Graham, T., Thompson, C., et al. (2012). Ion-Specific Nutrient Management in Closed Systems: The Necessity for Ion-Selective Sensors in CEA. Sensors, 12(10), 13349–13392.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Davies, C. W. (1962). Ion Association: Extended Debye-Hückel Electrolyte Activity Modeling and Divalent Sulfate Ion-Pairing in Aqueous Nutrient Solutions.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Wasserhaushaltsgesetz (&sect; 57 WHG), Düngeverordnung (DüV) &amp; MAFF Japan Green Food System Strategy (みどりの食料システム戦略): Zero-Discharge Recirculating Fertigation Benchmarks.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🧪 リアルタイム養液栽培 A/B 原液タンク & EC 希釈シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">原水EC・目標EC・希釈倍率から、A/B原液タンク注入量と必要肥料塩類質量をリアルタイムに計算します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/fertigation-ec-widget.html" width="380" height="460" loading="lazy" title="🧪 リアルタイム養液栽培 A/B 原液タンク & EC 希釈シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-06-hydroponic-nutrient-formulation-ab-stock-tank-ec-ph-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 06: 閉鎖型養液栽培におけるモル化学量論・Sonneveld/Steiner →</a>
+    <a href="/articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 73: Closed-Loop Recirculation & Davies Ion Speciation Physics →</a>
+    <a href="/articles/ja/article-18-recirculating-nutrient-sterilization-uvc-ozone-uf-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 18: 閉鎖型循環養液栽培の無放流排液殺菌工学（WHG / DüV）— UV-C 254 →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Calcium Transport & Blossom-End Rot Prevention Guide →</a>
+    <a href="/crops/greenhouse-cut-flower-rose-microclimate-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌹 Cut-Flower Rose Substrate EC & Recirculation Steering Guide →</a>
+    <a href="/tools/hydroponic-nutrient-solution-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🧪 A/B Tank Hydroponic Nutrient & Ion Balance Calculator →</a>
+    <a href="/tools/soil-matrix-water-potential-matric-suction-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌱 Van Genuchten Substrate Water Potential & Dryback Calculator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
