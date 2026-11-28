@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>水平循環流 (HAF) 空気力学と葉面境界層デカップリング工学：微気象成層解消・Sherwood物質移 | Inwoovation</title>
+  <meta name="description" content="フェンロー型温室における水平循環ファン（HAF・循環扇）の葉面境界層抵抗ra低減、Sherwood/Nusselt無次元物質・熱移動、レーストラック配置基準、除湿ヒートポンプ統合を解説する技術モノグラフ。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="水平循環流 (HAF) 空気力学と葉面境界層デカップリング工学：微気象成層解消・Sherwood物質移動・除湿ヒートポンプ連携 | Inwoovation Lab">
+  <meta property="og:description" content="フェンロー型温室における水平循環ファン（HAF・循環扇）の葉面境界層抵抗ra低減、Sherwood/Nusselt無次元物質・熱移動、レーストラック配置基準、除湿ヒートポンプ統合を解説する技術モノグラフ。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "水平循環流 (HAF) 空気力学と葉面境界層デカップリング工学：微気象成層解消・Sherwood物質移動・除湿ヒートポンプ連携 | Inwoovation Lab",
+      "description": "フェンロー型温室における水平循環ファン（HAF・循環扇）の葉面境界層抵抗ra低減、Sherwood/Nusselt無次元物質・熱移動、レーストラック配置基準、除湿ヒートポンプ統合を解説する技術モノグラフ。",
+      "inLanguage": "ja",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 71: HAF水平循環流・葉面境界層工学 (JA)",
+          "item": "https://inwoovation.com/articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "温室の通路センサが相対湿度70%を示していても、風速0.1 m/s以下の無風状態では灰色かび病やチップバーンが発生するのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "植物の葉は絶えず蒸散しているため、気流が0.10 m/s未満に停滞すると葉面境界層抵抗（ra）が160〜240 s/m以上に増大します。その結果、気孔直上の数mmの境界層内部だけ相対湿度が95%を超えて灰色かび病胞子が発芽し、同時に蒸散流が止まることで生長点や果実へのカルシウム（Ca2+）木部輸送が途絶してチップバーンや尻腐れ果を引き起こします。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "フェンロー型温室におけるHAF循環扇のレーストラック配置間隔と保温カーテンからの離隔基準はどう設計しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "温室容積あたり毎時2.0〜3.0回の内部循環風量を確保し、直列ファン間隔は羽根径の30倍以内（400 mm径ファンで最大12.0 m間隔）、床面積あたり比推力は0.04〜0.08 N/m²（100 m²あたり4.0〜8.0 N）とします。またDIN V 18599の保温カーテン閉鎖時に気流摩擦損失や冷気落下を防ぐため、カーテン下0.5 m以上・作物頂部上0.8 m以上の空間に吊り下げます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ECモータ搭載HAF循環扇を24時間稼働させた場合の1 haあたり電気代と除湿ヒートポンプ連携メリットはどの程度ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "高効率EC循環扇（消費電力65〜110 W/台）を250 m²に1台（1 haあたり40台・計約3.2 kW）設置した場合、電気代は1日あたり約13.8 EUR（約2,200円）に留まります。HAF気流で群落水蒸気を除湿ヒートポンプ（COP 4.2以上）へ搬送すれば、1 kgの結露水あたり2,450 kJの潜熱を暖房熱として回収でき、省燃費効果と病害ロス削減で電気代の8倍以上の利益を生みます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">Vol. 71 · 施設園芸フラグシップ工学モノグラフ · HAF空気力学・葉面境界層・微気象制御</span>
+    <h1>水平循環流 (HAF) 空気力学と葉面境界層デカップリング工学：微気象温度成層の解消・Sherwood 物質移動速度論・DIN V 18599 保温カーテン下における除湿ヒートポンプ統合</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 71 Editions:</span>
+  <a href="/articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: November 28, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 14 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 高軒高フェンロー型温室における微気象不均一性と葉面境界層抵抗 (r_a) の流体物理学</h2>
+        <p>軒高 6.0 〜 7.5 m を標準とする現代の商業用フェンロー型連棟温室では、機械的な強制気流循環が存在しない場合、浮力駆動の温度逆転層（サーマル・インバージョン）と植物蒸散に伴う水蒸気成層によって深刻な微気象ムラが発生する。すべての植物葉の表面（クチクラおよび気孔開口部）は、粘性によって静止空気が張り付いた薄い<strong>層流境界層 (Laminar Leaf Boundary Layer)</strong> に包まれている。この静止空気クッション内部では、熱・水蒸気・二酸化炭素 (CO<sub>2</sub>) の移動は乱流混合ではなく極めて遅い分子拡散のみに律速される。</p>
+<p>境界層流体力学に基づき、植物葉の片面および両面気孔葉（トマト小葉などの Amphistomatous Leaf）における空気力学的境界層抵抗 r<sub>a</sub> [s/m] は、代表葉幅 d [m] と群落自由主流風速 u [m/s] の関数として次式で厳密に定式化される。</p>
+<div class="formula-box">
+葉面層流境界層抵抗 (Aerodynamic Leaf Boundary-Layer Resistance) の基礎方程式：<br>
+r<sub>a,side</sub> = 307 &times; &radic;(d / u) &nbsp; [s/m：片面境界層拡散抵抗]<br>
+r<sub>a,eff</sub> = 0.5 &times; 307 &times; &radic;(d / u) = 153.5 &times; &radic;(d / u) &nbsp; [s/m：両面並列有効境界層抵抗]<br><br>
+トマト小葉（代表寸法 d = 0.08 m）における気流速度別定量比較：<br>
+&bull; 無風・自然対流停滞時 (u = 0.08 m/s)：r<sub>a,side</sub> = 307.0 s/m &nbsp;|&nbsp; r<sub>a,eff</sub> = 153.5 s/m （気孔抵抗 r<sub>s</sub> &approx; 80 〜 150 s/m を凌駕）<br>
+&bull; 最適 HAF 強制循環時 (u = 0.40 m/s)：r<sub>a,side</sub> = 137.3 s/m &nbsp;|&nbsp; r<sub>a,eff</sub> = 68.6 s/m （拡散障壁を &minus;55.3 % 〜 &minus;62 % 大幅低減）
+</div>
+<p>夜間閉鎖時や無風曇天時に群落内風速 u が <strong>0.08 〜 0.10 m/s 未満</strong>へ落ち込むと、有効境界層抵抗 r<sub>a,eff</sub> は 153.5 〜 240 s/m 超へと跳ね上がり、植物自身の生理的な気孔抵抗 (r<sub>s</sub>) よりも分厚い空気バリアが支配的となる。その結果、通路から 2 m 離れた環境制御センサが「相対湿度 70 % RH（安全圏）」を示していても、気孔直上の数ミリメートルの境界層マイクロゾーンでは蒸散水蒸気が逃げ場を失って<strong>局所相対湿度 95 % RH 超（結露飽和）</strong>に達し、灰色かび病菌 (<em>Botrytis cinerea</em>) や葉かび病胞子の発芽を引き起こす。同時に蒸散駆動の木部カルシウム輸送が停止してレタスのチップバーン（縁腐れ）やトマトの尻腐れ果を招き、日中には葉面への CO<sub>2</sub> 供給律速によって純光合成速度が頭打ちとなる。</p>
+<h3>拡散オーム則アナロジーと水蒸気・CO₂ 分子拡散係数比（1.60 vs 1.37）による水利用効率 (WUE) 向上機構</h3>
+<p>植物生理物理学における気体交換のオーム則アナロジーを用いると、HAF による境界層薄膜化がなぜ単なる蒸散促進以上に<strong>水利用効率（WUE: Water-Use Efficiency = 純光合成速度 / 蒸散速度）</strong>を改善するかが数理的に証明される。気孔細孔内部の完全静止空気層では水蒸気と CO<sub>2</sub> の拡散抵抗比は分子拡散係数の比 D<sub>H2O</sub> / D<sub>CO2</sub> = <strong>1.60</strong> となるのに対し、葉面上の層流境界層内ではシュミット数の 2/3 乗則に従うため抵抗比は (D<sub>H2O</sub> / D<sub>CO2</sub>)<sup>2/3</sup> = <strong>1.37</strong> となる。すなわち水蒸気フラックス J<sub>v</sub> = &Delta;c<sub>v</sub> / (r<sub>s</sub> + r<sub>a</sub>) に対し、CO<sub>2</sub> 同化フラックスは J<sub>CO2</sub> = &Delta;c<sub>CO2</sub> / (1.60 r<sub>s</sub> + 1.37 r<sub>a</sub> + r<sub>m</sub>) （r<sub>m</sub> は葉肉抵抗）で表される。無風で r<sub>a</sub> が過大な状態では葉温上昇によって葉内飽和蒸気圧 c<sub>v,leaf</sub> だけが急騰して無駄な蒸散ストレスを招くが、風速 0.40 m/s で r<sub>a</sub> を半減させると葉温が下がって過剰な蒸気圧勾配が鎮静化する一方、CO<sub>2</sub> 輸送コンダクタンスが大きく改善するため、単位水消費あたりの乾物生産効率が最大化されるのである。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Reynolds・Sherwood・Nusselt 無次元相関式による熱・水蒸気・CO₂ 境界層輸送の定量化</h2>
+        <p>群落葉面からの水蒸気除去速度（潜熱輸送）および CO<sub>2</sub> 補給・顕熱冷却速度を工学的に設計するため、施設園芸環境工学では平板層流〜遷移境界層における無次元数（レイノルズ数 Re、シャーウッド数 Sh、ヌセルト数 Nu）を導入する。</p>
+<div class="formula-box">
+葉面強制対流における無次元物質移動・熱伝達相関式（20 &deg;C 空気物性基準）：<br>
+Re = (u &middot; d) / &nu; &nbsp; （レイノルズ数：動粘性係数 &nu; = 1.51 &times; 10<sup>&minus;5</sup> m<sup>2</sup>/s）<br>
+Sh = (h<sub>m</sub> &middot; d) / D<sub>v</sub> = 0.664 &middot; Re<sup>1/2</sup> &middot; Sc<sup>1/3</sup> &nbsp; （シャーウッド物質移動数：水蒸気シュミット数 Sc = 0.60）<br>
+Nu = (h<sub>c</sub> &middot; d) / k<sub>air</sub> = 0.664 &middot; Re<sup>1/2</sup> &middot; Pr<sup>1/3</sup> &nbsp; （ヌセルト熱伝達数：空気プラントル数 Pr = 0.71）<br><br>
+物理的スケーリング則：<br>
+物質移動係数 h<sub>m</sub> [m/s] および対流熱伝達率 h<sub>c</sub> [W/(m<sup>2</sup>&middot;K)] はいずれも風速の平方根 u<sup>0.5</sup> に比例して増大する。<br>
+風速を 0.08 m/s から 0.40 m/s（5倍）へ引き上げると、Sh および Nu は &radic;5 &approx; 2.24 倍に向上し、純光合成同化速度は +18.4 % 増加する。
+</div>
+<p>特に高出力 LED トップライティングや補光ランプを照射する冬季電照栽培では、上層葉が放射エネルギーを吸収して葉温が周囲気温より 2 〜 4 &deg;C 高くなりやすい。<strong>0.30 〜 0.50 m/s</strong> の一様な水平気流を与えることでヌセルト数 Nu が 2.2 倍以上に高まり、天窓を開けて貴重な熱と CO<sub>2</sub> を屋外へ逃がすことなく、対流熱伝達によって葉温過昇を抑え、群落上下の温度成層差を <strong>&Delta;T &lt; 0.7 &deg;C</strong> 以内に均一化できる。</p>
+<h3>自由乱流噴流減衰理論（Jet Throw Decay）と群落抗力運動量シンク（C_d · LAI）の力学バランス</h3>
+<p>なぜ HAF 循環扇の設置間隔が「羽根径の 30 倍以内（S<sub>fan</sub> &le; 30 &times; D<sub>fan</sub>）」かつ比推力「0.04 〜 0.08 N/m<sup>2</sup>」に定まるのかは、乱流軸対称自由噴流理論 (Abramovich / ASHRAE Jet Decay Theory) と植物群落の空気抗力方程式から厳密に導出できる。吐出初速 u<sub>0</sub>・ノズル直径 D<sub>fan</sub> で吹き出された乱流噴流の中心軸風速 u<sub>c</sub>(x) は、ポテンシャルコア領域（x &le; 6 D<sub>fan</sub>）を過ぎると距離 x に反比例して u<sub>c</sub>(x) &approx; 6.2 &middot; u<sub>0</sub> &middot; (D<sub>fan</sub> / x) で減衰し、同時に周囲の静止空気をエントレインメント（巻き込み誘引）して総質量流量を距離比例で増大させる。ところが x = 30 D<sub>fan</sub> を超えると噴流中心速度が吐出初速の約 20 %（例：初速 5.5 m/s に対し 1.1 m/s、葉群内部では 0.20 m/s 未満）へ減衰し、葉面積指数 LAI = 3.0 〜 3.5・群落抗力係数 C<sub>d</sub> &approx; 0.20 〜 0.25 が生み出す運動量吸収項 &Delta;p<sub>canopy</sub> = 0.5 &middot; &rho; &middot; C<sub>d</sub> &middot; LAI &middot; u<sup>2</sup> に打ち負けて循環渦が途切れてしまう。したがって 400 mm 径ファンを 12 m 以内のピッチでリレー配置し、噴流コアが消滅する前に次段ファンで運動量を再加速（リレーブースト）することが流体力学的に必須となる。</p>
+<p>さらに単一葉の熱収支連成式 R<sub>n</sub> &minus; H &minus; &lambda;E = 0 において、強日射（750 W/m<sup>2</sup>）下で無風状態（r<sub>a,eff</sub> &gt; 180 s/m）になると顕熱放散 H と蒸散潜熱 &lambda;E がともに阻害され、上位葉および開花中の花房温度 T<sub>leaf</sub> が周囲気温より <strong>+3.2 〜 +4.5 &deg;C 過昇</strong>する。トマトの花粉稔性は花器温度が 32.0 &deg;C を超えると急激に失われて着果不良（花落ち）を起こすが、HAF で u = 0.45 m/s の強制対流を与えると葉温・花器温度の上昇幅を <strong>&minus;0.5 〜 +0.8 &deg;C 以内</strong>に抑制でき、高温期の着果率を 90 % 以上に維持できる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 商業栽培における群落内風速スペクトル基準と形態形成（接触形態形成）限界</h2>
+        <p>群落気流設計において「風は強ければ強いほど良い」というのは重大な誤りである。風速が 1.0 m/s を超えると、葉の激しい揺動（フラッタリング）による機械的ストレス（<strong>接触形態形成：Thigmomorphogenesis</strong>、エチレン生成に伴う節間短縮・葉面積縮小）や過剰蒸散による水ポテンシャル低下から、気孔が防御的に閉鎖して光合成が急落する。実務で厳守すべき5段階の風速レジームを下表に整理する（リアルタイム試算は <a href="/tools/greenhouse-microclimate-cfd-air-velocity-optimizer.html" style="color:#38bdf8;font-weight:700;">微気象 CFD・風速オプティマイザー</a>で実行可能）。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>群落内気流速度 (u)</th>
+      <th>境界層抵抗 (r<sub>a,eff</sub>)</th>
+      <th>垂直温度成層リスク</th>
+      <th>植物生理・病害防除およびエネルギー影響</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>0.10 m/s 未満（停滞域）</strong></td>
+      <td>160 〜 240 s/m</td>
+      <td>極めて深刻 (&Delta;T &gt; 4.5 &deg;C)</td>
+      <td>灰色かび病 (<em>Botrytis</em>) 多発・カルシウム欠乏チップバーン / BER・蒸散停止</td>
+    </tr>
+    <tr>
+      <td><strong>0.15 〜 0.25 m/s（準最適下限）</strong></td>
+      <td>100 〜 140 s/m</td>
+      <td>中程度 (&Delta;T &approx; 2.5 &deg;C)</td>
+      <td>冬季弱光期の最低維持気流・ハウス外周部に低温コールドスポット残存</td>
+    </tr>
+    <tr>
+      <td><strong>0.30 〜 0.50 m/s（最適設計目標）</strong></td>
+      <td><strong>55 〜 75 s/m</strong></td>
+      <td><strong>極小 (&Delta;T &lt; 0.7 &deg;C)</strong></td>
+      <td><strong>純光合成速度最大化 (+18.4 %)・葉温均一化・最適 Ca<sup>2+</sup> 木部輸送</strong></td>
+    </tr>
+    <tr>
+      <td><strong>0.60 〜 0.90 m/s（強換気時）</strong></td>
+      <td>40 〜 50 s/m</td>
+      <td>成層なし</td>
+      <td>夏季強日射時の対流葉面冷却には有効・ファン消費電力が速度3乗で増大</td>
+    </tr>
+    <tr>
+      <td><strong>1.00 m/s 超（過剰風速障害）</strong></td>
+      <td>35 s/m 未満</td>
+      <td>成層なし</td>
+      <td>乾燥ストレスによる気孔閉鎖・機械的葉擦れ傷および接触形態形成による生育抑制</td>
+    </tr>
+  </tbody>
+</table>
+<h3>気孔開閉ハンチング抑制と DIN EN 13031 トラス吊下荷重・ベルマウス音響設計</h3>
+<p>パプリカやキュウリなどの広葉果菜類では、無風環境から急激に乾燥風が当たると葉内の水ポテンシャル振動によって 30 〜 45 分周期で気孔が開閉を繰り返す「気孔オシレーション（Stomatal Cycling）」が発生し、1日の積算同化量が 10 〜 15 % 低下する。0.35 〜 0.45 m/s の連続定常 HAF 流はこの水ポテンシャル振動を減衰させ、気孔コンダクタンス g<sub>s</sub> を終日なめらかな高水準に保つ。また機械構造設計上、<strong>DIN EN 13031-1</strong> のラチストラス下弦材への集中吊下荷重許容値（1点あたり 15 〜 22 kg 以内）を遵守するとともに、ベルマウス型整流シュラウド（導風リング）と直進整流格子を備えた高推力効率ファン（比推力効率 +24 % 向上）を防振 EPDM ブッシュ経由で懸架することで、ガラス屋根材への共振伝達を防ぎ、作業通路での騒音レベルを <strong>52 dB(A) 未満</strong>の快適な労働環境に維持できる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. フェンロー型温室におけるレーストラック（水平循環）配置設計・推力計算と DIN V 18599 カーテン離隔則</h2>
+        <p>スパン幅 3.20 m または 4.00 m の多連棟フェンロー温室（オランダ NEN 3859 / ドイツ DIN EN 13031 準拠）において、最小の軸動力でハウス全体の空気塊を 0.30 〜 0.50 m/s で定常回転させる標準設計が<strong>「レーストラック（レースウェイ）水平循環方式 (Horizontal Racetrack Loop)」</strong>である。隣接するスパン（または温室半区画ごと）で送風方向を互いに逆向きに配置し、両妻面付近で 180 度旋回させることで、部屋全体の空気の慣性モーメントを利用した途切れのない水平渦流を形成する。</p>
+<div class="formula-box">
+フェンロー型温室 HAF レーストラック EC 循環ファンの設計公式：<br>
+&bull; 必要総循環風量：Q<sub>HAF,total</sub> = V<sub>greenhouse</sub> &times; ACH<sub>circ</sub> &nbsp; [m<sup>3</sup>/h] （内部循環回数 ACH<sub>circ</sub> = 2.0 〜 3.0 回/h）<br>
+&bull; 直列ファン設置ピッチ上限：S<sub>fan</sub> &le; 30 &times; D<sub>fan</sub> &nbsp; （例：羽根径 D<sub>fan</sub> = 400 mm 機では最大間隔 12.0 m 以内）<br>
+&bull; 単位床面積あたり必要比推力 (Specific Thrust)：F<sub>thrust</sub> / A<sub>floor</sub> = 0.04 〜 0.08 N/m<sup>2</sup> （100 m<sup>2</sup> あたり 4.0 〜 8.0 N）<br>
+&bull; 垂直クリアランス厳守則：<strong>DIN V 18599</strong> 閉鎖保温カーテン生地から下方 <strong>0.50 m 以上</strong>、かつ誘引ワイヤー（群落頂部）から上方 <strong>0.80 m 以上</strong>離隔して吊下
+</div>
+<p>高効率ブラシレス DC（EC モータ）搭載の 400 mm 径 HAF 循環扇は、1台あたり消費電力わずか <strong>65 〜 110 W</strong> で高い軸推力を発生する。床面積 250 m<sup>2</sup> あたり 1 台（<strong>1 ha = 10,000 m<sup>2</sup> あたり 40 台</strong>、合計接続負荷約 3.2 kW）を配置した場合、電力単価 0.18 EUR/kWh（約 29 円/kWh）で 24 時間連続稼働させても 1 ha あたりの電気代は <strong>1日約 13.80 EUR（約 2,200 円/日）</strong>に過ぎない。一方、保温カーテン閉鎖時の天井付近の暖気溜まりを解消してカーテン隙間換気（チムニーロス）を減らす省燃費効果と灰色かび病ロス削減額は、このファン電気代の <strong>8 倍以上</strong>のリターンをもたらす。なお、妻面折り返し部の最後のファンは妻壁から 4.5 〜 6.0 m 手前で止め、斜め 15 度方向へコーナーガイド向けることで旋回圧力損失を最小化できる。</p>
+<h3>三次元数値流体力学 (CFD 多孔質媒体モデル) とハイワイヤートマト「下葉かき」による気流ハイウェイ形成</h3>
+<p>三次元 RANS 乱流解析（Realizable k-&epsilon; モデル）において植物群落を Darcy-Forchheimer 多孔質運動量シンクとしてモデル化すると、頭上空間の HAF レーストラック流がどのように葉群内部へ浸透するかが可視化される。もし栽培樋から高さ 0.8 m までの下位老化葉が密生したまま放置されていると、頭上循環流は抵抗の小さい通路と群落上空だけを滑り抜け（バイパス現象）、果房が着生する下層部の風速は 0.08 m/s 以下に停滞する。これに対し、計画的な<strong>下葉かき（摘葉管理：果房直下 50 〜 70 cm の茎のみが露出する通風コリドーの確保）</strong>を実施すると、床面パイプレールの上昇熱対流と頭上 HAF の水平せん断応力が結合して群落断面全体に二次循環渦が生まれ、ハウス全域のクリスチャンセン風速均等係数 (Christiansen Uniformity: CU) が 62 % から <strong>85 % 超</strong>へと劇的に改善する。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 凝縮除湿ヒートポンプとの機械的カップリング：潜熱 2,450 kJ/kg の完全内部回収</h2>
+        <p>二重保温カーテンで高気密化された省エネ温室において、夜間の多湿空気を逃がすためにカーテンと天窓を数パーセント開ける従来手法は、年間暖房燃料の最大 30 % を空へ捨てる熱的損失を伴う。HAF レーストラック気流と<strong>凝縮式除湿ヒートポンプ（または局所除湿ユニット）</strong>を連動させることで、換気ゼロのまま顕熱・潜熱を 100 % 温室内部で循環回収できる。</p>
+<div class="formula-box">
+HAF 連動型凝縮除湿ヒートポンプの熱回収バランスと実効除湿成績係数 (COP<sub>dehum</sub>)：<br>
+E<sub>latent,recovered</sub> = m<sub>dot,condensate</sub> &times; 2,450 kJ/kg &nbsp; （20 &deg;C における水蒸気凝縮潜熱 2.45 MJ/kg）<br>
+COP<sub>dehum</sub> = (Q<sub>latent,recovered</sub> + Q<sub>sensible,delivered</sub>) / P<sub>el,compressor</sub> &ge; 4.2<br><br>
+動作シナジー：HAF 連続循環流（0.35 m/s）が群落内部で発生した蒸散水蒸気を停滞なく除湿機蒸発器コイルへ搬送し、<br>
+凝縮回収された無菌純水は養液原水へ再利用され、凝縮器から放出される再熱顕熱は春・秋の夜間ボイラー稼働をほぼゼロにする。
+</div>
+<p>もし HAF 循環流がなければ、除湿ヒートポンプは機械周辺の乾いた空気だけを局所的にショートサーキット循環させることになり、50 m 離れた栽培列の葉面湿度は 95 % RH のまま放置される。HAF レーストラックと除湿ヒートポンプの吸込・吹出ベクトルを一致させて初めて、区画全域の VPD を均一に <strong>0.65 〜 0.95 kPa</strong> へ制御することが可能となる（ドイツでは BMLEH / BLE 連邦エネルギー効率プログラムにより EC 循環扇＋除湿ヒートポンプ一式に最大 <strong>40 〜 50 % 補助</strong>が適用される）。</p>
+<h3>Jarvis–McNaughton 結合係数 (&Omega; デカップリング係数) と株間 LED 補光時の局所 CO₂ 枯渇解消</h3>
+<p>植物微気象学における <strong>Jarvis &amp; McNaughton のオメガ結合係数 (&Omega;: Decoupling Factor, 0 &le; &Omega; &le; 1)</strong> は、群落蒸散が「純放射エネルギー主導（&Omega; &rarr; 1：空気と切り離された温室効果暴走状態）」か「周囲空気の VPD と気孔開度主導（&Omega; &rarr; 0：精密制御可能状態）」かを表す指標であり、&Omega; = (&epsilon; + 1) / (&epsilon; + 1 + r<sub>s</sub> / r<sub>a</sub>) （&epsilon; は飽和蒸気圧曲線の勾配と乾湿計定数の比）で定義される。無風時（u &lt; 0.08 m/s、r<sub>a</sub> &gt; 180 s/m）には &Omega; が 0.65 〜 0.80 に達し、生産者がどれほど空調設定 VPD を調整しても葉面微気象へ届かない。HAF によって u = 0.40 m/s（r<sub>a,eff</sub> &approx; 68 s/m）へ引き下げると &Omega; は <strong>0.22 〜 0.30</strong> へ低下し、温室内の空調 VPD 設定値がそのままダイレクトに気孔蒸散とカルシウム吸収を制御できるようになる。さらにトマト中段葉群の内部に<strong>株間 LED 補光モジュール (LED Interlighting)</strong> を吊り下げる高収量栽培では、密生した中段葉群で局所的に 80 〜 130 ppm もの CO<sub>2</sub> 枯渇ポケットが生じるが、0.40 m/s の HAF 水平流はこの濃度境界層を貫通して群落内部の光合成効率を 15 % 以上引き上げる。</p>
+<div style="background:rgba(15, 23, 42, 0.95); border:1px solid #38bdf8; border-radius:14px; padding:22px; margin:24px 0;">
+  <h3 style="color:#38bdf8; margin-top:0; font-size:1.15rem;">🌀 フェンロー温室 HAF 葉面境界層抵抗 (r<sub>a</sub>)・ファン間隔・必要台数シミュレーター</h3>
+  <p style="color:#94a3b8; font-size:0.86rem; margin-bottom:16px;">区画面積、目標群落風速 u、ファン羽根径、代表葉幅を入力し、有効境界層抵抗と必要 EC ファン台数を即座に算出します：</p>
+  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap:14px; margin-bottom:18px;">
+    <div>
+      <label for="hafJaArea" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">温室区画面積 (m<sup>2</sup>)</label>
+      <input type="number" id="hafJaArea" value="10000" step="500" min="500" max="100000" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcHafJa()">
+    </div>
+    <div>
+      <label for="hafJaVel" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">目標群落風速 u (m/s)</label>
+      <input type="number" id="hafJaVel" value="0.40" step="0.05" min="0.05" max="1.20" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcHafJa()">
+    </div>
+    <div>
+      <label for="hafJaDiam" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">ファン羽根径 D<sub>fan</sub> (mm)</label>
+      <input type="number" id="hafJaDiam" value="400" step="50" min="250" max="650" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcHafJa()">
+    </div>
+    <div>
+      <label for="hafJaLeaf" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">代表葉幅 d (cm)</label>
+      <input type="number" id="hafJaLeaf" value="8.0" step="0.5" min="2.0" max="25.0" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcHafJa()">
+    </div>
+  </div>
+  <div style="background:rgba(2, 6, 23, 0.75); border:1px solid rgba(56,189,248,0.3); border-radius:10px; padding:16px; display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:12px; text-align:center;">
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">有効境界層抵抗 r<sub>a,eff</sub></div>
+      <div id="resHafJaRa" style="font-size:1.45rem; font-weight:800; color:#38bdf8; margin-top:4px;">68.6 s/m</div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">最大直列ピッチ S<sub>fan</sub></div>
+      <div id="resHafJaPitch" style="font-size:1.45rem; font-weight:800; color:#10b981; margin-top:4px;">12.0 m</div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">必要総軸推力</div>
+      <div id="resHafJaThrust" style="font-size:1.45rem; font-weight:800; color:#f59e0b; margin-top:4px;">550 N</div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">推奨 EC ファン台数</div>
+      <div id="resHafJaCount" style="font-size:1.45rem; font-weight:800; color:#34d399; margin-top:4px;">40 台</div>
+    </div>
+  </div>
+</div>
+<script>
+  function recalcHafJa() {
+    var area = Math.min(200000, Math.max(200, parseFloat(document.getElementById('hafJaArea').value) || 10000));
+    var u = Math.min(1.5, Math.max(0.05, parseFloat(document.getElementById('hafJaVel').value) || 0.40));
+    var dMm = Math.min(800, Math.max(200, parseFloat(document.getElementById('hafJaDiam').value) || 400));
+    var leafM = Math.min(0.30, Math.max(0.02, (parseFloat(document.getElementById('hafJaLeaf').value) || 8.0) / 100.0));
+    var raEff = 153.5 * Math.sqrt(leafM / u);
+    var pitch = 30.0 * (dMm / 1000.0);
+    var thrust = area * 0.055;
+    var count = Math.max(2, Math.ceil(area / 250.0));
+    document.getElementById('resHafJaRa').innerText = raEff.toFixed(1) + ' s/m';
+    document.getElementById('resHafJaPitch').innerText = pitch.toFixed(1) + ' m';
+    document.getElementById('resHafJaThrust').innerText = Math.round(thrust).toLocaleString('ja-JP') + ' N';
+    document.getElementById('resHafJaCount').innerText = count + ' 台';
+  }
+  window.addEventListener('DOMContentLoaded', recalcHafJa);
+</script>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 日本の施設園芸における「循環扇」実践技術：梅雨期灰色かび病防除・イチゴクラウン局所気流・植物工場チップバーン対策</h2>
+        <p>日本国内の施設園芸は、6月〜7月の<strong>梅雨期</strong>や9月〜10月の秋雨・台風期において「外気相対湿度 90 % 超 × 温暖気温」という欧州乾燥気候よりもはるかに過酷な高湿病害プレッシャーに晒される。このため日本では古くから「循環扇（ボルテックス式・直進翼式サーキュレーター）」の水平循環（レースウェイ方式）研究が農研機構 (NARO) や千葉大学（古在豊樹・後藤英司・丸尾達ら）を中心に発展してきた。日本の現場実務における重要な応用知見は以下の3点である。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>国内主要作物・施設形態</th>
+      <th>境界層停滞による主たる生理障害・病害</th>
+      <th>日本型 HAF・局所気流エンジニアリング解</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>促成イチゴ高設ベンチ栽培</strong></td>
+      <td>株元（クラウン・果房）の灰色かび病・うどんこ病・先端チップバーン</td>
+      <td>頭上 HAF ループ (0.3 m/s) ＋ ベンチ下/株元穿孔ポリダクト局所送風 (0.4 〜 0.6 m/s) で新葉 Ca<sup>2+</sup> 輸送促進</td>
+    </tr>
+    <tr>
+      <td><strong>多段閉鎖型植物工場（レタス類）</strong></td>
+      <td>高 DLI (16 mol/m<sup>2</sup>&middot;d 超) 下での成長点チップバーン（心腐れ）</td>
+      <td>栽培棚ごとの垂直/水平スリットノズルで成長点直上に <strong>0.35 〜 0.55 m/s</strong> を直達照射し r<sub>a</sub> &lt; 65 s/m を維持</td>
+    </tr>
+    <tr>
+      <td><strong>高軒高トマト・キュウリ連棟温室</strong></td>
+      <td>梅雨期・冬季早朝の結露による葉かび病・べと病・裂果</td>
+      <td>日の出 90 分前からの HAF フル回転＋EHP 除湿再熱運転により果実温度を露点温度より常時 +1.5 K 高く維持</td>
+    </tr>
+  </tbody>
+</table>
+<p>特に冬季早朝、日の出とともに室温が急上昇する際、熱容量の大きいトマト果実やキュウリ果実の表面温度上昇が空気温度より遅れることで果実表面に結露水膜が生じる現象（早朝結露）が裂果や灰色かび病の最大原因となる。日の出 90 分前から HAF 風速を 0.20 m/s から <strong>0.45 m/s</strong> へ段階的に引き上げて果実表面のヌセルト数 Nu を高めることで、果実温度が空気温度に遅れず追従し、結露を物理的に完全防止できる。</p>
+<h3>赤外線放射葉温計（T_leaf − T_dew ≥ 1.8 K）連動による梅雨期・秋雨期の無農薬防除と垂直ダクト併用設計</h3>
+<p>薬剤耐性菌の発達が深刻化する日本の施設園芸において、HAF と非接触赤外線放射温度計（IR 葉温・果実温度センサ）を組み合わせた露点余裕度制御は化学殺菌剤散布を半減させる強力な物理防除手段である。制御コンピュータは毎分、温室内乾球温度と相対湿度から露点温度 T<sub>dew</sub> を演算し、実測された上位葉温および下段果実表面温度 T<sub>fruit</sub> との温度差（<strong>露点マージン &Delta;T<sub>margin</sub> = T<sub>fruit</sub> &minus; T<sub>dew</sub></strong>）を監視する。梅雨期の夜間にこのマージンが <strong>1.8 K 未満</strong>へ接近した瞬間、HAF 出力を 80 %（0.42 m/s）へ自動増速するとともに EHP 除湿ヒートポンプおよび最低管温度（パイプレール 38 &deg;C）を起動することで、植物体表面への自由水凝縮を年間ゼロに抑え込むことができる。さらに軒高 7.0 m 超の超大型ハウスや多湿なキュウリ群落では、頭上 HAF ループに加えて栽培樋下に小口径（直径 250 〜 300 mm）の縦断循環チューブを併用するハイブリッド方式により、群落上層と下層のエンタルピー差を完全に解消できる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">7. 超音波風速計マッピングと PWM / 0–10 V インバータ動的気流制御プロトコル</h2>
+        <p>HAF ファンを年間一律 100 % 出力で回し続ける運用は前時代的である。現代の EC モータ搭載 HAF ファンは、環境制御コンピュータからの <strong>0–10 V アナログ信号または Modbus / PWM 信号</strong>によって回転数を 20 〜 100 % の範囲で無段階制御できる。導入コミッショニング時には、三次元超音波風速計（分解能 0.01 m/s）を用いて栽培通路および葉群内部の高さ3点（株元・果房中段・生長点付近）でグリッド風速マッピングを実施し、デッドゾーン（u &lt; 0.15 m/s）がないことを実測検証したうえで、以下の動的制御則を実装する。</p>
+<ul>
+  <li><strong>夜間・保温カーテン完全閉鎖モード（日射 0 W/m<sup>2</sup>）</strong>：EC 出力 45 〜 60 %（群落風速 <strong>0.25 〜 0.35 m/s</strong>）で静粛運転し、カーテン直下の冷気降下（コールドドラフト）を水平流へ巻き込んで混合しつつ、除湿ヒートポンプへ湿り空気を定常輸送する。</li>
+  <li><strong>早朝日の出ランプ ＆ 日中強光 CO<sub>2</sub> 施用モード（日射 &gt; 300 W/m<sup>2</sup>、天窓閉〜微開）</strong>：EC 出力 75 〜 95 %（群落風速 <strong>0.40 〜 0.50 m/s</strong>）へ増速し、葉面境界層抵抗 r<sub>a,eff</sub> を 65 s/m 以下へ引き下げて RuBisCO 同化速度と Ca<sup>2+</sup> 蒸散流を最大化する。</li>
+  <li><strong>夏季天窓全開・強風換気インターロックモード</strong>：天窓開度が <strong>40 % 超</strong>かつ屋外風速 4.0 m/s 以上の自然換気卓越時には、自然流入気流と HAF 推力が正面衝突して換気効率を落とさないよう、EC 出力を 25 〜 30 % へ自動減速（または風下向きラインのみ補助稼働）させて省電力を図る。</li>
+</ul>
+<p>なお、<a href="/smartfarm/vpd.html" style="color:#38bdf8;font-weight:700;">VPD・気孔コンダクタンス計算機</a>および <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="color:#38bdf8;font-weight:700;">モリエル線図除湿設計ツール</a>を併用することで、各農場の栽培品目・葉面積指数 (LAI) に応じた最適な風速・飽差マトリクスを精緻に決定できる。</p>
+<h3>スモークトレーサ可視化コミッショニングと翼前縁トリコーム粉塵清掃による推力維持管理</h3>
+<p>HAF 設備の施工完了時および作替え時には、無害なグリコール系コールドスモーク発生器を用いた<strong>気流可視化テスト（夜間保温カーテン完全閉鎖状態で実施）</strong>を行い、妻面コーナー部や中央通路横断部で渦の剥離・逆流ショートサーキットが起きていないかを実地検証してファン仰角（水平〜下向き 5 度微調整）を確定する。また長期運用で見落とされがちな保守項目が<strong>インペラ翼前縁への花粉・トマト腺毛（トリコーム）樹脂・粉塵の付着による空力失速</strong>である。翼表面にわずか 1.0 mm の粉塵層が固着するだけで境界層剥離が生じて軸推力が <strong>18 〜 26 % 低下</strong>し、同一消費電力でも群落風速が目標 0.40 m/s から 0.25 m/s へ落ち込むため、年 2 回の作間清掃と保護ガード網の目詰まり除去を標準作業手順書 (SOP) に組み込むことが不可欠である。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: 温室の通路センサが相対湿度70%を示していても、風速0.1 m/s以下の無風状態では灰色かび病やチップバーンが発生するのはなぜですか？</strong><br>植物の葉は絶えず蒸散しているため、気流が0.10 m/s未満に停滞すると葉面境界層抵抗（ra）が160〜240 s/m以上に増大します。その結果、気孔直上の数mmの境界層内部だけ相対湿度が95%を超えて灰色かび病胞子が発芽し、同時に蒸散流が止まることで生長点や果実へのカルシウム（Ca2+）木部輸送が途絶してチップバーンや尻腐れ果を引き起こします。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: フェンロー型温室におけるHAF循環扇のレーストラック配置間隔と保温カーテンからの離隔基準はどう設計しますか？</strong><br>温室容積あたり毎時2.0〜3.0回の内部循環風量を確保し、直列ファン間隔は羽根径の30倍以内（400 mm径ファンで最大12.0 m間隔）、床面積あたり比推力は0.04〜0.08 N/m²（100 m²あたり4.0〜8.0 N）とします。またDIN V 18599の保温カーテン閉鎖時に気流摩擦損失や冷気落下を防ぐため、カーテン下0.5 m以上・作物頂部上0.8 m以上の空間に吊り下げます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: ECモータ搭載HAF循環扇を24時間稼働させた場合の1 haあたり電気代と除湿ヒートポンプ連携メリットはどの程度ですか？</strong><br>高効率EC循環扇（消費電力65〜110 W/台）を250 m²に1台（1 haあたり40台・計約3.2 kW）設置した場合、電気代は1日あたり約13.8 EUR（約2,200円）に留まります。HAF気流で群落水蒸気を除湿ヒートポンプ（COP 4.2以上）へ搬送すれば、1 kgの結露水あたり2,450 kJの潜熱を暖房熱として回収でき、省燃費効果と病害ロス削減で電気代の8倍以上の利益を生みます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Monteith, J. L., & Unsworth, M. H. (2013): Principles of Environmental Physics — Plants, Animals, and the Atmosphere (4th ed.), Academic Press.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN V 18599 & NEN 3859: Energetische Bewertung von Gewächshäusern, Luftumwälzung und Energieschirm-Interaktion.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">ASABE EP406.4 & ASHRAE Handbook — HVAC Applications: Heating, Ventilating, and Cooling Greenhouses — Horizontal Air Flow Design.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Kitaya, Y., Tsuruyama, J., Shibuya, T., Yoshida, M., & Kiyota, M. (2003): Effects of air current speed on gas exchange in plant leaves and plant canopies, Advances in Space Research 31(1), 177–182.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">古在豊樹・後藤英司・富士原和宏 編 (2022): 最新施設園芸学・植物工場ハンドブック — 気流制御と葉面境界層コンダクタンス, 朝倉書店.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">気温・相対湿度・葉温オフセットを調整し、群落の飽差 (kPa) と蒸散ストレスをリアルタイムに検証できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-01-vpd-masterclass-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 01: 施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス →</a>
+    <a href="/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 72: Semi-Closed Greenhouse Mollier h-x Psychrometrics & Latent Heat →</a>
+    <a href="/articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 20: 非接触赤外線葉温計測と葉面エネルギー収支 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

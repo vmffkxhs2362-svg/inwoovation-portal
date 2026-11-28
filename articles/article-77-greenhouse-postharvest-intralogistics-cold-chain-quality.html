@@ -12,6 +12,7 @@
   <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html">
   <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html">
   <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html">
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
@@ -57,7 +58,7 @@
     
     <!-- Schema.org TechArticle & FAQPage -->
         <meta name="google-adsense-account" content="ca-pub-8597809158257497">
-  <meta name="description" content="Technical monograph on modern CEA postharvest engineering: induction-guided AGV/FTS harvest fleets, Biot and Newton cooling kinetics in forced-air precooling.">
+  <meta name="description" content="Engineering monograph on CEA postharvest logistics: AGV/FTS 30-min harvest transit, forced-air precooling kinetics, 12 C chilling floor, and ToBRFV biosecurity.">
   <meta property="og:title" content="High-Tech Greenhouse Postharvest Intralogistics &amp; Cold Chain Engineering: Automated Guided Vehicles (AGV/FTS), Forced-Air Precooling Thermodynamics, Chilling Injury Prevention, and IFS Food 8 / UNECE Quality Compliance (Vol. 77) | Inwoovation Lab">
   <meta property="og:description" content="Technical monograph on modern CEA postharvest engineering: induction-guided AGV/FTS harvest fleets, Biot and Newton cooling kinetics in forced-air precooling (12 to 15 C), Q10 respiration, dew-point condensation prevention, and ToBRFV / IFS Food 8 biosecurity.">
   <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
@@ -87,7 +88,7 @@
         "url": "https://inwoovation.com"
       },
       "datePublished": "2026-09-01",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-11-28",
       "mainEntityOfPage": "https://inwoovation.com/articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html"
     },
     {
@@ -210,6 +211,7 @@
   <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 77 Editions:</span>
   <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇬🇧 English Edition (Active)</span>
   <a href="/articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <a href="/articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
 </div>
 <!-- INW-LANG-SWITCHER-END -->
 
@@ -240,11 +242,11 @@
 
                 <div class="formula-box">
                     // Postharvest Respiratory Heat Generation Rate (q_resp)
-                    q_resp = 2.8 &times; 10^-3 &times; Q_10^((T_pulp - 10) / 10)  [W / kg]
+                    q<sub>resp</sub> = 2.8 &times; 10<sup>-3</sup> &times; Q<sub>10</sub><sup>((T<sub>pulp</sub> - 10) / 10)</sup>  [W / kg]
                     Where:
-                      Q_10 = 2.3 (temperature quotient for Solanum lycopersicum)
-                      T_pulp = fruit core temperature (°C)
-                      At T_pulp = 25°C: q_resp &approx; 0.0102 W/kg (36.7 kJ/ton&middot;h)
+                      Q<sub>10</sub> = 2.3 (temperature quotient for Solanum lycopersicum)
+                      T<sub>pulp</sub> = fruit core temperature (°C)
+                      At T<sub>pulp</sub> = 25°C: q<sub>resp</sub> &approx; 0.0102 W/kg (36.7 kJ/ton&middot;h)
                 </div>
             </section>
 
@@ -274,12 +276,12 @@
 
                 <div class="formula-box">
                     // Transient Lumped Capacitance &amp; Fourier Heat Transfer
-                    Bi = (h &times; r_fruit) / (3 &times; k_fruit)
-                    For Tomato: r &approx; 0.035 m, k &approx; 0.58 W/m&middot;K, h_forced &approx; 35 W/m&sup2;&middot;K
+                    Bi = (h &times; r<sub>fruit</sub>) / (3 &times; k<sub>fruit</sub>)
+                    For Tomato: r &approx; 0.035 m, k &approx; 0.58 W/m&middot;K, h<sub>forced</sub> &approx; 35 W/m&sup2;&middot;K
                     Bi &approx; (35 &times; 0.035) / (3 &times; 0.58) &approx; 0.70  (Internal conduction resistant)
                     
                     // Seven-Eighths Cooling Time (t_7/8) Formula:
-                    t_7/8 = - ln(1/8) / [ (h &times; A) / (m &times; c_p) ] = 2.079 &times; &tau;
+                    t<sub>7/8</sub> = - ln(1/8) / [ (h &times; A) / (m &times; c<sub>p</sub>) ] = 2.079 &times; &tau;
                     Where &tau; is the thermal time constant of the fruit-air system.
                 </div>
 
@@ -340,9 +342,9 @@
 
                 <div class="formula-box">
                     // Psychrometric Dew Point Safety Distance (Taupunktdistanz)
-                    &Delta;T_dew = T_fruit_surface - T_dewpoint(T_air, RH_air)
-                    OPERATIONAL LAW: &Delta;T_dew &ge; 2.0 K (at all transfer locks &amp; packing lines)
-                    If &Delta;T_dew &le; 0: Instantaneous condensation occurs -> Botrytis conidia germination within 4 hours.
+                    &Delta;T<sub>dew</sub> = T<sub>fruit,surface</sub> - T<sub>dewpoint</sub>(T<sub>air</sub>, RH<sub>air</sub>)
+                    OPERATIONAL LAW: &Delta;T<sub>dew</sub> &ge; 2.0 K (at all transfer locks &amp; packing lines)
+                    If &Delta;T<sub>dew</sub> &le; 0: Instantaneous condensation occurs -> Botrytis conidia germination within 4 hours.
                 </div>
             </section>
 

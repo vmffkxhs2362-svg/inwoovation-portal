@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 399 live pages, 42 calculators, 192 global agricultural grants (v7.0), 216 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 399 live pages 42 calculators 192 global agricultural grants v7 0 216 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 417 live pages, 42 calculators, 192 global agricultural grants (v7.0), 234 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 417 live pages 42 calculators 192 global agricultural grants v7 0 234 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 216 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 216 monographs"
+    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 234 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 234 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -554,7 +554,7 @@
     "cat": "article",
     "url": "articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html",
     "icon": "📚",
-    "desc": "Thermodynamic modeling of thermal screen gaps, Rayleigh-Bénard cold downdraft convection, crop latent heat transpiration, and active psychrometric.",
+    "desc": "Thermodynamic modeling of thermal screen gaps, Rayleigh-Bénard downdrafts, crop latent heat transpiration, and heat-pump dehumidification in greenhouses.",
     "tags": "articles article 61 thermal screen gap transpiration latent heat greenhouse energy html dynamic thermal screen gap control evaporative thermodynamic modeling of thermal screen gaps rayleigh "
   },
   {
@@ -562,24 +562,24 @@
     "cat": "article",
     "url": "articles/article-62-us-50-state-agricultural-grant-playbook.html",
     "icon": "📚",
-    "desc": "Comprehensive 50-state commercial agricultural subsidy and grant playbook. How US farmers, CEA greenhouse operators, and agribusinesses secure up to 90%.",
-    "tags": "articles article 62 us 50 state agricultural grant playbook html 2026 2027 us 50 state agricultural grant amp subsidy comprehensive 50 state commercial agricultural subsidy and grant playboo"
+    "desc": "Comprehensive 50-state US agricultural grant playbook: stack USDA REAP, NRCS EQIP, state funds, and utility rebates for up to 90% CEA CAPEX recovery.",
+    "tags": "articles article 62 us 50 state agricultural grant playbook html 2026 2027 us 50 state agricultural grant amp subsidy comprehensive 50 state us agricultural grant playbook stack usda reap nr"
   },
   {
     "title": "Precision Irrigation &amp; Water Grants in Florida",
     "cat": "article",
     "url": "articles/article-63-florida-texas-agricultural-water-irrigation-grants.html",
     "icon": "📚",
-    "desc": "Technical guide for Florida and Texas commercial agricultural producers to secure up to 87.5% cost-share for precision micro-irrigation, subsurface.",
-    "tags": "articles article 63 florida texas agricultural water irrigation grants html precision irrigation amp water grants in florida technical guide for florida and texas commercial agricultural pro"
+    "desc": "Technical guide for Florida and Texas growers to secure up to 87.5% cost-share via FDACS BMP and TWDB grants for SDI, VFD pumps, and soil telemetry.",
+    "tags": "articles article 63 florida texas agricultural water irrigation grants html precision irrigation amp water grants in florida technical guide for florida and texas growers to secure up to 87 "
   },
   {
     "title": "Midwest &amp; Corn Belt Soil Health Grants",
     "cat": "article",
     "url": "articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html",
     "icon": "📚",
-    "desc": "Technical guide for Midwest producers to access 75% to 100% grant funding for NRCS CPS 605 woodchip nitrate bioreactors, saturated buffers, and manure.",
-    "tags": "articles article 64 midwest corn belt water quality soil health subsidies html midwest amp corn belt soil health grants technical guide for midwest producers to access 75 to 100 grant fundin"
+    "desc": "Technical guide for Midwest growers to secure 75% to 100% grants for NRCS CPS 605 woodchip bioreactors, saturated buffers, and precision manure injection.",
+    "tags": "articles article 64 midwest corn belt water quality soil health subsidies html midwest amp corn belt soil health grants technical guide for midwest growers to secure 75 to 100 grants for nrc"
   },
   {
     "title": "Greenhouse Energy Efficiency &amp; Thermal Screen",
@@ -594,63 +594,63 @@
     "cat": "article",
     "url": "articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html",
     "icon": "📚",
-    "desc": "Technical comparison of California CDFA SWEEP ($200,000 cap) and Texas TWDB Agricultural Water Conservation Grants ($500,000 cap). Detailed engineering.",
-    "tags": "articles article 66 california sweep vs texas twdb agricultural water grants html california sweep vs texas twdb agricultural water technical comparison of california cdfa sweep 200 000 cap "
+    "desc": "Engineering comparison of California CDFA SWEEP ($200k cap) and Texas TWDB ($500k cap) irrigation grants: VFD pump affinity laws, SDI, and EQIP stacking.",
+    "tags": "articles article 66 california sweep vs texas twdb agricultural water grants html california sweep vs texas twdb agricultural water engineering comparison of california cdfa sweep 200k cap a"
   },
   {
     "title": "Deep Geothermal Heating &amp; Industrial Heat Pumps",
     "cat": "article",
     "url": "articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html",
     "icon": "📚",
-    "desc": "Technical engineering guide to deep geothermal doublets, industrial heat pumps (R717/R1233zd(E)), VDI 4640 / DIN EN 13031 standards, root-zone.",
-    "tags": "articles article 67 geothermal district heating industrial heat pumps greenhouse html deep geothermal heating amp industrial heat pumps technical engineering guide to deep geothermal doublet"
+    "desc": "Engineering guide to deep geothermal doublets, R717/R1233zd(E) industrial heat pumps, VDI 4640 cascaded hydraulics, and USDA REAP / BEW subsidies.",
+    "tags": "articles article 67 geothermal district heating industrial heat pumps greenhouse html deep geothermal heating amp industrial heat pumps engineering guide to deep geothermal doublets r717 r12"
   },
   {
     "title": "Direct Air Capture (DAC) &amp; Solid-Amine CO₂",
     "cat": "article",
     "url": "articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html",
     "icon": "📚",
-    "desc": "Technical guide to solid-amine TVSA Direct Air Capture (DAC) integrated with heat pump low-grade thermal waste heat (65°C–80°C) for fossil-free Venlo.",
-    "tags": "articles article 68 direct air capture solid amine co2 greenhouse heat pumps html direct air capture dac amp solid amine co technical guide to solid amine tvsa direct air capture dac integra"
+    "desc": "Engineering guide to solid-amine TVSA Direct Air Capture (DAC) coupled with 65–85°C heat pump waste heat for fossil-free Venlo greenhouse CO₂ dosing.",
+    "tags": "articles article 68 direct air capture solid amine co2 greenhouse heat pumps html direct air capture dac amp solid amine co engineering guide to solid amine tvsa direct air capture dac coupl"
   },
   {
     "title": "Biomass-Fired CHP District Energy Integration",
     "cat": "article",
     "url": "articles/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse.html",
     "icon": "📚",
-    "desc": "Technical whitepaper on biomass-fired combined heat and power (CHP) in high-wire Venlo greenhouses: fluidized bed combustion, catalytic SCR DeNOx.",
-    "tags": "articles article 69 biomass chp flue gas scr district heating greenhouse html biomass fired chp district energy integration technical whitepaper on biomass fired combined heat and power chp "
+    "desc": "Engineering whitepaper on biomass-fired CHP in Venlo greenhouses: fluidized bed combustion, catalytic SCR DeNOx flue-gas cleaning, and district heat.",
+    "tags": "articles article 69 biomass chp flue gas scr district heating greenhouse html biomass fired chp district energy integration engineering whitepaper on biomass fired chp in venlo greenhouses f"
   },
   {
     "title": "Nanobubble Oxy-Fertigation &amp; Cavitation Physics",
     "cat": "article",
     "url": "articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html",
     "icon": "📚",
-    "desc": "Technical whitepaper on nanobubble oxy-fertigation in high-wire Venlo greenhouses: Young-Laplace internal bubble pressure, zeta potential stability.",
-    "tags": "articles article 70 nanobubble dissolved oxygen pythium suppression rockwool html nanobubble oxy fertigation amp cavitation physics technical whitepaper on nanobubble oxy fertigation in high"
+    "desc": "Engineering whitepaper on ISO 20480-1 nanobubble oxy-fertigation in Venlo hydroponics: Young-Laplace pressure, zeta potential, and Pythium suppression.",
+    "tags": "articles article 70 nanobubble dissolved oxygen pythium suppression rockwool html nanobubble oxy fertigation amp cavitation physics engineering whitepaper on iso 20480 1 nanobubble oxy ferti"
   },
   {
     "title": "Horizontal Air Flow (HAF) Dynamics &amp; Boundary",
     "cat": "article",
     "url": "articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html",
     "icon": "📚",
-    "desc": "Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): boundary layer resistance ra, Sherwood mass transfer, fan sizing &amp; heat pump.",
-    "tags": "articles article 71 haf fan microclimate boundary layer dynamics html horizontal air flow haf dynamics amp boundary engineering monograph on venlo greenhouse horizontal air flow haf boundary"
+    "desc": "Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): leaf boundary-layer resistance, Sherwood mass transfer, and heat-pump dehumidifiers.",
+    "tags": "articles article 71 haf fan microclimate boundary layer dynamics html horizontal air flow haf dynamics amp boundary engineering monograph on venlo greenhouse horizontal air flow haf leaf bou"
   },
   {
     "title": "Thermodynamic Optimization of Semi-Closed Venlo",
     "cat": "article",
     "url": "articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html",
     "icon": "📚",
-    "desc": "Technical engineering monograph on semi-closed Venlo greenhouse thermodynamics: positive-pressure air distribution ducts, Mollier h-x psychrometric latent.",
-    "tags": "articles article 72 semi closed greenhouse mollier psychrometrics latent heat html thermodynamic optimization of semi closed venlo technical engineering monograph on semi closed venlo greenh"
+    "desc": "Engineering monograph on semi-closed Venlo greenhouses: overpressure air ducts, Mollier h-x psychrometric latent heat recovery, and 70-bar adiabatic fog.",
+    "tags": "articles article 72 semi closed greenhouse mollier psychrometrics latent heat html thermodynamic optimization of semi closed venlo engineering monograph on semi closed venlo greenhouses over"
   },
   {
     "title": "Closed-Loop Hydroponic Drainage Recirculation",
     "cat": "article",
     "url": "articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html",
     "icon": "📚",
-    "desc": "Technical engineering monograph on closed-loop hydroponic drainage recirculation: Davies ionic activity speciation, multi-cycle sodium and chloride.",
+    "desc": "Technical engineering monograph on closed-loop hydroponic drainage recirculation: Davies ionic activity speciation, Na+/Cl- TUR kinetics, and DüV compliance.",
     "tags": "articles article 73 closed loop nutrient recirculation davies ion balance html closed loop hydroponic drainage recirculation technical engineering monograph on closed loop hydroponic drainag"
   },
   {
@@ -658,48 +658,48 @@
     "cat": "article",
     "url": "articles/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration.html",
     "icon": "📚",
-    "desc": "Technical engineering monograph on semi-closed greenhouse corridor Air Treatment Units (ATU): positive-pressure insect exclusion (+20~25 Pa), Mollier.",
-    "tags": "articles article 74 semi closed greenhouse atu mollier venlocad integration html semi closed greenhouse corridor air treatment technical engineering monograph on semi closed greenhouse corri"
+    "desc": "Engineering monograph on semi-closed greenhouse corridor Air Treatment Units (ATU): +20–25 Pa insect exclusion, Mollier enthalpy balance, and VenloCAD 3D.",
+    "tags": "articles article 74 semi closed greenhouse atu mollier venlocad integration html semi closed greenhouse corridor air treatment engineering monograph on semi closed greenhouse corridor air tr"
   },
   {
     "title": "Aquifer Thermal Energy Storage (ATES) (Vol. 75)",
     "cat": "article",
     "url": "articles/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse.html",
     "icon": "📚",
-    "desc": "Technical engineering monograph on Aquifer Thermal Energy Storage (ATES) and industrial heat pump integration in commercial CEA greenhouses.",
-    "tags": "articles article 75 ates aquifer thermal energy storage heat pumps greenhouse html aquifer thermal energy storage ates vol 75 technical engineering monograph on aquifer thermal energy storag"
+    "desc": "Engineering monograph on Aquifer Thermal Energy Storage (ATES) doublet hydraulics, VDI 4640 plume sizing, SCOP 5.2+ heat pumps, and BEW/IRA greenhouse grants.",
+    "tags": "articles article 75 ates aquifer thermal energy storage heat pumps greenhouse html aquifer thermal energy storage ates vol 75 engineering monograph on aquifer thermal energy storage ates dou"
   },
   {
     "title": "High-Tech Venlo Greenhouse Climate Engineering",
     "cat": "article",
     "url": "articles/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd.html",
     "icon": "📚",
-    "desc": "Technical engineering monograph on modern CEA greenhouse management in Nuremberg Knoblauchsland: double-AR diffuse glass (96.2% transmission, 25% haze).",
-    "tags": "articles article 76 knoblauchsland greenhouse climate vpd biocontrol oecd html high tech venlo greenhouse climate engineering technical engineering monograph on modern cea greenhouse managem"
+    "desc": "Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD.",
+    "tags": "articles article 76 knoblauchsland greenhouse climate vpd biocontrol oecd html high tech venlo greenhouse climate engineering engineering monograph on nuremberg knoblauchsland venlo greenhou"
   },
   {
     "title": "High-Tech Greenhouse Postharvest Intralogistics",
     "cat": "article",
     "url": "articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html",
     "icon": "📚",
-    "desc": "Technical monograph on modern CEA postharvest engineering: induction-guided AGV/FTS harvest fleets, Biot and Newton cooling kinetics in forced-air precooling.",
-    "tags": "articles article 77 greenhouse postharvest intralogistics cold chain quality html high tech greenhouse postharvest intralogistics technical monograph on modern cea postharvest engineering in"
+    "desc": "Engineering monograph on CEA postharvest logistics: AGV/FTS 30-min harvest transit, forced-air precooling kinetics, 12 C chilling floor, and ToBRFV biosecurity.",
+    "tags": "articles article 77 greenhouse postharvest intralogistics cold chain quality html high tech greenhouse postharvest intralogistics engineering monograph on cea postharvest logistics agv fts 3"
   },
   {
     "title": "EU Commercial Greenhouse Energy Auditing",
     "cat": "article",
     "url": "articles/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge.html",
     "icon": "📚",
-    "desc": "Technical engineering and agri-finance monograph on EU commercial greenhouse energy auditing (DIN V 18599 / EN 13031-1), German Federal BLE 40%.",
-    "tags": "articles article 78 eu greenhouse energy audit din 18599 ble grant hofnachfolge html eu commercial greenhouse energy auditing technical engineering and agri finance monograph on eu commercia"
+    "desc": "Engineering and agri-finance monograph on EU greenhouse energy audits (DIN V 18599), German BLE 40% decarbonization grants, ETS-2 carbon tax, and Hofnachfolge.",
+    "tags": "articles article 78 eu greenhouse energy audit din 18599 ble grant hofnachfolge html eu commercial greenhouse energy auditing engineering and agri finance monograph on eu greenhouse energy a"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 216 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 216 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 234 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 234 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1202,31 +1202,31 @@
     "cat": "article",
     "url": "articles/de/article-63-praezisionsbewaesserung-wassermanagement-agrarsubventionen-florida-texas-vergleich.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zu Bodenmatrixpotenzial-Telemetrie, Penman-Monteith-Bewässerungssteuerung, US-Wasserförderprogrammen (FDACS BMP 75-87,5 %, TWDB) sowie dem.",
-    "tags": "articles de article 63 praezisionsbewaesserung wassermanagement agrarsubventionen florida texas vergleich html präzisionsbewässerung wassermanagement ingenieurhandbuch zu bodenmatrixpotenzia"
+    "desc": "Ingenieurhandbuch zu Matrixpotenzial-Telemetrie, Penman-Monteith-Steuerung und Bewässerungsförderung: Florida FDACS BMP und Texas TWDB vs. AFP und EU-WRRL.",
+    "tags": "articles de article 63 praezisionsbewaesserung wassermanagement agrarsubventionen florida texas vergleich html präzisionsbewässerung wassermanagement ingenieurhandbuch zu matrixpotenzial tel"
   },
   {
     "title": "Wasserqualität, Denitrifikations-Bioreaktoren",
     "cat": "article",
     "url": "articles/de/article-64-wasserqualitaet-bodenfruchtbarkeit-denitrifikationsbioreaktor-agrarfoerderung-vergleich.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zu Holzhackschnitzel-Denitrifikationsbioreaktoren (NRCS CPS 605, HRT &gt;= 4 h), gesättigten Uferrandstreifen (CPS 604), DIN 38409-7.",
-    "tags": "articles de article 64 wasserqualitaet bodenfruchtbarkeit denitrifikationsbioreaktor agrarfoerderung vergleich html wasserqualität denitrifikations bioreaktoren ingenieurhandbuch zu holzhack"
+    "desc": "Ingenieurhandbuch zu Denitrifikationsbioreaktoren (NRCS CPS 605, HRT ab 4 h), DIN 38409-7 Säurekapazität und Förder-Stacking (Iowa WQI vs. EU-WRRL/DüV).",
+    "tags": "articles de article 64 wasserqualitaet bodenfruchtbarkeit denitrifikationsbioreaktor agrarfoerderung vergleich html wasserqualität denitrifikations bioreaktoren ingenieurhandbuch zu denitrif"
   },
   {
     "title": "Gewächshaus-Energieeffizienz, Energieschirme",
     "cat": "article",
     "url": "articles/de/article-65-gewaechshaus-energieeffizienz-energieschirme-agrarfoerderung-vergleich.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zur energetischen Venlo-Gewächshaussanierung nach DIN V 18599.",
-    "tags": "articles de article 65 gewaechshaus energieeffizienz energieschirme agrarfoerderung vergleich html gewächshaus energieeffizienz energieschirme ingenieurhandbuch zur energetischen venlo gewäc"
+    "desc": "Ingenieurhandbuch zur Venlo-Gewächshaussanierung nach DIN V 18599, Doppelenergieschirmen und Agrarförderung (ETO/NYSERDA vs. BMLEH/FNR und Rentenbank KDG).",
+    "tags": "articles de article 65 gewaechshaus energieeffizienz energieschirme agrarfoerderung vergleich html gewächshaus energieeffizienz energieschirme ingenieurhandbuch zur venlo gewächshaussanierun"
   },
   {
     "title": "Präzisionsbewässerung, Frequenzumrichter-Pumpenphys",
     "cat": "article",
     "url": "articles/de/article-66-kalifornien-sweep-vs-texas-twdb-bewaesserungsfoerderung-pumpeffizienz-vergleich.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zur Pumpen-Affinitätsphysik (Drehzahlgesetz P ~ N³), spezifischen Förderenergie (kWh/m³), FDR/Tensiometer-Steuerung.",
+    "desc": "Ingenieurhandbuch zur Pumpen-Affinitätsphysik (P ~ N³), spezifischen Förderenergie (kWh/m³), FDR-Sensorik und Bewässerungsförderung (SWEEP vs. Bayern).",
     "tags": "articles de article 66 kalifornien sweep vs texas twdb bewaesserungsfoerderung pumpeffizienz vergleich html präzisionsbewässerung frequenzumrichter pumpenphys ingenieurhandbuch zur pumpen af"
   },
   {
@@ -1234,7 +1234,7 @@
     "cat": "article",
     "url": "articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zur Integration hydrothermaler Tiefengeothermie, BEW-Wärmenetze und industrieller NH3/R290-Großwärmepumpen nach DIN V 18599 &amp; VDI 4640.",
+    "desc": "Ingenieurhandbuch zur Integration hydrothermaler Tiefengeothermie, BEW-Wärmenetze und industrieller NH3/R290-Großwärmepumpen nach DIN V 18599 und VDI 4640.",
     "tags": "articles de article 67 tiefengeothermie fernwaerme grosswaermepumpen gewaechshaus dekarbonisierung html tiefengeothermie fernwärme amp industrielle ingenieurhandbuch zur integration hydrothe"
   },
   {
@@ -1242,7 +1242,7 @@
     "cat": "article",
     "url": "articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zur Festamin-TVSA-CO₂-Abscheidung aus Umgebungsluft (DAC) gekoppelt mit Großwärmepumpen (65 °C–85 °C) nach DIN EN 13031, KTBL, BMEL und IRA.",
+    "desc": "Ingenieurhandbuch zur Festamin-TVSA-CO₂-Abscheidung (DAC) gekoppelt mit Großwärmepumpen (65–85 °C) im Venlo-Gewächshaus nach DIN EN 13031, KTBL und IRA 45Q.",
     "tags": "articles de article 68 direct air capture festamin co2 desorption waermepumpen gewaechshaus html direct air capture dac amp festamin co desorption ingenieurhandbuch zur festamin tvsa co absc"
   },
   {
@@ -1250,23 +1250,23 @@
     "cat": "article",
     "url": "articles/de/article-69-biomasse-bhkw-rauchgasreinigung-scr-fernwaerme-gewaechshaus.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurhandbuch zu Biomasse-Blockheizkraftwerken (BHKW/ORC) im Venlo-Gewächshaus: E-Filter, SCR-Entstickung (TA Luft / 44.",
-    "tags": "articles de article 69 biomasse bhkw rauchgasreinigung scr fernwaerme gewaechshaus html biomasse bhkw scr rauchgasreinigung ingenieurhandbuch zu biomasse blockheizkraftwerken bhkw orc im ven"
+    "desc": "Ingenieurhandbuch zu Biomasse-BHKW im Venlo-Gewächshaus: SCR-Rauchgasreinigung nach TA Luft und 44. BImSchV, Schichtenspeicher und Fernwärmekopplung.",
+    "tags": "articles de article 69 biomasse bhkw rauchgasreinigung scr fernwaerme gewaechshaus html biomasse bhkw scr rauchgasreinigung ingenieurhandbuch zu biomasse bhkw im venlo gewächshaus scr rauchg"
   },
   {
     "title": "Nanoblasen-Sauerstofffertigation",
     "cat": "article",
     "url": "articles/de/article-70-nanoblasen-geloestsauerstoff-pythium-unterdrueckung-steinwolle.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurmonographie zur Nanoblasen-Sauerstoffanreicherung im Venlo-Gewächshaus: Young-Laplace-Innendruck, Zeta-Potenzial (ISO 20480-1).",
-    "tags": "articles de article 70 nanoblasen geloestsauerstoff pythium unterdrueckung steinwolle html nanoblasen sauerstofffertigation ingenieurmonographie zur nanoblasen sauerstoffanreicherung im venl"
+    "desc": "Ingenieurmonographie zur ISO-20480-1-Nanoblasen-Sauerstofffertigation im Venlo-Gewächshaus: Young-Laplace-Druck, Zeta-Potenzial und Pythium-Abwehr.",
+    "tags": "articles de article 70 nanoblasen geloestsauerstoff pythium unterdrueckung steinwolle html nanoblasen sauerstofffertigation ingenieurmonographie zur iso 20480 1 nanoblasen sauerstofffertigat"
   },
   {
     "title": "Horizontallüftung (HAF)",
     "cat": "article",
     "url": "articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurmonographie zur Horizontallüftung (HAF) im Venlo-Gewächshaus: Blattgrenzschichtwiderstand, Sherwood-Stoffübergang, Racetrack-Auslegung.",
+    "desc": "Ingenieurmonographie zur Horizontallüftung (HAF) im Venlo-Gewächshaus: Blattgrenzschichtwiderstand, Sherwood-Stoffübergang und Racetrack-Auslegung.",
     "tags": "articles de article 71 horizontallueftung haf grenzschicht mikroklima gewaechshaus html horizontallüftung haf ingenieurmonographie zur horizontallüftung haf im venlo gewächshaus blattgrenzsc"
   },
   {
@@ -1274,8 +1274,8 @@
     "cat": "article",
     "url": "articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurwissenschaftliche Meister-Monographie zum halbgeschlossenen Venlo-Gewächshaus: Überdruck-Folientransportschläuche (+15 bis +35 Pa).",
-    "tags": "articles de article 72 semi closed greenhouse mollier psychrometrics latent heat html thermodynamische optimierung halbgeschlossener ingenieurwissenschaftliche meister monographie zum halbge"
+    "desc": "Meister-Monographie zum halbgeschlossenen Venlo-Gewächshaus: Überdruck-Klimaschläuche (+15 bis +35 Pa), Mollier-h,x-Psychrometrie und Wärmerückgewinnung.",
+    "tags": "articles de article 72 semi closed greenhouse mollier psychrometrics latent heat html thermodynamische optimierung halbgeschlossener meister monographie zum halbgeschlossenen venlo gewächsha"
   },
   {
     "title": "Geschlossene Nährlösungsrezirkulation auf",
@@ -1814,12 +1814,156 @@
     "tags": "articles ja article 60 potentiometric ion selective electrode ise closed loop hydroponics jp html vol 60 イオン選択性電極 ise と閉鎖型養液自動制御 商業 venlo 温室の閉鎖型循環養液栽培における電位差測定型イオン選択性電極 ise no3 k ca2 na cl ア"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (60 論文)",
+    "title": "保温カーテンの隙間開放（Kierstand）熱力学・蒸散潜熱回収と灰色かび病予防",
+    "cat": "article",
+    "url": "articles/ja/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy-jp.html",
+    "icon": "🇯🇵",
+    "desc": "フェンロー型温室における保温カーテンの隙間換気（Kierstand）による冷気塊降下、DIN V 18599熱貫流率、作物蒸散潜熱のヒートポンプ回収および灰色かび病予防を定量解析する技術論文。",
+    "tags": "articles ja article 61 thermal screen gap transpiration latent heat greenhouse energy jp html 保温カ テンの隙間開放 kierstand 熱力学 蒸散潜熱回収と灰色かび病予防 フェンロ 型温室における保温カ テンの隙間換気 kierstand による冷気塊降下 din v 18599熱"
+  },
+  {
+    "title": "米国全50州の農業・CEA施設園芸補助金プレイブック（2026-2027）：日米独制度比較",
+    "cat": "article",
+    "url": "articles/ja/article-62-us-50-state-agricultural-grant-playbook-jp.html",
+    "icon": "🇯🇵",
+    "desc": "米国全50州の非希薄化型農業・CEA補助金（USDA REAP、NRCS EQIP、州助成金、電力リベート）の4層スタッキング数理とドイツBLE・日本農林水産省補助金の国際比較ガイド。",
+    "tags": "articles ja article 62 us 50 state agricultural grant playbook jp html 米国全50州の農業 cea施設園芸補助金プレイブック 2026 2027 日米独制度比較 米国全50州の非希薄化型農業 cea補助金 usda reap nrcs eqip 州助成金 電力リベ ト の4層スタッキング数理とドイツble 日"
+  },
+  {
+    "title": "精密灌漑・根圏水理学と農業節水補助金：フロリダFDACS・テキサスTWDBと日独比較",
+    "cat": "article",
+    "url": "articles/ja/article-63-florida-texas-agricultural-water-irrigation-grants-jp.html",
+    "icon": "🇯🇵",
+    "desc": "フロリダFDACS BMP（最大87.5%）およびテキサスTWDB農業節水補助金の技術要件、FAO-56蒸発散・マトリックポテンシャル制御、PC-CNL点滴・VFDポンプ設計と日独制度比較。",
+    "tags": "articles ja article 63 florida texas agricultural water irrigation grants jp html 精密灌漑 根圏水理学と農業節水補助金 フロリダfdacs テキサスtwdbと日独比較 フロリダfdacs bmp 最大87 5 およびテキサスtwdb農業節水補助金の技術要件 fao 56蒸発散 マトリックポテンシャ"
+  },
+  {
+    "title": "脱窒バイオリアクター（NRCS CPS 605）・水質保全と炭酸硬度酸中和：米独日補助金比較",
+    "cat": "article",
+    "url": "articles/ja/article-64-midwest-corn-belt-water-quality-soil-health-subsidies-jp.html",
+    "icon": "🇯🇵",
+    "desc": "木質チップ脱窒バイオリアクター（NRCS CPS 605、HRT4時間以上）の反応速度論、DIN 38409-7原水重炭酸の硝酸中和計算、米国コーンベルト最大100%補助金と独日の比較工学。",
+    "tags": "articles ja article 64 midwest corn belt water quality soil health subsidies jp html 脱窒バイオリアクタ nrcs cps 605 水質保全と炭酸硬度酸中和 米独日補助金比較 木質チップ脱窒バイオリアクタ nrcs cps 605 hrt4時間以上 の反応速度論 din 38409 7原水重炭酸"
+  },
+  {
+    "title": "寒冷地温室の省エネ改修・二重保温スクリーン（DIN V 18599）と日米独補助金・償還能力設計",
+    "cat": "article",
+    "url": "articles/ja/article-65-pnw-northeast-cea-greenhouse-energy-grants-jp.html",
+    "icon": "🇯🇵",
+    "desc": "寒冷地CEA温室のDIN V 18599熱貫流率削減、DLC園芸用LED・寒冷地ヒートポンプの技術基準、米国北西部・北東部最大85%補助とドイツFNR・日本農水省制度および元利償還限界（KDG）解析。",
+    "tags": "articles ja article 65 pnw northeast cea greenhouse energy grants jp html 寒冷地温室の省エネ改修 二重保温スクリ ン din v 18599 と日米独補助金 償還能力設計 寒冷地cea温室のdin v 18599熱貫流率削減 dlc園芸用led 寒冷地ヒ トポンプの技術基準 米国北西部 北東部最大85 補"
+  },
+  {
+    "title": "カリフォルニアSWEEP対テキサスTWDB農業節水補助金：ポンプ相似則（P∝N³）と日独比較",
+    "cat": "article",
+    "url": "articles/ja/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants-jp.html",
+    "icon": "🇯🇵",
+    "desc": "カリフォルニアCDFA SWEEP（上限20万USD・節水と温室効果ガス二重評価）とテキサスTWDB（上限50万USD）の比較、VFD遠心ポンプ相似則（P∝N³）、SDI設計と独日の水管理補助金解析。",
+    "tags": "articles ja article 66 california sweep vs texas twdb agricultural water grants jp html カリフォルニアsweep対テキサスtwdb農業節水補助金 ポンプ相似則 p n と日独比較 カリフォルニアcdfa sweep 上限20万usd 節水と温室効果ガス二重評価 とテキサスtwdb 上限50万"
+  },
+  {
+    "title": "深部地熱ダブルレット・地域熱供給・産業用大型ヒートポンプ (NH₃/R290)",
+    "cat": "article",
+    "url": "articles/ja/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse-jp.html",
+    "icon": "🇯🇵",
+    "desc": "深部熱水ダブルレット、チタン製熱交換器、R717/R290/R1233zd(E) 産業用ヒートポンプ、VDI 4640・DIN V 18599 カスケード配管、日本・独・米の補助金とJEPX蓄熱経済性を体系化した技術モノグラフ。",
+    "tags": "articles ja article 67 geothermal district heating industrial heat pumps greenhouse jp html 深部地熱ダブルレット 地域熱供給 産業用大型ヒ トポンプ nh r290 深部熱水ダブルレット チタン製熱交換器 r717 r290 r1233zd e 産業用ヒ トポンプ vdi 4640 di"
+  },
+  {
+    "title": "直接空気回収 (DAC) と低温固体アミン CO₂",
+    "cat": "article",
+    "url": "articles/ja/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps-jp.html",
+    "icon": "🇯🇵",
+    "desc": "電化・地熱化したフェンロー型温室のCO2欠乏を解決する低温固体アミンTVSA方式DACの熱力学・Farquhar光合成モデル・ヒートポンプ65〜85℃排熱連携・日独米補助制度を詳解する技術モノグラフ。",
+    "tags": "articles ja article 68 direct air capture solid amine co2 greenhouse heat pumps jp html 直接空気回収 dac と低温固体アミン co 電化 地熱化したフェンロ 型温室のco2欠乏を解決する低温固体アミンtvsa方式dacの熱力学 farquhar光合成モデル ヒ トポンプ65 85 排熱連携"
+  },
+  {
+    "title": "木質バイオマスCHP（熱電併給）・多段SCR排ガス精製・地域熱融通によるフェンロー型温室工学",
+    "cat": "article",
+    "url": "articles/ja/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse-jp.html",
+    "icon": "🇯🇵",
+    "desc": "木質チップ（EN ISO 17225-4）流動床・階段ストーカ燃焼、ORC発電、電気集塵・尿素SCR脱硝・酸化触媒による群落CO2施用、成層蓄熱と自治体地域熱融通のLCOH設計を解説する技術モノグラフ。",
+    "tags": "articles ja article 69 biomass chp flue gas scr district heating greenhouse jp html 木質バイオマスchp 熱電併給 多段scr排ガス精製 地域熱融通によるフェンロ 型温室工学 木質チップ en iso 17225 4 流動床 階段スト カ燃焼 orc発電 電気集塵 尿素scr脱硝 酸化触媒による"
+  },
+  {
+    "title": "ウルトラファインバブル（ナノバブル）酸素富化養液栽培とキャビテーション界面物理：DO過飽和",
+    "cat": "article",
+    "url": "articles/ja/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool-jp.html",
+    "icon": "🇯🇵",
+    "desc": "ISO 20480-1準拠ウルトラファインバブル酸素富化養液栽培のYoung-Laplace内圧、ゼータ電位、Michaelis-Menten根圏呼吸速度論、ロックウール培地ピシウム菌88%抑制を解説する技術モノグラフ。",
+    "tags": "articles ja article 70 nanobubble dissolved oxygen pythium suppression rockwool jp html ウルトラファインバブル ナノバブル 酸素富化養液栽培とキャビテ ション界面物理 do過飽和 iso 20480 1準拠ウルトラファインバブル酸素富化養液栽培のyoung laplace内圧 ゼ タ電位 m"
+  },
+  {
+    "title": "水平循環流 (HAF) 空気力学と葉面境界層デカップリング工学：微気象成層解消・Sherwood物質移",
+    "cat": "article",
+    "url": "articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html",
+    "icon": "🇯🇵",
+    "desc": "フェンロー型温室における水平循環ファン（HAF・循環扇）の葉面境界層抵抗ra低減、Sherwood/Nusselt無次元物質・熱移動、レーストラック配置基準、除湿ヒートポンプ統合を解説する技術モノグラフ。",
+    "tags": "articles ja article 71 haf fan microclimate boundary layer dynamics jp html 水平循環流 haf 空気力学と葉面境界層デカップリング工学 微気象成層解消 sherwood物質移 フェンロ 型温室における水平循環ファン haf 循環扇 の葉面境界層抵抗ra低減 sherwood nusselt無次元物質 熱"
+  },
+  {
+    "title": "半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar",
+    "cat": "article",
+    "url": "articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html",
+    "icon": "🇯🇵",
+    "desc": "陽圧空調ダクト（+15〜+35 Pa）、モリエルh-x線図に基づく凝縮除湿ヒートポンプ潜熱回収（COP 4.4以上）、70 bar高圧細霧冷房、日中CO2高濃度維持による収量25%向上を体系化した技術モノグラフ。",
+    "tags": "articles ja article 72 semi closed greenhouse mollier psychrometrics latent heat jp html 半閉鎖型フェンロ 温室の熱力学最適化 モリエル h x 湿り空気線図 70 bar 陽圧空調ダクト 15 35 pa モリエルh x線図に基づく凝縮除湿ヒ トポンプ潜熱回収 cop 4 4以上 70 b"
+  },
+  {
+    "title": "Vol. 73: 閉鎖型養液循環とデービス活量・Na+/Cl-蓄積動力学",
+    "cat": "article",
+    "url": "articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html",
+    "icon": "🇯🇵",
+    "desc": "商業 Venlo 温室の閉鎖型養液循環システムにおける拡張デービス (Davies) イオン活量係数モデル、蒸散吸収比 (TUR) に基づく Na+・Cl- 多サイクル蓄積動力学、UVC・鉄キレート光分解対策、およびドイツ施肥令 (DüV) ゼロ排出経済性の精密工学モノグラフ。",
+    "tags": "articles ja article 73 closed loop nutrient recirculation davies ion balance jp html vol 73 閉鎖型養液循環とデ ビス活量 na cl 蓄積動力学 商業 venlo 温室の閉鎖型養液循環システムにおける拡張デ ビス davies イオン活量係数モデル 蒸散吸収比 tur に基づく na c"
+  },
+  {
+    "title": "Vol. 74: 半閉鎖型温室 ATU 空調廊下・モリエ線図・VenloCAD 3D 統合",
+    "cat": "article",
+    "url": "articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html",
+    "icon": "🇯🇵",
+    "desc": "半閉鎖型 Venlo 温室の空調処理廊下 (Corridor ATU) における +20〜25 Pa 陽圧防虫バリア、モリエ h-x 湿り空気線図エンタルピー収支、ガター下有孔ポリダクト静圧回復設計、および VenloCAD 3D パラメトリック CAD 統合の精密工学解説。",
+    "tags": "articles ja article 74 semi closed greenhouse atu mollier venlocad integration jp html vol 74 半閉鎖型温室 atu 空調廊下 モリエ線図 venlocad 3d 統合 半閉鎖型 venlo 温室の空調処理廊下 corridor atu における 20 25 pa 陽圧防虫バリア モリエ"
+  },
+  {
+    "title": "Vol. 75: 帯水層蓄熱 (ATES) と産業用ヒートポンプ統合設計 (VDI 4640)",
+    "cat": "article",
+    "url": "articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html",
+    "icon": "🇯🇵",
+    "desc": "商業 Venlo 温室における帯水層蓄熱 (ATES) 温水井・冷水井ダブレットの水理設計 (Dupuit-Thiem 式)、ドイツ VDI 4640 熱プルーム半径と井戸離隔距離、SCOP 5.2 超の水対水ヒートポンプ結合、および BEW/IRA 脱炭素補助金の精密工学解説。",
+    "tags": "articles ja article 75 ates aquifer thermal energy storage heat pumps greenhouse jp html vol 75 帯水層蓄熱 ates と産業用ヒ トポンプ統合設計 vdi 4640 商業 venlo 温室における帯水層蓄熱 ates 温水井 冷水井ダブレットの水理設計 dupuit thiem 式 "
+  },
+  {
+    "title": "Vol. 76: ニュルンベルク温室気候制御・VPD 天敵管理・OECD 品質基準",
+    "cat": "article",
+    "url": "articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html",
+    "icon": "🇯🇵",
+    "desc": "ドイツ・ニュルンベルク近郊クノッホラウフスラントの最新 Venlo 温室における両面 AR 散乱光ガラス光学 (透過率 96.2%・ヘイズ 25%)、35/30 °C 低温レール暖房、VPD 0.60–0.85 kPa 天敵昆虫制御、および OECD トマト品質基準の工学モノグラフ。",
+    "tags": "articles ja article 76 knoblauchsland greenhouse climate vpd biocontrol oecd jp html vol 76 ニュルンベルク温室気候制御 vpd 天敵管理 oecd 品質基準 ドイツ ニュルンベルク近郊クノッホラウフスラントの最新 venlo 温室における両面 ar 散乱光ガラス光学 透過率 96 2 ヘ"
+  },
+  {
+    "title": "Vol. 77: 温室収穫後イントラロジスティクス・強制通風予冷・コールドチェーン工学",
+    "cat": "article",
+    "url": "articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html",
+    "icon": "🇯🇵",
+    "desc": "大規模 Venlo 温室における誘導式 AGV/FTS 自動搬送車と収穫後 30 分搬入 SLA、差圧強制通風予冷のビオ数・7/8 冷却時間モデル、12.0 °C 低温障害防止と露点安全余裕度 (ΔT_dew 2.0 K 以上)、および ToBRFV / IFS Food 8 衛生工学の解説。",
+    "tags": "articles ja article 77 greenhouse postharvest intralogistics cold chain quality jp html vol 77 温室収穫後イントラロジスティクス 強制通風予冷 コ ルドチェ ン工学 大規模 venlo 温室における誘導式 agv fts 自動搬送車と収穫後 30 分搬入 sla 差圧強制通風予冷のビオ"
+  },
+  {
+    "title": "Vol. 78: 欧州温室エネルギー監査 (DIN V 18599)・BLE 40%補助・事業承継工学",
+    "cat": "article",
+    "url": "articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html",
+    "icon": "🇯🇵",
+    "desc": "商業 Venlo 温室の DIN V 18599 エネルギー監査と多層スクリーン・ヒートポンプ改修、ドイツ連邦 BLE 最大 40% 脱炭素補助金、BEHG/ETS-2 炭素税回避、および収益連動賃貸借・匿名組合出資による 10 年農場事業承継 (Hofnachfolge) の精密工学・金融モノグラフ。",
+    "tags": "articles ja article 78 eu greenhouse energy audit din 18599 ble grant hofnachfolge jp html vol 78 欧州温室エネルギ 監査 din v 18599 ble 40 補助 事業承継工学 商業 venlo 温室の din v 18599 エネルギ 監査と多層スクリ ン ヒ トポンプ改修 ド"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (78 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 60 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 60 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 60 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 78 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 78 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 78 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2282,8 +2426,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 78 volumes (216 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 78 volumes 216 en de ja editions 42 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 78 volumes (234 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 78 volumes 234 en de ja editions 42 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3188,13 +3332,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 394 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 412 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (394)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (412)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (49)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (222)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (240)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3208,7 +3352,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (394 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (412 Indexed Pages)</div>
         </div>
       </div>
     `;

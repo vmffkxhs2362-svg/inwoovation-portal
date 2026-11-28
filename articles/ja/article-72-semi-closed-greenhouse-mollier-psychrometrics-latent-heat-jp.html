@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar | Inwoovation</title>
+  <meta name="description" content="陽圧空調ダクト（+15〜+35 Pa）、モリエルh-x線図に基づく凝縮除湿ヒートポンプ潜熱回収（COP 4.4以上）、70 bar高圧細霧冷房、日中CO2高濃度維持による収量25%向上を体系化した技術モノグラフ。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar 細霧冷房・潜熱回収ヒートポンプ工学 | Inwoovation Lab">
+  <meta property="og:description" content="陽圧空調ダクト（+15〜+35 Pa）、モリエルh-x線図に基づく凝縮除湿ヒートポンプ潜熱回収（COP 4.4以上）、70 bar高圧細霧冷房、日中CO2高濃度維持による収量25%向上を体系化した技術モノグラフ。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar 細霧冷房・潜熱回収ヒートポンプ工学 | Inwoovation Lab",
+      "description": "陽圧空調ダクト（+15〜+35 Pa）、モリエルh-x線図に基づく凝縮除湿ヒートポンプ潜熱回収（COP 4.4以上）、70 bar高圧細霧冷房、日中CO2高濃度維持による収量25%向上を体系化した技術モノグラフ。",
+      "inLanguage": "ja",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 72: 半閉鎖型温室・モリエル湿り空気線図・潜熱回収 (JA)",
+          "item": "https://inwoovation.com/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "半閉鎖型フェンロー温室では外気に対して何Paの陽圧を維持し、どのような防虫メリットがありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "空調処理ユニット（ATU）からの外気導入量と圧力逃がしダンパーの協調制御により、栽培室内部は外気に対して常時+15〜+35 Paの静圧（微陽圧）に保たれます。作業扉や排気フラップが開いた際にも必ず内側から外側へ空気が吹き出すため、天窓の通気性を35〜50%阻害する細かい防虫ネットを張らずに、アザミウマ・コナジラミ・トマトキバガ・アブラムシや外部カビ胞子の侵入を物理的に阻止できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "夜間に保温カーテンを100%隙間なく完全密閉した場合、温室内の湿度（VPD）はどうやって制御するのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "従来の温室では夜間にカーテンを2〜4%開けて湿気を逃がすため大きな対流熱損失が生じますが、半閉鎖型温室では保温カーテンを100%完全密閉したまま、栽培樋下のポリダクトとATU内のヒートポンプ蒸発器コイル（露点以下の8〜11℃）へ群落空気を循環させます。水蒸気1 kgあたり2,450 kJの凝縮潜熱を回収して再加熱（COP 4.4以上）するため、熱損失ゼロで夜間VPDを0.65〜0.85 kPaに維持できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "長さ60〜100 mにおよぶ栽培樋下のポリエチレン送風ダクトは、どのようにして全長で均一な風量を吐出させるのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "閉端ダクト内では先端から終端へ向かって流速が減速するにつれ、動圧が静圧へ回復するベルヌーイ効果（静圧上昇）とダルシー・ワイスバッハ管摩擦損失が同時に作用します。これらを流体力学計算で厳密に相殺するよう、ATU側から妻面終端にかけてレーザー穿孔の穴径とピッチを段階的に変化させることで、全長にわたり吐出風速1.2〜1.8 m/s・温度ムラ0.6 K未満の均一分配を実現しています。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">Vol. 72 · 施設園芸フラグシップ工学モノグラフ · 半閉鎖型温室・モリエルh-x線図・潜熱回収</span>
+    <h1>半閉鎖型フェンロー温室の熱力学最適化：陽圧空調ダクト (+15〜+35 Pa)・モリエル (h-x) 湿り空気線図・70 bar 断熱細霧冷房・凝縮潜熱回収ヒートポンプ (COP<sub>th</sub> &ge; 4.4)</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 72 Editions:</span>
+  <a href="/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: November 28, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 14 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 「暖房しながら換気する（Lüften gegen Heizen）」熱力学矛盾の克服と陽圧システム境界 (+15〜+35 Pa)</h2>
+        <p>従来の天窓開放型フェンロー温室（Open Venlo Glasshouse）は、長年解決不能とされてきた根本的な熱力学的矛盾を抱えてきた。早朝の日射上昇時や夜間・中間期に作物群落の蒸散水蒸気が蓄積すると、灰色かび病 (<em>Botrytis cinerea</em>) を防ぐために環境制御コンピュータは天窓（L&uuml;ftungsklappen）を 2 〜 8 % 開けて湿り空気を屋外へ排出しながら、同時に室温低下を防ぐために床面パイプレール温水温度を 55 〜 70 &deg;C へ引き上げて炊き続ける。ドイツ施設園芸界で<strong>「換気と暖房の相殺運転 (L&uuml;ften gegen Heizen / Venting against Heating)」</strong>と呼ばれるこの慣行は、年間一次暖房エネルギーの <strong>22 〜 36 %</strong> を大気中へ無為に散逸させるだけでなく、日中の強光時間帯に施用した高価値な CO<sub>2</sub> を外気へ流出させてしまう。</p>
+<div class="formula-box">
+従来型開放温室の換気熱損失式 vs 半閉鎖型床下穿孔ポリダクトのベルヌーイ・ダルシー流動均衡式：<br>
+&Phi;<sub>vent,loss</sub> = V<sub>dot,vent</sub> &middot; &rho;<sub>air</sub> &middot; c<sub>p,air</sub> &middot; (T<sub>in</sub> &minus; T<sub>out</sub>) + m<sub>dot,vapor</sub> &middot; &lambda; &nbsp; [W：顕熱＋蒸散潜熱の同時屋外散逸]<br><br>
+栽培樋下レーザー穿孔ポリエチレンダクト（長さ L = 60 〜 100 m・管径 D = 400 〜 600 mm）静圧バランス：<br>
+p<sub>stat</sub>(z) + 0.5 &middot; &rho; &middot; v(z)<sup>2</sup> + &Delta;p<sub>friction</sub>(z) = const &nbsp; , &nbsp; &Delta;p<sub>friction</sub> = f<sub>D</sub> &middot; (L / D) &middot; 0.5 &middot; &rho; &middot; v<sup>2</sup><br>
+&bull; 設計陽圧：&Delta;p<sub>stat</sub> = +15 〜 +35 Pa （外気に対する常時正圧維持・害虫侵入物理阻止）<br>
+&bull; 循環風量：40 〜 65 m<sup>3</sup>/(m<sup>2</sup>&middot;h) &nbsp;|&nbsp; 吐出風速：1.2 〜 1.8 m/s （4時・8時方向段階可変レーザー穿孔・縦断温度差 &Delta;T &lt; 0.6 K）
+</div>
+<p><strong>半閉鎖型フェンロー温室 (Semi-Closed Venlo Greenhouse：Ultra-Clima / ModulAIR 等)</strong> は、妻面側に設けた空調処理室（<strong>Air Treatment Unit: ATU / Klimazelle</strong>）と各栽培樋直下に敷設した帯電防止ポリエチレン製送風ダクト（Folientransportschl&auml;uche）によって、「水蒸気除去（物質移動）」と「天窓換気（顕熱放出）」を完全に切り離す。EC ラジアルファンが微量のフィルタろ過外気を混合して栽培室を常時 <strong>+15 〜 +35 Pa の微陽圧</strong>に保つため、作業扉や非常用圧力逃がしダンパーが開いた瞬間も空気は必ず「内から外」へ吹き出す。これにより、天窓の有効換気面積を 35 〜 50 % 阻害する高密度防虫ネットを張ることなく、ミカンキイロアザミウマ (<em>Frankliniella occidentalis</em>)、タバココナジラミ (<em>Bemisia tabaci</em>)、トマトキバガ (<em>Tuta absoluta</em>)、アブラムシ類および外部真菌胞子の侵入を物理的に完封し、年間生産期間の最大 <strong>90 % にわたり天窓を完全閉鎖</strong>して運転できる。</p>
+<h3>散乱光反射防止ガラス（AR コーティング Diffuse Glass Haze 70 %）と陽圧 ATU の光・熱シナジー</h3>
+<p>最新のオランダ・ドイツ・日本国内メガトマト温室において半閉鎖型 ATU と必ずセットで採用される被覆材技術が、<strong>低鉄分・両面反射防止コーティング（AR 処理）高散乱ガラス（Haze 値 50 〜 75 %、半球光透過率 +7 〜 +8 % 向上）</strong>である。通常の透明フロートガラスでは直達太陽光が上位葉の1層目だけに集中して光飽和と葉焼け（葉温 +4 &deg;C 上昇）を引き起こす一方、散乱ガラスは入射 PAR を全方向へ柔らかく拡散させて Beer-Lambert 群落吸光係数 k を 0.78 から <strong>0.55 〜 0.60</strong> へ低下させ、中段・下段の葉群まで均一に光を届ける。この「群落深部まで光が当たる状態」で ATU が床下ダクトから <strong>1,000 ppm の CO<sub>2</sub> と除湿冷気</strong>を下層葉から上向きに吹き上げることで、植物体すべての葉が同時に最大光合成を行うことが可能となり、光エネルギー利用効率 (RUE: Radiation Use Efficiency) が従来の 2.6 g DW/MJ から <strong>3.4 〜 3.6 g DW/MJ</strong> へと飛躍する。また万一の停電や ATU ファン故障時には、UPS 無停電電源バックアップおよび電磁ラッチ解放機構によって屋根の非常換気窓が自動開放され、30 分以内の高温障害を確実に防ぐフェイルセーフ安全設計（DIN EN 13031 準拠）が組み込まれる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. モリエル (h-x) 湿り空気線図と群落蒸散による巨大潜熱リザーバー（1日 30.6 MWh/ha）</h2>
+        <p>半閉鎖型温室における熱・水蒸気変換を精密に定量化する基盤ツールが、欧州空調工学標準の<strong>モリエル (Mollier h-x) 湿り空気線図</strong>（<strong>VDI 2078</strong> / ASHRAE 基準）である。標準大気圧 p<sub>atm</sub> = 101.325 kPa における湿り空気の飽和蒸気圧 e<sub>s</sub>、絶対湿度 x（乾き空気 1 kg あたりの水蒸気質量 kg<sub>W</sub>/kg<sub>da</sub>）、および比エンタルピー h [kJ/kg<sub>da</sub>] は次式で定義される。</p>
+<div class="formula-box">
+モリエル (h-x) 湿り空気状態方程式および群落蒸散潜熱蓄蔵量：<br>
+1) Magnus-Tetens 飽和蒸気圧：e<sub>s</sub>(t) = 0.61078 &middot; exp( (17.27 &middot; t) / (t + 237.3) ) &nbsp; [kPa]<br>
+2) 絶対湿度（混合比）：x = 0.62198 &middot; (&varphi; &middot; e<sub>s</sub>) / (p<sub>atm</sub> &minus; &varphi; &middot; e<sub>s</sub>) &nbsp; [kg<sub>W</sub> / kg<sub>da</sub>]<br>
+3) 湿り空気比エンタルピー：h = c<sub>pa</sub> &middot; t + x &middot; (r<sub>0</sub> + c<sub>pv</sub> &middot; t) &approx; 1.006 &middot; t + x &middot; (2501 + 1.86 &middot; t) &nbsp; [kJ / kg<sub>da</sub>]<br><br>
+Penman-Monteith 群落蒸散潜熱フラックスおよび 1.0 ha 春季晴天日エネルギー換算：<br>
+Q<sub>latent</sub> = E<sub>canopy</sub> &times; &lambda; = [ (&rho; &middot; c<sub>p</sub> / &gamma;) &middot; (VPD / (r<sub>s</sub> + r<sub>a</sub>)) ] &times; &lambda; &nbsp; [W/m<sup>2</sup>] （&lambda; &approx; 2,450 kJ/kg = 2.45 MJ/kg）<br>
+&bull; 1.0 ha 成熟トマト群落（LAI 3.0 〜 3.5）日積算蒸散量 = 35,000 〜 50,000 kg/日（代表値 45,000 kg/日）<br>
+&bull; 蒸散水蒸気に蓄えられた潜熱総量 E<sub>stored,latent</sub> = 45,000 kg &times; 2.45 MJ/kg = 110,250 MJ &approx; 30.63 MWh<sub>th</sub> / 日
+</div>
+<p>屋外全天日射量 600 W/m<sup>2</sup> を受ける成熟したハイワイヤートマト群落（LAI = 3.0 〜 3.5）は、吸収した純放射エネルギー (R<sub>n</sub>) の実に <strong>70 〜 78 %</strong> を蒸散（液体の水から水蒸気への吸熱相変化）に費やす。1 ha の群落は夜間でも毎時 250 〜 450 kg（25 〜 45 g/(m<sup>2</sup>&middot;h)）、晴天日全体では <strong>45 トンもの水蒸気</strong>を放出し、その中に <strong>30.63 MWh<sub>th</sub></strong> という莫大な潜熱エネルギーを蓄えている。従来の開放型温室はこの 30.6 MWh のエネルギー塊を天窓からすべて空へ捨てていたが、半閉鎖型温室はこの植物蒸散水蒸気そのものを「再生可能暖房熱源」として回収する。</p>
+<h3>施設園芸特有の低顕熱比（SHF = 0.28〜0.42）に対応する親水性ワイドフィン熱交換器設計</h3>
+<p>一般のオフィスビルや商業施設向け空調機では全熱負荷に占める顕熱の割合（<strong>顕熱比 SHF: Sensible Heat Factor = Q<sub>sensible</sub> / (Q<sub>sensible</sub> + Q<sub>latent</sub>)</strong>）が 0.75 〜 0.85 と高いのに対し、LAI 3.5 の植物群落が猛烈に蒸散する半閉鎖型温室の ATU 冷却除湿コイルでは、<strong>SHF が 0.28 〜 0.42（潜熱負荷が全体の 60 〜 72 %）</strong>という極端な潜熱卓越領域で運転される。このためビル用空調コイル（フィンピッチ 1.4 〜 1.8 mm）をそのまま流用すると、毎時数百リットルの凝縮水膜がフィン間をブリッジ閉塞させて空気側圧力損失が急増し、水滴飛散（キャリーオーバー）を招く。したがって温室専用 ATU コイルには、エポキシ防食・超親水性コーティングを施した<strong>フィンピッチ 2.5 〜 3.2 mm のワイドフィン大伝熱面積設計</strong>を採用し、正面風速を <strong>2.0 〜 2.4 m/s 以下</strong>に抑えることで、低圧損かつ高効率な潜熱凝縮を長期間安定維持することができる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 夜間保温カーテン 100 % 密閉下での凝縮除湿ヒートポンプ運転（状態変化 1 → 2 → 3）と蒸留水回収</h2>
+        <p>従来温室では夜間に二重保温カーテンを閉めても、除湿のために 2 〜 4 % の「カーテン隙間（Schirmspalt）」を開けざるを得ず、屋根裏の冷気が隙間から滝のように落下するコールドドラフト障害と大きな対流熱損失を招いていた。半閉鎖型温室では、<strong>DIN V 18599</strong> に準拠した二重高断熱保温カーテンを<strong>一晩中 100 % 隙間なく完全密閉</strong>する。湿った群落空気は ATU 内の凝縮式ヒートポンプ（チラー＋再熱コイル）を通過し、モリエル線図上で以下の3段階の熱力学サイクルを描く（リアルタイム計算は <a href="/tools/semi-closed-greenhouse-atu-mollier-simulator.html" style="color:#38bdf8;font-weight:700;">半閉鎖型 ATU・モリエルシミュレーター</a>および <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="color:#38bdf8;font-weight:700;">モリエル除湿ヒートポンプ計算機</a>で検証可能）。</p>
+<ol>
+  <li><strong>状態点 1 &rarr; 2（露点以下への蒸発器冷却・凝縮除湿）</strong>：温室内湿り空気（状態 1：温度 20.0 &deg;C、相対湿度 85 〜 86 % RH、露点温度 T<sub>dew</sub> = 17.4 &deg;C、絶対湿度 x<sub>1</sub> = 12.6 g/kg<sub>da</sub>）が、表面温度 <strong>8.0 〜 11.0 &deg;C（例：10.5 &deg;C &lt; T<sub>dew</sub>）</strong>に保たれた蒸発器コイルを通過する。空気は飽和曲線に沿って冷却除湿されて絶対湿度 x<sub>2</sub> = 7.9 g/kg<sub>da</sub> まで水分を落とし、1 kg の結露水あたり約 <strong>2,450 kJ の凝縮潜熱</strong>を冷媒へ放出する。</li>
+  <li><strong>圧縮機仕事 (W<sub>el</sub>) と凝縮器昇温</strong>：圧縮機が冷媒を昇圧し、凝縮温度 T<sub>cond</sub> &approx; 45 〜 55 &deg;C の高温熱媒を生成する。</li>
+  <li><strong>状態点 2 &rarr; 3（等絶対湿度での凝縮器再熱・蓄熱槽チャージ）</strong>：除湿された空気は凝縮器コイルで目標給気温度まで再加熱され（状態 3：乾いた暖かい空気、群落 VPD = <strong>0.65 〜 0.85 kPa</strong> を維持）、樋下ダクトから根圏・株元へ均一供給される。余剰熱はリチャードソン数 Ri &gt; 5.0 の成層蓄熱タンクへ貯蔵される。</li>
+</ol>
+<div class="formula-box">
+凝縮除湿ヒートポンプの熱出力バランスおよび実効熱成績係数 (COP<sub>th</sub>)：<br>
+m<sub>dot,cond</sub> = m<sub>dot,da</sub> &middot; (x<sub>1</sub> &minus; x<sub>2</sub>) &nbsp; [kg/s] &nbsp; , &nbsp; Q<sub>latent</sub> = m<sub>dot,cond</sub> &middot; 2,450 &nbsp; [kW<sub>th</sub>]<br>
+Q<sub>delivered</sub> = Q<sub>latent</sub> + Q<sub>sensible,extracted</sub> + W<sub>electrical</sub><br>
+COP<sub>th</sub> = Q<sub>delivered</sub> / W<sub>electrical</sub> = (Q<sub>latent</sub> + Q<sub>sensible,extracted</sub>) / W<sub>electrical</sub> + 1.0 &ge; 4.4 〜 5.1
+</div>
+<p>さらに見落とせない水資源・環境法制上の価値（ドイツ水管理法 WHG / 肥料令 D&uuml;V 対応）が、蒸発器ドレンパンから回収される<strong>高純度凝縮水（蒸留水）の循環灌水利用</strong>である。1 ha あたり毎日 <strong>30 〜 45 m<sup>3</sup></strong> 回収される凝縮水は、電気伝導度 <strong>EC &lt; 0.05 mS/cm</strong> でナトリウム (Na<sup>+</sup>)・塩化物イオン (Cl<sup>&minus;</sup>)・重金属・重炭酸アルカリ度を一切含まない。安全のため UV-C 殺菌（254 nm、100 mJ/cm<sup>2</sup> 以上）を通過させた後、閉鎖型養液システムへ戻すことで、<strong>1日の総灌水需要の 25 〜 65 % を自給</strong>でき、逆浸透膜 (RO) 濃縮排水の削減と循環排液への Na<sup>+</sup> 蓄積抑制に大きく貢献する。</p>
+<h3>昼夜太陽熱エンタルピーシフト（Richardson 成層蓄熱）とインタラクティブ ATU モリエル計算機</h3>
+<p>さらに半閉鎖型温室のエネルギー自立度を極限まで高める機構が、<strong>「昼間の太陽余剰熱を ATU 冷水コイルで回収し、ヒートポンプ経由で 52 〜 58 &deg;C 温水として日量バッファタンク（Richardson 数 Ri &gt; 5.0）へ蓄え、同日夜間の暖房に全量再利用する昼夜熱シフト (Diurnal Solar Enthalpy Harvesting)」</strong>である。春季・秋季の晴天日中に密閉温室が受け取る 250 〜 400 W/m<sup>2</sup> の余剰顕熱・潜熱を屋外へ捨てる代わりに水蓄熱槽へ移送することで、温室自体が巨大な「太陽熱集熱器」へと変貌し、化石ボイラーの年間稼働時間を劇的に圧縮できる。以下の計算機で ATU 凝縮水量と回収熱出力を直接検証できる。</p>
+<div style="background:rgba(15, 23, 42, 0.95); border:1px solid #38bdf8; border-radius:14px; padding:22px; margin:24px 0;">
+  <h3 style="color:#38bdf8; margin-top:0; font-size:1.15rem;">📈 半閉鎖型 ATU モリエル (h-x) 除湿凝縮水量 &amp; 回収潜熱パワー計算機</h3>
+  <p style="color:#94a3b8; font-size:0.86rem; margin-bottom:16px;">吸込室温、相対湿度、蒸発器コイル温度、1 ha あたり ATU 循環風量を調整し、露点・除湿水量・回収熱出力を計算します：</p>
+  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap:14px; margin-bottom:18px;">
+    <div>
+      <label for="scgJaTemp" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">温室内吸込気温 (&deg;C)</label>
+      <input type="number" id="scgJaTemp" value="20.0" step="0.5" min="12" max="32" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcScgJa()">
+    </div>
+    <div>
+      <label for="scgJaRh" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">温室内相対湿度 (% RH)</label>
+      <input type="number" id="scgJaRh" value="86" step="1" min="50" max="98" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcScgJa()">
+    </div>
+    <div>
+      <label for="scgJaCoil" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">蒸発器コイル温度 (&deg;C)</label>
+      <input type="number" id="scgJaCoil" value="10.5" step="0.5" min="4" max="18" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcScgJa()">
+    </div>
+    <div>
+      <label for="scgJaFlow" style="display:block; font-size:0.83rem; color:#94a3b8; margin-bottom:5px;">ATU 循環風量 (m<sup>3</sup>/(m<sup>2</sup>&middot;h))</label>
+      <input type="number" id="scgJaFlow" value="12" step="1" min="5" max="60" style="width:100%; background:#0f172a; border:1px solid #334155; color:#f8fafc; padding:8px 10px; border-radius:8px; box-sizing:border-box;" oninput="recalcScgJa()">
+    </div>
+  </div>
+  <div style="background:rgba(2, 6, 23, 0.75); border:1px solid rgba(56,189,248,0.3); border-radius:10px; padding:16px; display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:12px; text-align:center;">
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">群落空気露点温度 T<sub>dew</sub></div>
+      <div id="resScgJaDew" style="font-size:1.45rem; font-weight:800; color:#38bdf8; margin-top:4px;">17.6 &deg;C</div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">1 ha 回収凝縮水量</div>
+      <div id="resScgJaWater" style="font-size:1.45rem; font-weight:800; color:#10b981; margin-top:4px;">668 L/h</div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">回収潜熱パワー (1 ha)</div>
+      <div id="resScgJaLat" style="font-size:1.45rem; font-weight:800; color:#34d399; margin-top:4px;">455 kW<sub>th</sub></div>
+    </div>
+    <div>
+      <div style="font-size:0.75rem; color:#94a3b8; font-weight:700;">総再熱供給能力 (COP 4.6)</div>
+      <div id="resScgJaTot" style="font-size:1.45rem; font-weight:800; color:#f59e0b; margin-top:4px;">581 kW<sub>th</sub></div>
+    </div>
+  </div>
+</div>
+<script>
+  function recalcScgJa() {
+    var t1 = parseFloat(document.getElementById('scgJaTemp').value) || 20.0;
+    var rh = (parseFloat(document.getElementById('scgJaRh').value) || 86.0) / 100.0;
+    var tCoil = parseFloat(document.getElementById('scgJaCoil').value) || 10.5;
+    var flowSpec = parseFloat(document.getElementById('scgJaFlow').value) || 12.0;
+    var es1 = 0.61078 * Math.exp((17.27 * t1) / (t1 + 237.3));
+    var ea1 = rh * es1;
+    var gamma = Math.log(Math.max(0.01, ea1 / 0.61078));
+    var tDew = (237.3 * gamma) / (17.27 - gamma);
+    var x1 = 0.62198 * ea1 / (101.325 - ea1);
+    var esCoil = 0.61078 * Math.exp((17.27 * tCoil) / (tCoil + 237.3));
+    var x2 = Math.min(x1, 0.62198 * esCoil / (101.325 - esCoil));
+    var mDryKgH = flowSpec * 10000.0 * 1.18;
+    var condLh = Math.max(0.0, mDryKgH * (x1 - x2));
+    var qLatKw = (condLh * 2450.0) / 3600.0;
+    var qTotKw = qLatKw * (4.6 / 3.6);
+    document.getElementById('resScgJaDew').innerHTML = tDew.toFixed(1) + ' &deg;C';
+    document.getElementById('resScgJaWater').innerText = Math.round(condLh).toLocaleString('ja-JP') + ' L/h';
+    document.getElementById('resScgJaLat').innerHTML = Math.round(qLatKw).toLocaleString('ja-JP') + ' kW<sub>th</sub>';
+    document.getElementById('resScgJaTot').innerHTML = Math.round(qTotKw).toLocaleString('ja-JP') + ' kW<sub>th</sub>';
+  }
+  window.addEventListener('DOMContentLoaded', recalcScgJa);
+</script>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. 70 bar 高圧断熱細霧冷房（ザウター平均粒径 D32 < 10 µm）による夏季顕熱ランナウェイ制御</h2>
+        <p>天窓を閉鎖した温室が夏季ピーク日射（I<sub>solar</sub> &gt; 800 W/m<sup>2</sup>）を受けると、無対策では数分で室温 38 &deg;C 超の熱暴走（サーマル・ランナウェイ）に陥る。半閉鎖型温室はこの課題を、ATU 混合チャンバー内または群落上部に配置した圧力 <strong>70 〜 100 bar (1,000 psi 超)</strong> のルビーオリフィスノズルによる<strong>高圧断熱細霧冷房 (High-Pressure Adiabatic Fogging)</strong> で解決する（ノズル蒸発計算は <a href="/tools/fogging-nozzle-droplet-evaporative-cooling-engine.html" style="color:#38bdf8;font-weight:700;">70 bar 高圧細霧・液滴蒸発計算エンジン</a>参照）。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>噴霧システム性能指標</th>
+      <th>低圧ミスト噴霧 (3 〜 5 bar)</th>
+      <th>高圧断熱フォギング (70 bar)</th>
+      <th>超音波霧化方式</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>ザウター平均粒径 (D<sub>32</sub>)</strong></td>
+      <td>65 〜 120 &micro;m （霧雨状大粒）</td>
+      <td><strong>5 〜 10 &micro;m （真性エアロゾル）</strong></td>
+      <td>2 〜 5 &micro;m</td>
+    </tr>
+    <tr>
+      <td><strong>空中完全蒸発時間 (t<sub>evap</sub>)</strong></td>
+      <td>12 〜 35 秒 （未蒸発で葉上へ落下）</td>
+      <td><strong>1.5 秒未満 （瞬間フラッシュ蒸発）</strong></td>
+      <td>0.8 秒未満</td>
+    </tr>
+    <tr>
+      <td><strong>葉濡れ・灰色かび病誘発リスク</strong></td>
+      <td>極めて高い（葉面水膜形成）</td>
+      <td><strong>ゼロ（葉に触れる前に気化完了）</strong></td>
+      <td>ゼロ</td>
+    </tr>
+    <tr>
+      <td><strong>噴霧水量 1 L あたり消費電力</strong></td>
+      <td>0.4 Wh / L</td>
+      <td><strong>2.8 〜 3.5 Wh / L （高効率）</strong></td>
+      <td>35 〜 55 Wh / L （商業大規模には過大）</td>
+    </tr>
+  </tbody>
+</table>
+<div class="formula-box">
+等エンタルピー断熱飽和冷却（モリエル線図上の h = const 線）による乾球温度降下量：<br>
+&Delta;T<sub>cooling</sub> = &eta;<sub>fog</sub> &times; (T<sub>dry</sub> &minus; T<sub>wet,bulb</sub>)<br>
+実例（外気乾球温度 T<sub>dry</sub> = 32.0 &deg;C、湿球温度 T<sub>wet,bulb</sub> = 21.0 &deg;C、断熱冷却効率 &eta;<sub>fog</sub> = 0.85）：<br>
+&Delta;T<sub>cooling</sub> = 0.85 &times; (32.0 &minus; 21.0) = 9.35 &deg;C の顕熱冷却 &nbsp;&rArr;&nbsp; 給気温度 22.65 &deg;C かつ最適 VPD 0.90 〜 1.25 kPa を実現
+</div>
+<p>液滴の比表面積（体積あたり表面積 A/V = 6/D）は粒径に反比例するため、70 bar で D<sub>32</sub> を 10 &micro;m 未満へ微粒化すると蒸発速度は低圧ミストの数十倍に跳ね上がる。ATU で取り込んだ乾燥外気を等エンタルピー線に沿って湿球温度近傍まで断熱冷却してから床下ダクトへ送り込むことで、葉を一切濡らさずに強日射下の気孔閉鎖（昼寝現象）を防ぐことができる。</p>
+<h3>70 bar ルビーオリフィスノズルの RO 純水前処理基準（EC &lt; 0.02 mS/cm）とハンチング防止 PID 制御</h3>
+<p>口径わずか 0.12 〜 0.20 mm のルビーまたはサファイアオリフィスから 70 bar で噴射する高圧細霧システムにおいて、原水として井水や水道水を未処理で通水すると、水滴蒸発時にカルシウム・マグネシウム・シリカ塩が微細粉塵として葉面へ白く堆積して光合成有効放射 (PAR) を遮蔽するだけでなく、数週間でノズル孔がスケール閉塞する。そのため高圧プランジャポンプの上流には必ず<strong>逆浸透膜 (RO: Reverse Osmosis) 純水装置（透過水 EC &lt; 0.02 mS/cm、シリカ除去率 98 % 超）＋ 1 &micro;m カートリッジフィルタ ＋ UV 殺菌灯</strong>を設置し、配管材質にはすべて SUS316L ステンレス高圧管を採用する。また制御アルゴリズムとしては、単純な乾球温度 ON/OFF 制御ではなく、Stull の近似式で毎秒算出される<strong>湿球温度余裕度（Wet-Bulb Depression）と目標 VPD（0.95 〜 1.20 kPa）に基づくインバータ圧力・ゾーン分割パルス幅変調 (PWM) 制御</strong>を実装することで、過加湿による蒸散急停止（気孔ショック）を完全に防ぐことができる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 強光時間帯の CO₂ 完全封じ込め (900〜1,200 ppm) と RuBisCO カルボキシル化増収効果 (+25 %)</h2>
+        <p>半閉鎖型フェンロー温室がもたらす最大の商業的利益は、<strong>最も光合成能力が高まる真昼の強光時間帯（PPFD &gt; 1,000 &micro;mol/(m<sup>2</sup>&middot;s)、日射 800 〜 1,000 W/m<sup>2</sup>）に天窓を閉じたまま CO<sub>2</sub> 濃度を 900 〜 1,200 ppm に維持できること</strong>にある。従来の開放型温室では、日射が強まるほど排熱のために天窓を 40 % 以上全開（換気回数 25 〜 40 回/h）にせざるを得ず、群落内 CO<sub>2</sub> は外気並みの 420 〜 500 ppm へ希釈されてしまう。</p>
+<p>Farquhar 生化学光合成式 A<sub>n</sub> = V<sub>cmax</sub> &middot; [(C<sub>i</sub> &minus; &Gamma;<sup>*</sup>) / (C<sub>i</sub> + K<sub>c</sub>(1 + O / K<sub>o</sub>))] &minus; R<sub>d</sub> において、強光かつ高温（葉温 27 〜 30 &deg;C）条件で葉肉内 CO<sub>2</sub> (C<sub>i</sub>) を高濃度に維持すると、酸素による競合阻害（光呼吸）が <strong>50 % 以上抑制</strong>され、純同化速度 A<sub>n</sub> は <strong>+22.4 %</strong> 加速する。この「高光量 × 高 CO<sub>2</sub> × 最適 VPD (0.9 〜 1.25 kPa) × 防虫陽圧」の相乗効果により、ハイワイヤートマト・パプリカ・キュウリの年間商業収量は、同一面積の従来型フェンロー温室（65 〜 78 kg/m<sup>2</sup>）に対して安定して <strong>88 〜 102 kg/m<sup>2</sup>（+15 〜 +25 % 増収）</strong>を達成する。</p>
+<h3>バイオセキュリティと総合的病害虫管理 (IPM 天敵温存・TYLCV ウイルス防除) の経済効果</h3>
+<p>日本のトマト・パプリカ・イチゴ大規模経営において、半閉鎖型陽圧システム（+15 〜 +35 Pa）がもたらすもう一つの決定的な収益貢献が<strong>ウイルス媒介害虫の遮断と天敵昆虫 (IPM) の定着率向上</strong>である。西南暖地〜関東以西のトマト産地で最大の脅威となっているトマト黄化葉巻病ウイルス (TYLCV：タバココナジラミ媒介) やトマト黄化えそウイルス (TSWV：アザミウマ媒介) は、一度ハウス内へ侵入すると抜本的な治療手段がなく全株抜根に至ることもある。ATU 吸気口の防虫・花粉フィルタと室内陽圧バリアにより外部害虫の飛び込みが 95 % 以上阻止されると同時に、天窓が閉じているため温室内へ放飼した高価な生物農薬（タバコカスミカメ <em>Nesidiocoris tenuis</em>、オンシツツヤコバチ <em>Encarsia formosa</em>、チリカブリダニ、および受粉用マルハナバチ）が天窓から屋外へ逃亡せず、化学殺虫剤の年間散布回数を <strong>75 〜 90 % 削減</strong>できる。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 1.0 ha 施設アーキテクチャ・投資採算比較マトリクス（KTBL・ドイツ補助制度 vs 完全閉鎖型植物工場）</h2>
+        <p>施設園芸の設備投資意思決定（ドイツ G&auml;rtnermeister 経営審査および金融機関融資審査基準）に向け、1.0 ha あたりの「標準開放型フェンロー温室」「半閉鎖型 ATU フェンロー温室」「完全人工光型植物工場 (Vertical Farm)」のエネルギー・収量・CAPEX 回収指標を厳密に比較する。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>設計・経営財務パラメータ（1.0 ha 基準）</th>
+      <th>標準開放型フェンロー温室</th>
+      <th>半閉鎖型フェンロー温室 (ATU)</th>
+      <th>完全閉鎖型人工光植物工場</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>年間一次暖房エネルギー需要</strong></td>
+      <td>38 〜 48 m<sup>3</sup> ガス換算/(m<sup>2</sup>&middot;a)</td>
+      <td><strong>24 〜 31 m<sup>3</sup> 換算/(m<sup>2</sup>&middot;a) (&minus;34.2 %)</strong></td>
+      <td>0 （LED 排熱により冷房負荷卓越）</td>
+    </tr>
+    <tr>
+      <td><strong>空調・除湿・照明電力消費量</strong></td>
+      <td>1.5 kWh/(m<sup>2</sup>&middot;a) （天窓モータのみ）</td>
+      <td><strong>18 〜 28 kWh/(m<sup>2</sup>&middot;a) （ECファン＋HP）</strong></td>
+      <td>280 〜 450 kWh/(m<sup>2</sup>&middot;a) （照明＋冷凍機）</td>
+    </tr>
+    <tr>
+      <td><strong>強光正午 (PAR &gt; 1000) の群落 CO<sub>2</sub></strong></td>
+      <td>420 〜 500 ppm （天窓開放で散逸）</td>
+      <td><strong>900 〜 1,200 ppm （陽圧密閉保持）</strong></td>
+      <td>1,200 〜 1,500 ppm</td>
+    </tr>
+    <tr>
+      <td><strong>ハイワイヤートマト年間収量</strong></td>
+      <td>65 〜 78 kg/m<sup>2</sup></td>
+      <td><strong>88 〜 102 kg/m<sup>2</sup> (+22 〜 +25 %)</strong></td>
+      <td>果菜類は採算困難（葉菜特化 45〜60 kg）</td>
+    </tr>
+    <tr>
+      <td><strong>標準フェンロー比 追加 CAPEX</strong></td>
+      <td>基準 (180 〜 240 EUR/m<sup>2</sup>)</td>
+      <td><strong>+45 〜 +65 EUR/m<sup>2</sup> （ATU＋ダクト）</strong></td>
+      <td>+600 〜 +1,200 EUR/m<sup>2</sup></td>
+    </tr>
+    <tr>
+      <td><strong>単純投資回収期間（補助金適用時）</strong></td>
+      <td>基準</td>
+      <td><strong>3.2 〜 4.5 年</strong></td>
+      <td>8.5 〜 14.0 年</td>
+    </tr>
+  </tbody>
+</table>
+<p>太陽光を無償で享受しながら閉鎖制御の利点だけを取り込む半閉鎖型温室は、人工光植物工場の <strong>1/10 未満の電力消費</strong>でトマト年間 90 〜 100 kg/m<sup>2</sup> 超を実現する。ドイツでは <strong>BMLEH / BLE エネルギー効率補助（最大 40 〜 50 %）</strong>、Rentenbank 環境低利融資、および生産者組織（<em>Franken-Gem&uuml;se Knoblauchsland eG</em> や <em>Landgard eG</em> 等）を通じた <strong>EU 青果物共通市場組織オペレーショナルプログラム (EU-GMO OP：50 % 共同助成)</strong> が活用可能である（同一明細への重複補助禁止および事前着工禁止規定の遵守が必須）。</p>
+<h3>熱力学第2法則エクセルギー収支と国内メガファーム融資審査（DSCR 1.35 超・太陽光 PPA 自家消費連携）</h3>
+<p>熱力学第2法則に基づくエクセルギー解析を行うと、高温化石燃料（火炎温度 1,200 &deg;C）を燃やして 20 &deg;C の室温を作り天窓から排熱する従来型開放温室のエクセルギー効率はわずか 8 % 未満であるのに対し、植物蒸散潜熱と太陽熱を低温ヒートポンプで循環利用する半閉鎖型 ATU 温室のエクセルギー効率は <strong>26 % 以上</strong>に達する。日本国内で 3.0 〜 8.0 ha 規模の半閉鎖型アグリパークを整備し、日本政策金融公庫（スーパー L 資金・農業経営基盤強化資金）や農林中央金庫・地方銀行のプロジェクトファイナンス審査（目標元利金返済カバー率 <strong>DSCR &ge; 1.35</strong>）を通過させるうえでは、ATU の EC ファンおよびヒートポンプが増やす昼間電力負荷（18 〜 28 kWh/(m<sup>2</sup>&middot;a)）を管理棟・選果場屋根および調整池・駐車場ソーラーカーポートの<strong>オンサイト太陽光 PPA（自家消費率 65 % 超、実効単価 11 〜 14 円/kWh）</strong>と直結させる設計が極めて有効であり、電力市場価格変動に対する財務レジリエンスを盤石にする。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">7. 日本の気候帯（太平洋側高温多湿 vs 準高冷地・北海道）における半閉鎖型温室の適応設計と台風構造基準</h2>
+        <p>オランダ・ドイツ生まれの半閉鎖型温室（Ultra-Clima 等）を日本国内（つくば・静岡・愛知・三重・兵庫・熊本・北海道・宮城等の大規模 2 〜 10 ha トマト団地）へ導入する際には、<strong>「日本の夏季湿球温度 (T<sub>wet,bulb</sub>) の高さ」</strong>と<strong>「台風耐風圧構造（建築基準法・日本施設園芸協会基準）」</strong>に対するローカライズ設計が成否を分ける。</p>
+<ul>
+  <li><strong>夏季湿球温度 26 &deg;C 壁とアクティブ冷房コイル統合</strong>：オランダの夏季外気は湿球温度が 18 〜 21 &deg;C と低いため、断熱パッドや 70 bar フォグによる蒸発冷却だけで 23 &deg;C 給気が得られる。しかし日本の関東以西の低地における7〜8月は外気 35 &deg;C・相対湿度 65 %（<strong>湿球温度 T<sub>wet,bulb</sub> &approx; 28.5 &deg;C</strong>）に達するため、断熱蒸発冷却だけでは室温を 29 &deg;C 以下に下げられない。したがって日本の低地向け半閉鎖型 ATU には、冬季に暖房・除湿として働く大容量ヒートポンプ（または井水・帯水層冷熱 ATES）を夏季昼間に<strong>アクティブ冷水チラーコイル（冷水 7 〜 12 &deg;C）</strong>へ切り替え、床下ダクトから冷気と CO<sub>2</sub> を株元・生長点へ直接吹き上げる「アクティブ冷却モード」の実装が不可欠となる。一方、北海道・東北や長野・山梨・飛騨・阿蘇などの標高 400 〜 900 m 準高冷地では湿球温度が低いため、70 bar 高圧細霧冷房＋ATU 陽圧システムが欧州以上の圧倒的な夏秋トマト増収効果（年間 85 〜 95 kg/m<sup>2</sup>）を発揮する。</li>
+  <li><strong>外部遮熱スクリーン・NIR 近赤外線反射塗布剤との協調</strong>：ATU の冷房負荷を過大化させないため、PAR（400 〜 700 nm 光合成有効放射）を透過しつつ熱線である近赤外線（NIR: 700 〜 2,500 nm）を選択反射する屋根面塗布剤や外部可動遮光スクリーンを併用し、太陽熱侵入負荷を 25 〜 35 % カットする。</li>
+  <li><strong>台風非常時インターロックと構造基準統合</strong>：<strong>DIN EN 13031-1</strong> と日本の耐風設計（基準風速 34 〜 46 m/s）を <a href="/tools/venlocad-3d.html" style="color:#38bdf8;font-weight:700;">VenloCAD 3D 構造設計システム</a>で統合し、台風接近時（平均風速 15 m/s 超）には陽圧ダンパーを閉鎖ロックして屋根面への内部正圧揚力加算（吹き上げ荷重増大）を防止する安全シーケンスを組み込むことで、日本の気象条件下でも 20 年以上にわたり高収益を生み出す究極の環境制御温室が完成する。</li>
+</ul>
+<h3>日本の四季に対応する ATU ダンパー 4 モード年間運用シーケンス</h3>
+<p>日本国内で半閉鎖型フェンロー温室を年間稼働させる場合、ATU の「室内還気ダンパー」と「外気導入ダンパー」の混合比率は季節ごとに以下の4モードへ自動遷移させる。(1) <strong>冬季夜間・厳寒期モード（外気比 3 〜 8 %）</strong>：微陽圧維持に必要な最小外気のみを取り込み、92 〜 97 % 内部循環でヒートポンプ凝縮除湿＋潜熱再熱を実行し、保温カーテンを 100 % 密閉する。(2) <strong>春・秋季中間期エンタルピー制御モード（外気比 15 〜 70 % 可変）</strong>：外気の絶対湿度 x<sub>out</sub> が室内より低く、かつ外気エンタルピーが冷却・除湿に適する時間帯にはヒートポンプ圧縮機を停止し、乾燥外気の比例混合だけで無動力除湿冷房を行う（フリークーリング）。(3) <strong>梅雨期高湿除湿モード（外気比 5 % 閉鎖＋フル除湿）</strong>：外気相対湿度が 95 % を超える梅雨期には外気導入を最小限に絞り、ATU 冷却コイル＋再熱で外気湿気の侵入を遮断しつつ CO<sub>2</sub> 1,000 ppm を維持する。(4) <strong>盛夏期ハイブリッド冷房モード</strong>：北海道・準高冷地では外気 100 % 断熱細霧冷却、太平洋側低地では内部循環＋冷水チラーコイル（または夜間冷房蓄冷）＋外部遮熱スクリーンで熱ストレスを回避し、年間を通じた高品質・高収量出荷を確立する。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: 半閉鎖型フェンロー温室では外気に対して何Paの陽圧を維持し、どのような防虫メリットがありますか？</strong><br>空調処理ユニット（ATU）からの外気導入量と圧力逃がしダンパーの協調制御により、栽培室内部は外気に対して常時+15〜+35 Paの静圧（微陽圧）に保たれます。作業扉や排気フラップが開いた際にも必ず内側から外側へ空気が吹き出すため、天窓の通気性を35〜50%阻害する細かい防虫ネットを張らずに、アザミウマ・コナジラミ・トマトキバガ・アブラムシや外部カビ胞子の侵入を物理的に阻止できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 夜間に保温カーテンを100%隙間なく完全密閉した場合、温室内の湿度（VPD）はどうやって制御するのですか？</strong><br>従来の温室では夜間にカーテンを2〜4%開けて湿気を逃がすため大きな対流熱損失が生じますが、半閉鎖型温室では保温カーテンを100%完全密閉したまま、栽培樋下のポリダクトとATU内のヒートポンプ蒸発器コイル（露点以下の8〜11℃）へ群落空気を循環させます。水蒸気1 kgあたり2,450 kJの凝縮潜熱を回収して再加熱（COP 4.4以上）するため、熱損失ゼロで夜間VPDを0.65〜0.85 kPaに維持できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: 長さ60〜100 mにおよぶ栽培樋下のポリエチレン送風ダクトは、どのようにして全長で均一な風量を吐出させるのですか？</strong><br>閉端ダクト内では先端から終端へ向かって流速が減速するにつれ、動圧が静圧へ回復するベルヌーイ効果（静圧上昇）とダルシー・ワイスバッハ管摩擦損失が同時に作用します。これらを流体力学計算で厳密に相殺するよう、ATU側から妻面終端にかけてレーザー穿孔の穴径とピッチを段階的に変化させることで、全長にわたり吐出風速1.2〜1.8 m/s・温度ムラ0.6 K未満の均一分配を実現しています。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Campen, J. B., Bot, G. P. A., & de Zwart, H. F. (2003): Dehumidification of greenhouses at northern latitudes, Biosystems Engineering 86(4), 487–493, Wageningen UR.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Tantau, H.-J., Meyer, J., & Schmidt, U. (2011): Geschlossene und halbgeschlossene Gewächshaussysteme — Thermodynamische Bilanzierung und Entfeuchtungstechnik.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN V 18599, DIN EN 13031-1 & VDI 2078: Energetische Bewertung, Gewächshausbemessung und Kühllastberechnung mit dem Mollier-h,x-Diagramm.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">KTBL-Datensammlung Gartenbau (2025): Investitionsbedarf, Energiekennzahlen und Deckungsbeitragsrechnung für halbgeschlossene Venlo-Systeme.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">農研機構 (NARO) ・ 日本施設園芸協会 (2025): 次世代半閉鎖型環境制御ハウスにおける湿り空気線図活用・細霧冷房およびヒートポンプ統合運用指針.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">気温・相対湿度・葉温オフセットを調整し、群落の飽差 (kPa) と蒸散ストレスをリアルタイムに検証できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-01-vpd-masterclass-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 01: 施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス →</a>
+    <a href="/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 72: Semi-Closed Greenhouse Mollier h-x Psychrometrics & Latent Heat →</a>
+    <a href="/articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 20: 非接触赤外線葉温計測と葉面エネルギー収支 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

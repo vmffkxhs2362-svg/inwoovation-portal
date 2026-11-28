@@ -1,5 +1,5 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 78 Volumes (216 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 78 Volumes (234 Multilingual Editions) & 42 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
@@ -8,7 +8,7 @@
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **78 English engineering monographs** (**216 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **78 English engineering monographs** (**234 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -198,43 +198,49 @@ This open-access technical compendium organizes all **78 English engineering mon
 <a id="chapter-61-article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy"></a>
 - **EN Monograph**: [../articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html](../articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html)
 - **DE Edition**: [../articles/de/article-61-energieschirm-spaltoeffnung-transpiration-latente-waerme-kaltluftabfall.html](../articles/de/article-61-energieschirm-spaltoeffnung-transpiration-latente-waerme-kaltluftabfall.html)
+- **JA Edition**: [../articles/ja/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy-jp.html](../articles/ja/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Thermodynamic modeling of thermal screen gaps, Rayleigh-Bénard cold downdraft convection, crop latent heat transpiration, and active psychrometric.
+- **Synopsis**: Thermodynamic modeling of thermal screen gaps, Rayleigh-Bénard downdrafts, crop latent heat transpiration, and heat-pump dehumidification in greenhouses.
 
 ## Volume 69: Biomass-Fired CHP District Energy Integration in Venlo Greenhouses: High-Temperature Flue Gas Cleaning, Substrate Heating, and Cross-Sector Municipal Heat Sharing
 <a id="chapter-69-article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse"></a>
 - **EN Monograph**: [../articles/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse.html](../articles/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse.html)
 - **DE Edition**: [../articles/de/article-69-biomasse-bhkw-rauchgasreinigung-scr-fernwaerme-gewaechshaus.html](../articles/de/article-69-biomasse-bhkw-rauchgasreinigung-scr-fernwaerme-gewaechshaus.html)
+- **JA Edition**: [../articles/ja/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse-jp.html](../articles/ja/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical whitepaper on biomass-fired combined heat and power (CHP) in high-wire Venlo greenhouses: fluidized bed combustion, catalytic SCR DeNOx.
+- **Synopsis**: Engineering whitepaper on biomass-fired CHP in Venlo greenhouses: fluidized bed combustion, catalytic SCR DeNOx flue-gas cleaning, and district heat.
 
 ## Volume 71: Horizontal Air Flow (HAF) Aerodynamics & Boundary Layer Decoupling in Venlo Greenhouses: Microclimate Stratification, Sherwood Mass Transfer Kinetics, and Heat Recovery Dehumidification
 <a id="chapter-71-article-71-haf-fan-microclimate-boundary-layer-dynamics"></a>
 - **EN Monograph**: [../articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html](../articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html)
 - **DE Edition**: [../articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html](../articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html)
+- **JA Edition**: [../articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html](../articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): boundary layer resistance ra, Sherwood mass transfer, fan sizing & heat pump.
+- **Synopsis**: Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): leaf boundary-layer resistance, Sherwood mass transfer, and heat-pump dehumidifiers.
 
 ## Volume 72: Thermodynamic Optimization of Semi-Closed Venlo Greenhouses: High-Pressure Fogging, Active Mechanical Dehumidification, and Latent Heat Recovery
 <a id="chapter-72-article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat"></a>
 - **EN Monograph**: [../articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html](../articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html)
 - **DE Edition**: [../articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html](../articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html)
+- **JA Edition**: [../articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html](../articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering monograph on semi-closed Venlo greenhouse thermodynamics: positive-pressure air distribution ducts, Mollier h-x psychrometric latent.
+- **Synopsis**: Engineering monograph on semi-closed Venlo greenhouses: overpressure air ducts, Mollier h-x psychrometric latent heat recovery, and 70-bar adiabatic fog.
 
 ## Volume 74: Semi-Closed Greenhouse Corridor Air Treatment Units (ATU): Positive-Pressure Insect Exclusion (+20~25 Pa), Mollier Enthalpy Balancing, and 1-Click VenloCAD 3D Integration
 <a id="chapter-74-article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration"></a>
 - **EN Monograph**: [../articles/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration.html](../articles/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration.html)
 - **DE Edition**: [../articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html](../articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html)
+- **JA Edition**: [../articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html](../articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering monograph on semi-closed greenhouse corridor Air Treatment Units (ATU): positive-pressure insect exclusion (+20~25 Pa), Mollier.
+- **Synopsis**: Engineering monograph on semi-closed greenhouse corridor Air Treatment Units (ATU): +20–25 Pa insect exclusion, Mollier enthalpy balance, and VenloCAD 3D.
 
 ## Volume 76: High-Tech Venlo Greenhouse Climate Engineering & Biocontrol Cybernetics in Knoblauchsland
 <a id="chapter-76-article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd"></a>
 - **EN Monograph**: [../articles/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd.html](../articles/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd.html)
 - **DE Edition**: [../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html](../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html)
+- **JA Edition**: [../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html](../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering monograph on modern CEA greenhouse management in Nuremberg Knoblauchsland: double-AR diffuse glass (96.2% transmission, 25% haze).
+- **Synopsis**: Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD quality.
 
 ---
 
@@ -434,21 +440,23 @@ This open-access technical compendium organizes all **78 English engineering mon
 - **DE Edition**: [../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html](../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html)
 - **JA Edition**: [../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html](../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering principles of real-time multi-ion ISE sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nikolsky-Eisenman matrix inversion, Davies activity correction, and NNLS closed-loop hydroponic dosing.
+- **Synopsis**: Engineering principles of real-time multi-ion ISE sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nikolsky-Eisenman matrix inversion, Davies activity correction.
 
 ## Volume 73: Closed-Loop Hydroponic Drainage Recirculation: Davies Chemical Speciation, Multi-Cycle Ballast Ion (Na⁺/Cl⁻) Accumulation Kinetics, and German DüV Zero-Discharge Economics
 <a id="chapter-73-article-73-closed-loop-nutrient-recirculation-davies-ion-balance"></a>
 - **EN Monograph**: [../articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html](../articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html)
 - **DE Edition**: [../articles/de/article-73-geschlossene-naehrloesungsrezirkulation-davies-ionenbilanz-steinwolle.html](../articles/de/article-73-geschlossene-naehrloesungsrezirkulation-davies-ionenbilanz-steinwolle.html)
+- **JA Edition**: [../articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html](../articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering monograph on closed-loop hydroponic drainage recirculation: Davies ionic activity speciation, multi-cycle sodium and chloride.
+- **Synopsis**: Technical engineering monograph on closed-loop hydroponic drainage recirculation: Davies ionic activity speciation, Na+/Cl- TUR kinetics, and DüV compliance.
 
 ## Volume 75: Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pump Integration in Commercial Greenhouses
 <a id="chapter-75-article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse"></a>
 - **EN Monograph**: [../articles/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse.html](../articles/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse.html)
 - **DE Edition**: [../articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html](../articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html)
+- **JA Edition**: [../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html](../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering monograph on Aquifer Thermal Energy Storage (ATES) and industrial heat pump integration in commercial CEA greenhouses.
+- **Synopsis**: Engineering monograph on Aquifer Thermal Energy Storage (ATES) doublet hydraulics, VDI 4640 plume sizing, SCOP 5.2+ heat pumps, and BEW/IRA greenhouse grants.
 
 ---
 
@@ -662,22 +670,25 @@ This open-access technical compendium organizes all **78 English engineering mon
 <a id="chapter-67-article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse"></a>
 - **EN Monograph**: [../articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html](../articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html)
 - **DE Edition**: [../articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html](../articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html)
+- **JA Edition**: [../articles/ja/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse-jp.html](../articles/ja/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering guide to deep geothermal doublets, industrial heat pumps (R717/R1233zd(E)), VDI 4640 / DIN EN 13031 standards, root-zone.
+- **Synopsis**: Engineering guide to deep geothermal doublets, R717/R1233zd(E) industrial heat pumps, VDI 4640 cascaded hydraulics, and USDA REAP / BEW subsidies.
 
 ## Volume 68: Direct Air Capture (DAC) & Low-Temperature Solid-Amine CO₂ Desorption in Decarbonized Venlo Greenhouses: Resolving the Carbon Deficit via Heat Pump Thermal Cascading & 45Q Grants
 <a id="chapter-68-article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps"></a>
 - **EN Monograph**: [../articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html](../articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html)
 - **DE Edition**: [../articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html](../articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html)
+- **JA Edition**: [../articles/ja/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps-jp.html](../articles/ja/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical guide to solid-amine TVSA Direct Air Capture (DAC) integrated with heat pump low-grade thermal waste heat (65°C–80°C) for fossil-free Venlo.
+- **Synopsis**: Engineering guide to solid-amine TVSA Direct Air Capture (DAC) coupled with 65–85°C heat pump waste heat for fossil-free Venlo greenhouse CO₂ dosing.
 
 ## Volume 77: High-Tech Greenhouse Postharvest Intralogistics & Cold Chain Engineering
 <a id="chapter-77-article-77-greenhouse-postharvest-intralogistics-cold-chain-quality"></a>
 - **EN Monograph**: [../articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html](../articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html)
 - **DE Edition**: [../articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html](../articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html)
+- **JA Edition**: [../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html](../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical monograph on modern CEA postharvest engineering: induction-guided AGV/FTS harvest fleets, Biot and Newton cooling kinetics in forced-air precooling.
+- **Synopsis**: Engineering monograph on CEA postharvest logistics: AGV/FTS 30-min harvest transit, forced-air precooling kinetics, 12 C chilling floor, and ToBRFV biosecurity.
 
 ---
 
@@ -695,27 +706,31 @@ This open-access technical compendium organizes all **78 English engineering mon
 <a id="chapter-62-article-62-us-50-state-agricultural-grant-playbook"></a>
 - **EN Monograph**: [../articles/article-62-us-50-state-agricultural-grant-playbook.html](../articles/article-62-us-50-state-agricultural-grant-playbook.html)
 - **DE Edition**: [../articles/de/article-62-us-50-bundesstaaten-agrarfoerderung-eqip-reap-cea-leitfaden.html](../articles/de/article-62-us-50-bundesstaaten-agrarfoerderung-eqip-reap-cea-leitfaden.html)
+- **JA Edition**: [../articles/ja/article-62-us-50-state-agricultural-grant-playbook-jp.html](../articles/ja/article-62-us-50-state-agricultural-grant-playbook-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Comprehensive 50-state commercial agricultural subsidy and grant playbook. How US farmers, CEA greenhouse operators, and agribusinesses secure up to 90%.
+- **Synopsis**: Comprehensive 50-state US agricultural grant playbook: stack USDA REAP, NRCS EQIP, state funds, and utility rebates for up to 90% CEA CAPEX recovery.
 
 ## Volume 63: Precision Irrigation & Water Grants in Florida & Texas: FDACS BMP Cost-Share and TWDB Funding Guide
 <a id="chapter-63-article-63-florida-texas-agricultural-water-irrigation-grants"></a>
 - **EN Monograph**: [../articles/article-63-florida-texas-agricultural-water-irrigation-grants.html](../articles/article-63-florida-texas-agricultural-water-irrigation-grants.html)
 - **DE Edition**: [../articles/de/article-63-praezisionsbewaesserung-wassermanagement-agrarsubventionen-florida-texas-vergleich.html](../articles/de/article-63-praezisionsbewaesserung-wassermanagement-agrarsubventionen-florida-texas-vergleich.html)
+- **JA Edition**: [../articles/ja/article-63-florida-texas-agricultural-water-irrigation-grants-jp.html](../articles/ja/article-63-florida-texas-agricultural-water-irrigation-grants-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical guide for Florida and Texas commercial agricultural producers to secure up to 87.5% cost-share for precision micro-irrigation, subsurface.
+- **Synopsis**: Technical guide for Florida and Texas growers to secure up to 87.5% cost-share via FDACS BMP and TWDB grants for SDI, VFD pumps, and soil telemetry.
 
 ## Volume 64: Midwest & Corn Belt Soil Health Grants: Iowa WQI, Ohio H2Ohio, and Minnesota AGRI Programs
 <a id="chapter-64-article-64-midwest-corn-belt-water-quality-soil-health-subsidies"></a>
 - **EN Monograph**: [../articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html](../articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html)
 - **DE Edition**: [../articles/de/article-64-wasserqualitaet-bodenfruchtbarkeit-denitrifikationsbioreaktor-agrarfoerderung-vergleich.html](../articles/de/article-64-wasserqualitaet-bodenfruchtbarkeit-denitrifikationsbioreaktor-agrarfoerderung-vergleich.html)
+- **JA Edition**: [../articles/ja/article-64-midwest-corn-belt-water-quality-soil-health-subsidies-jp.html](../articles/ja/article-64-midwest-corn-belt-water-quality-soil-health-subsidies-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical guide for Midwest producers to access 75% to 100% grant funding for NRCS CPS 605 woodchip nitrate bioreactors, saturated buffers, and manure.
+- **Synopsis**: Technical guide for Midwest growers to secure 75% to 100% grants for NRCS CPS 605 woodchip bioreactors, saturated buffers, and precision manure injection.
 
 ## Volume 65: Greenhouse Energy Efficiency & Thermal Screen Grants: Oregon ETO, Washington WSDA, and NYSERDA Guide
 <a id="chapter-65-article-65-pnw-northeast-cea-greenhouse-energy-grants"></a>
 - **EN Monograph**: [../articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html](../articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html)
 - **DE Edition**: [../articles/de/article-65-gewaechshaus-energieeffizienz-energieschirme-agrarfoerderung-vergleich.html](../articles/de/article-65-gewaechshaus-energieeffizienz-energieschirme-agrarfoerderung-vergleich.html)
+- **JA Edition**: [../articles/ja/article-65-pnw-northeast-cea-greenhouse-energy-grants-jp.html](../articles/ja/article-65-pnw-northeast-cea-greenhouse-energy-grants-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Technical guide for commercial greenhouse and CEA nursery growers in Oregon, Washington, New York, and Massachusetts to capture up to 85% grant funding.
 
@@ -723,21 +738,24 @@ This open-access technical compendium organizes all **78 English engineering mon
 <a id="chapter-66-article-66-california-sweep-vs-texas-twdb-agricultural-water-grants"></a>
 - **EN Monograph**: [../articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html](../articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html)
 - **DE Edition**: [../articles/de/article-66-kalifornien-sweep-vs-texas-twdb-bewaesserungsfoerderung-pumpeffizienz-vergleich.html](../articles/de/article-66-kalifornien-sweep-vs-texas-twdb-bewaesserungsfoerderung-pumpeffizienz-vergleich.html)
+- **JA Edition**: [../articles/ja/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants-jp.html](../articles/ja/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical comparison of California CDFA SWEEP ($200,000 cap) and Texas TWDB Agricultural Water Conservation Grants ($500,000 cap). Detailed engineering.
+- **Synopsis**: Engineering comparison of California CDFA SWEEP ($200k cap) and Texas TWDB ($500k cap) irrigation grants: VFD pump affinity laws, SDI, and EQIP stacking.
 
 ## Volume 70: Nanobubble Oxy-Fertigation & Cavitation Physics in Closed-Loop Venlo Hydroponics: Dissolved Oxygen Supersaturation (DO > 30 mg/L), Pythium Suppression, and Rootzone Respiration Kinetics
 <a id="chapter-70-article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool"></a>
 - **EN Monograph**: [../articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html](../articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html)
 - **DE Edition**: [../articles/de/article-70-nanoblasen-geloestsauerstoff-pythium-unterdrueckung-steinwolle.html](../articles/de/article-70-nanoblasen-geloestsauerstoff-pythium-unterdrueckung-steinwolle.html)
+- **JA Edition**: [../articles/ja/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool-jp.html](../articles/ja/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical whitepaper on nanobubble oxy-fertigation in high-wire Venlo greenhouses: Young-Laplace internal bubble pressure, zeta potential stability.
+- **Synopsis**: Engineering whitepaper on ISO 20480-1 nanobubble oxy-fertigation in Venlo hydroponics: Young-Laplace pressure, zeta potential, and Pythium suppression.
 
 ## Volume 78: EU Commercial Greenhouse Energy Auditing (DIN V 18599 / EN 13031-1), German Federal BLE 40% Decarbonization Grants, and 10-Year Hofnachfolge Equity Succession Engineering
 <a id="chapter-78-article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge"></a>
 - **EN Monograph**: [../articles/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge.html](../articles/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge.html)
 - **DE Edition**: [../articles/de/article-78-eu-gewaechshaus-energieaudit-din-18599-ble-foerderung-hofnachfolge.html](../articles/de/article-78-eu-gewaechshaus-energieaudit-din-18599-ble-foerderung-hofnachfolge.html)
+- **JA Edition**: [../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html](../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Technical engineering and agri-finance monograph on EU commercial greenhouse energy auditing (DIN V 18599 / EN 13031-1), German Federal BLE 40%.
+- **Synopsis**: Engineering and agri-finance monograph on EU greenhouse energy audits (DIN V 18599), German BLE 40% decarbonization grants, ETS-2 carbon tax, and Hofnachfolge.
 
 ---
