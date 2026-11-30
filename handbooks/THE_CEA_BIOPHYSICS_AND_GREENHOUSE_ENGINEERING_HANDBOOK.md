@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 78 Volumes (234 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 79 Volumes (237 Multilingual Editions) & 42 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-11-28`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-11-30`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **78 English engineering monographs** (**234 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **79 English engineering monographs** (**237 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -45,6 +45,7 @@ This open-access technical compendium organizes all **78 English engineering mon
 - **Volume 40**: [Canopy Light Extinction (Beer-Lambert Law) & Diffuse Glass Transmission](#chapter-40-article-40-beer-lambert-canopy-light-extinction)
 - **Volume 41**: [The Biochemical Farquhar (FvCB) Photosynthesis Model & CO₂ Dosing Dynamics](#chapter-41-article-41-farquhar-photosynthesis-fvcb-co2)
 - **Volume 56**: [Far-Red Photobiology (ePAR 400–750 nm) & Phytochrome Photostationary State (PSS) in Greenhouse Horticulture](#chapter-56-article-56-far-red-photobiology-epar-phytochrome-photostationary-state)
+- **Volume 79**: [Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses](#chapter-79-article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -240,7 +241,7 @@ This open-access technical compendium organizes all **78 English engineering mon
 - **DE Edition**: [../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html](../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html)
 - **JA Edition**: [../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html](../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD quality.
+- **Synopsis**: Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD.
 
 ---
 
@@ -325,6 +326,14 @@ This open-access technical compendium organizes all **78 English engineering mon
 - **JA Edition**: [../articles/ja/article-56-far-red-photobiology-epar-phytochrome-photostationary-state-jp.html](../articles/ja/article-56-far-red-photobiology-epar-phytochrome-photostationary-state-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering biophysics of far-red photon efficacy, ePAR extended photosynthetic range (400-750 nm), phytochrome photostationary state (PSS), and automated.
+
+## Volume 79: Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses
+<a id="chapter-79-article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis"></a>
+- **EN Monograph**: [../articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html](../articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html)
+- **DE Edition**: [../articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html](../articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html)
+- **JA Edition**: [../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html](../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Quantitative engineering guide to dual-circuit Venlo grow pipes (Wachstumsrohr), radiative view factors, Arrhenius root-zone uptake, and pre-dawn DROP steering.
 
 ---
 

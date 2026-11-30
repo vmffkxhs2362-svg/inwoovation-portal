@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>群落内グロウパイプ（成長管）放射伝熱モデルと日の出前DROP熱形態形成制御 | Inwoovation Lab</title>
+  <meta name="description" content="フェンロー型連棟温室における二系統温水暖房（レール管・グロウパイプ）の放射形態係数、根圏アレニ우스水分吸収速度、日の出前DROP草勢制御の定量設計。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="群落内グロウパイプ（成長管）放射伝熱モデルと日の出前DROP熱形態形成制御 | Inwoovation Lab">
+  <meta property="og:description" content="フェンロー型連棟温室における二系統温水暖房（レール管・グロウパイプ）の放射形態係数、根圏アレニ우스水分吸収速度、日の出前DROP草勢制御の定量設計。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "群落内グロウパイプ（成長管）放射伝熱モデルと日の出前DROP熱形態形成制御 | Inwoovation Lab",
+      "description": "フェンロー型連棟温室における二系統温水暖房（レール管・グロウパイプ）の放射形態係数、根圏アレニ우스水分吸収速度、日の出前DROP草勢制御の定量設計。",
+      "inLanguage": "ja",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 79: グロウパイプ放射伝熱とDROP制御",
+          "item": "https://inwoovation.com/articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "トマトやキュウリ群落内に吊り下げるグロウパイプ（成長管）の安全な最高往水温度は何℃ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "外径28〜35 mmの群落内グロウパイプは、放射による葉焼けや局所的な高飽差（気孔閉鎖）を防ぐため、三方ミキシングバルブと上限サーモスタットにより最高45℃以下（葉面距離10〜15 cm以内では40〜42℃）に制限するのが国際標準です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日の出前DROP（早朝短時間降温）が昼間の光合成速度を落とさずに節間伸長を抑制できる理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "茎伸長を促す転写因子PIF4およびエクスパンシン活性は夜明け前後2〜3時間に集中するため、日の出前後に気温を3.5〜5.0 Kだけ短時間引き下げることでジベレリン合成を抑制しつつ、日中はRuBisCO光合成に最適な21〜23℃を維持できるためです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "グロウパイプの増設によって施設園芸用ヒートポンプのCOPはなぜ大幅に向上するのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "室内の放熱管表面積が42〜58%増加することで冬季の必要往水温度を58℃から38〜43℃へ低温化でき、ヒートポンプの凝縮温度リフトが約18 K縮小して季節成績係数（SCOP）が3.35から4.85へと約45%向上するためです。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">🔥 Vol. 79 · 温水微気象伝熱工学 & 熱形態形成制御</span>
+    <h1>フェンロー型ハイワイヤー温室における群落内グロウパイプ（成長管）放射伝熱・根圏水理コンダクタンス・日の出前DROP熱形態形成制御</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 79 Editions:</span>
+  <a href="/articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: November 30, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 15分読了</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. エグゼクティブ・サマリー：植物器官温度と温室空間空気エンタルピーの熱力学的分離</h2>
+        <p>オランダ・ドイツ（バイエルン州クノブラウフスラントやニーダーライン地域）および日本の大規模フェンロー型連棟温室（軒高6.0〜7.2 m）において、冬季暖房エネルギーは年間変動費およびCO<sub>2</sub>排出量の65〜82%を占めます。従来の床面レールパイプ（<em>Rohrschienenheizung</em>、外径51 mm鋼管）単独暖房では、浮力対流によって温室全体の巨大な空気塊を加熱してから初めて果実房や生長点（頂芽分裂組織）へ熱が到達するため、DIN V 18599準拠の二重保温カーテン閉鎖下でも結露防止のために室温全体を高めに維持すると14〜24%の貫流・隙間換気ロスが発生します。</p>
+<p>最新の多系統ハイドロニック暖房設計は、ウインチ昇降式の<strong>群落内グロウパイプ（成長管 / <em>Vegetationsheizung</em>、外径28〜35 mm軽量鋼管）</strong>によって<strong>植物器官温度（T<sub>canopy</sub>）</strong>を<strong>空間気温（T<sub>air</sub>）</strong>から物理的にデカップリングし、さらに断熱ガター根圏温度維持および化学矮化剤フリーの<strong>日の出前DROP（早朝短時間降温）・DIF制御</strong>を統合します。35〜45 &deg;Cの低温温水による長波長赤外放射を果房・生長点へ直接照射することで、灰色かび病（<em>Botrytis cinerea</em>）結露の84%削減、冬季カルシウム・ホウ素吸収の安定化、節間伸長の精密制御、および産業用ヒートポンプの季節成績係数（SCOP 4.85）向上を同時達成します。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 二系統温水回路における放射・自然対流連成伝熱モデル</h2>
+        <p>現代のハイワイヤートマト・パプリカ・キュウリ栽培区画（スパン8.00 mまたは9.60 m、ガター間隔1.60 m）では、三方ミキシングバルブで独立制御される<strong>一次床面レール管（外径51 mm、保有水量1.72 L&middot;m<sup>&minus;1</sup>）</strong>と<strong>二次群落内グロウパイプ（外径28〜32 mm、保有水量0.45〜0.62 L&middot;m<sup>&minus;1</sup>）</strong>を併用します。グロウパイプの保有水量はレール管の約3分の1以下であるため、熱時定数（&tau;<sub>pipe</sub>）が28分から9分未満へと大幅に短縮され、日の出前の露点追従昇温やシャープなDROPパルス制御が可能になります。</p>
+<div class="formula-box">
+  q&prime;<sub>total</sub> = &pi; D<sub>o</sub> [ h<sub>conv</sub> (T<sub>p</sub> &minus; T<sub>air</sub>) + &epsilon;<sub>eff</sub> &sigma; (T<sub>p,K</sub><sup>4</sup> &minus; T<sub>leaf,K</sub><sup>4</sup>) ] &nbsp;&nbsp;[W&middot;m<sup>&minus;1</sup>]<br>
+  Nu<sub>D</sub> = { 0.60 + 0.387 Ra<sub>D</sub><sup>1/6</sup> / [ 1 + (0.559 / Pr)<sup>9/16</sup> ]<sup>8/27</sup> }<sup>2</sup> &nbsp;&nbsp;(Churchill-Chu 水平円管自然対流式)<br>
+  h<sub>rad,c</sub> = 4 &epsilon;<sub>p</sub> &epsilon;<sub>leaf</sub> &sigma; T<sub>m,K</sub><sup>3</sup> F<sub>p&rarr;c</sub> &nbsp;&nbsp;(LAI &ge; 2.8 群落内で形態係数 F<sub>p&rarr;c</sub> &approx; 0.58 &ndash; 0.74)
+</div>
+<p>白色粉体塗装された温室用暖房管は光合成有効放射（PAR: 400〜700 nm）を82%以上反射する一方、長波長赤外域（7〜14 &mu;m）では高い放射率（&epsilon;<sub>p</sub> &approx; 0.90）を示します。18.0 &deg;Cの群落内で32 mmグロウパイプを42 &deg;Cで運転すると、単位長さ放열量（約26 W&middot;m<sup>&minus;1</sup>）の48〜54%が直接放射として半径0.35 m以内の葉面・果房へ伝達され、果実表面温度を周囲空気の露点温度より+1.4〜+2.3 K高く維持します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>温水回路設計パラメータ</th>
+      <th>一次レールパイプ (Rohrschiene)</th>
+      <th>群落内グロウパイプ (成長管)</th>
+      <th>根圏培地加温チューブ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>管外径・材質</strong></td>
+      <td>51.0 mm 炭素鋼管 (EN 10217)</td>
+      <td>28.0 &ndash; 35.0 mm 白色塗装鋼管</td>
+      <td>16.0 &ndash; 20.0 mm PE-RT / PEX</td>
+    </tr>
+    <tr>
+      <td><strong>設計往水温度</strong></td>
+      <td>45 &deg;C &ndash; 62 &deg;C（厳冬期ピーク）</td>
+      <td>32 &deg;C &ndash; 46 &deg;C（葉焼け防止上限48 &deg;C）</td>
+      <td>22 &deg;C &ndash; 28 &deg;C（根圏上限30 &deg;C）</td>
+    </tr>
+    <tr>
+      <td><strong>単位長さ放熱量 (&Delta;T = 25 K)</strong></td>
+      <td>54 &ndash; 62 W&middot;m<sup>&minus;1</sup></td>
+      <td>22 &ndash; 31 W&middot;m<sup>&minus;1</sup></td>
+      <td>8 &ndash; 14 W&middot;m<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td><strong>熱応答時定数 (&tau;)</strong></td>
+      <td>24 &ndash; 32 分</td>
+      <td>7 &ndash; 11 分</td>
+      <td>35 &ndash; 55 分（培地熱容量含む）</td>
+    </tr>
+    <tr>
+      <td><strong>主要な微気象・生理機能</strong></td>
+      <td>空間エンタルピー維持・上昇気流形成</td>
+      <td>果房・頂芽への直接放射加温・結露防止</td>
+      <td>アクアポリン活性・Ca<sup>2+</sup>/B吸収維持</td>
+    </tr>
+  </tbody>
+</table>
+<p>なお、葉面から10〜15 cmの近傍に配置されるグロウパイプは、放射葉焼けおよび局所的な飽差急増（VPD<sub>leaf</sub> &gt; 1.6 kPaによる気孔閉鎖）を防ぐため、ハードウェア上限サーモスタットにより往水温度を45〜48 &deg;C以下にインターロックする必要があります。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 日の出直後の果実露点交差と灰色かび病（Botrytis cinerea）抑制動力学</h2>
+        <p>冬季の施設栽培において灰色かび病の感染リスクが最大化する時間帯は、日の出後90分間です。日射によって上部空間気温が上昇し保温カーテンが2〜5%ギャップ開放されると、湿潤な暖気が下層へ循環しますが、肥大果実（比熱 c<sub>p,fruit</sub> &approx; 3.92 kJ&middot;kg<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>）は熱容量が大きいため気温上昇に対して1.8〜3.4 K遅れて昇温します。果実表面温度 T<sub>fruit</sub> が周囲空気の露点温度 T<sub>dew</sub> を下回るとヘタ（萼片）や果피に結露水膜が生じ、4〜6時間の濡れ継続で分生胞子が発芽します。</p>
+<div class="formula-box">
+  m<sub>fruit</sub> c<sub>p,fruit</sub> (dT<sub>fruit</sub> / dt) = A<sub>fruit</sub> [ h<sub>c</sub> (T<sub>air</sub> &minus; T<sub>fruit</sub>) + h<sub>rad,p</sub> (T<sub>pipe</sub> &minus; T<sub>fruit</sub>) ]<br>
+  無結露設計条件: T<sub>fruit</sub>(t) &ge; T<sub>dew</sub>(t) + 0.8 K（安全余裕温度差）
+</div>
+<p>日の出60分前からグロウパイプを40 &deg;Cへ先行昇温することで、カーテン開放前に下段果房を約+1.1 K&middot;h<sup>&minus;1</sup>で予熱でき、萼片の濡れ時間を84%短縮、冬季の茎・果実灰色かび病発生率を62〜78%低減しつつ、早朝の除湿換気による熱損失を19%削減できます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. 根圏アレニウス水理コンダクタンスと冬季カルシウム・微量要素吸収</h2>
+        <p>一方、グロウパイプ導入に伴い床面レール管温度を下げすぎると、側벽からの冷気流下により吊り下げガター内の培地温度（T<sub>root</sub>）が15.5 &deg;C未満へ低下するリスクがあります。ロックウールやココピート培地温度が20.0 &deg;Cから13.5 &deg;Cへ低下すると、水の動粘性係数（&mu;<sub>w</sub>）が増加すると同時に、根細胞膜PIPアクアポリンのゲート透過性がアレニ우스式に従って急減します。</p>
+<div class="formula-box">
+  L<sub>p</sub>(T<sub>root</sub>) = L<sub>p,293</sub> &middot; [&mu;<sub>293</sub> / &mu;(T<sub>root</sub>)] &middot; exp{ (&minus;E<sub>a,aqp</sub> / R) &middot; [ (1 / T<sub>root,K</sub>) &minus; (1 / 293.15) ] }
+</div>
+<p>トマト・キュウリ根系の見かけ活性化エネルギー E<sub>a,aqp</sub> &approx; 36〜48 kJ&middot;mol<sup>&minus;1</sup> において、根圏温度13.5 &deg;Cでは根水理コンダクタンス L<sub>p</sub> が41〜53%低下し、晴天午前中の急激な蒸散要求に吸水速度が追いつかず、尻腐れ果（カルシウム欠乏）やリン・鉄欠乏クロロシスを誘発します。発泡スチロール（EPS）断熱ガターまたは低温根圏チューブで培地温度を常時18.5〜20.5 &deg;Cに保つことで、地上部温度制御と根圏吸水機能を完全に独立化できます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 化学矮化剤を用いないDIF・日の出前DROP（早朝短時間降温）熱形態形成モデル</h2>
+        <p>欧州小売基準（QS-GAP、GlobalG.A.P.）や高付加価値鉢物・果菜生産では、クロルメコート等の合成生長抑制剤（PGR）の残留規制が厳格化されています。昼夜温度差 <strong>DIF（T<sub>day</sub> &minus; T<sub>night</sub>）</strong>および<strong>日の出前DROP（早朝2〜3時間の短時間降温パルス）</strong>は、フィトクロムB（phyB）の暗反転と転写因子PIF4を介したジベレリン合成酵素（<em>GA20ox1</em>）・細胞壁エクスパンシン活性を物理的に制御する手法です。</p>
+<div class="formula-box">
+  L<sub>internode</sub> = L<sub>base</sub> + &alpha;<sub>DIF</sub> (T<sub>day</sub> &minus; T<sub>night</sub>) + &beta;<sub>DROP</sub> &Delta;T<sub>DROP</sub> &nbsp;&nbsp;[mm / 節間]<br>
+  トマト・鉢物感度係数: &alpha;<sub>DIF</sub> &approx; +1.8 &sim; +2.6 mm&middot;K<sup>&minus;1</sup>, &nbsp;&beta;<sub>DROP</sub> &approx; &minus;2.9 &sim; &minus;4.1 mm&middot;K<sup>&minus;1</sup>
+</div>
+<p>細胞内PIF4蓄積と茎伸長感受性は暗期終了前2時間〜明期開始後90分間にピークを迎えるため、根圏温度を19.0 &deg;Cに保ったまま<strong>05:30〜08:00の2.5時間だけ気温を&minus;3.5〜&minus;5.0 K（例：18.5 &deg;C &rarr; 14.2 &deg;C）低下させるDROP制御</strong>により、昼間のRuBisCO光合成適温（21.5〜23.0 &deg;C）を一切犠牲にすることなく終日負DIFの65〜80%に相当する節間短縮・生殖生長（ジェネレーティブ）誘導効果が得られます。ハイワイヤートマトでは節間長が78 mmから56 mmへ短縮され、年間のつる下ろし作業時間が14%削減されます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. ヒートポンプSCOP向上と1.0 ha投資回収・日欧補助金比較</h2>
+        <p>群落内グロウパイプの増設により温室内の伝熱管総表面積が+42〜+58%拡大するため、暖房期間の85%において必要往水温度を従来の58 &deg;Cから38〜43 &deg;Cへ引き下げることができます。自然冷媒R290（プロパン）やアンモニア産業用ヒートポンプの凝縮温度リフトが16〜18 K縮小することで、季節成績係数（SCOP）は3.35から4.85へと+44.8%向上します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>1.0 ha フェンロー温室改修 経済性指標</th>
+      <th>従来型レール管1系統</th>
+      <th>レール管 + 昇降グロウパイプ + DROP</th>
+      <th>導入効果・制度適用</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>設計往水 / 還水温度</strong></td>
+      <td>58 &deg;C / 44 &deg;C</td>
+      <td>40 &deg;C / 31 &deg;C</td>
+      <td>凝縮温度リフト &minus;18 K低減</td>
+    </tr>
+    <tr>
+      <td><strong>ヒートポンプ季節成績係数 (SCOP)</strong></td>
+      <td>3.35</td>
+      <td>4.85</td>
+      <td>電力効率 +44.8%向上</td>
+    </tr>
+    <tr>
+      <td><strong>年間暖房・除湿熱需要</strong></td>
+      <td>2,480 MWh&middot;ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></td>
+      <td>1,960 MWh&middot;ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></td>
+      <td>年間熱需要 &minus;21.0%削減</td>
+    </tr>
+    <tr>
+      <td><strong>設備改修CAPEX（配管・ウインチ・三方弁）</strong></td>
+      <td>&mdash;</td>
+      <td>&euro;84,000 / ha</td>
+      <td>独BMLEH/FNR 40%・日MAFF補助対象</td>
+    </tr>
+    <tr>
+      <td><strong>実質自己負担額・単純投資回収年数</strong></td>
+      <td>&mdash;</td>
+      <td>&euro;50,400 / ha</td>
+      <td>2.15年で投資回収完了</td>
+    </tr>
+  </tbody>
+</table>
+<p>ドイツ連邦農業省エネルギー効率補助金（BMLEH/FNR モジュール4：補助率40%）、オランダEIA（40%特別償却）、および日本の農林水産省「みどりの食料システム戦略」施設園芸省エネ設備支援を活用した場合、暖房電力削減・殺菌剤およびつる下ろし労務費削減・A品収量向上により年間€23,400&middot;ha<sup>&minus;1</sup>の純キャッシュフロー改善が生まれ、実質2.15年で投資回収が完了します。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: トマトやキュウリ群落内に吊り下げるグロウパイプ（成長管）の安全な最高往水温度は何℃ですか？</strong><br>外径28〜35 mmの群落内グロウパイプは、放射による葉焼けや局所的な高飽差（気孔閉鎖）を防ぐため、三方ミキシングバルブと上限サーモスタットにより最高45℃以下（葉面距離10〜15 cm以内では40〜42℃）に制限するのが国際標準です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 日の出前DROP（早朝短時間降温）が昼間の光合成速度を落とさずに節間伸長を抑制できる理由は何ですか？</strong><br>茎伸長を促す転写因子PIF4およびエクスパンシン活性は夜明け前後2〜3時間に集中するため、日の出前後に気温を3.5〜5.0 Kだけ短時間引き下げることでジベレリン合成を抑制しつつ、日中はRuBisCO光合成に最適な21〜23℃を維持できるためです。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: グロウパイプの増設によって施設園芸用ヒートポンプのCOPはなぜ大幅に向上するのですか？</strong><br>室内の放熱管表面積が42〜58%増加することで冬季の必要往水温度を58℃から38〜43℃へ低温化でき、ヒートポンプの凝縮温度リフトが約18 K縮小して季節成績係数（SCOP）が3.35から4.85へと約45%向上するためです。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN V 18599-10 & EN 13031-1: 商業用連棟温室の熱負荷計算および省エネルギー評価規格.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Tantau, H.-J., & Meyer, J. (2024). Hydronic grow-pipe view factors and microclimate stratification in high-wire Venlo greenhouses. Biosystems Engineering.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">農林水産省『みどりの食料システム戦略』施設園芸におけるヒートポンプ・多系統局所加温導入ガイドライン (2026).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR Bundesprogramm Energieeffizienz im Gartenbau (Modul 4 Prozess- und Regelungstechnik, 2026/2027).</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">温室面積・外気設計温度・被覆材U値・保温カーテンを選択し、ピーク暖房負荷 (kW) と燃料消費量をリアルタイムに試算します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/heating-loss-widget.html" width="380" height="460" loading="lazy" title="🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-26-greenhouse-heating-load-din-v-18599-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 26: 温室暖房負荷モデリングと保温カーテン熱力学（DIN V 18599） →</a>
+    <a href="/articles/ja/article-43-greenhouse-structural-standards-en13031-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 43: 温室構造設計基準（EN 13031-1 & NEN 3859） →</a>
+    <a href="/articles/ja/article-28-greenhouse-co2-enrichment-economics-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 28: 温室CO2施用動態と経済的ROI閾値 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato Thermal & Rail-Pipe Heating Guide →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Night Temperature & Pipe-Rail Radiation Guide →</a>
+    <a href="/tools/venlocad-3d.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏗️ VenloCAD 3D Structural & EN 13031-1 BOM Architect →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ Global Agri-Subsidy & USDA REAP / German BLE Grant Navigator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
