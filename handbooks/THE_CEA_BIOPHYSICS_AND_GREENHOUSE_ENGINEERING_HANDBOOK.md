@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 79 Volumes (237 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 80 Volumes (240 Multilingual Editions) & 42 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-11-30`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-01`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **79 English engineering monographs** (**237 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **80 English engineering monographs** (**240 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -32,6 +32,7 @@ This open-access technical compendium organizes all **79 English engineering mon
 - **Volume 72**: [Thermodynamic Optimization of Semi-Closed Venlo Greenhouses: High-Pressure Fogging, Active Mechanical Dehumidification, and Latent Heat Recovery](#chapter-72-article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat)
 - **Volume 74**: [Semi-Closed Greenhouse Corridor Air Treatment Units (ATU): Positive-Pressure Insect Exclusion (+20~25 Pa), Mollier Enthalpy Balancing, and 1-Click VenloCAD 3D Integration](#chapter-74-article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration)
 - **Volume 76**: [High-Tech Venlo Greenhouse Climate Engineering & Biocontrol Cybernetics in Knoblauchsland](#chapter-76-article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd)
+- **Volume 80**: [Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction](#chapter-80-article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -242,6 +243,14 @@ This open-access technical compendium organizes all **79 English engineering mon
 - **JA Edition**: [../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html](../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD.
+
+## Volume 80: Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction
+<a id="chapter-80-article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control"></a>
+- **EN Monograph**: [../articles/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control.html](../articles/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control.html)
+- **DE Edition**: [../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html](../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html)
+- **JA Edition**: [../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html](../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion, and predictive thermal screen retraction.
 
 ---
 

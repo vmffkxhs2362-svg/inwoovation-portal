@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 420 live pages, 42 calculators, 192 global agricultural grants (v7.0), 237 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 420 live pages 42 calculators 192 global agricultural grants v7 0 237 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 423 live pages, 42 calculators, 192 global agricultural grants (v7.0), 240 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 423 live pages 42 calculators 192 global agricultural grants v7 0 240 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 237 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 237 monographs"
+    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 240 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 240 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -702,12 +702,20 @@
     "tags": "articles article 79 canopy grow pipe radiative heat transfer dif drop thermomorphogenesis html canopy grow pipe radiative heat transfer quantitative engineering guide to dual circuit venlo g"
   },
   {
+    "title": "Venlo Gutter Snow-Melt & EN 13031-1",
+    "cat": "article",
+    "url": "articles/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control.html",
+    "icon": "📚",
+    "desc": "Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion.",
+    "tags": "articles article 80 venlo gutter snow melt hydronics en13031 screen retraction control html venlo gutter snow melt en 13031 1 quantitative engineering guide to venlo greenhouse under gutter "
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 237 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 237 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 240 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 240 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1342,12 +1350,20 @@
     "tags": "articles de article 79 vegetationsheizung wachstumsrohr strahlungsformfaktor dif drop thermomorphogenese html vegetationsheizung wachstumsrohr ingenieurleitfaden zu zweikreisigen venlo heizs"
   },
   {
+    "title": "Rinnenheizung & DIN EN 13031-1 Schneelast",
+    "cat": "article",
+    "url": "articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html",
+    "icon": "🇩🇪",
+    "desc": "Ingenieurleitfaden zur hydronischen Rinnenheizung im Venlo-Gewächshaus: Schmelzenthalpie, Schneesackbildung nach DIN EN 13031-1, Unterdruckentwässerung.",
+    "tags": "articles de article 80 rinnenheizung schneelastabtauung din en 13031 energieschirm notoeffnung html rinnenheizung din en 13031 1 schneelast ingenieurleitfaden zur hydronischen rinnenheizung "
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 79 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 79 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 80 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 80 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -1982,12 +1998,20 @@
     "tags": "articles ja article 79 canopy grow pipe radiative heat transfer dif drop thermomorphogenesis jp html 群落内グロウパイプ 成長管 放射伝熱モデルと日の出前drop熱形態形成制御 フェンロ 型連棟温室における二系統温水暖房 レ ル管 グロウパイプ の放射形態係数 根圏アレニ 水分吸"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (79 論文)",
+    "title": "フェンロー温室の谷樋融雪とEN 13031-1",
+    "cat": "article",
+    "url": "articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html",
+    "icon": "🇯🇵",
+    "desc": "多連棟フェンロー型温室における谷樋下融雪配管（Rinnenheizung）の融解潜熱設計、DIN EN 13031-1 谷部吹き溜まり荷重、サイフォン排水、湿球温度トリガー式保温カーテン緊急開放制御を解説。",
+    "tags": "articles ja article 80 venlo gutter snow melt hydronics en13031 screen retraction control jp html フェンロ 温室の谷樋融雪とen 13031 1 多連棟フェンロ 型温室における谷樋下融雪配管 rinnenheizung の融解潜熱設計 din en 13031 1 谷部吹き溜まり荷"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (80 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 79 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 79 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 79 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 80 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 80 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 80 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2450,8 +2474,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 79 volumes (237 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 79 volumes 237 en de ja editions 42 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 80 volumes (240 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 80 volumes 240 en de ja editions 42 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3356,13 +3380,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 415 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 418 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (415)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (418)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (49)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (243)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (246)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3376,7 +3400,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (415 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (418 Indexed Pages)</div>
         </div>
       </div>
     `;
