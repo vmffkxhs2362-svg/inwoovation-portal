@@ -250,7 +250,7 @@ This open-access technical compendium organizes all **80 English engineering mon
 - **DE Edition**: [../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html](../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html)
 - **JA Edition**: [../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html](../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion, and predictive thermal screen retraction.
+- **Synopsis**: Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion.
 
 ---
 
