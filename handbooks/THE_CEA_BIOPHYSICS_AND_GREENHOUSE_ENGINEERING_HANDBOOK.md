@@ -1,5 +1,5 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 81 Volumes (243 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 81 Volumes (243 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
@@ -8,7 +8,7 @@
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **81 English engineering monographs** (**243 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **81 English engineering monographs** (**243 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -783,6 +783,6 @@ This open-access technical compendium organizes all **81 English engineering mon
 - **DE Edition**: [../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html](../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html)
 - **JA Edition**: [../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html](../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery, COP-lift physics, and carbon-subsidy NPV payback.
+- **Synopsis**: Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery.
 
 ---

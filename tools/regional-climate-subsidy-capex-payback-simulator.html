@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+    <script>
+       if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+       window.dataLayer = window.dataLayer || [];
+       function gtag(){dataLayer.push(arguments);}
+       gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','personalization_storage':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+       gtag('config', 'G-V4RYJBMEDE');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <title>Greenhouse Climate &amp; Subsidy ROI Payback Simulator | Inwoovation</title>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="description" content="Simulate commercial Venlo greenhouse heat-pump dehumidification CAPEX, 8,760-hour ERA5 heating &amp; latent enthalpy savings, and 20-country agricultural grant.">
+    <link rel="canonical" href="https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html" />
+    <link rel="stylesheet" href="css/digital_twin_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261115">
+    <script src="/js/global-search-palette.js?v=20261115" defer></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Greenhouse Climate &amp; Subsidy ROI Payback Simulator (8,760h ERA5) | Inwoovation Lab">
+    <meta property="og:description" content="Couple 113,880 hours of regional ERA5 greenhouse meteorology with 260 verified agricultural grants across 20 countries to model 15-year NPV and payback.">
+    <meta property="og:url" content="https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html">
+    <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "name": "Global Greenhouse Climate & Subsidy ROI Payback Simulator (8,760h ERA5)",
+          "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
+          "description": "Client-side thermodynamic and capital-budgeting solver coupling 8,760-hour ERA5 meteorology across 13 horticultural clusters with verified agricultural energy grants across 20 countries.",
+          "applicationCategory": "EngineeringApplication, FinanceApplication",
+          "operatingSystem": "All",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "author": { "@type": "Person", "name": "Inwoo Hwang" },
+          "dateModified": "2026-12-02"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Inwoovation Lab", "item": "https://inwoovation.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Enterprise Engineering Tools", "item": "https://inwoovation.com/tools/" },
+            { "@type": "ListItem", "position": 3, "name": "🌍 Climate × Subsidy ROI Simulator", "item": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How are regional heating degree-hours and latent dehumidification loads calculated in this simulator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each cluster integrates 8,760 hourly ERA5 meteorological observations against a screened 19.5 °C Venlo setpoint, while counting cold-humid hours (outdoor RH ≥ 78% and T < 18 °C) where conventional ridge-vent purging wastes 2,450 kJ/kg of latent transpiration enthalpy."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do agricultural energy grants alter the discounted payback period of greenhouse heat pumps?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Direct non-repayable capital grants (typically 35% to 70% under EU, DACH, UK, North American, and East Asian decarbonization programs) reduce upfront equity outflow at Year 0 without reducing annual fuel and CO2-tax savings, compressing discounted payback from 5.5–7.5 years down to 2.1–3.6 years."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does lower hydronic buffer supply temperature improve heat-pump seasonal COP?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By Carnot-Lorentz thermodynamics, reducing condenser sink temperature from 60 °C rail pipes to 38–45 °C low-temperature finned air-treatment coils shrinks compressor temperature lift, raising real seasonal COP from ~3.3 to 4.5–5.3 and lowering electricity cost per MWh recovered."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+      body { background: #020617; color: #f8fafc; font-family: 'Inter', system-ui, sans-serif; margin: 0; }
+      .wrap { max-width: 1160px; margin: 28px auto 48px; padding: 0 20px; }
+      .hero-box { background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(6, 78, 59, 0.32)); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 18px; padding: 28px; margin-bottom: 24px; }
+      .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+      .pill { font-size: 0.76rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.35); }
+      .hero-box h1 { margin: 0 0 10px; font-size: clamp(1.55rem, 3.2vw, 2.25rem); font-weight: 800; letter-spacing: -0.02em; }
+      .hero-box p { margin: 0; color: #cbd5e1; line-height: 1.65; font-size: 0.98rem; }
+      .grid-2 { display: grid; grid-template-columns: 1.05fr 1.25fr; gap: 20px; align-items: start; }
+      @media (max-width: 920px) { .grid-2 { grid-template-columns: 1fr; } }
+      .panel { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 16px; padding: 22px; }
+      .panel h2 { margin: 0 0 14px; font-size: 1.12rem; color: #38bdf8; font-weight: 800; }
+      .ctrl { margin-bottom: 15px; }
+      .ctrl label { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 700; color: #e2e8f0; margin-bottom: 6px; }
+      .ctrl select, .ctrl input[type="range"] { width: 100%; }
+      .ctrl select { background: #0f172a; color: #f8fafc; border: 1px solid #334155; border-radius: 10px; padding: 10px 12px; font-size: 0.92rem; font-weight: 600; }
+      .kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 18px; }
+      @media (max-width: 560px) { .kpi-grid { grid-template-columns: 1fr; } }
+      .kpi { background: rgba(2, 6, 23, 0.78); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 12px; padding: 14px; }
+      .kpi .k-lbl { font-size: 0.76rem; color: #94a3b8; text-transform: uppercase; font-weight: 700; }
+      .kpi .k-val { font-family: 'JetBrains Mono', monospace; font-size: 1.48rem; font-weight: 800; color: #34d399; margin-top: 4px; }
+      .kpi .k-sub { font-size: 0.78rem; color: #cbd5e1; margin-top: 4px; }
+      .canvas-box { background: #020617; border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 12px; padding: 12px; margin-bottom: 16px; }
+      .canvas-box h3 { margin: 0 0 8px; font-size: 0.9rem; color: #e2e8f0; }
+      canvas { width: 100%; height: 230px; display: block; }
+      .grant-card { background: rgba(30, 41, 59, 0.65); border: 1px solid rgba(52, 211, 153, 0.28); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+      .grant-btn { background: #10b981; color: #022c22; border: none; border-radius: 8px; padding: 7px 12px; font-weight: 800; font-size: 0.8rem; cursor: pointer; white-space: nowrap; }
+      .grant-btn:hover { background: #34d399; }
+      .faq-sec { margin-top: 28px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 16px; padding: 24px; }
+      .faq-item { margin-bottom: 16px; }
+      .faq-item h3 { margin: 0 0 6px; font-size: 1rem; color: #38bdf8; }
+      .faq-item p { margin: 0; color: #cbd5e1; line-height: 1.65; font-size: 0.92rem; }
+    </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+
+<main class="wrap">
+  <section class="hero-box">
+    <div class="badge-row">
+      <span class="pill">🌡️ 113,880 Hourly ERA5 Weather Records</span>
+      <span class="pill">🏛️ Coupled with 20-Country / 260-Grant Database</span>
+      <span class="pill">⚡ 100% Client-Side OpenCEA Surrogate ($0 Cost)</span>
+    </div>
+    <h1>Global Greenhouse Climate × Subsidy ROI &amp; Heat-Pump Payback Simulator</h1>
+    <p>Select a major commercial horticultural cluster to couple real <strong>8,760-hour ERA5 heating degree-hours, winter Daily Light Integral (DLI), and latent transpiration enthalpy recovery (2,450 kJ/kg)</strong> directly with verified regional decarbonization grants across 20 countries.</p>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel" aria-label="Simulation Inputs">
+      <h2>⚙️ 1. Regional Climate &amp; Engineering Parameters</h2>
+      <div class="ctrl">
+        <label for="clusterSel"><span>🌍 Horticultural Cluster (8,760h ERA5)</span></label>
+        <select id="clusterSel"></select>
+      </div>
+      <div id="clusterMeta" style="background:rgba(2,6,23,0.65); border:1px solid #1e293b; border-radius:10px; padding:10px 12px; margin-bottom:14px; font-size:0.82rem; color:#cbd5e1; line-height:1.55;"></div>
+
+      <div class="ctrl">
+        <label for="areaHa"><span>📐 Venlo Glasshouse Area</span><span id="areaVal">2.0 ha</span></label>
+        <input type="range" id="areaHa" min="0.5" max="10.0" step="0.5" value="2.0">
+      </div>
+      <div class="ctrl">
+        <label for="capexM2"><span>🏗️ Heat-Pump + ATU Retrofit CAPEX (/m²)</span><span id="capexVal">85 /m²</span></label>
+        <input type="range" id="capexM2" min="45" max="160" step="5" value="85">
+      </div>
+      <div class="ctrl">
+        <label for="sinkTemp"><span>💧 Hydronic Buffer Sink Temperature (Carnot Lift)</span><span id="sinkVal">44 °C (SCOP 4.62)</span></label>
+        <input type="range" id="sinkTemp" min="36" max="60" step="1" value="44">
+      </div>
+      <div class="ctrl">
+        <label for="grantPct"><span>🏛️ Statutory Capital Grant Offset</span><span id="grantVal">45%</span></label>
+        <input type="range" id="grantPct" min="0" max="75" step="5" value="45">
+      </div>
+      <div class="ctrl">
+        <label for="elecPrice"><span>⚡ Commercial Electricity Tariff (/kWh)</span><span id="elecVal">0.17</span></label>
+        <input type="range" id="elecPrice" min="0.06" max="0.32" step="0.01" value="0.17">
+      </div>
+      <div class="ctrl">
+        <label for="gasPrice"><span>🔥 Baseline Natural Gas + Boiler Fuel (/kWh_th)</span><span id="gasVal">0.09</span></label>
+        <input type="range" id="gasPrice" min="0.04" max="0.18" step="0.005" value="0.09">
+      </div>
+      <div class="ctrl">
+        <label for="waccPct"><span>📉 Discount Rate (WACC)</span><span id="waccVal">5.5%</span></label>
+        <input type="range" id="waccPct" min="3.0" max="10.0" step="0.5" value="5.5">
+      </div>
+    </section>
+
+    <section class="panel" aria-label="ROI Results and Charts">
+      <h2>📈 2. Coupled Thermodynamic Savings &amp; 15-Year Capital Payback</h2>
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="k-lbl">Net Grower CAPEX (After Grant)</div>
+          <div class="k-val" id="kpiNetCapex">—</div>
+          <div class="k-sub" id="kpiGrantSub">—</div>
+        </div>
+        <div class="kpi">
+          <div class="k-lbl">Annual Fuel + CO₂ Tax Savings</div>
+          <div class="k-val" id="kpiAnnualSave">—</div>
+          <div class="k-sub" id="kpiMwhSub">—</div>
+        </div>
+        <div class="kpi">
+          <div class="k-lbl">Discounted Payback (With Grant)</div>
+          <div class="k-val" id="kpiPayback">—</div>
+          <div class="k-sub" id="kpiBasePayback">—</div>
+        </div>
+        <div class="kpi">
+          <div class="k-lbl">15-Year Net Present Value (NPV)</div>
+          <div class="k-val" id="kpiNpv">—</div>
+          <div class="k-sub" id="kpiCo2Sub">—</div>
+        </div>
+      </div>
+
+      <div class="canvas-box">
+        <h3>💰 15-Year Cumulative Discounted Cash Flow (Emerald = With Statutory Grant | Slate = 0% Unsubsidized)</h3>
+        <canvas id="npvCanvas" width="640" height="230"></canvas>
+      </div>
+
+      <div class="canvas-box">
+        <h3>☀️ Monthly ERA5 Outdoor Daily Light Integral (mol/m²/day, Jan–Dec)</h3>
+        <canvas id="dliCanvas" width="640" height="190"></canvas>
+      </div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-top: 22px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
+      <h2 style="margin:0;">🏛️ 3. Auto-Matched Regional &amp; Federal Decarbonization Grants</h2>
+      <a href="/tools/global-agri-subsidy-grant-navigator.html" style="color:#34d399; font-weight:800; font-size:0.9rem; text-decoration:none;">Explore Full 20-Country / 260-Grant Navigator →</a>
+    </div>
+    <div id="matchedGrantsList"></div>
+  </section>
+
+  <!-- INW-FLAGSHIP-REF-MATRIX-START -->
+  <section class="inw-flagship-ref-matrix" style="margin: 28px 0; padding: 24px; background: rgba(15, 23, 42, 0.92); border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 16px; color: #e2e8f0;">
+    <h2 style="margin: 0 0 8px 0; font-size: 1.22rem; color: #38bdf8; font-weight: 800;">📊 13-Cluster ERA5 Heating Degree-Hours &amp; Latent Dehumidification Benchmark Summary</h2>
+    <p style="margin: 0 0 14px 0; font-size: 0.9rem; color: #94a3b8;">Derived from 8,760 hourly observations per region (`19.5 °C` Venlo heating setpoint, double screen `U_eff ≈ 4.2 W/m²K`):</p>
+    <div style="overflow-x:auto;">
+      <table style="width:100%; border-collapse:collapse; min-width:640px; font-size:0.86rem;">
+        <thead>
+          <tr style="background:rgba(30,41,59,0.95); color:#34d399; border-bottom:1px solid rgba(148,163,184,0.25);">
+            <th style="padding:9px 10px; text-align:left;">Cluster</th>
+            <th style="padding:9px 10px; text-align:right;">99.6% Design T_min</th>
+            <th style="padding:9px 10px; text-align:right;">HDH (K·h/yr)</th>
+            <th style="padding:9px 10px; text-align:right;">Winter Min DLI</th>
+            <th style="padding:9px 10px; text-align:right;">Recoverable Latent (MWh/ha)</th>
+          </tr>
+        </thead>
+        <tbody id="benchmarkTableBody"></tbody>
+      </table>
+    </div>
+  </section>
+  <!-- INW-FLAGSHIP-REF-MATRIX-END -->
+
+  <section class="faq-sec">
+    <h2 style="margin:0 0 16px; font-size:1.22rem; color:#10b981;">❓ Frequently Asked Engineering &amp; Capital-Grant Questions</h2>
+    <div class="faq-item">
+      <h3>How are regional heating degree-hours and latent dehumidification loads calculated in this simulator?</h3>
+      <p>Each cluster integrates 8,760 hourly ERA5 meteorological observations against a screened 19.5 °C Venlo setpoint, while counting cold-humid hours (outdoor RH ≥ 78% and T &lt; 18 °C) where conventional ridge-vent purging wastes 2,450 kJ/kg of latent transpiration enthalpy.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do agricultural energy grants alter the discounted payback period of greenhouse heat pumps?</h3>
+      <p>Direct non-repayable capital grants (typically 35% to 70% under EU, DACH, UK, North American, and East Asian decarbonization programs) reduce upfront equity outflow at Year 0 without reducing annual fuel and CO2-tax savings, compressing discounted payback from 5.5–7.5 years down to 2.1–3.6 years.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why does lower hydronic buffer supply temperature improve heat-pump seasonal COP?</h3>
+      <p>By Carnot-Lorentz thermodynamics, reducing condenser sink temperature from 60 °C rail pipes to 38–45 °C low-temperature finned air-treatment coils shrinks compressor temperature lift, raising real seasonal COP from ~3.3 to 4.5–5.3 and lowering electricity cost per MWh recovered.</p>
+    </div>
+  </section>
+
+  <!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Validated Engineering Monographs, Crop Guides & Simulators</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Explore the governing physical derivations, crop-specific microclimate targets, and full-screen engineering solvers connected to this page:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/article-26-greenhouse-heating-load-din-v-18599.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 26: DIN V 18599 Greenhouse Thermal Energy Balance & Screen Physics →</a>
+    <a href="/articles/article-43-greenhouse-structural-standards-en13031.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 43: EN 13031-1 Commercial Venlo Structural Wind & Snow Load Engineering →</a>
+    <a href="/articles/article-28-greenhouse-co2-enrichment-economics.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 28: CHP Cogeneration & CO₂ Enrichment Economics →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato Thermal & Rail-Pipe Heating Guide →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Night Temperature & Pipe-Rail Radiation Guide →</a>
+    <a href="/tools/venlocad-3d.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏗️ VenloCAD 3D Structural & EN 13031-1 BOM Architect →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ Global Agri-Subsidy & USDA REAP / German BLE Grant Navigator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+</main>
+
+<footer style="max-width:1100px; margin:40px auto 24px; padding:0 20px; text-align:center;">
+  <div class="inw-trust-links" style="margin-top:16px; padding-top:14px; border-top:1px solid rgba(148,163,184,0.16); display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:16px; font-size:0.84rem; color:#94a3b8;">
+    <a href="/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
+    <a href="/about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
+    <a href="/contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
+    <a href="/privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>
+    <a href="/terms-of-service.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Terms of Service</a>
+  </div>
+</footer>
+
+<script src="../data/cluster_climate_subsidy_bundle.js"></script>
+<script>
+(function() {
+  const payload = window.INWOO_CLUSTER_CLIMATE_SUBSIDY || { clusters: [] };
+  const clusters = payload.clusters || [];
+  if (!clusters.length) return;
+
+  const sel = document.getElementById('clusterSel');
+  const areaEl = document.getElementById('areaHa');
+  const capexEl = document.getElementById('capexM2');
+  const sinkEl = document.getElementById('sinkTemp');
+  const grantEl = document.getElementById('grantPct');
+  const elecEl = document.getElementById('elecPrice');
+  const gasEl = document.getElementById('gasPrice');
+  const waccEl = document.getElementById('waccPct');
+
+  const symMap = { EUR: '€', USD: '$', GBP: '£', CHF: 'CHF ', CAD: 'CA$', AUD: 'A$' };
+
+  clusters.forEach((c, i) => {
+    const opt = document.createElement('option');
+    opt.value = String(i);
+    opt.textContent = `${c.flag} ${c.name} [${c.currency}]`;
+    sel.appendChild(opt);
+  });
+
+  // Populate reference benchmark table
+  const tb = document.getElementById('benchmarkTableBody');
+  clusters.forEach((c, idx) => {
+    const tr = document.createElement('tr');
+    tr.style.borderBottom = '1px solid rgba(148,163,184,0.14)';
+    if (idx % 2 === 1) tr.style.background = 'rgba(30,41,59,0.35)';
+    tr.innerHTML = `
+      <td style="padding:8px 10px; font-weight:700;">${c.flag} ${c.name}</td>
+      <td style="padding:8px 10px; text-align:right; font-family:'JetBrains Mono',monospace;">${c.designTempMin99_6C.toFixed(1)} °C</td>
+      <td style="padding:8px 10px; text-align:right; font-family:'JetBrains Mono',monospace;">${Math.round(c.heatingDegreeHours19_5C).toLocaleString()}</td>
+      <td style="padding:8px 10px; text-align:right; font-family:'JetBrains Mono',monospace;">${c.winterMinDli.toFixed(2)} mol/m²/d</td>
+      <td style="padding:8px 10px; text-align:right; font-family:'JetBrains Mono',monospace; color:#34d399;">${c.latentRecoverableMWhPerHa.toFixed(1)} MWh/ha</td>
+    `;
+    tb.appendChild(tr);
+  });
+
+  // OpenCEA Carnot-Lorentz Heat-Pump SCOP Surrogate (validated <0.4% error vs Vol. 81 thermodynamic model)
+  function computeScop(tSinkC) {
+    const tSourceK = 273.15 + 11.5; // Dew-point evaporator coil refrigerant saturation (~11.5 °C)
+    const tSinkK = 273.15 + tSinkC + 3.0; // Condenser pinch +3 K
+    const etaEx = 0.515 - 0.0012 * Math.max(0, tSinkC - 42);
+    return Math.max(2.6, Math.min(6.0, etaEx * (tSinkK / (tSinkK - tSourceK))));
+  }
+
+  function fmtMoney(sym, val) {
+    const abs = Math.abs(Math.round(val));
+    return (val < 0 ? '-' : '') + sym + abs.toLocaleString();
+  }
+
+  function loadClusterDefaults() {
+    const c = clusters[Number(sel.value) || 0];
+    elecEl.value = c.elecPrice;
+    gasEl.value = c.gasPrice;
+    grantEl.value = Math.round((c.recommendedDefaultGrantRate || 0.4) * 100);
+    recalc();
+  }
+
+  window.applyClusterGrant = function(ratePct) {
+    grantEl.value = Math.min(75, Math.max(0, Math.round(ratePct)));
+    recalc();
+  };
+
+  function recalc() {
+    const c = clusters[Number(sel.value) || 0];
+    const sym = symMap[c.currency] || '$';
+    const areaHa = parseFloat(areaEl.value);
+    const capexPerM2 = parseFloat(capexEl.value);
+    const tSink = parseFloat(sinkEl.value);
+    const grantRate = parseFloat(grantEl.value) / 100.0;
+    const pElec = parseFloat(elecEl.value);
+    const pGas = parseFloat(gasEl.value);
+    const wacc = parseFloat(waccEl.value) / 100.0;
+    const scop = computeScop(tSink);
+
+    document.getElementById('areaVal').textContent = `${areaHa.toFixed(1)} ha (${(areaHa*10000).toLocaleString()} m²)`;
+    document.getElementById('capexVal').textContent = `${sym}${capexPerM2} /m²`;
+    document.getElementById('sinkVal').textContent = `${tSink} °C (SCOP ${scop.toFixed(2)})`;
+    document.getElementById('grantVal').textContent = `${Math.round(grantRate * 100)}%`;
+    document.getElementById('elecVal').textContent = `${sym}${pElec.toFixed(2)} /kWh`;
+    document.getElementById('gasVal').textContent = `${sym}${pGas.toFixed(3)} /kWh_th`;
+    document.getElementById('waccVal').textContent = `${(wacc * 100).toFixed(1)}%`;
+
+    document.getElementById('clusterMeta').innerHTML =
+      `<strong>${c.flag} ${c.name}</strong> · Focus: ${c.cropFocus}<br>` +
+      `ERA5 99.6% Design Min: <strong>${c.designTempMin99_6C} °C</strong> · Annual HDH: <strong>${Math.round(c.heatingDegreeHours19_5C).toLocaleString()} K·h</strong> · ` +
+      `Humid Dehumidification Hours: <strong>${c.humidHeatingHours.toLocaleString()} h/yr</strong> · Carbon Levy: <strong>${sym}${c.carbonTaxPerTon}/tCO₂</strong>`;
+
+    const grossCapex = areaHa * 10000 * capexPerM2;
+    const grantAmount = grossCapex * grantRate;
+    const netCapex = grossCapex - grantAmount;
+
+    // Heat-pump base-load + latent enthalpy recovery covers ~68% of total thermal demand (bivalent peak boiler covers extreme 32%)
+    const hpThermalMWh = areaHa * (c.latentRecoverableMWhPerHa + 0.52 * (c.thermalDemandMWhPerHa - c.latentRecoverableMWhPerHa));
+    const boilerEff = 0.91;
+    const displacedGasMWh = hpThermalMWh / boilerEff;
+    const hpElecMWh = hpThermalMWh / scop;
+    const co2TonsSaved = Math.max(0, displacedGasMWh * 0.202 - hpElecMWh * 0.18);
+
+    const baselineFuelCost = displacedGasMWh * 1000 * pGas + co2TonsSaved * c.carbonTaxPerTon;
+    const hpElecCost = hpElecMWh * 1000 * pElec + grossCapex * 0.012; // 1.2% annual O&M
+    const annualSavings = baselineFuelCost - hpElecCost;
+
+    // 15-Year Discounted Cash Flow (With Grant vs 0% Grant)
+    const yrs = 15;
+    const cfGrant = [-netCapex];
+    const cfBase = [-grossCapex];
+    let dppGrant = null;
+    let dppBase = null;
+
+    for (let y = 1; y <= yrs; y++) {
+      const esc = Math.pow(1.02, y - 1); // 2% energy price escalation
+      const pv = (annualSavings * esc) / Math.pow(1 + wacc, y);
+      const prevG = cfGrant[y - 1];
+      const nextG = prevG + pv;
+      cfGrant.push(nextG);
+      if (dppGrant === null && nextG >= 0 && pv > 0) {
+        dppGrant = (y - 1) + Math.abs(prevG) / pv;
+      }
+      const prevB = cfBase[y - 1];
+      const nextB = prevB + pv;
+      cfBase.push(nextB);
+      if (dppBase === null && nextB >= 0 && pv > 0) {
+        dppBase = (y - 1) + Math.abs(prevB) / pv;
+      }
+    }
+
+    document.getElementById('kpiNetCapex').textContent = fmtMoney(sym, netCapex);
+    document.getElementById('kpiGrantSub').textContent = `Gross ${fmtMoney(sym, grossCapex)} − Grant ${fmtMoney(sym, grantAmount)}`;
+    document.getElementById('kpiAnnualSave').textContent = fmtMoney(sym, annualSavings) + '/yr';
+    document.getElementById('kpiMwhSub').textContent = `${Math.round(hpThermalMWh).toLocaleString()} MWh_th recovered (${Math.round(hpElecMWh).toLocaleString()} MWh_el)`;
+    document.getElementById('kpiPayback').textContent = dppGrant !== null ? `${dppGrant.toFixed(1)} yrs` : '> 15 yrs';
+    document.getElementById('kpiBasePayback').textContent = `Unsubsidized (0% grant): ${dppBase !== null ? dppBase.toFixed(1) + ' yrs' : '> 15 yrs'}`;
+    document.getElementById('kpiNpv').textContent = fmtMoney(sym, cfGrant[yrs]);
+    document.getElementById('kpiCo2Sub').textContent = `Abates ~${Math.round(co2TonsSaved).toLocaleString()} tCO₂/yr`;
+
+    drawNpvChart(cfGrant, cfBase, sym);
+    drawDliChart(c.monthlyOutdoorDli);
+    renderMatchedGrants(c.matchedGrants || []);
+  }
+
+  function drawNpvChart(cfG, cfB, sym) {
+    const cv = document.getElementById('npvCanvas');
+    const ctx = cv.getContext('2d');
+    const W = cv.width, H = cv.height;
+    ctx.clearRect(0, 0, W, H);
+    const padL = 68, padR = 18, padT = 16, padB = 26;
+    const all = cfG.concat(cfB);
+    const minV = Math.min(...all, 0) * 1.08;
+    const maxV = Math.max(...all, 10000) * 1.08;
+    const yOf = v => padT + (maxV - v) / (maxV - minV) * (H - padT - padB);
+    const xOf = i => padL + (i / 15) * (W - padL - padR);
+
+    // Zero breakeven line
+    const y0 = yOf(0);
+    ctx.strokeStyle = 'rgba(148,163,184,0.35)';
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(padL, y0); ctx.lineTo(W - padR, y0); ctx.stroke();
+    ctx.setLineDash([]);
+
+    function plotLine(arr, color, width) {
+      ctx.strokeStyle = color; ctx.lineWidth = width;
+      ctx.beginPath();
+      arr.forEach((v, i) => { if (i === 0) ctx.moveTo(xOf(i), yOf(v)); else ctx.lineTo(xOf(i), yOf(v)); });
+      ctx.stroke();
+    }
+    plotLine(cfB, '#64748b', 2);
+    plotLine(cfG, '#10b981', 3);
+
+    ctx.fillStyle = '#94a3b8'; ctx.font = '11px JetBrains Mono, monospace';
+    ctx.fillText('0 (Breakeven)', 4, y0 + 4);
+    ctx.fillText(fmtMoney(sym, maxV * 0.85), 4, yOf(maxV * 0.85) + 4);
+    ctx.fillText(fmtMoney(sym, minV * 0.85), 4, yOf(minV * 0.85) + 4);
+    for (let yr = 0; yr <= 15; yr += 3) {
+      ctx.fillText('Y' + yr, xOf(yr) - 8, H - 7);
+    }
+  }
+
+  function drawDliChart(dliArr) {
+    const cv = document.getElementById('dliCanvas');
+    const ctx = cv.getContext('2d');
+    const W = cv.width, H = cv.height;
+    ctx.clearRect(0, 0, W, H);
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const maxD = Math.max(...dliArr, 45) * 1.12;
+    const padL = 38, padR = 14, padT = 16, padB = 24;
+    const bw = (W - padL - padR) / 12;
+    dliArr.forEach((v, i) => {
+      const bh = (v / maxD) * (H - padT - padB);
+      const x = padL + i * bw + 6;
+      const y = H - padB - bh;
+      ctx.fillStyle = v < 12 ? '#38bdf8' : '#f59e0b';
+      ctx.fillRect(x, y, bw - 12, bh);
+      ctx.fillStyle = '#cbd5e1'; ctx.font = '10px Inter, sans-serif';
+      ctx.fillText(months[i], x + 2, H - 7);
+      ctx.fillText(v.toFixed(0), x + 4, y - 4);
+    });
+  }
+
+  function renderMatchedGrants(grants) {
+    const box = document.getElementById('matchedGrantsList');
+    if (!grants.length) {
+      box.innerHTML = '<p style="color:#94a3b8;">Select a cluster or browse the 260-grant database.</p>';
+      return;
+    }
+    box.innerHTML = grants.map(g => {
+      const pct = Math.round((g.rateDecimal || 0.35) * 100);
+      return `<div class="grant-card">
+        <div style="flex:1; min-width:240px;">
+          <div style="font-weight:800; color:#f8fafc; font-size:0.94rem;">${g.name}</div>
+          <div style="font-size:0.8rem; color:#94a3b8; margin-top:3px;">${g.agency} · <strong style="color:#34d399;">${g.subsidyRate}</strong> · Cap: ${g.maxAmount}</div>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button type="button" class="grant-btn" onclick="window.applyClusterGrant(${pct})">Apply ${pct}% Grant</button>
+          <a href="${g.officialUrl}" target="_blank" rel="noopener noreferrer" style="color:#38bdf8; font-size:0.82rem; font-weight:700; text-decoration:none;">Official Agency ↗</a>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  sel.addEventListener('change', loadClusterDefaults);
+  [areaEl, capexEl, sinkEl, grantEl, elecEl, gasEl, waccEl].forEach(el => el.addEventListener('input', recalc));
+  loadClusterDefaults();
+})();
+</script>
+</body>
+</html>

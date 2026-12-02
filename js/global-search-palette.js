@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 426 live pages, 42 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 426 live pages 42 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 427 live pages, 43 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 427 live pages 43 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -2498,8 +2498,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 81 volumes (243 EN/DE/JA editions), 42 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 81 volumes 243 en de ja editions 42 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 81 volumes (243 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 81 volumes 243 en de ja editions 43 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -2946,8 +2946,8 @@
     "cat": "tool",
     "url": "tools/index.html",
     "icon": "🛠️",
-    "desc": "Suite of 42 commercial greenhouse engineering calculators, 3D WebGL digital twins, and the 192-grant global agri-subsidy radar.",
-    "tags": "tools index html greenhouse amp controlled environment engineering suite of 42 commercial greenhouse engineering calculators 3d webgl digital twins and the 192 grant global agri subsidy rada"
+    "desc": "Suite of 43 commercial greenhouse engineering calculators, 3D WebGL digital twins, 8,760h ERA5 climate solvers, and the 20-country / 260-grant global.",
+    "tags": "tools index html greenhouse amp controlled environment engineering suite of 43 commercial greenhouse engineering calculators 3d webgl digital twins 8 760h era5 climate solvers and the 20 cou"
   },
   {
     "title": "Greenhouse Nutrient Uptake Concentration Factor",
@@ -2980,6 +2980,14 @@
     "icon": "🛠️",
     "desc": "Industrial psychrometric air state and greenhouse dehumidification energy optimizer. Compare mechanical heat pumps vs ridge vent purging.",
     "tags": "tools psychrometric mollier greenhouse dehumidifier html psychrometric mollier diagram amp greenhouse industrial psychrometric air state and greenhouse dehumidification energy optimizer comp"
+  },
+  {
+    "title": "Greenhouse Climate &amp; Subsidy ROI Payback Simulator",
+    "cat": "tool",
+    "url": "tools/regional-climate-subsidy-capex-payback-simulator.html",
+    "icon": "🛠️",
+    "desc": "Simulate commercial Venlo greenhouse heat-pump dehumidification CAPEX, 8,760-hour ERA5 heating &amp; latent enthalpy savings, and 20-country agricultural grant.",
+    "tags": "tools regional climate subsidy capex payback simulator html greenhouse climate amp subsidy roi payback simulator simulate commercial venlo greenhouse heat pump dehumidification capex 8 760 h"
   },
   {
     "title": "Rockwool Slab TDR Moisture &amp; Drain EC Balancing",
@@ -3404,12 +3412,12 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 421 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 422 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (421)</button>
-          <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (49)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (422)</button>
+          <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
           <button class="inwoo-pal-tab" data-cat="article">📚 Articles (249)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
@@ -3424,7 +3432,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (421 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (422 Indexed Pages)</div>
         </div>
       </div>
     `;
