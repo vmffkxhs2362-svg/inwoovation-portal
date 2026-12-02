@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 80 Volumes (240 Multilingual Editions) & 42 Live Simulators
+## OpenCEA Compendium: 81 Volumes (243 Multilingual Editions) & 42 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-01`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-02`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **80 English engineering monographs** (**240 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **192 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **81 English engineering monographs** (**243 total EN/DE/JA editions**) alongside **42 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -111,6 +111,7 @@ This open-access technical compendium organizes all **80 English engineering mon
 - **Volume 66**: [California SWEEP vs. Texas TWDB Agricultural Water Grants: Precision Irrigation & Cost-Share Architecture](#chapter-66-article-66-california-sweep-vs-texas-twdb-agricultural-water-grants)
 - **Volume 70**: [Nanobubble Oxy-Fertigation & Cavitation Physics in Closed-Loop Venlo Hydroponics: Dissolved Oxygen Supersaturation (DO > 30 mg/L), Pythium Suppression, and Rootzone Respiration Kinetics](#chapter-70-article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool)
 - **Volume 78**: [EU Commercial Greenhouse Energy Auditing (DIN V 18599 / EN 13031-1), German Federal BLE 40% Decarbonization Grants, and 10-Year Hofnachfolge Equity Succession Engineering](#chapter-78-article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge)
+- **Volume 81**: [Mechanical Vapor Recompression & Heat-Pump Latent Dehumidification in Semi-Closed Venlo Greenhouses: Mollier h-x Enthalpy Recovery, COP-Lift Modeling, and Carbon-Subsidy Payback Optimization](#chapter-81-article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback)
 
 ---
 
@@ -775,5 +776,13 @@ This open-access technical compendium organizes all **80 English engineering mon
 - **JA Edition**: [../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html](../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering and agri-finance monograph on EU greenhouse energy audits (DIN V 18599), German BLE 40% decarbonization grants, ETS-2 carbon tax, and Hofnachfolge.
+
+## Volume 81: Mechanical Vapor Recompression & Heat-Pump Latent Dehumidification in Semi-Closed Venlo Greenhouses: Mollier h-x Enthalpy Recovery, COP-Lift Modeling, and Carbon-Subsidy Payback Optimization
+<a id="chapter-81-article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback"></a>
+- **EN Monograph**: [../articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html](../articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html)
+- **DE Edition**: [../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html](../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html)
+- **JA Edition**: [../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html](../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery, COP-lift physics, and carbon-subsidy NPV payback.
 
 ---

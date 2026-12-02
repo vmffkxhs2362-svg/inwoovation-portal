@@ -474,7 +474,7 @@ def render_jsonld(guides):
                         "name": "Do regional climate hubs connect to local agricultural grants and crop steering profiles?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "Yes. Each cluster pairs directly with the 192-program Global Agri-Subsidy Navigator (US, Germany BLE/BAFA/KfW, Netherlands RVO, Japan MAFF, Korea MAFRA) and the 10 Commercial Crop Steering Atlases under /crops/.",
+                            "text": f"Yes. Each cluster pairs directly with the {_load_grant_count()}-program Global Agri-Subsidy Navigator across 20 countries (US, DACH, Benelux, UK, Italy, Nordics, Australia, Japan, Korea) and the 10 Commercial Crop Steering Atlases under /crops/.",
                         },
                     },
                 ],
@@ -484,8 +484,19 @@ def render_jsonld(guides):
     return json.dumps(data, ensure_ascii=False, indent=2)
 
 
+def _load_grant_count():
+    try:
+        gp = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "global_agri_subsidies.json")
+        raw = json.load(open(gp, encoding="utf-8"))
+        items = raw.get("programs", raw) if isinstance(raw, dict) else raw
+        return len(items)
+    except Exception:
+        return 260
+
+
 def render_hub(guides):
     count = len(guides)
+    grant_cnt = _load_grant_count()
     title = f"Global Ag-Climate Atlas: {count} Greenhouse Climate Hubs | Inwoovation Lab"
     desc = (f"Compare {count} commercial greenhouse regions by latitude, Köppen climate class and "
             "seasonal Daily Light Integral (DLI) to plan screens, lighting and heating.")
@@ -575,7 +586,7 @@ def render_hub(guides):
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:10px;">
         <a class="atlas-back" href="/guides.html">← Guides &amp; Articles</a>
         <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
-            <a class="atlas-back" href="/tools/global-agri-subsidy-grant-navigator.html">🏛️ 192 Grants Radar</a>
+            <a class="atlas-back" href="/tools/global-agri-subsidy-grant-navigator.html">🏛️ {grant_cnt} Grants Radar</a>
             <a class="atlas-back" href="/crops/index.html">🌱 Crop Atlases</a>
             <a class="atlas-back" href="/handbooks/index.html">📖 Handbook</a>
             <button class="nav-search-trigger" onclick="window.InwooPalette && window.InwooPalette.open()"><span>🔍 Spotlight Search</span> <kbd>Ctrl+K</kbd></button>
@@ -604,7 +615,7 @@ def render_hub(guides):
         <p style="margin-top:16px; font-size:0.9rem; color:#94a3b8;"><strong>Curated &amp; Verified by Inwoo Hwang</strong> — Horticultural &amp; CEA Systems Engineer, Inwoovation Lab. Grounded in NASA POWER satellite climatology, EN 13031-1 structural design standards, and DIN V 18599 thermal energy modeling.</p>
         <h3>3. Regional Subsidies, Crop Atlases &amp; FAQ</h3>
         <p><strong>How should commercial greenhouse designers use regional DLI and Köppen curves?</strong><br>Multiply outdoor solar Daily Light Integral (mol/m²/day) by structural transmittance (typically 0.65–0.78) to size supplemental LED PPFD in winter, and size heating or evaporative cooling capacity from local heating degree-hours and wet-bulb depression using our <a href="/tools/greenhouse-heating-load-thermal-screen-calculator.html" style="color:#38bdf8;">DIN V 18599 Heating Solver</a>.</p>
-        <p><strong>Do regional climate hubs connect to local agricultural grants and crop steering profiles?</strong><br>Yes. Pair any regional climate cluster directly with the <a href="/tools/global-agri-subsidy-grant-navigator.html" style="color:#34d399; font-weight:700;">192-Program Global Agri-Subsidy Navigator</a>, the <a href="/crops/index.html" style="color:#a78bfa; font-weight:700;">10 Commercial Crop Steering Atlases</a>, <a href="/benchmarks/index.html" style="color:#38bdf8;">Hardware Benchmarks</a>, and <a href="/wiki/index.html" style="color:#38bdf8;">AgTech Reference Wiki</a>.</p>
+        <p><strong>Do regional climate hubs connect to local agricultural grants and crop steering profiles?</strong><br>Yes. Pair any regional climate cluster directly with the <a href="/tools/global-agri-subsidy-grant-navigator.html" style="color:#34d399; font-weight:700;">{grant_cnt}-Program Global Agri-Subsidy Navigator</a>, the <a href="/crops/index.html" style="color:#a78bfa; font-weight:700;">10 Commercial Crop Steering Atlases</a>, <a href="/benchmarks/index.html" style="color:#38bdf8;">Hardware Benchmarks</a>, and <a href="/wiki/index.html" style="color:#38bdf8;">AgTech Reference Wiki</a>.</p>
     </section>
 </main>
 <footer>

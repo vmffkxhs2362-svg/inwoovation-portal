@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Wärmepumpen-Entfeuchtung &amp; Mollier-h-x-Bilanz | Inwoovation</title>
+  <meta name="description" content="Ingenieurleitfaden zur wärmepumpengestützten Entfeuchtung und latenten Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanz.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Wärmepumpengestützte Entfeuchtung und latente Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus | Inwoovation Lab">
+  <meta property="og:description" content="Mollier-h-x-Bilanzierung, mechanische Brüdenverdichtung vs. R290-Wärmepumpe, Carnot-COP-Kennfelder und Kapitalwert-Amortisation mit 30 % bis 60 % Bundesförderung.">
+  <meta property="og:url" content="https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Wärmepumpengestützte Entfeuchtung und latente Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanzierung, COP-Kennfelder und Fördermittel-Amortisation",
+      "description": "Ingenieurleitfaden zur wärmepumpengestützten Entfeuchtung und latenten Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanz, COP-Kennfelder und Fördermittel-Amortisation.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Band 81: Wärmepumpen-Entfeuchtung & Mollier-h-x-Bilanz",
+          "item": "https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum vernichtet die klassische Firstlüftungs-Entfeuchtung (Mindestrohr-Lüftungsheizung) im Winter über 750 kW Heizleistung pro Hektar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bei einer Transpirationsrate von 600 kg/h in einem 1,0 ha großen Tomaten-Venlo-Gewächshaus stecken rund 2.450 kJ/kg (408,3 kW) latente Verdampfungsenthalpie im Wasserdampf der Raumluft. Öffnet man bei +2,0 °C Außentemperatur den Schirmspalt und die Firstlüftung, entweichen nicht nur diese 408,3 kW Latenzwärme ungenutzt ins Freie, sondern es müssen zusätzlich rund 20,35 kg/s kalte Außenluft auf 19,5 °C erwärmt werden (358,3 kW sensibler Lüftungsverlust, zusammen 766,6 kW/ha) – bei gleichzeitigem Verlust der technischen CO2-Anreicherung von 900 ppm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Weshalb kombiniert man im halbgeschlossenen Gewächshaus einen sensiblen Plattenrekuperator mit einer R290-Wärmepumpe statt offener mechanischer Brüdenverdichtung (MVR)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Während reine Wasserdampf-Brüdenverdichter (MVR) in Vakuum-Sole-Regeneratoren theoretische Leistungszahlen von 8 bis 14 erreichen, besteht feuchte Gewächshausluft bei 19,5 °C zu 98,8 Massenprozent aus nicht kondensierbarer Trockenluft und Wasserdampf besitzt bei 15 °C ein enormes spezifisches Volumen von 77,9 m3/kg. Ein vorgeschalteter Polypropylen-Gegenstrom-Plattenwärmetauscher (68 % Rückwärmzahl) übernimmt die sensible Vorkühlung und Nacherwärmung passiv, sodass am Kältemittelverdampfer über 77 % der Kälteleistung direkt in latente Kondensation fließen und die spezifische Entfeuchtungsleistung (SMER) von 2,55 auf 3,67 bis 4,99 kg/kWh_el steigt."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie stark beeinflusst die Heizwasser-Vorlauftemperatur den Wärmepumpen-COP und die jährlichen Stromkosten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gemäß der exergetischen Carnot-Beziehung COP_HP = eta_ex * T_Senke / (T_Senke - T_Quelle) mit Gütegrad eta_ex = 0,55 und Verdampfung bei 6,5 °C (279,65 K) begrenzt ein Hochtemperatur-Rohrschienennetz mit 58/45 °C (Kondensation 61 °C, Temperaturhub 54,5 K) den COP_HP auf 3,37. Durch Absenkung auf ein Niedertemperaturnetz mit 45/35 °C und Schichtenspeicher (Senke 48 °C, Hub 41,5 K) steigt der COP_HP auf 4,26, und bei direkter 35/28-°C-Luftnachheizung (Senke 38 °C, Hub 31,5 K) auf 5,43 – eine Reduktion des Verdichterstroms um 21 % bis 38 %."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Anforderungen gelten für Unterrinnen-Folienschläuche und wie verkürzen 30 % bis 60 % Investitionszuschüsse die dynamische Amortisation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Die auf 10,2 °C abgekühlte Entfeuchtungsluft muss über Plattenrekuperator und Nachheizregister zwingend auf mindestens 16,5 bis 18,5 °C erwärmt und über laserperforierte LDPE-Unterrinnenschläuche (8 bis 12 m3/m2/h, Austrittsgeschwindigkeit im Bestand unter 0,25 m/s) eingebracht werden, um Wurzelunterkühlung und Blütenendfäule zu vermeiden. Mit 30 % bis 60 % Investitionsförderung (z. B. 40 % BMLEH/BLE Modul 4 in Deutschland, NL EG/EIA oder 50 % MAFF/USDA REAP) sinkt die dynamische Amortisationszeit (6 % Kalkulationszins) von 4,47–5,95 Jahren auf 1,65–3,32 Jahre."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    .callout-card { background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(15, 23, 42, 0.92)); border: 1px solid rgba(16, 185, 129, 0.45); border-radius: 14px; padding: 20px 24px; margin: 26px 0; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Zurück zum Engineering-Archiv (Alle Fachartikel)</a>
+    </div>
+    <span class="badge-pill">🇩🇪 Band 81 • Psychrometrie, Wärmepumpen &amp; Dekarbonisierung (243-Monografien-Symmetrie)</span>
+    <h1>Wärmepumpengestützte Entfeuchtung und latente Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanzierung, COP-Kennfelder und Fördermittel-Amortisation</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 81 Editions:</span>
+  <a href="/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇩🇪 Deutsche Ausgabe (Active)</span>
+  <a href="/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 02, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 Min. Lesezeit</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Das Latenzwärme-Dilemma hochdichter Mehr-Schirm-Venlo-Gewächshäuser</h2>
+        <p>Je erfolgreicher moderne deutsche und niederl&auml;ndische Venlo-Betriebe ihre Geb&auml;udeh&uuml;lle abdichten (Fugenluftwechsel <code>N<sub>50</sub> &lt; 0,75 bis 1,10 h<sup>&minus;1</sup></code>) und durch Doppel- oder Dreifach-Energieschirme den n&auml;chtlichen W&auml;rmedurchgangskoeffizienten von <code>U = 6,4 W&middot;m<sup>&minus;2</sup>&middot;K<sup>&minus;1</sup></code> auf <code>U<sub>eff</sub> = 2,1 bis 2,4 W&middot;m<sup>&minus;2</sup>&middot;K<sup>&minus;1</sup></code> dr&uuml;cken, desto sch&auml;rfer tritt eine zweite thermodynamische Verlustquelle hervor: <strong>die latente Transpirationsenthalpie des Pflanzenbestandes</strong>. Da unter geschlossenen Energieschirmen die kostenlose unkontrollierte Taupunkt-Kondensation an eiskalten Au&szlig;enscheiben weitgehend entf&auml;llt, staut sich der von einem voll entwickelten Hydroponikbestand (Blattfl&auml;chenindex <code>LAI = 3,0 bis 3,5 m<sup>2</sup>&middot;m<sup>&minus;2</sup></code>) kontinuierlich abgegebene Wasserdampf im Kulturraum auf. Binnen kurzer Zeit klettert die relative Luftfeuchte &uuml;ber <code>86 % bis 92 %</code>, das Dampfdruckdefizit bricht unter <code>VPD &lt; 0,25 kPa</code> ein, der Xylem-Calciumstrom in junge Fr&uuml;chte stockt (Bl&uuml;tenendf&auml;ule) und <em>Botrytis cinerea</em> findet ideale Infektionsbedingungen.</p>
+        <p>In konventionellen Betrieben wird dieser Feuchte&uuml;berschuss noch immer &uuml;ber das klassische <em>Mindestrohr-L&uuml;ftungsheizen</em> abgefahren: Die Rohrschiene l&auml;uft auf <code>48 bis 55 &deg;C</code>, w&auml;hrend im Schirm ein <code>2-%- bis 5-%</code>-Feuchtespalt gezogen und die Leeseiten-Firstl&uuml;ftung leicht angestellt wird. Energetisch und betriebswirtschaftlich gleicht dieses Verfahren einer gezielten Kapitalvernichtung. Jedes Kilogramm Gie&szlig;wasser, das an den Spalt&ouml;ffnungen der Bl&auml;tter verdunstet, bindet rund <strong><code>2.450 kJ&middot;kg<sup>&minus;1</sup></code> (<code>0,681 kWh<sub>th</sub>&middot;kg<sup>&minus;1</sup></code>) latente Verdampfungsw&auml;rme</strong>. Wer diese energiereiche Raumluft (<code>19,5 &deg;C</code>, <code>84 % r. F.</code>, Wasserbeladung <code>x<sub>in</sub> = 11,91 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>) gegen winterliche Au&szlig;enluft (<code>+2,0 &deg;C</code>, <code>85 % r. F.</code>, <code>x<sub>au&szlig;en</sub> = 3,72 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>) austauscht, bl&auml;st nicht nur die gesamte Phasenwechselenergie in den Nachthimmel, sondern muss obendrein zehntausende Kubikmeter eiskalter Frischluft sensibel nachheizen und verliert wertvolles technisches <code>CO<sub>2</sub></code>.</p>
+        <p>Mit diesem 81. Band unseres dreisprachigen Ingenieurarchivs &mdash; der das Portal auf exakt <code>243</code> synchronisierte Fachmonografien (<code>81 EN : 81 DE : 81 JA</code>) erweitert &mdash; leiten wir die geschlossene Theorie und Praxis der <strong>w&auml;rmepumpengest&uuml;tzten Entfeuchtung und latenten Enthalpier&uuml;ckgewinnung</strong> her. Wir berechnen den Transpirationsmassenstrom nach Penman-Monteith, l&ouml;sen die exakten Zustandspunkte im <strong>Mollier-<code>h-x</code>-Diagramm</strong> mit vorgeschaltetem Plattenrekuperator, grenzen die <strong>mechanische Br&uuml;denverdichtung (<code>MVR</code>)</strong> sauber gegen geschlossene <code>R290</code>-/<code>R1234ze(E)</code>-K&auml;ltekreise ab, modellieren das exergetische <strong>COP-Temperaturhub-Kennfeld</strong> und f&uuml;hren eine vollst&auml;ndige Kapitalwert- und Amortisationsrechnung (<code>NPV</code> nach <code>&sect; 4 GartMstrV</code>) f&uuml;r einen <code>1,0-ha</code>-Venlo-Betrieb im N&uuml;rnberger Knoblauchsland, im niederl&auml;ndischen Westland und im japanischen Tsukuba unter Ber&uuml;cksichtigung von <code>30 % bis 60 %</code> Investitionsf&ouml;rderung durch.</p>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Bestandes-Transpirationsmassenstrom und reale Verlustbilanz der Firstlüftung</h2>
+        <p>Der fl&auml;chenspezifische Wasserdampf-Quellterm <code>&dot;m<sub>trans</sub></code> (in <code>kg&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>) eines geschlossenen Tomaten- oder Gurkenbestandes folgt der gekoppelten Penman-Monteith-Gleichung, welche die vom Blattdach absorbierte Nettostrahlung <code>R<sub>n,c</sub></code> (aus Globalstrahlung, LED-Assimilationsbelichtung sowie langwelliger Abstrahlung der Heizrohre) mit dem aerodynamischen Grenzschichtwiderstand <code>r<sub>b</sub></code> und dem stomat&auml;ren Diffusionswiderstand <code>r<sub>s</sub></code> verkn&uuml;pft:</p>
+        <div class="formula-box">
+          m&#775;<sub>trans</sub> = (1)/(λ<sub>v</sub>) · \fracΔ (R<sub>n,c</sub> - G<sub>c</sub>) + ρ<sub>a</sub> c<sub>p,a</sub> · LAI · \dfracVPDr<sub>b</sub>Δ + γ (1 + \dfracr<sub>s</sub>r<sub>b</sub>)
+        </div>
+        <p>Mit der spezifischen Verdampfungsenthalpie <code>&lambda;<sub>v</sub> &approx; 2.453 kJ&middot;kg<sup>&minus;1</sup></code> bei <code>20 &deg;C</code> (Ingenieur-Richtwert <code>2.450 kJ&middot;kg<sup>&minus;1</sup></code>), der Steigung der S&auml;ttigungsdampfdruckkurve <code>&Delta; = 140,8 Pa&middot;K<sup>&minus;1</sup></code> (bei <code>19,5 &deg;C</code>) und der Psychrometerkonstante <code>&gamma; &approx; 66,1 Pa&middot;K<sup>&minus;1</sup></code> ergibt sich selbst in dunklen Wintern&auml;chten durch unvollst&auml;ndigen Stomataschluss und Konvektionswalzen der Rohrschienenheizung eine Grundtranspiration von <code>35 bis 50 g&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code>. In den kritischen Morgenstunden vor dem Schirm&ouml;ffnen, an tr&uuml;ben &Uuml;bergangstagen oder unter geschlossener LED-Winterbelichtung (<code>200 bis 240 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>) liegt der Auslegungspunkt bei <strong><code>&dot;m<sub>trans,Auslegung</sub> = 60,0 g&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code></strong> (<code>1,667 &times; 10<sup>&minus;5</sup> kg&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>).</p>
+        <p>Bezogen auf eine wirtschaftliche Standardeinheit von <strong><code>1,0 ha</code> (<code>10.000 m<sup>2</sup></code>) Venlo-Produktionsfl&auml;che</strong> entstehen somit st&uuml;ndlich <code>&dot;M<sub>trans</sub> = 600 kg<sub>H2O</sub>&middot;h<sup>&minus;1</sup> = 0,1667 kg&middot;s<sup>&minus;1</sup></code> Wasserdampf mit einem gebundenen Latenzw&auml;rmestrom von:</p>
+        <div class="formula-box">
+          Q&#775;<sub>lat,Bestand</sub> = M&#775;<sub>trans</sub> · λ<sub>v</sub> = 0,1667 kg·s<sup>-1</sup> × 2.450 kJ·kg<sup>-1</sup> = 408,3 kW<sub>th</sub>·ha<sup>-1</sup> (40,8 W·m<sup>-2</sup>)
+        </div>
+        <p>Wird diese Feuchtelast konventionell &uuml;ber Dachl&uuml;ftung abgeführt (Raumluft <code>19,5 &deg;C</code>, <code>84 % r. F.</code>, <code>x<sub>in</sub> = 11,91 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code> gegen Außenluft <code>+2,0 &deg;C</code>, <code>85 % r. F.</code>, <code>x<sub>au&szlig;en</sub> = 3,72 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>), erfordert die Massenbilanz einen Trockenluft-Austauschstrom von <code>&dot;m<sub>a,L&uuml;ftung</sub> = 0,1667 / (0,01191 &minus; 0,00372) = 20,35 kg<sub>tr</sub>&middot;s<sup>&minus;1</sup></code> (rund <code>61.050 m<sup>3</sup>&middot;h<sup>&minus;1</sup></code>). Die Aufheizung dieser kalten Außenluft um <code>&Delta;T = 17,5 K</code> verschlingt zus&auml;tzlich <code>358,3 kW<sub>th</sub></code> sensible Heizleistung &mdash; insgesamt gehen dem Betrieb also <strong><code>766,6 kW<sub>th</sub>&middot;ha<sup>&minus;1</sup></code> (<code>76,7 W&middot;m<sup>&minus;2</sup></code>)</strong> allein f&uuml;r das Wegl&uuml;ften der Pflanzenfeuchte verloren!</p>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Exakte Mollier-h-x-Zustandsbilanz mit Plattenrekuperator und Verdampferregister</h2>
+        <p>Im deutschen und europ&auml;ischen Regelwerk (<strong>Mollier-<code>h-x</code>-Diagramm</strong> nach <code>DIN 4108</code> und <code>VDI 4670</code>, Nullpunkt für trockene Luft und flüssiges Wasser bei <code>0,0 &deg;C</code>) berechnen sich die Wasserbeladung <code>x</code> (<code>kg<sub>Dampf</sub>&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>) und die spezifische Enthalpie <code>h</code> (<code>kJ&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>) unges&auml;ttigter feuchter Luft bei Temperatur <code>T</code> (in <code>&deg;C</code>) und relativer Feuchte <code>&phi;</code> exakt nach:</p>
+        <div class="formula-box">
+          x = 0,62198 (\varphi p<sub>sat</sub>(T))/(p<sub>atm</sub> - \varphi p<sub>sat</sub>(T)), \qquad h(T, x) = c<sub>p,a</sub> T + x (r<sub>0</sub> + c<sub>p,v</sub> T)
+        </div>
+        <p>mit dem Magnus-S&auml;ttigungsdampfdruck <code>p<sub>sat</sub>(T) = 610,78 &middot; exp[17,2694 T / (T + 237,29)]</code> in Pascal, <code>c<sub>p,a</sub> = 1,006 kJ&middot;kg<sub>tr</sub><sup>&minus;1</sup>&middot;K<sup>&minus;1</sup></code>, der Verdampfungsenthalpie <code>r<sub>0</sub> = 2.501 kJ&middot;kg<sub>v</sub><sup>&minus;1</sup></code> bei <code>0 &deg;C</code> und <code>c<sub>p,v</sub> = 1,86 kJ&middot;kg<sub>v</sub><sup>&minus;1</sup>&middot;K<sup>&minus;1</sup></code>. Am K&auml;ltemittel-Verdampferregister gelten für den auskondensierten Wassermassenstrom <code>&dot;m<sub>cond</sub></code> und die entzogene Verdampferleistung <code>&dot;Q<sub>evap</sub></code>:</p>
+        <div class="formula-box">
+          m&#775;<sub>cond</sub> = m&#775;<sub>a</sub> (x<sub>in</sub> - x<sub>out</sub>), \qquad Q&#775;<sub>evap</sub> = m&#775;<sub>a</sub> [(h<sub>in</sub> - h<sub>out</sub>) - (x<sub>in</sub> - x<sub>out</sub>) c<sub>p,w</sub> T<sub>cond</sub>]
+        </div>
+        <p>Verfolgen wir die vier Zustandspunkte unserer <strong><code>1,0-ha</code>-Klimakorridor- bzw. Kompakt-Entfeuchtungseinheit (<code>ATU</code>)</strong> f&uuml;r <code>&dot;m<sub>cond</sub> = 600 kg&middot;h<sup>&minus;1</sup></code> mit integriertem korrosionsfreiem <strong>Polypropylen-Kreuzgegenstrom-Plattenrekuperator (R&uuml;ckw&auml;rmzahl <code>&epsilon;<sub>rec</sub> = 68 %</code>)</strong>:</p>
+        <ul>
+          <li><strong>Zustand 1 (Gew&auml;chshaus-Abluft vor Gerät):</strong> <code>T<sub>1</sub> = 19,5 &deg;C</code>, <code>&phi;<sub>1</sub> = 84,0 %</code> (<code>p<sub>sat</sub> = 2.266,7 Pa</code>, <code>VPD = 0,36 kPa</code>, Taupunkt <code>T<sub>tp,1</sub> = 16,7 &deg;C</code>). Wasserbeladung <code>x<sub>1</sub> = 11,91 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>; spezifische Enthalpie <code>h<sub>1</sub> = 49,84 kJ&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>.</li>
+          <li><strong>Zustand 1a (Nach passiver Vork&uuml;hlung im Plattenrekuperator):</strong> Die warme Gew&auml;chshausluft gibt im Gegenstrom sensible W&auml;rme an den kalten Zuluftstrom nach dem Verdampfer ab und k&uuml;hlt (mit beginnender Teilkondensation unterhalb <code>16,7 &deg;C</code>) auf <code>T<sub>1a</sub> = 13,2 &deg;C</code>, <code>h<sub>1a</sub> = 43,50 kJ&middot;kg<sub>tr</sub><sup>&minus;1</sup></code> ab &mdash; das entlastet den K&auml;lteverdampfer völlig stromlos um <code>235,4 kW<sub>th</sub></code>!</li>
+          <li><strong>Zustand 2 (Austritt hydrophiles Verdampferregister):</strong> Bei einer K&auml;ltemittel-Verdampfungstemperatur von <code>T<sub>evap</sub> = 6,5 &deg;C</code> (Oberfl&auml;chentemperatur <code>8,8 &deg;C</code>, Bypassfaktor <code>BF = 0,12</code>) wird die Luft entlang der Nebelisotherme auf <code>T<sub>2</sub> = 10,2 &deg;C</code> bei <code>&phi;<sub>2</sub> = 96,0 %</code> gek&uuml;hlt, entsprechend <code>x<sub>2</sub> = 7,42 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code> und <code>h<sub>2</sub> = 28,96 kJ&middot;kg<sub>tr</sub><sup>&minus;1</sup></code>. Die spezifische Entfeuchtung betr&auml;gt <strong><code>&Delta;x = 4,49 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code></strong>; f&uuml;r <code>600 kg&middot;h<sup>&minus;1</sup></code> Kondensat ist ein Umluftmassenstrom von <code>&dot;m<sub>a</sub> = 37,13 kg<sub>tr</sub>&middot;s<sup>&minus;1</sup></code> (<code>111.850 m<sup>3</sup>&middot;h<sup>&minus;1</sup></code> bzw. <strong><code>11,2 m<sup>3</sup>&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code></strong>) erforderlich.</li>
+          <li><strong>Zustand 3 (Rückerwärmte Zuluft für Unterrinnen-Schlauch):</strong> Der Plattenrekuperator hebt die trockene Luft passiv von <code>10,2 &deg;C</code> auf <code>16,5 &deg;C</code> an; ein kleines Warmwasser-Nachheizregister temperiert sie zugfrei auf <code>T<sub>3</sub> = 19,5 &deg;C</code> bei <code>x<sub>3</sub> = 7,42 g&middot;kg<sub>tr</sub><sup>&minus;1</sup></code> (<code>&phi;<sub>3</sub> = 52,3 %</code>, <code>VPD = 1,08 kPa</code>).</li>
+        </ul>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>Entfeuchtungs-Systemkonzept (<code>1,0 ha</code>, <code>600 kg&middot;h<sup>&minus;1</sup></code>)</th>
+              <th>Aktive Verdampferlast (<code>&dot;Q<sub>evap</sub></code>)</th>
+              <th>Latenzanteil Register (<code>1 &minus; SHR</code>)</th>
+              <th>Verdichterleistung bei <code>COP<sub>HP</sub> = 4,26</code></th>
+              <th>Nutzbare Kondensatorwärme (<code>&dot;Q<sub>cond</sub></code>)</th>
+              <th>Spezifische Entfeuchtung (<code>SMER<sub>Verd</sub></code>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Firstlüftung + Gaskessel</strong> (Konventionell ohne Rückgewinnung)</td>
+              <td><code>0 kW</code> (Abluftverlust)</td>
+              <td><code>0 %</code> genutzt</td>
+              <td><code>0 kW<sub>el</sub></code> (<code>766,6 kW<sub>th</sub></code> Erdgasverlust)</td>
+              <td><code>0 kW<sub>th</sub></code></td>
+              <td>Verlust: <code>&minus;1,28 kWh<sub>th</sub>&middot;kg<sup>&minus;1</sup></code></td>
+            </tr>
+            <tr>
+              <td><strong>Direkt-Wärmepumpe ohne Rekuperator</strong></td>
+              <td><code>768,2 kW<sub>th</sub></code></td>
+              <td><code>54,0 %</code> latent</td>
+              <td><code>235,6 kW<sub>el</sub></code></td>
+              <td><code>1.003,8 kW<sub>th</sub></code></td>
+              <td><code>2,55 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></td>
+            </tr>
+            <tr>
+              <td><strong>Plattenrekuperator + Wärmepumpe</strong> (<code>68 %</code> HX + <code>48 &deg;C</code> Senke)</td>
+              <td><code>532,8 kW<sub>th</sub></code></td>
+              <td><code>77,8 %</code> latent</td>
+              <td><code>163,4 kW<sub>el</sub></code></td>
+              <td><code>696,2 kW<sub>th</sub></code> (<code>+235,4 kW</code> HX)</td>
+              <td><strong><code>3,67 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></strong></td>
+            </tr>
+            <tr>
+              <td><strong>Rekuperator + Niedrig-Hub-WP</strong> (<code>68 %</code> HX + <code>38 &deg;C</code> Senke)</td>
+              <td><code>532,8 kW<sub>th</sub></code></td>
+              <td><code>77,8 %</code> latent</td>
+              <td><code>120,3 kW<sub>el</sub></code> (<code>COP<sub>HP</sub> = 5,43</code>)</td>
+              <td><code>653,1 kW<sub>th</sub></code> (<code>+235,4 kW</code> HX)</td>
+              <td><strong><code>4,99 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. Mechanische Brüdenverdichtung (MVR) vs. Kältemittel-Wärmepumpe und Carnot-COP-Kennfeld</h2>
+        <p>In der industriellen Verfahrenstechnik erreicht die <strong>mechanische Br&uuml;denverdichtung (<code>MVR</code>)</strong> durch direkte Kompression von reinem Wasserdampf (<code>R718</code>) &uuml;ber kleine Druckverh&auml;ltnisse (<code>&Pi; = 1,25 bis 1,50</code>) Leistungszahlen von <code>COP<sub>MVR</sub> = 10 bis 18</code>. Warum l&auml;sst sich feuchte Gew&auml;chshausluft dennoch nicht wirtschaftlich direkt in einem offenen MVR-Radialverdichter komprimieren? Bei <code>19,5 &deg;C</code> besteht die Kulturraumluft zu <strong><code>98,8 Massenprozent</code> aus nicht kondensierbarer Trockenluft</strong> (`N₂`, `O₂`, `Ar`, `CO₂`), w&auml;hrend ges&auml;ttigter Wasserdampf bei <code>15 &deg;C</code> ein gigantisches spezifisches Volumen von <code>v<sub>g</sub> = 77,9 m<sup>3</sup>&middot;kg<sup>&minus;1</sup></code> aufweist. Eine direkte Luftkompression w&uuml;rde &uuml;ber <code>95 %</code> der Wellenarbeit in die nutzlose Verdichtung von Stickstoff stecken.</p>
+        <p>Im Unterglasgartenbau kommt die echte MVR-Technologie daher gezielt in <strong>zweistufigen Vakuum-Membran-Sorptionsanlagen</strong> zum Einsatz (isotherme Luftentfeuchtung an hygroskopischer <code>LiCl</code>- oder <code>CaCl<sub>2</sub></code>-Sole mit anschlie&szlig;ender zentraler Vakuum-Br&uuml;denverdichtung der ausgetriebenen Reindampfphase bei <code>8 bis 12 kPa</code>), w&auml;hrend f&uuml;r kompakte dezentrale und zentrale Luftbehandlungsger&auml;te <strong>geschlossene Naturk&auml;ltemittel-W&auml;rmepumpen (<code>R290</code> Propan mit <code>GWP = 3</code> oder <code>R1234ze(E)</code>)</strong> dominieren. Propan besitzt bei <code>6,5 &deg;C</code> ein fast <code>1.000-fach</code> kleineres Dampfvolumen (<code>0,080 m<sup>3</sup>&middot;kg<sup>&minus;1</sup></code>) und hebt die Verdampferenthalpie gem&auml;&szlig; erstem und zweitem Hauptsatz auf nutzbares Heiztemperaturniveau:</p>
+        <div class="formula-box">
+          Q&#775;<sub>cond</sub> = Q&#775;<sub>evap</sub> + P<sub>el</sub>, \qquad COP<sub>HP</sub> = (Q&#775;<sub>cond</sub>)/(P<sub>el</sub>) = η<sub>ex</sub> (T<sub>sink</sub>)/(T<sub>sink</sub> - T<sub>source</sub>)
+        </div>
+        <p>Mit den absoluten Kelvin-Temperaturen <code>T<sub>sink</sub></code> und <code>T<sub>source</sub></code> sowie einem realen exergetischen Carnot-G&uuml;tegrad von <code>&eta;<sub>ex</sub> = 0,55</code> (Schrauben-, Scroll- oder Turboverdichter inkl. Plattenw&auml;rmetauscher-Grädigkeit) entscheidet bei konstanter frostfreier Verdampfung (<code>T<sub>source</sub> = 6,5 &deg;C = 279,65 K</code>) allein die <strong>Vorlauftemperatur des Heiznetzes</strong> &uuml;ber die Wirtschaftlichkeit gegen&uuml;ber dem Strom-Gas-Preisverh&auml;ltnis (<em>Spark Spread</em>):</p>
+        <ul>
+          <li><strong>Altbau-Hochtemperaturnetz (<code>58 / 45 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 61,0 &deg;C = 334,15 K</code>, Hub <code>54,5 K</code>):</strong> <code>COP<sub>HP</sub> = 3,37</code>. Bei hohen Strompreisen frisst der gro&szlig;e Temperaturhub einen erheblichen Teil des Brennstoffvorteils auf.</li>
+          <li><strong>Niedertemperatur-Rohrschiene &amp; Tagesspeicher (<code>45 / 35 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 48,0 &deg;C = 321,15 K</code>, Hub <code>41,5 K</code>):</strong> <code>COP<sub>HP</sub> = 4,26</code> &mdash; der wirtschaftliche Auslegungspunkt moderner Venlo-Betriebe mit gro&szlig;volumigen <code>51-mm</code>-Rohrschienen und <code>35-mm</code>-Wachstumsrohren.</li>
+          <li><strong>Direkte Niedrigst-Hub-Luftnacherwärmung (<code>35 / 28 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 38,0 &deg;C = 311,15 K</code>, Hub <code>31,5 K</code>):</strong> <code>COP<sub>HP</sub> = 5,43</code> &mdash; bis zu <strong><code>38 %</code> geringerer Verdichterstrombedarf</strong> pro Tonne abgeschiedenem Transpirationswasser!</li>
+        </ul>
+      </section>
+
+      <div class="callout-card">
+        <h3 style="margin: 0 0 8px 0; font-family: 'Outfit', sans-serif; font-size: 1.2rem; color: #34d399;">🏛️ Interaktive Planungswerkzeuge: Fördermittel-Navigator (30–60 %) &amp; Mollier-h-x-Rechner</h3>
+        <p style="margin: 0 0 14px 0; font-size: 0.94rem; color: #e2e8f0;">Simulieren Sie die exakte Zuschussquote Ihrer Investition im Rahmen der <strong>Bundesf&ouml;rderung Energie- und Ressourceneffizienz im Gartenbau (<code>BMLEH / BLE Modul 4</code>: <code>40 %</code> bis <code>60 %</code> f&uuml;r Junglandwirte)</strong> sowie internationaler Programme (<code>NL EG/SDE++</code>, <code>USDA REAP</code>, <code>JP MAFF</code>, <code>KR MAFRA</code>) und pr&uuml;fen Sie Ihre <code>h-x</code>-Zustandspunkte live:</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: #10b981; color: #052e16; font-weight: 800; font-size: 0.9rem; text-decoration: none;">🏛️ Fördermittel- &amp; BLE-Zuschuss-Navigator (30–60 %) öffnen →</a>
+          <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 700; font-size: 0.9rem; text-decoration: none;">💧 Mollier-h-x-Entfeuchtungsrechner starten →</a>
+          <a href="/tools/semi-closed-greenhouse-atu-mollier-simulator.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(56, 189, 248, 0.5); color: #cbd5e1; font-weight: 600; font-size: 0.9rem; text-decoration: none;">🌬️ Halbgeschlossener ATU-Klimakorridor-Simulator →</a>
+        </div>
+      </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Aerodynamik der Unterrinnen-Folienschläuche und Kondensat-Wasserhygiene</h2>
+        <p>Damit der Umluftvolumenstrom von <code>11,2 m<sup>3</sup>&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code> &uuml;ber Rinnenl&auml;ngen von <code>80 bis 120 m</code> keine horizontalen Temperaturgradienten gr&ouml;&szlig;er <code>&plusmn;1,2 K</code> erzeugt, erfolgt die Lufteinbringung &uuml;ber laserperforierte <code>350- bis 450-mm</code>-LDPE-Folienschl&auml;uche (<em>Schlauchbel&uuml;ftung</em>) direkt unterhalb der h&auml;ngenden Substrat-Kulturrinnen:</p>
+        <ul>
+          <li><strong>Degressives Lochbild gegen statischen Druckrückgewinn:</strong> Da die Strömungsgeschwindigkeit im Schlauch zum Giebelende hin abnimmt und dynamischer Druck in statischen Druck umgewandelt wird, muss der freie Ausblasquerschnitt vom Ventilatorstutzen (<code>&Delta;p<sub>stat</sub> = 110 bis 140 Pa</code>) zum Enddeckel um <code>14 % bis 18 %</code> gestaffelt reduziert werden. So bleibt die Luftverteilung auf <code>&plusmn;4 %</code> homogen bei einer spezifischen Ventilatorleistung von <code>SFP &le; 785 J&middot;m<sup>&minus;3</sup></code> (<code>24,4 kW<sub>el</sub>&middot;ha<sup>&minus;1</sup></code>).</li>
+          <li><strong>Zugfreie Bestandesdurchströmung &amp; Wurzelzonenschutz:</strong> Ausblasöffnungen auf der <code>4-Uhr</code>- und <code>8-Uhr</code>-Position mischen die aufbereitete Trockenluft unmittelbar mit der warmen Konvektionswalze der <code>51-mm</code>-Rohrschiene und halten die Luftbewegung im unteren Blattbereich auf physiologisch optimalen <code>0,12 bis 0,22 m&middot;s<sup>&minus;1</sup></code> ohne Abk&uuml;hlung der Steinwollmatten.</li>
+          <li><strong>Salzfreie Gießwasser-Rückgewinnung (<code>1.620 m<sup>3</sup>&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code>):</strong> Das anfallende Kondensat besitzt Destillatqualit&auml;t (<code>EC &lt; 0,03 dS&middot;m<sup>&minus;1</sup></code>, <code>Na<sup>+</sup> &lt; 0,05 mmol&middot;L<sup>&minus;1</sup></code>). Um phytotoxische Kupferionen-Ausl&ouml;sung (Grenzwert <code>&lt; 0,15 mg&middot;L<sup>&minus;1</sup></code> im geschlossenen Rezirkulationssystem) auszuschlie&szlig;en, sind Verdampferregister zwingend in <strong>Edelstahl (<code>AISI 316L</code>) oder epoxidbeschichteter Ausführung</strong> mit nachgeschalteter <code>UV-C</code>-Entkeimung (<code>60 mJ&middot;cm<sup>&minus;2</sup></code> bei <code>254 nm</code>) auszuführen.</li>
+        </ul>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 1,0-ha-Investitionsrechnung, CO2-Preis-Hebel &amp; Fördermittel-Amortisation (GartMstrV § 4)</h2>
+        <p>Für die kaufm&auml;nnische Investitionspr&uuml;fung betrachten wir eine schl&uuml;sselfertige <strong><code>700-kW<sub>th</sub></code>-R290-W&auml;rmepumpen-Entfeuchtungsanlage mit Plattenrekuperatoren, Unterrinnen-Schlauchsystem und Schichtenspeicher-Einbindung</strong> für <code>1,0 ha</code> Rispen-Tomaten mit Brutto-Investitionskosten von <strong><code>CAPEX<sub>0</sub> = 420.000 EUR&middot;ha<sup>&minus;1</sup></code></strong> (<code>42,00 EUR&middot;m<sup>&minus;2</sup></code>).</p>
+        <p>Bei <code>3.400</code> Jahresvollbenutzungsstunden und einer realen System-Jahresarbeitszahl von <code>SPF<sub>sys</sub> = 4,10</code> (inklusive EC-Ventilatoren und Umw&auml;lzpumpen) speist die Anlage <code>1.850 MWh<sub>th</sub>&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code> R&uuml;ckgewinnungsw&auml;rme ins Heiznetz ein und substituiert unter Einschluss der vermiedenen Firstl&uuml;ftungsverluste <strong><code>2.120 MWh<sub>Hs</sub>&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code> Erdgas</strong> (Kesselnutzungsgrad <code>94 %</code>) bei einem elektrischen Aufwand von <code>451,2 MWh<sub>el</sub>&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code>. Am Referenzstandort **N&uuml;rnberg-Knoblauchsland (Bayern)** (Erdgas inkl. <code>BEHG / EU-ETS-2</code>-CO₂-Bepreisung <code>78,00 EUR/MWh</code>; entlasteter Landwirtschafts-/Wärmepumpenstromtarif <code>165,00 EUR/MWh<sub>el</sub></code>) ergibt sich folgende Jahresrechnung:</p>
+        <ul>
+          <li><strong>Eingesparte Erdgas- &amp; CO<sub>2</sub>-Abgabekosten:</strong> <code>2.120 MWh &times; 78,00 EUR = +165.360 EUR&middot;a<sup>&minus;1</sup></code> (Netto-Treibhausgasreduktion <strong><code>284 t CO<sub>2</sub>&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code></strong> im aktuellen Strommix bzw. <code>428 t CO<sub>2</sub>&middot;a<sup>&minus;1</sup></code> mit Grünstrom-PPA / Eigen-PV).</li>
+          <li><strong>Strom- und Wartungsaufwand der Wärmepumpe:</strong> <code>451,2 MWh<sub>el</sub> &times; 165,00 EUR = &minus;74.448 EUR&middot;a<sup>&minus;1</sup></code> Strom zuz&uuml;glich <code>&minus;4.912 EUR&middot;a<sup>&minus;1</sup></code> Wartung/Dichtheitsprüfung &rArr; <strong>reiner Energiekosten-Überschuss <code>&Delta;CF<sub>Energie</sub> = +86.000 EUR&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code></strong>.</li>
+          <li><strong>Pflanzenbaulicher Mehrdeckungsbeitrag (<code>CO<sub>2</sub></code>-Erhalt auf <code>900 ppm</code>, <code>1.620 m<sup>3</sup></code> Reinstwasser &amp; <em>Botrytis</em>-Vermeidung):</strong> Konservativ bewertet mit <code>+24.000 EUR&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code> steigt der <strong>gesamte jährliche Rückfluss auf <code>&Delta;CF<sub>Gesamt</sub> = +110.000 EUR&middot;ha<sup>&minus;1</sup>&middot;a<sup>&minus;1</sup></code></strong> (im maritimen **Westland NL** dank `3.850 h/a` rund `118.500 EUR/a`; in **Tsukuba JP** gegen `A-Schweröl` rund `103.000 EUR/a`).</li>
+        </ul>
+        <p>Mit der nicht r&uuml;ckzahlbaren Investitionszuschussquote <code>g &isin; [0; 0,60]</code>, dem realen Kalkulationszinssatz <code>r = 6,0 %</code> und einer Nutzungsdauer von <code>N = 15 Jahren</code> (Rentenbarwertfaktor <code>9,71225</code>) folgen Kapitalwert (<code>NPV</code>) und exakte dynamische Amortisationsdauer (<code>DPP</code>):</p>
+        <div class="formula-box">
+          NPV(g, r, N) = -(1 - g) CAPEX<sub>0</sub> + ∑<sub>t=1</sub><sup>N</sup> (Δ CF<sub>t</sub>)/((1 + r)<sup>t</sup>), \qquad DPP = \fracln\!(\dfracΔ CFΔ CF - r (1 - g) CAPEX<sub>0</sub>)ln(1 + r)
+        </div>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>Förderstufe &amp; Referenzprogramm</th>
+              <th>Eigen-CAPEX nach Zuschuss (<code>(1&minus;g)&middot;CAPEX<sub>0</sub></code>)</th>
+              <th>Dynamische Amortisation (Nur Energie <code>86 T&euro;/a</code>)</th>
+              <th>Dynamische Amortisation (Gesamt <code>110 T&euro;/a</code>)</th>
+              <th>15-Jahres-Kapitalwert NPV (Gesamt, <code>r = 6 %</code>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong><code>g = 0 %</code> Ungeförderte Referenzinvestition</strong></td>
+              <td><code>420.000 EUR&middot;ha<sup>&minus;1</sup></code></td>
+              <td><code>5,95 Jahre</code></td>
+              <td><code>4,47 Jahre</code></td>
+              <td><code>+648.348 EUR</code></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 30 %</code> Basis-Modernisierung / NL <code>EG + EIA</code></strong></td>
+              <td><code>294.000 EUR&middot;ha<sup>&minus;1</sup></code></td>
+              <td><code>3,94 Jahre</code></td>
+              <td><code>3,00 Jahre</code></td>
+              <td><code>+774.348 EUR</code></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 40 %</code> Deutschland <code>BMLEH / BLE</code> Modul 4 Regelsatz</strong></td>
+              <td><code>252.000 EUR&middot;ha<sup>&minus;1</sup></code></td>
+              <td><code>3,32 Jahre</code></td>
+              <td><strong><code>2,54 Jahre</code></strong></td>
+              <td><strong><code>+816.348 EUR</code></strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 50 %</code> Japan <code>MAFF</code> Grünstrategie / US <code>USDA REAP</code></strong></td>
+              <td><code>210.000 EUR&middot;ha<sup>&minus;1</sup></code></td>
+              <td><code>2,72 Jahre</code></td>
+              <td><strong><code>2,09 Jahre</code></strong></td>
+              <td><strong><code>+858.348 EUR</code></strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 60 %</code> Junglandwirte-Bonus / Kumulierte Landesförderung</strong></td>
+              <td><code>168.000 EUR&middot;ha<sup>&minus;1</sup></code></td>
+              <td><code>2,14 Jahre</code></td>
+              <td><strong><code>1,65 Jahre</code></strong></td>
+              <td><strong><code>+900.348 EUR</code></strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Die Kapitalwerttabelle unterstreicht den zentralen Auslegungsgrundsatz moderner Meisterbetriebe: **Die Grundlast-Dimensionierung der Entfeuchtungswärmepumpe auf `55 bis 75 W_th·m⁻²` (`650–750 kW_th·ha⁻¹`) sichert über `3.200` Jahresvollbenutzungsstunden und deckt rund `70 %` der Jahresheizarbeit**, während der bestehende Spitzenlastkessel oder Biomasse-/P2H-Puffer lediglich die seltenen strengen Frostspitzen übernimmt. In Kombination mit der <code>40-%</code>-Bundesförderung verkürzt sich die dynamische Kapitalrückflusszeit auf knapp zweieinhalb Jahre.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Häufig gestellte Ingenieurfragen (Praxis-FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F1: Warum vernichtet die klassische Firstlüftungs-Entfeuchtung (Mindestrohr-Lüftungsheizung) im Winter über 750 kW Heizleistung pro Hektar?</strong><br>Bei einer Transpirationsrate von 600 kg/h in einem 1,0 ha großen Tomaten-Venlo-Gewächshaus stecken rund 2.450 kJ/kg (408,3 kW) latente Verdampfungsenthalpie im Wasserdampf der Raumluft. Öffnet man bei +2,0 °C Außentemperatur den Schirmspalt und die Firstlüftung, entweichen nicht nur diese 408,3 kW Latenzwärme ungenutzt ins Freie, sondern es müssen zusätzlich rund 20,35 kg/s kalte Außenluft auf 19,5 °C erwärmt werden (358,3 kW sensibler Lüftungsverlust, zusammen 766,6 kW/ha) – bei gleichzeitigem Verlust der technischen CO2-Anreicherung von 900 ppm.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F2: Weshalb kombiniert man im halbgeschlossenen Gewächshaus einen sensiblen Plattenrekuperator mit einer R290-Wärmepumpe statt offener mechanischer Brüdenverdichtung (MVR)?</strong><br>Während reine Wasserdampf-Brüdenverdichter (MVR) in Vakuum-Sole-Regeneratoren theoretische Leistungszahlen von 8 bis 14 erreichen, besteht feuchte Gewächshausluft bei 19,5 °C zu 98,8 Massenprozent aus nicht kondensierbarer Trockenluft und Wasserdampf besitzt bei 15 °C ein enormes spezifisches Volumen von 77,9 m3/kg. Ein vorgeschalteter Polypropylen-Gegenstrom-Plattenwärmetauscher (68 % Rückwärmzahl) übernimmt die sensible Vorkühlung und Nacherwärmung passiv, sodass am Kältemittelverdampfer über 77 % der Kälteleistung direkt in latente Kondensation fließen und die spezifische Entfeuchtungsleistung (SMER) von 2,55 auf 3,67 bis 4,99 kg/kWh_el steigt.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F3: Wie stark beeinflusst die Heizwasser-Vorlauftemperatur den Wärmepumpen-COP und die jährlichen Stromkosten?</strong><br>Gemäß der exergetischen Carnot-Beziehung COP_HP = eta_ex * T_Senke / (T_Senke - T_Quelle) mit Gütegrad eta_ex = 0,55 und Verdampfung bei 6,5 °C (279,65 K) begrenzt ein Hochtemperatur-Rohrschienennetz mit 58/45 °C (Kondensation 61 °C, Temperaturhub 54,5 K) den COP_HP auf 3,37. Durch Absenkung auf ein Niedertemperaturnetz mit 45/35 °C und Schichtenspeicher (Senke 48 °C, Hub 41,5 K) steigt der COP_HP auf 4,26, und bei direkter 35/28-°C-Luftnachheizung (Senke 38 °C, Hub 31,5 K) auf 5,43 – eine Reduktion des Verdichterstroms um 21 % bis 38 %.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F4: Welche Anforderungen gelten für Unterrinnen-Folienschläuche und wie verkürzen 30 % bis 60 % Investitionszuschüsse die dynamische Amortisation?</strong><br>Die auf 10,2 °C abgekühlte Entfeuchtungsluft muss über Plattenrekuperator und Nachheizregister zwingend auf mindestens 16,5 bis 18,5 °C erwärmt und über laserperforierte LDPE-Unterrinnenschläuche (8 bis 12 m3/m2/h, Austrittsgeschwindigkeit im Bestand unter 0,25 m/s) eingebracht werden, um Wurzelunterkühlung und Blütenendfäule zu vermeiden. Mit 30 % bis 60 % Investitionsförderung (z. B. 40 % BMLEH/BLE Modul 4 in Deutschland, NL EG/EIA oder 50 % MAFF/USDA REAP) sinkt die dynamische Amortisationszeit (6 % Kalkulationszins) von 4,47–5,95 Jahren auf 1,65–3,32 Jahre.</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Wissenschaftliche Literatur &amp; Normen</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">VDI 4645 (2023) &amp; VDI 4670 — Wärmepumpenanlagen für Heizung und Prozesswärme sowie Thermodynamische Stoffwerte feuchter Luft (Mollier-h-x-Berechnung).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / BLE — Richtlinie zur Förderung von Maßnahmen zur Steigerung der Energie- und Ressourceneffizienz im Gartenbau (Modul 4: Wärmepumpen &amp; Entfeuchtungssysteme).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Tantau, H.-J., &amp; Schmidt, U. — <em>Entfeuchtungsstrategien und latente Wärmerückgewinnung in Niedrigenergie-Gewächshäusern (ZINEG-Abschlussberichte)</em>, Leibniz Universität Hannover / HU Berlin.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN EN 378-1:2021 — Kälteanlagen und Wärmepumpen: Sicherheitstechnische Anforderungen an R290-Propan-Großwärmepumpen im Außenaufstellungsbereich.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Verordnung über die Meisterprüfung im Beruf Gärtner/Gärtnerin (GartMstrV §§ 3–4) — Energieökonomische Investitions- und Kapitalwertrechnung im Unterglasbau.</li>
+      </ul>
+    </section>
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 Interaktiver Mollier-h-x-Kondensations- &amp; Wärmepumpen-Enthalpie-Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Berechnen Sie Kondensatmassenstrom, latente Rückgewinnungsleistung (kW) und Wärmepumpen-Nutzwärme direkt anhand von Raumtemperatur, relativer Feuchte und Verdampferaustritt.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/mollier-latent-heat-widget.html" width="380" height="460" loading="lazy" title="Interaktiver Mollier-h-x-Kondensations- und Wärmepumpen-Enthalpie-Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Weiterführende Fachartikel, Kulturleitfäden &amp; Simulatoren (Tsukuba-Funnel)</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Vertiefen Sie die physikalischen Gleichungen dieser Seite mit unseren validierten Ingenieur-Monographien und interaktiven Echtzeit-Rechnern:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Band 72: Mollier-h-x-Psychrometrie &amp; Latenzwärme im halbgeschlossenen Haus →</a>
+    <a href="/articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Band 74: ATU-Klimakorridor &amp; VenloCAD-Systemintegration →</a>
+    <a href="/articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Band 75: ATES-Aquifer-Saisonalspeicher &amp; Großwärmepumpen →</a>
+    <a href="/articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Band 80: Rinnenheizung, Schneelastabtauung &amp; Schirm-Notöffnung →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato VPD &amp; Microclimate Steering Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">💧 Psychrometric Mollier-h-x-Entfeuchtungsrechner →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ Global Agri-Subsidy &amp; BLE / EU / US / JP Fördermittel-Navigator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Gärtnermeister-Kandidat &amp; CEA-Systemingenieur — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Spezialisiert auf Venlo-Gewächshausthermodynamik (DIN V 18599), Mollier-h-x-Psychrometrie, geschlossene Hydroponik-Kreisläufe und präzise Kultursteuerung.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    });
+  </script>
+</body>
+</html>

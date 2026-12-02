@@ -324,7 +324,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
 
     <header class="dir-hero">
         <h1>Complete CEA Engineering Directory &amp; Multilingual Index ({total_urls} Resources)</h1>
-        <p>Unified architectural index of every live biophysical calculator, 3D WebGL parametric greenhouse engine, verified 8-country agricultural grant radar ({grant_count} programs across Federal, State/Province, and Municipal tiers), regional climate benchmark, and multilingual horticultural monograph published by <strong>Inwoovation Lab</strong>.</p>
+        <p>Unified architectural index of every live biophysical calculator, 3D WebGL parametric greenhouse engine, verified 20-country agricultural grant radar ({grant_count} programs across Federal, State/Province, and Municipal tiers), regional climate benchmark, and multilingual horticultural monograph published by <strong>Inwoovation Lab</strong>.</p>
         <label for="dir-live-filter" style="position:absolute;left:-9999px;">Filter all portal pages</label>
         <input type="search" id="dir-live-filter" class="dir-filter" placeholder="Instant filter across all {total_urls} pages (e.g. VPD, BLE, Mollier, BESS, Nürnberg, Strawberry, 飽差, Dampfdruckdefizit)..." autocomplete="off">
         <nav class="dir-pills" aria-label="Directory Categories">

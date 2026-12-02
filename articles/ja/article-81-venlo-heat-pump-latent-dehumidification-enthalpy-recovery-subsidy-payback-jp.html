@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>半閉鎖型フェンロー温室のヒートポンプ潜熱除湿とh-x線図 | Inwoovation</title>
+  <meta name="description" content="半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収の工学設計：モリエ湿り空気線図（h-x線図）収支、機械式蒸気再圧縮（MVR）との比較、COP温度リフト特性、省エネ補助金（30〜60%）NPV投資回収モデルを詳解。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収：h-x線図・COP特性・補助金回収モデル | Inwoovation Lab">
+  <meta property="og:description" content="モリエh-x線図に基づく蒸散潜熱（2,450 kJ/kg）回収、顕熱レキュペレータ併用R290ヒートポンプのCOP温度リフト特性、日欧米30〜60%脱炭素補助金を反映した1.0 ha投資回収解析。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収：湿り空気線図（h-x線図）収支・COP特性・省エネ補助金投資回収モデル",
+      "description": "半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収の工学設計：モリエ湿り空気線図（h-x線図）収支、機械式蒸気再圧縮（MVR）との比較、COP温度リフト特性、省エネ補助金（30〜60%）NPV投資回収モデルを詳解。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 81: ヒートポンプ潜熱除湿とh-x線図エンタルピー回収",
+          "item": "https://inwoovation.com/articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "従来の天窓換気と最低管温制御による冬期除湿が 1.0 ha あたり 750 kW 以上の熱損失を招く理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1.0 ha のトマト群落が毎時 600 kg の水分を蒸散する際、水蒸気には約 2,450 kJ/kg（408.3 kW 相当）の蒸発潜熱が蓄えられています。外気温 +2.0 °C の冬期夜間に保温カーテンの隙間と天窓を開けて換気除湿を行うと、この 408.3 kW の潜熱が全て屋外へ放出されるだけでなく、流入する約 20.35 kg/s の冷たい外気を 19.5 °C まで昇温するために 358.3 kW の顕熱負荷（合計 766.6 kW/ha）が追加発生し、さらに 900 ppm に維持していた施用 CO2 まで流出してしまうためです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "半閉鎖型温室ではなぜ湿り空気の直接機械式蒸気再圧縮（MVR）ではなく、顕熱プレート熱交換器と冷媒ヒートポンプの組み合わせが採用されるのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "純水蒸気や真空吸収液再生器の MVR は理論 COP 8〜14 を達成できますが、19.5 °C の温室内空気は質量の 98.8% が非凝縮性の乾燥空気であり、15 °C 水蒸気の比体積も 77.9 m3/kg と極めて巨大であるため直接圧縮は非効率です。対向流ポリプロピレン製顕熱プレート熱交換器（温度効率 68%）を R290/R1234ze(E) 冷媒蒸発器の前後に配置することで、顕熱の予冷・再熱を無動力で処理でき、蒸発器負荷の 77.8% を潜熱凝縮へ集中させて単位電力除湿量（SMER）を 2.55 から 3.67〜4.99 kg/kWh_el へ高めることができます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "温水暖房回路の送水温度（シンク温度）はヒートポンプの COP と電力コストにどの程度影響しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "カルノー・エクセルギー式 COP_HP = eta_ex * T_sink / (T_sink - T_source)（エクセルギー効率 eta_ex = 0.55、蒸発温度 6.5 °C = 279.65 K）において、従来の高温レール配管 58/45 °C（凝縮 61 °C、温度リフト 54.5 K）では COP_HP が 3.37 に制限されます。一方、低温レール配管および成層蓄熱槽向けの 45/35 °C（凝縮 48 °C、リフト 41.5 K）では COP_HP = 4.26 へ向上し、空調ユニット内の直接再熱コイル 35/28 °C（凝縮 38 °C、リフト 31.5 K）では COP_HP = 5.43 に達し、圧縮機消費電力を 21%〜38% 削減できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "栽培ガター下ポリダクトの吹出設計要件と、30%〜60% の脱炭素補助金による投資回収期間（DPP）短縮効果はどうなりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "蒸発器出口で 10.2 °C まで冷却除湿された空気は、根圏冷却やカルシウム欠乏（尻腐れ果）を防ぐため、必ず顕熱熱交換器と再熱コイルで 16.5〜18.5 °C 以上へ昇温した上で、栽培ガター下のレーザー穿孔 LDPE ダクト（風量 8〜12 m3/m2/h、群落内風速 0.25 m/s 以下）から均一吐出します。経済面では、日欧米韓の設備投資補助金（農水省 50% 補助、独 BLE 40%、米 USDA REAP 50% 等）を活用することで、1.0 ha あたりの割引回収期間（割引率 6%）は補助なしの 4.47〜5.95 年から 1.65〜3.32 年へと劇的に短縮されます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    .callout-card { background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(15, 23, 42, 0.92)); border: 1px solid rgba(16, 185, 129, 0.45); border-radius: 14px; padding: 20px 24px; margin: 26px 0; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">🇯🇵 Vol. 81 • 湿り空気熱力学・潜熱回収ヒートポンプ工学（通算 243 編 三言語完全対称）</span>
+    <h1>半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収：湿り空気線図（h-x線図）収支・COP特性・省エネ補助金投資回収モデル</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 81 Editions:</span>
+  <a href="/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 02, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 読了目安 15 分</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 高気密・多層カーテン型フェンロー温室における「蒸散潜熱パラドックス」</h2>
+        <p>オランダ・ドイツおよび日本の次世代大規模施設園芸において、多連棟フェンロー型ガラス温室（Venlo Greenhouse）の気密化（隙間換気回数 <code>N<sub>50</sub> &lt; 0.75&ndash;1.10 h<sup>&minus;1</sup></code>）と二重・三重保温カーテンの導入が進み、夜間熱貫流率は単層ガラスの <code>U = 6.4 W&middot;m<sup>&minus;2</sup>&middot;K<sup>&minus;1</sup></code> から <code>U<sub>eff</sub> = 2.1&ndash;2.4 W&middot;m<sup>&minus;2</sup>&middot;K<sup>&minus;1</sup></code> まで低減されました。しかし、外皮からの顕熱貫流損失が劇的に減少した結果、<strong>作物群落の蒸散に伴う潜熱（Latent Heat）と水蒸気蓄積</strong> が最大のエネルギー・病害ボトルネックとして浮上しています。二重カーテン閉鎖下では屋根ガラス内面での自然結露除湿が抑制されるため、葉面積指数 <code>LAI = 3.0&ndash;3.5 m<sup>2</sup>&middot;m<sup>&minus;2</sup></code> のトマト・パプリカ群落から放出される水蒸気が栽培空間に滞留し、相対湿度が <code>86%&ndash;92%</code> を超えて飽差が <code>VPD &lt; 0.25 kPa</code> へ崩壊します。これにより木部蒸散流によるカルシウム転流停止（尻腐れ果）および灰色かび病（<em>Botrytis cinerea</em>）の爆発的感染が引き起こされます。</p>
+        <p>従来の慣行制御では、温水暖房管を <code>48&ndash;55 &deg;C</code> の最低管温（Minimum Pipe）に保ちながらカーテンを <code>2%&ndash;5%</code> 隙間開放し、風下側天窓を微開して湿気を屋外へ逃がす「換気暖房除湿（<em>Mindestrohr-L&uuml;ftungsheizung</em>）」が行われてきました。熱力学的に見れば、これは莫大なエネルギー廃棄に他なりません。葉肉細胞から蒸発する水 <code>1.0 kg</code> には約 <strong><code>2,450 kJ&middot;kg<sup>&minus;1</sup></code>（<code>0.681 kWh<sub>th</sub>&middot;kg<sup>&minus;1</sup></code>）の蒸発潜熱</strong> が蓄えられています。室内湿り空気（<code>19.5 &deg;C</code>, <code>84% RH</code>, 絶対湿度 <code>x<sub>in</sub> = 11.91 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）を冬期外気（<code>+2.0 &deg;C</code>, <code>85% RH</code>, <code>x<sub>out</sub> = 3.72 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）と入れ替えると、<code>2,450 kJ&middot;kg<sup>&minus;1</sup></code> の潜熱を全て大気中へ捨てるだけでなく、毎時数万立方メートルの低温外気を室温まで加熱する顕熱損失と、高濃度施用した <code>CO<sub>2</sub></code>（<code>800&ndash;1,000 ppm</code>）の流出損失を同時に被ります。</p>
+        <p>Inwoovation Lab 通算 <code>243</code> 編（英 <code>81</code>・独 <code>81</code>・日 <code>81</code> の完全三言語対称）となる本第 81 巻では、Penman-Monteith 群落蒸散モデルから出発し、<strong>モリエ湿り空気線図（<code>h-x</code> 線図）</strong> による顕熱レキュペレータ併用ヒートポンプ空調ユニット（<code>ATU</code>）の厳密状態点収支、<strong>機械式蒸気再圧縮（<code>MVR</code>）</strong> と自然冷媒 <code>R290</code> 蒸気圧縮ヒートポンプの熱力学的比較、カルノー温度リフトに基づく <code>COP</code> 感度モデル、そしてドイツ（ニュルンベルク近郊 Knoblauchsland）・オランダ（Westland）・日本（茨城県つくば・北関東）の <code>1.0 ha</code> トマト温室における <code>30%&ndash;60%</code> 省エネ・脱炭素補助金を組み込んだ正味現在価値（<code>NPV</code>）および割引投資回収期間（<code>DPP</code>）を体系的に導出します。</p>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 群落蒸散質量流束（Penman-Monteith）と天窓換気パージの定量損失構造</h2>
+        <p>半閉鎖型フェンロー温室における床面積あたりの群落蒸散質量流束 <code>&dot;m<sub>trans</sub></code>（<code>kg&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>）は、日射・補光 LED・温水レール管からの長波放射を統合した群落純放射量 <code>R<sub>n,c</sub></code>、葉面境界層抵抗 <code>r<sub>b</sub></code>、および気孔抵抗 <code>r<sub>s</sub></code> を結ぶ Penman-Monteith 式によって支配されます：</p>
+        <div class="formula-box">
+          m&#775;<sub>trans</sub> = (1)/(λ<sub>v</sub>) · \fracΔ (R<sub>n,c</sub> - G<sub>c</sub>) + ρ<sub>a</sub> c<sub>p,a</sub> · LAI · \dfracVPDr<sub>b</sub>Δ + γ (1 + \dfracr<sub>s</sub>r<sub>b</sub>)
+        </div>
+        <p>ここで水の蒸発潜熱 <code>&lambda;<sub>v</sub> &approx; 2,453 kJ&middot;kg<sup>&minus;1</sup></code>（<code>20 &deg;C</code> 時点、標準設計基準値 <code>2,450 kJ&middot;kg<sup>&minus;1</sup></code>）、飽和水蒸気圧曲線の勾配 <code>&Delta; = 140.8 Pa&middot;K<sup>&minus;1</sup></code>（<code>19.5 &deg;C</code>）、乾湿計定数 <code>&gamma; &approx; 66.1 Pa&middot;K<sup>&minus;1</sup></code>（大気圧 <code>p<sub>atm</sub> = 101,325 Pa</code>）です。日射ゼロの夜間でも、気孔の暗期不完全閉鎖と暖房管からの対流・放射受熱により、ハイワイヤ誘引トマト（<code>LAI = 3.2</code>）は <code>35&ndash;50 g&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code> の夜間蒸散を継続します。さらに日の出前後のカーテン閉鎖時間帯、冬期曇天日、あるいは遮光・保温カーテン閉鎖下の冬期 LED 補光栽培（<code>200&ndash;240 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>）では、除湿設計基準負荷として <strong><code>&dot;m<sub>trans,design</sub> = 60.0 g&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code></strong>（<code>1.667 &times; 10<sup>&minus;5</sup> kg&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></code>）が発生します。</p>
+        <p>商業標準規模である <strong><code>1.0 ha</code>（<code>10,000 m<sup>2</sup></code>）フェンロー区画</strong> に換算すると、毎時 <code>&dot;M<sub>trans</sub> = 600 kg<sub>H2O</sub>&middot;h<sup>&minus;1</sup> = 0.1667 kg&middot;s<sup>&minus;1</sup></code> の水蒸気が発生し、その保有潜熱流束は実に以下の値に達します：</p>
+        <div class="formula-box">
+          Q&#775;<sub>lat,canopy</sub> = M&#775;<sub>trans</sub> · λ<sub>v</sub> = 0.1667 kg·s<sup>-1</sup> × 2,450 kJ·kg<sup>-1</sup> = 408.3 kW<sub>th</sub>·ha<sup>-1</sup> (40.8 W·m<sup>-2</sup>)
+        </div>
+        <p>この <code>600 kg&middot;h<sup>&minus;1</sup></code> の水分を従来の天窓換気で排出する場合、室内（<code>19.5 &deg;C</code>, <code>84.0% RH</code>, <code>x<sub>in</sub> = 11.91 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）と冬期外気（<code>+2.0 &deg;C</code>, <code>85.0% RH</code>, <code>x<sub>out</sub> = 3.72 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）の絶対湿度差から必要乾燥空気換気量は <code>&dot;m<sub>a,purge</sub> = 0.1667 / (0.01191 &minus; 0.00372) = 20.35 kg<sub>da</sub>&middot;s<sup>&minus;1</sup></code>（約 <code>61,050 m<sup>3</sup>&middot;h<sup>&minus;1</sup></code>）となります。流入外気を <code>&Delta;T = 17.5 K</code> 昇温する顕熱損失 <code>358.3 kW<sub>th</sub></code> が潜熱放出 <code>408.3 kW<sub>th</sub></code> に加算され、<strong><code>1.0 ha</code> あたり合計 <code>766.6 kW<sub>th</sub></code>（<code>76.7 W&middot;m<sup>&minus;2</sup></code>）ものエンタルピー損失</strong> が除湿のためだけに費やされているのです。</p>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. モリエ湿り空気線図（h-x線図）収支と顕熱レキュペレータ併用蒸発器モデル</h2>
+        <p>欧州・日本の空調熱力学規約（<strong>モリエ <code>h-x</code> 線図</strong>、<code>DIN 4108</code> / <code>VDI 4670</code> / 空気調和・衛生工学会基準、<code>0.0 &deg;C</code> の乾き空気と液水を基準）において、セルシウス温度 <code>T</code> および相対湿度 <code>&phi; &isin; [0,1]</code> における絶対湿度 <code>x</code>（<code>kg<sub>v</sub>&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）と比エンタルピー <code>h</code>（<code>kJ&middot;kg<sub>da</sub><sup>&minus;1</sup></code>）は次式で厳密に定義されます：</p>
+        <div class="formula-box">
+          x = 0.62198 (\varphi p<sub>sat</sub>(T))/(p<sub>atm</sub> - \varphi p<sub>sat</sub>(T)), \qquad h(T, x) = c<sub>p,a</sub> T + x (r<sub>0</sub> + c<sub>p,v</sub> T)
+        </div>
+        <p>ここで Magnus-Tetens 飽和水蒸気圧は <code>p<sub>sat</sub>(T) = 610.78 &middot; exp[17.2694 T / (T + 237.29)]</code>（<code>Pa</code>）、乾き空気定圧比熱 <code>c<sub>p,a</sub> = 1.006 kJ&middot;kg<sub>da</sub><sup>&minus;1</sup>&middot;K<sup>&minus;1</sup></code>、<code>0 &deg;C</code> 蒸発潜熱 <code>r<sub>0</sub> = 2,501 kJ&middot;kg<sub>v</sub><sup>&minus;1</sup></code>、水蒸気定圧比熱 <code>c<sub>p,v</sub> = 1.86 kJ&middot;kg<sub>v</sub><sup>&minus;1</sup>&middot;K<sup>&minus;1</sup></code> です。露点以下に保たれた親水性フィン付き蒸発器コイルを乾き空気質量流量 <code>&dot;m<sub>a</sub></code>（<code>kg<sub>da</sub>&middot;s<sup>&minus;1</sup></code>）が通過するとき、凝縮除湿水量 <code>&dot;m<sub>cond</sub></code> と蒸発器吸熱量 <code>&dot;Q<sub>evap</sub></code> は以下の収支式に従います：</p>
+        <div class="formula-box">
+          m&#775;<sub>cond</sub> = m&#775;<sub>a</sub> (x<sub>in</sub> - x<sub>out</sub>), \qquad Q&#775;<sub>evap</sub> = m&#775;<sub>a</sub> [(h<sub>in</sub> - h<sub>out</sub>) - (x<sub>in</sub> - x<sub>out</sub>) c<sub>p,w</sub> T<sub>cond</sub>]
+        </div>
+        <p><code>1.0 ha</code> 区画で <code>&dot;m<sub>cond</sub> = 600 kg&middot;h<sup>&minus;1</sup></code>（<code>0.1667 kg&middot;s<sup>&minus;1</sup></code>）を除湿する最新鋭 <strong>対向流ポリプロピレン製顕熱プレート熱交換器（温度効率 <code>&epsilon;<sub>rec</sub> = 68%</code>）＋ ヒートポンプ蒸発器ユニット（<code>ATU</code>）</strong> の 4 状態点を追跡します：</p>
+        <ul>
+          <li><strong>状態 1（温室還気・吸込空気）：</strong> <code>T<sub>1</sub> = 19.5 &deg;C</code>, <code>&phi;<sub>1</sub> = 84.0%</code>（<code>p<sub>sat</sub> = 2,266.7 Pa</code>, <code>VPD = 0.36 kPa</code>, 露点 <code>T<sub>dp,1</sub> = 16.7 &deg;C</code>）。絶対湿度 <code>x<sub>1</sub> = 11.91 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>、比エンタルピー <code>h<sub>1</sub> = 49.84 kJ&middot;kg<sub>da</sub><sup>&minus;1</sup></code>。</li>
+          <li><strong>状態 1a（顕熱レキュペレータ予冷出口）：</strong> 温かい還気が蒸発器出口の低温空気とプレートを介して熱交換し、圧縮機動力を一切使わずに <code>T<sub>1a</sub> = 13.2 &deg;C</code>, <code>h<sub>1a</sub> = 43.50 kJ&middot;kg<sub>da</sub><sup>&minus;1</sup></code> まで予冷されます（<code>235.4 kW<sub>th</sub></code> の無動力顕熱回収）。</li>
+          <li><strong>状態 2（蒸発器コイル出口）：</strong> 冷媒蒸発温度 <code>T<sub>evap</sub> = 6.5 &deg;C</code>（コイル表面 ADP <code>8.8 &deg;C</code>, バイパスファクタ <code>BF = 0.12</code>）により飽和線に沿って <code>T<sub>2</sub> = 10.2 &deg;C</code>, <code>&phi;<sub>2</sub> = 96.0%</code> まで冷却除湿され、<code>x<sub>2</sub> = 7.42 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>, <code>h<sub>2</sub> = 28.96 kJ&middot;kg<sub>da</sub><sup>&minus;1</sup></code> に到達します。単位乾き空気あたり除湿量は <strong><code>&Delta;x = 4.49 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code></strong> となり、必要循環風量は <code>&dot;m<sub>a</sub> = 37.13 kg<sub>da</sub>&middot;s<sup>&minus;1</sup></code>（<code>111,850 m<sup>3</sup>&middot;h<sup>&minus;1</sup></code>、床面積あたり <strong><code>11.2 m<sup>3</sup>&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code></strong>）と定まります。</li>
+          <li><strong>状態 3（再熱後ガター下ポリダクト給気）：</strong> レキュペレータ高温側を通過して <code>10.2 &deg;C</code> から <code>16.5 &deg;C</code> へ自動再熱された後、温水トリムコイルで <code>T<sub>3</sub> = 19.5 &deg;C</code>, <code>x<sub>3</sub> = 7.42 g&middot;kg<sub>da</sub><sup>&minus;1</sup></code>（<code>&phi;<sub>3</sub> = 52.3%</code>, <code>VPD = 1.08 kPa</code>）に整えられ、ドラフト障害ゼロで株元下へ供給されます。</li>
+        </ul>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>除湿・熱回収アーキテクチャ（<code>1.0 ha</code>, <code>600 kg&middot;h<sup>&minus;1</sup></code>）</th>
+              <th>蒸発器冷却負荷 (<code>&dot;Q<sub>evap</sub></code>)</th>
+              <th>コイル潜熱比率 (<code>1 &minus; SHR</code>)</th>
+              <th>圧縮機電力 (<code>COP<sub>HP</sub> = 4.26</code>)</th>
+              <th>凝縮器温水回収熱 (<code>&dot;Q<sub>cond</sub></code>)</th>
+              <th>除湿効率 (<code>SMER<sub>comp</sub></code>)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>天窓換気パージ + ボイラ</strong>（従来開放方式）</td>
+              <td><code>0 kW</code>（屋外放出）</td>
+              <td><code>0%</code> 回収</td>
+              <td><code>0 kW<sub>el</sub></code>（<code>766.6 kW<sub>th</sub></code> 燃料損失）</td>
+              <td><code>0 kW<sub>th</sub></code></td>
+              <td>純損失: <code>&minus;1.28 kWh<sub>th</sub>&middot;kg<sup>&minus;1</sup></code></td>
+            </tr>
+            <tr>
+              <td><strong>単独ヒートポンプ方式</strong>（顕熱交換器なし）</td>
+              <td><code>768.2 kW<sub>th</sub></code></td>
+              <td><code>54.0%</code> 潜熱</td>
+              <td><code>235.6 kW<sub>el</sub></code></td>
+              <td><code>1,003.8 kW<sub>th</sub></code></td>
+              <td><code>2.55 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></td>
+            </tr>
+            <tr>
+              <td><strong>顕熱レキュペレータ + HP</strong>（<code>68%</code> HX + <code>48 &deg;C</code> 凝縮）</td>
+              <td><code>532.8 kW<sub>th</sub></code></td>
+              <td><code>77.8%</code> 潜熱</td>
+              <td><code>163.4 kW<sub>el</sub></code></td>
+              <td><code>696.2 kW<sub>th</sub></code> (<code>+235.4 kW</code> HX)</td>
+              <td><strong><code>3.67 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></strong></td>
+            </tr>
+            <tr>
+              <td><strong>レキュペレータ + 低リフトHP</strong>（<code>68%</code> HX + <code>38 &deg;C</code> 凝縮）</td>
+              <td><code>532.8 kW<sub>th</sub></code></td>
+              <td><code>77.8%</code> 潜熱</td>
+              <td><code>120.3 kW<sub>el</sub></code> (<code>COP<sub>HP</sub> = 5.43</code>)</td>
+              <td><code>653.1 kW<sub>th</sub></code> (<code>+235.4 kW</code> HX)</td>
+              <td><strong><code>4.99 kg&middot;kWh<sub>el</sub><sup>&minus;1</sup></code></strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. 機械式蒸気再圧縮（MVR）と冷媒ヒートポンプの温度リフト・COP数理モデル</h2>
+        <p>化学プラントや食品濃縮装置における <strong>機械式蒸気再圧縮（<code>MVR</code>: Mechanical Vapor Recompression）</strong> は、沸騰蒸発した純水蒸気（<code>R718</code>）をターボブロワで僅かな圧力比（<code>&Pi; = 1.25&ndash;1.50</code>）だけ直接昇圧・凝縮させることで <code>COP<sub>MVR</sub> = 10&ndash;18</code> を実現します。しかし、<code>19.5 &deg;C</code> の温室内空気は質量の <strong><code>98.8%</code> が非凝縮性の乾燥空気</strong> であり、かつ <code>15 &deg;C</code> 飽和水蒸気の比体積は <code>v<sub>g</sub> = 77.9 m<sup>3</sup>&middot;kg<sup>&minus;1</sup></code> と極めて希薄です。したがって温室空調に MVR 原理を適用する場合は、中空糸 PTFE 膜を介して塩化リチウム（<code>LiCl</code>）等の吸湿液で等温除湿した後に <code>8&ndash;12 kPa</code> の真空再生缶で純水蒸気をターボ再圧縮する <strong>液体デシカント真空 MVR システム</strong> が用いられ、一般的な半閉鎖型 ATU では蒸気密度が約 <code>1,000 倍</code> 高い自然冷媒 <strong><code>R290</code>（プロパン, <code>GWP = 3</code>）や <code>R1234ze(E)</code> の閉ループ蒸気圧縮ヒートポンプ</strong> が最適解となります。</p>
+        <p>熱力学第一法則およびカルノー・エクセルギー効率 <code>&eta;<sub>ex</sub></code>（商用スクリュー・インバータスクロール・磁気軸受ターボ機で <code>&eta;<sub>ex</sub> = 0.55</code>）に基づく凝縮熱出力 <code>&dot;Q<sub>cond</sub></code> と成績係数 <code>COP<sub>HP</sub></code> は次式で表されます：</p>
+        <div class="formula-box">
+          Q&#775;<sub>cond</sub> = Q&#775;<sub>evap</sub> + P<sub>el</sub>, \qquad COP<sub>HP</sub> = (Q&#775;<sub>cond</sub>)/(P<sub>el</sub>) = η<sub>ex</sub> (T<sub>sink</sub>)/(T<sub>sink</sub> - T<sub>source</sub>)
+        </div>
+        <p>フィン着霜を防ぐため蒸発温度を <code>T<sub>source</sub> = 6.5 &deg;C</code>（<code>279.65 K</code>）に固定した場合、暖房温水回路の凝縮温度 <code>T<sub>sink</sub></code>（温度リフト <code>&Delta;T<sub>lift</sub></code>）が電力採算性を決定づけます：</p>
+        <ul>
+          <li><strong>高温レール配管モード（送還水 <code>58 / 45 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 61.0 &deg;C = 334.15 K</code>, リフト <code>54.5 K</code>）：</strong> <code>COP<sub>HP</sub> = 3.37</code>。電力単価が重油・ガス単価の <code>3.2 倍</code> を超える地域ではランニングメリットが縮小します。</li>
+          <li><strong>低温レール配管 + 成層蓄熱槽モード（送還水 <code>45 / 35 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 48.0 &deg;C = 321.15 K</code>, リフト <code>41.5 K</code>）：</strong> <code>COP<sub>HP</sub> = 4.26</code>。<code>51 mm</code> レール管と <code>35 mm</code> 群落内成長管を組み合わせた商業フェンロー温室の標準最適設計点です。</li>
+          <li><strong>超低リフト空気再熱モード（送還水 <code>35 / 28 &deg;C</code> &rarr; <code>T<sub>sink</sub> = 38.0 &deg;C = 311.15 K</code>, リフト <code>31.5 K</code>）：</strong> <code>COP<sub>HP</sub> = 5.43</code> に達し、除湿水 1 トンあたりの圧縮機電力を高温配管比で <strong><code>38%</code> 削減</strong> します。</li>
+        </ul>
+      </section>
+
+      <div class="callout-card">
+        <h3 style="margin: 0 0 8px 0; font-family: 'Outfit', sans-serif; font-size: 1.2rem; color: #34d399;">🏛️ 専用シミュレーター連携：日欧米韓 30%〜60% 補助金ナビゲーター &amp; h-x線図除湿計算機</h3>
+        <p style="margin: 0 0 14px 0; font-size: 0.94rem; color: #e2e8f0;">日本の農林水産省『みどりの食料システム戦略・産地生産基盤パワーアップ事業（高効率ヒートポンプ <code>1/2 = 50%</code> 補助）』をはじめ、ドイツ連邦 <code>BMLEH / BLE Modul 4</code>（<code>40%&ndash;60%</code>）、オランダ <code>EG / SDE++</code>、米国 <code>USDA REAP</code>（<code>50%</code>）、韓国 <code>MAFRA</code> スマートファーム省エネ補助金の CAPEX 圧縮効果と、モリエ <code>h-x</code> 線図の凝縮エンタルピー収支をブラウザ上で即座に試算できます：</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: #10b981; color: #052e16; font-weight: 800; font-size: 0.9rem; text-decoration: none;">🏛️ 世界農業補助金・省エネヒートポンプ助成ナビ（30〜60%）を開く →</a>
+          <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1px solid #38bdf8; color: #38bdf8; font-weight: 700; font-size: 0.9rem; text-decoration: none;">💧 モリエ h-x 線図 温室除湿・潜熱回収計算機を開く →</a>
+          <a href="/tools/semi-closed-greenhouse-atu-mollier-simulator.html" style="display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px; background: rgba(56, 189, 248, 0.16); border: 1px solid rgba(56, 189, 248, 0.5); color: #cbd5e1; font-weight: 600; font-size: 0.9rem; text-decoration: none;">🌬️ 半閉鎖型 ATU 空調コリドーシミュレーター →</a>
+        </div>
+      </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 栽培ガター下レーザー穿孔ポリダクト気流設計と凝縮水リサイクル衛生基準</h2>
+        <p>毎時 <code>11.2 m<sup>3</sup>&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup></code> の除湿再熱空気を奥行 <code>80&ndash;120 m</code> の栽培ベンチ全長にわたり温度ムラ <code>&plusmn;1.2 K</code> 以内で均一供給するため、吊り下げ式ロックウール栽培ガター（<em>Rinne</em>）の直下に直径 <code>350&ndash;450 mm</code> のレーザー穿孔 LDPE ポリダクト（<em>Schlauchbel&uuml;ftung</em>）を敷設します：</p>
+        <ul>
+          <li><strong>静圧回復を補正する漸減穿孔ピッチ設計：</strong> ダクト先端へ向かう流速低下に伴う静圧回復（Static Pressure Regain）を打ち消すため、ファン吐出側（静圧 <code>110&ndash;140 Pa</code>）から末端キャップへ向けて単位長さあたりの開口面積を <code>14%&ndash;18%</code> 漸減させ、吐出風量分布を <code>&plusmn;4%</code> 以内、EC ファンの比消費電力 <code>SFP &le; 785 J&middot;m<sup>&minus;3</sup></code>（<code>24.4 kW<sub>el</sub>&middot;ha<sup>&minus;1</sup></code>）に抑えます。</li>
+          <li><strong>根圏保温と葉裏気孔コンダクタンス活性化：</strong> <code>4 時</code> および <code>8 時</code> 方向に配置された吹出孔が床面 <code>51 mm</code> レール管からの上昇暖気プルームを巻き込み、下位葉周辺に <code>0.12&ndash;0.22 m&middot;s<sup>&minus;1</sup></code> の穏やかな微気流を形成して光合成と蒸散を整流します。</li>
+          <li><strong>無ナトリウム蒸留凝縮水の養液再利用（年間 <code>1,620 m<sup>3</sup>&middot;ha<sup>&minus;1</sup></code>）：</strong> 回収される凝縮水は <code>EC &lt; 0.03 dS&middot;m<sup>&minus;1</sup></code> の純水であり、閉鎖型養液栽培の原水として極めて貴重です。裸銅管からの微量銅イオン溶出（<code>0.15 mg&middot;L<sup>&minus;1</sup></code> 超で根傷みリスク）を防ぐため、<strong><code>SUS316L</code> ステンレス管またはエポキシ親水被覆コイル</strong> を指定し、<code>UV-C</code> 殺菌装置（<code>254 nm</code>, 照射量 <code>60 mJ&middot;cm<sup>&minus;2</sup></code>）を経て原水タンクへ還流させます。</li>
+        </ul>
+      </section>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 1.0 ha 国際3拠点ベンチマーク（つくば・Westland・Knoblauchsland）と補助金NPV最適化</h2>
+        <p><code>1.0 ha</code> ハイワイヤトマトフェンロー温室に対する <strong><code>700 kW<sub>th</sub></code> 顕熱レキュペレータ付 R290 ヒートポンプ除湿システム ＋ ガター下ポリダクト ＋ 低温蓄熱槽連系</strong> のターンキー初期投資額を <strong><code>CAPEX<sub>0</sub> = &euro;420,000 ha<sup>&minus;1</sup></code></strong>（約 <code>6,720 万円/ha</code>）として経済性を検証します。年間等価稼働 <code>3,400 時間</code>・システム季節成績係数 <code>SPF<sub>sys</sub> = 4.10</code> において、年間 <code>1,850 MWh<sub>th</sub></code> の回収熱を供給し、換気パージ損失削減を含めてボイラ燃料 <strong><code>2,120 MWh<sub>HHV</sub>&middot;ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></code></strong> を代替（消費電力 <code>451.2 MWh<sub>el</sub>&middot;yr<sup>&minus;1</sup></code>）します。</p>
+        <ul>
+          <li><strong>欧州基準（独 Knoblauchsland / 蘭 Westland）：</strong> 天然ガス＋炭素税（<code>&euro;78.00/MWh</code>）削減額 <code>+&euro;165,360/yr</code> から電力費（<code>&euro;165/MWh<sub>el</sub></code> で <code>&minus;&euro;74,448/yr</code>）と保守費（<code>&minus;&euro;4,912/yr</code>）を差し引いた <strong>純エネルギーキャッシュフローは <code>+&euro;86,000 ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></code></strong>（年間 CO₂ 純削減量 <code>284 t-CO₂/ha</code>）。さらに天窓閉鎖維持による <code>900 ppm CO<sub>2</sub></code> 施用効率向上・灰色かび病削減・純水回収益 <code>+&euro;24,000/yr</code> を加えた <strong>総合キャッシュフローは <code>&Delta;CF = +&euro;110,000 ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></code></strong>（海洋性気候の蘭 **Westland** では稼働 <code>3,850 h/yr</code> により約 <code>+&euro;118,500/yr</code>）に達します。</li>
+          <li><strong>日本基準（茨城県つくば・北関東）：</strong> 冬期の晴天放射冷却夜間・早朝の急激な結露ピークおよび梅雨・秋雨期の多湿環境において A 重油（<code>115 円/L</code> &approx; <code>&euro;74/MWh</code>）を大幅に削減し、高圧季節別時間帯電力と高濃度 <code>CO<sub>2</sub></code> 維持増収を合わせて年間約 <strong><code>1,680 万円/ha</code>（約 <code>&euro;103,000 ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup></code>）</strong> の純便益を創出します。</li>
+        </ul>
+        <p>補助金交付率 <code>g &isin; [0, 0.60]</code>、実質割引率（WACC）<code>r = 6.0%</code>、耐用年数 <code>N = 15 年</code>（年金現価係数 <code>9.71225</code>）における正味現在価値（<code>NPV</code>）と割引投資回収期間（<code>DPP</code>）は以下の通りです：</p>
+        <div class="formula-box">
+          NPV(g, r, N) = -(1 - g) CAPEX<sub>0</sub> + ∑<sub>t=1</sub><sup>N</sup> (Δ CF<sub>t</sub>)/((1 + r)<sup>t</sup>), \qquad DPP = \fracln\!(\dfracΔ CFΔ CF - r (1 - g) CAPEX<sub>0</sub>)ln(1 + r)
+        </div>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>補助金区分および代表的な政策制度</th>
+              <th>実質自己負担額 (<code>(1&minus;g)&middot;CAPEX<sub>0</sub></code>)</th>
+              <th>割引回収期間（省エネ単独 <code>&euro;86k/yr</code>）</th>
+              <th>割引回収期間（増収込総合 <code>&euro;110k/yr</code>）</th>
+              <th>15年 正味現在価値 NPV（総合, <code>r = 6%</code>）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong><code>g = 0%</code> 補助金なし（民間単独投資）</strong></td>
+              <td><code>&euro;420,000 ha<sup>&minus;1</sup></code></td>
+              <td><code>5.95 年</code></td>
+              <td><code>4.47 年</code></td>
+              <td><code>+&euro;648,348</code></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 30%</code> オランダ <code>EG + EIA</code> / EU 標準助成</strong></td>
+              <td><code>&euro;294,000 ha<sup>&minus;1</sup></code></td>
+              <td><code>3.94 年</code></td>
+              <td><code>3.00 年</code></td>
+              <td><code>+&euro;774,348</code></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 40%</code> ドイツ連邦 <code>BMLEH / BLE</code> Modul 4</strong></td>
+              <td><code>&euro;252,000 ha<sup>&minus;1</sup></code></td>
+              <td><code>3.32 年</code></td>
+              <td><strong><code>2.54 年</code></strong></td>
+              <td><strong><code>+&euro;816,348</code></strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 50%</code> 日本 農水省パワーアップ事業 / 米 <code>USDA REAP</code></strong></td>
+              <td><code>&euro;210,000 ha<sup>&minus;1</sup></code></td>
+              <td><code>2.72 年</code></td>
+              <td><strong><code>2.09 年</code></strong></td>
+              <td><strong><code>+&euro;858,348</code></strong></td>
+            </tr>
+            <tr>
+              <td><strong><code>g = 60%</code> 自治体上乗せ・韓国 <code>MAFRA</code>・若手加算</strong></td>
+              <td><code>&euro;168,000 ha<sup>&minus;1</sup></code></td>
+              <td><code>2.14 年</code></td>
+              <td><strong><code>1.65 年</code></strong></td>
+              <td><strong><code>+&euro;900,348</code></strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>設備容量選定の鉄則として、年間数日しか発生しない厳寒期ピーク負荷（<code>220 W<sub>th</sub>&middot;m<sup>&minus;2</sup></code>）に合わせてヒートポンプを過大設計するのではなく、<strong>潜熱除湿負荷と整合するベースロード容量 <code>55&ndash;75 W<sub>th</sub>&middot;m<sup>&minus;2</sup></code>（<code>650&ndash;750 kW<sub>th</sub>&middot;ha<sup>&minus;1</sup></code>）</strong> に絞ることで設備稼働率を <code>3,200 時間/年</code> 以上へ高め、年間熱需要の約 <code>70%</code> を高 COP で賄いつつ <code>2 年前後</code> での高速投資回収を実現できます。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">よくある質問（施設園芸エンジニアリング 実践FAQ）</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: 従来の天窓換気と最低管温制御による冬期除湿が 1.0 ha あたり 750 kW 以上の熱損失を招く理由は何ですか？</strong><br>1.0 ha のトマト群落が毎時 600 kg の水分を蒸散する際、水蒸気には約 2,450 kJ/kg（408.3 kW 相当）の蒸発潜熱が蓄えられています。外気温 +2.0 °C の冬期夜間に保温カーテンの隙間と天窓を開けて換気除湿を行うと、この 408.3 kW の潜熱が全て屋外へ放出されるだけでなく、流入する約 20.35 kg/s の冷たい外気を 19.5 °C まで昇温するために 358.3 kW の顕熱負荷（合計 766.6 kW/ha）が追加発生し、さらに 900 ppm に維持していた施用 CO2 まで流出してしまうためです。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 半閉鎖型温室ではなぜ湿り空気の直接機械式蒸気再圧縮（MVR）ではなく、顕熱プレート熱交換器と冷媒ヒートポンプの組み合わせが採用されるのですか？</strong><br>純水蒸気や真空吸収液再生器の MVR は理論 COP 8〜14 を達成できますが、19.5 °C の温室内空気は質量の 98.8% が非凝縮性の乾燥空気であり、15 °C 水蒸気の比体積も 77.9 m3/kg と極めて巨大であるため直接圧縮は非効率です。対向流ポリプロピレン製顕熱プレート熱交換器（温度効率 68%）を R290/R1234ze(E) 冷媒蒸発器の前後に配置することで、顕熱の予冷・再熱を無動力で処理でき、蒸発器負荷の 77.8% を潜熱凝縮へ集中させて単位電力除湿量（SMER）を 2.55 から 3.67〜4.99 kg/kWh_el へ高めることができます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: 温水暖房回路の送水温度（シンク温度）はヒートポンプの COP と電力コストにどの程度影響しますか？</strong><br>カルノー・エクセルギー式 COP_HP = eta_ex * T_sink / (T_sink - T_source)（エクセルギー効率 eta_ex = 0.55、蒸発温度 6.5 °C = 279.65 K）において、従来の高温レール配管 58/45 °C（凝縮 61 °C、温度リフト 54.5 K）では COP_HP が 3.37 に制限されます。一方、低温レール配管および成層蓄熱槽向けの 45/35 °C（凝縮 48 °C、リフト 41.5 K）では COP_HP = 4.26 へ向上し、空調ユニット内の直接再熱コイル 35/28 °C（凝縮 38 °C、リフト 31.5 K）では COP_HP = 5.43 に達し、圧縮機消費電力を 21%〜38% 削減できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: 栽培ガター下ポリダクトの吹出設計要件と、30%〜60% の脱炭素補助金による投資回収期間（DPP）短縮効果はどうなりますか？</strong><br>蒸発器出口で 10.2 °C まで冷却除湿された空気は、根圏冷却やカルシウム欠乏（尻腐れ果）を防ぐため、必ず顕熱熱交換器と再熱コイルで 16.5〜18.5 °C 以上へ昇温した上で、栽培ガター下のレーザー穿孔 LDPE ダクト（風量 8〜12 m3/m2/h、群落内風速 0.25 m/s 以下）から均一吐出します。経済面では、日欧米韓の設備投資補助金（農水省 50% 補助、独 BLE 40%、米 USDA REAP 50% 等）を活用することで、1.0 ha あたりの割引回収期間（割引率 6%）は補助なしの 4.47〜5.95 年から 1.65〜3.32 年へと劇的に短縮されます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References &amp; Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., van Ooster, B., &amp; Heuvelink, E. (2019). <em>Greenhouse Technology for Controlled Environment Agriculture</em> — Wageningen University &amp; Research.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">農林水産省『みどりの食料システム戦略』施設園芸におけるヒートポンプ導入・ハイブリッド暖房設計ガイドライン（日本施設園芸協会）.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">農研機構（NARO つくば）『次世代施設園芸における半閉鎖型環境制御・ヒートポンプ潜熱除湿と高濃度 CO2 施用マニュアル』.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">VDI 4645 &amp; VDI 4670 — ヒートポンプシステム設計指針および湿り空気熱力学物性（モリエ h-x 線図定式化）.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">EN 378-1:2021 / 高圧ガス保安法 冷凍保安規則 — 自然冷媒 R290（プロパン）および微燃性 A2L 冷媒チラー・ヒートポンプ安全基準.</li>
+      </ul>
+    </section>
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 モリエ h-x 線図 潜熱凝縮・ヒートポンプ回収熱リアルタイムシミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">室温・相対湿度・蒸発器出口露点・ヒートポンプ COP を調整し、除湿凝縮水量と回収潜熱エンタルピー (kW) をこのページ内で直接試算できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/mollier-latent-heat-widget.html" width="380" height="460" loading="lazy" title="モリエ h-x 線図 潜熱凝縮・ヒートポンプ回収熱シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 72: 半閉鎖型温室のモリエ湿り空気線図と潜熱回収物理 →</a>
+    <a href="/articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 74: 半閉鎖型 ATU 空調コリドーと VenloCAD 統合設計 →</a>
+    <a href="/articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 75: ATES 帯水層蓄熱と産業用ヒートポンプ連系 →</a>
+    <a href="/articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 80: フェンロー温室の谷樋融雪ハイドロニクスとカーテン緊急開放 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato VPD &amp; Microclimate Steering Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">💧 モリエ h-x 線図 温室除湿・エンタルピー計算ツール →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ 世界農業補助金・農水省 / EU / USDA 助成金ナビゲーター →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、モリエ h-x 線図湿り空気工学、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    });
+  </script>
+</body>
+</html>

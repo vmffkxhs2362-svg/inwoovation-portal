@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 423 live pages, 42 calculators, 192 global agricultural grants (v7.0), 240 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 423 live pages 42 calculators 192 global agricultural grants v7 0 240 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 426 live pages, 42 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 426 live pages 42 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 240 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 240 monographs"
+    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 243 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 243 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -710,12 +710,20 @@
     "tags": "articles article 80 venlo gutter snow melt hydronics en13031 screen retraction control html venlo gutter snow melt en 13031 1 quantitative engineering guide to venlo greenhouse under gutter "
   },
   {
+    "title": "Venlo Heat-Pump Latent Dehumidification &amp; Mollier",
+    "cat": "article",
+    "url": "articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html",
+    "icon": "📚",
+    "desc": "Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery.",
+    "tags": "articles article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback html venlo heat pump latent dehumidification amp mollier engineering guide to mechanical vapor r"
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 240 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 240 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 243 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 243 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1358,12 +1366,20 @@
     "tags": "articles de article 80 rinnenheizung schneelastabtauung din en 13031 energieschirm notoeffnung html rinnenheizung din en 13031 1 schneelast ingenieurleitfaden zur hydronischen rinnenheizung "
   },
   {
+    "title": "Wärmepumpen-Entfeuchtung &amp; Mollier-h-x-Bilanz",
+    "cat": "article",
+    "url": "articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html",
+    "icon": "🇩🇪",
+    "desc": "Ingenieurleitfaden zur wärmepumpengestützten Entfeuchtung und latenten Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanz.",
+    "tags": "articles de article 81 waermepumpen entfeuchtung latente enthalpierueckgewinnung foerdermittel amortisation html wärmepumpen entfeuchtung amp mollier h x bilanz ingenieurleitfaden zur wärmep"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 80 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 80 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 81 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 81 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2006,12 +2022,20 @@
     "tags": "articles ja article 80 venlo gutter snow melt hydronics en13031 screen retraction control jp html フェンロ 温室の谷樋融雪とen 13031 1 多連棟フェンロ 型温室における谷樋下融雪配管 rinnenheizung の融解潜熱設計 din en 13031 1 谷部吹き溜まり荷"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (80 論文)",
+    "title": "半閉鎖型フェンロー温室のヒートポンプ潜熱除湿とh-x線図",
+    "cat": "article",
+    "url": "articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html",
+    "icon": "🇯🇵",
+    "desc": "半閉鎖型フェンロー温室におけるヒートポンプ潜熱除湿とエンタルピー回収の工学設計：モリエ湿り空気線図（h-x線図）収支、機械式蒸気再圧縮（MVR）との比較、COP温度リフト特性、省エネ補助金（30〜60%）NPV投資回収モデルを詳解。",
+    "tags": "articles ja article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback jp html 半閉鎖型フェンロ 温室のヒ トポンプ潜熱除湿とh x線図 半閉鎖型フェンロ 温室におけるヒ トポンプ潜熱除湿とエンタルピ 回収の工学設計 モリエ湿り空気線図 h x線図 "
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (81 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 80 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 80 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 80 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 81 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 81 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 81 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2474,8 +2498,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 80 volumes (240 EN/DE/JA editions), 42 live biophysical calculators, and 192 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 80 volumes 240 en de ja editions 42 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 81 volumes (243 EN/DE/JA editions), 42 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 81 volumes 243 en de ja editions 42 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -2790,12 +2814,12 @@
     "tags": "tools fogging nozzle droplet evaporative cooling engine html high pressure fogging amp evaporative cooling industrial 70 bar high pressure fogging calculator compute sauter mean diameter d32"
   },
   {
-    "title": "Global Agri-Subsidy &amp; Grant Navigator",
+    "title": "Global Agri-Subsidy Navigator (20 Countries)",
     "cat": "tool",
     "url": "tools/global-agri-subsidy-grant-navigator.html",
     "icon": "🛠️",
-    "desc": "Official California (CDFA SWEEP/HSP/AMMP/FPIP/PHP/OTPP, CARB FARMER, CEC), USDA, European (BLE/GAP), and South Korean agricultural subsidy intelligence.",
-    "tags": "tools global agri subsidy grant navigator html global agri subsidy amp grant navigator official california cdfa sweep hsp ammp fpip php otpp carb farmer cec usda european ble gap and south k"
+    "desc": "Explore 260 verified greenhouse, CEA &amp; farm grants across 20 countries (US, UK, EU, CH, CA, AU, NZ, JP, KR, AE, SG) with 7-point dossiers &amp; ROI calculat",
+    "tags": "tools global agri subsidy grant navigator html global agri subsidy navigator 20 countries explore 260 verified greenhouse cea amp farm grants across 20 countries us uk eu ch ca au nz jp kr a"
   },
   {
     "title": "3D WebGL Venlo Greenhouse Digital Twin &amp; Real-Time",
@@ -3380,13 +3404,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 418 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 421 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (418)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (421)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (49)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (246)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (249)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3400,7 +3424,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (418 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (421 Indexed Pages)</div>
         </div>
       </div>
     `;
