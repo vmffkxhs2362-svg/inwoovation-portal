@@ -521,14 +521,15 @@
             </div>
             <nav class="nav-links">
                 <button class="nav-search-trigger" onclick="window.InwooPalette.open()" title="Open Spotlight Search (Ctrl+K)"><span>🔍 Search</span> <kbd>Ctrl+K</kbd></button>
-                <a href="tools/global-agri-subsidy-grant-navigator.html" class="nav-item nav-item-highlight">🏛️ 192 Grants Radar</a>
+                <a href="grants/index.html" class="nav-item nav-item-highlight">🌍 20-Country Grants Hub</a>
+                <a href="tools/global-agri-subsidy-grant-navigator.html" class="nav-item">🏛️ 260 Grants Radar</a>
                 <a href="tools/venlocad-3d.html" class="nav-item" style="border-color: rgba(14, 165, 233, 0.5) !important; color: #38bdf8 !important;">📐 VenloCAD 3D</a>
-                <a href="tools/index.html" class="nav-item">🛠️ 42 Calculators</a>
+                <a href="tools/index.html" class="nav-item">🛠️ 43 Calculators</a>
                 <a href="guides.html" class="nav-item">📚 243 Monographs</a>
                 <a href="crops/index.html" class="nav-item">🌱 10 Crops</a>
                 <a href="climate/" class="nav-item">🌍 40 Climate Hubs</a>
                 <a href="meister.html" class="nav-item" style="color: #fbbf24 !important;">🇩🇪 Meister &amp; Podcast</a>
-                <a href="directory.html" class="nav-item" style="border-color: rgba(52, 211, 153, 0.45) !important; color: #34d399 !important;">🗂️ All 427 Index</a>
+                <a href="directory.html" class="nav-item" style="border-color: rgba(52, 211, 153, 0.45) !important; color: #34d399 !important;">🗂️ All 454 Index</a>
                 <a href="store.html" class="nav-item" style="border-color: rgba(245, 158, 11, 0.45) !important; color: #fbbf24 !important;">💎 Store</a>
                 <a href="about.html" class="nav-item">About</a>
             </nav>
@@ -549,7 +550,7 @@
                 <div class="omnibox-input-row">
                     <span style="font-size: 1.15rem; margin-right: 8px;">🔎</span>
                     <input type="text" id="home-quick-finder" class="omnibox-input" placeholder="Type to find any tool, country subsidy, or crop guide (e.g. Grant, Heat Pump, Strawberry, VPD, UV-C, VenloCAD)..." oninput="filterQuickDirectory(this.value)" autocomplete="off">
-                    <button type="button" onclick="window.InwooPalette.open()" style="background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); color: #38bdf8; padding: 7px 12px; border-radius: 10px; font-weight: 700; font-size: 0.78rem; cursor: pointer; white-space: nowrap;">Ctrl+K All 427 Pages</button>
+                    <button type="button" onclick="window.InwooPalette.open()" style="background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); color: #38bdf8; padding: 7px 12px; border-radius: 10px; font-weight: 700; font-size: 0.78rem; cursor: pointer; white-space: nowrap;">Ctrl+K All 454 Pages</button>
                 </div>
                 <div id="omnibox-results" class="omnibox-results"></div>
             </div>
@@ -581,7 +582,7 @@
                 <button type="button" class="dock-tab-btn active" id="dock-btn-grants" onclick="switchDockTab('grants')">
                     <span class="tab-emoji">🏛️</span>
                     <span>1. Grants &amp; Policy Radar</span>
-                    <span class="tab-sub">192 Programs (8 Countries · 3 Tiers)</span>
+                    <span class="tab-sub">260 Programs (20 Countries · 3 Tiers)</span>
                 </button>
                 <button type="button" class="dock-tab-btn" id="dock-btn-cad" onclick="switchDockTab('cad')">
                     <span class="tab-emoji">📐</span>
@@ -615,41 +616,55 @@
                 <div class="radar-pill-bar">
                     <div style="font-size: 0.84rem; font-weight: 800; color: #34d399; display: flex; align-items: center; gap: 6px;">
                         <span>📡</span>
-                        <span>8-Country 3-Tier Subsidy Radar (192 Verified Programs · 100% Playbooks + CSV/JSON):</span>
+                        <span>20-Country 3-Tier Subsidy Hub (260 Verified Grants · Static Country Dossiers + 8,760h ERA5 ROI):</span>
                     </div>
                     <div style="display: flex; flex-wrap: wrap; gap: 6px;">
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #34d399; color: #a7f3d0;">🇺🇸 USA Federal/State/Municipal (104)</a>
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #38bdf8; color: #bae6fd;">🇩🇪 Germany BLE/Bayern/Nürnberg (34)</a>
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #f43f5e; color: #fecdd3;">🇯🇵 Japan MAFF/NARO/Toyohashi (11)</a>
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #f59e0b; color: #fde68a;">🇳🇱 Netherlands RVO/Westland (13)</a>
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #a855f7; color: #e9d5ff;">🇰🇷 South Korea MAFRA/Daejeon (10)</a>
-                        <a href="tools/global-agri-subsidy-grant-navigator.html" class="radar-pill" style="border-color: #60a5fa; color: #bfdbfe;">🇫🇷🇪🇸🇨🇦 FR · ES · CA 3-Tier (20)</a>
+                        <a href="grants/index.html" class="radar-pill" style="border-color: #10b981; color: #6ee7b7;">🌍 All 20 Countries Hub (260)</a>
+                        <a href="grants/united-states-greenhouse-cea-grants-usda-reap-eqip.html" class="radar-pill" style="border-color: #34d399; color: #a7f3d0;">🇺🇸 USA REAP/EQIP (110)</a>
+                        <a href="grants/california-greenhouse-grants-cdfa-sweep-reap-pge-sce.html" class="radar-pill" style="border-color: #fbbf24; color: #fde68a;">🌴 California SWEEP (28)</a>
+                        <a href="grants/germany-greenhouse-heat-pump-grants-ble-bavaria-nrw.html" class="radar-pill" style="border-color: #38bdf8; color: #bae6fd;">🇩🇪 Germany BLE/Länder (39)</a>
+                        <a href="grants/netherlands-glastuinbouw-sde-plus-plus-mei-grants.html" class="radar-pill" style="border-color: #f59e0b; color: #fde68a;">🇳🇱 Netherlands SDE++/MEI (14)</a>
+                        <a href="grants/japan-maff-smart-greenhouse-heat-pump-subsidies.html" class="radar-pill" style="border-color: #f43f5e; color: #fecdd3;">🇯🇵 Japan MAFF (16)</a>
+                        <a href="grants/south-korea-mafra-smartfarm-greenhouse-grants.html" class="radar-pill" style="border-color: #a855f7; color: #e9d5ff;">🇰🇷 Korea SmartFarm (13)</a>
+                        <a href="grants/uk-defra-fetf-greenhouse-horticulture-automation-grants.html" class="radar-pill" style="border-color: #60a5fa; color: #bfdbfe;">🇬🇧🇨🇭🇨🇦🇦🇺 UK · CH · CA · AU</a>
                     </div>
                 </div>
 
                 <div class="dock-grid">
-                    <a href="tools/global-agri-subsidy-grant-navigator.html" class="dock-card" style="border-color: rgba(16, 185, 129, 0.45);">
+                    <a href="grants/index.html" class="dock-card" style="border-color: rgba(16, 185, 129, 0.55);">
+                        <div>
+                            <div class="dock-card-head">
+                                <span style="font-size: 1.6rem;">🌍</span>
+                                <span style="font-size: 0.7rem; font-weight: 800; background: rgba(16, 185, 129, 0.2); color: #34d399; padding: 2px 8px; border-radius: 99px;">27 STATIC DOSSIERS • 20 COUNTRIES</span>
+                            </div>
+                            <h3 class="dock-card-title">Global Greenhouse &amp; CEA Grants Directory</h3>
+                            <p class="dock-card-desc">Browse 26 dedicated country, US-state, and native-language (DE/JA/KO) grant tables coupled with 8,760h ERA5 heat-pump payback calculators.</p>
+                        </div>
+                        <span class="dock-card-cta">Open 20-Country Grants Hub →</span>
+                    </a>
+
+                    <a href="tools/global-agri-subsidy-grant-navigator.html" class="dock-card" style="border-color: rgba(56, 189, 248, 0.45);">
                         <div>
                             <div class="dock-card-head">
                                 <span style="font-size: 1.6rem;">🌐</span>
-                                <span style="font-size: 0.7rem; font-weight: 800; background: rgba(16, 185, 129, 0.2); color: #34d399; padding: 2px 8px; border-radius: 99px;">v7.0 RADAR • 192 PROGRAMS</span>
+                                <span style="font-size: 0.7rem; font-weight: 800; background: rgba(56, 189, 248, 0.2); color: #38bdf8; padding: 2px 8px; border-radius: 99px;">v7.2 RADAR • 260 PROGRAMS</span>
                             </div>
-                            <h3 class="dock-card-title">Global Agri-Subsidy &amp; Grant Navigator</h3>
-                            <p class="dock-card-desc">Explore 192 verified Federal, State/Provincial, and Municipal grants across the US, Germany, Japan, Netherlands, Korea, France, Spain, and Canada with CSV/JSON export.</p>
+                            <h3 class="dock-card-title">Interactive 260-Grant Filter Navigator</h3>
+                            <p class="dock-card-desc">Filter all 260 verified Federal, Regional, and Utility grants across 20 countries by equipment, cost-share %, and window status with CSV/JSON export.</p>
                         </div>
-                        <span class="dock-card-cta">Launch 192-Program Radar →</span>
+                        <span class="dock-card-cta" style="color: #38bdf8;">Launch 260-Program Radar →</span>
                     </a>
 
-                    <a href="tools/commercial-feasibility-grant-dossier-generator.html" class="dock-card">
+                    <a href="tools/regional-climate-subsidy-capex-payback-simulator.html" class="dock-card">
                         <div>
                             <div class="dock-card-head">
-                                <span style="font-size: 1.6rem;">📄</span>
-                                <span style="font-size: 0.7rem; font-weight: 800; background: rgba(56, 189, 248, 0.15); color: #38bdf8; padding: 2px 8px; border-radius: 99px;">A4 BANKABLE DOSSIER</span>
+                                <span style="font-size: 1.6rem;">🌡️</span>
+                                <span style="font-size: 0.7rem; font-weight: 800; background: rgba(245, 158, 11, 0.15); color: #fbbf24; padding: 2px 8px; border-radius: 99px;">113,880H ERA5 × SUBSIDY NPV</span>
                             </div>
-                            <h3 class="dock-card-title">Commercial CEA Feasibility &amp; Grant Dossier</h3>
-                            <p class="dock-card-desc">Compute turnkey greenhouse CAPEX, energy OPEX savings, multi-grant stacking, and export a 10-page bankable PDF dossier.</p>
+                            <h3 class="dock-card-title">8,760h Climate × Subsidy Payback Engine</h3>
+                            <p class="dock-card-desc">Couple 13 regional 8,760-hour ERA5 heating &amp; latent dehumidification profiles with Carnot-Lorentz heat-pump SCOP and 15-year grant NPV.</p>
                         </div>
-                        <span class="dock-card-cta" style="color: #38bdf8;">Generate Feasibility Dossier →</span>
+                        <span class="dock-card-cta" style="color: #fbbf24;">Simulate Regional ROI →</span>
                     </a>
 
                     <a href="tools/greenhouse-capex-opex-10year-roi-calculator.html" class="dock-card">
@@ -1183,7 +1198,7 @@
 </section>
     <footer>
         <div class="container">
-            <p id="footer-reserved">© 2026 Inwoovation Lab. All rights reserved. | <a href="/directory.html" style="color: #38bdf8; font-weight: 700;">🗂️ Full 427-Page Directory</a> | <a href="/articles/index.html" style="color: #38bdf8;">📑 Articles Index</a> | <a href="/handbooks/index.html" style="color: #38bdf8;">📘 Handbook</a> | <a href="/wiki/index.html" style="color: #34d399;">🧬 Wiki</a> | <a href="/benchmarks/index.html" style="color: #fbbf24;">⚖️ Benchmarks</a> | <a href="/troubleshoot.html" style="color: #fb7185;">🩺 Troubleshoot</a> | <a href="/quiz.html" style="color: #c084fc;">🎓 Quiz</a> | <a href="/suite/index.html">⚡ Suite</a> | <a href="/embed/index.html">🧩 Embed</a> | <a href="/parts/index.html">⚙️ Parts</a> | <a href="/smartfarm/index.html">🌐 SmartFarm</a> | <a href="/podcasts/" style="color: #f59e0b; font-weight: 700;">🎙️ Deutscher Meisterfunk</a> | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms-of-service.html">Terms of Service</a> | <a href="/about.html">About</a> | <a href="/contact.html">Contact</a> | <a href="https://forms.gle/SC3ehhA4r6sPEZxV7" target="_blank" style="color: #10b981; font-weight: 700;">Send Feedback 📩</a></p>
+            <p id="footer-reserved">© 2026 Inwoovation Lab. All rights reserved. | <a href="/directory.html" style="color: #38bdf8; font-weight: 700;">🗂️ Full 454-Page Directory</a> | <a href="/articles/index.html" style="color: #38bdf8;">📑 Articles Index</a> | <a href="/handbooks/index.html" style="color: #38bdf8;">📘 Handbook</a> | <a href="/wiki/index.html" style="color: #34d399;">🧬 Wiki</a> | <a href="/benchmarks/index.html" style="color: #fbbf24;">⚖️ Benchmarks</a> | <a href="/troubleshoot.html" style="color: #fb7185;">🩺 Troubleshoot</a> | <a href="/quiz.html" style="color: #c084fc;">🎓 Quiz</a> | <a href="/suite/index.html">⚡ Suite</a> | <a href="/embed/index.html">🧩 Embed</a> | <a href="/parts/index.html">⚙️ Parts</a> | <a href="/smartfarm/index.html">🌐 SmartFarm</a> | <a href="/podcasts/" style="color: #f59e0b; font-weight: 700;">🎙️ Deutscher Meisterfunk</a> | <a href="/privacy-policy.html">Privacy Policy</a> | <a href="/terms-of-service.html">Terms of Service</a> | <a href="/about.html">About</a> | <a href="/contact.html">Contact</a> | <a href="https://forms.gle/SC3ehhA4r6sPEZxV7" target="_blank" style="color: #10b981; font-weight: 700;">Send Feedback 📩</a></p>
             <p id="footer-tech" style="font-size: 0.8rem; color: #64748b;">Decoupled Serverless Infrastructure. Hosted on GitHub Pages with 0% runtime dependency.</p>
         </div>
     </footer>
@@ -1221,7 +1236,7 @@
             { title: "Deutscher Meisterfunk Daily Podcast", cat: "Audio Podcast & Transcripts", url: "podcasts/index.html", kw: "podcast meisterfunk audio german horticulture" },
             { title: "All 42 Engineering Calculators Directory", cat: "Full Tool Suite", url: "tools/index.html", kw: "all tools calculators directory simulators" },
             { title: "All 243 Engineering Monographs (81 EN / 81 DE / 81 JA)", cat: "Full Research Library", url: "guides.html", kw: "articles monographs guides library papers" },
-            { title: "Complete 427-Page Master HTML Directory & Sitemap", cat: "Full Site Crawl Index", url: "directory.html", kw: "directory sitemap index all pages crawl" }
+            { title: "Complete 454-Page Master HTML Directory & Sitemap", cat: "Full Site Crawl Index", url: "directory.html", kw: "directory sitemap index all pages crawl" }
         ];
 
         function filterQuickDirectory(q) {
@@ -1238,7 +1253,7 @@
             ).slice(0, 7);
 
             if (matches.length === 0) {
-                box.innerHTML = `<div style="padding: 12px; color: #94a3b8; font-size: 0.85rem;">No quick match — <a href="#" onclick="window.InwooPalette.open(); return false;" style="color: #38bdf8; font-weight: 700;">Click here to search all 427 pages in Spotlight (Ctrl+K) →</a></div>`;
+                box.innerHTML = `<div style="padding: 12px; color: #94a3b8; font-size: 0.85rem;">No quick match — <a href="#" onclick="window.InwooPalette.open(); return false;" style="color: #38bdf8; font-weight: 700;">Click here to search all 454 pages in Spotlight (Ctrl+K) →</a></div>`;
             } else {
                 box.innerHTML = matches.map(m => `
                     <a href="${m.url}" class="omnibox-item">

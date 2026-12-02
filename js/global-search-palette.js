@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 427 live pages, 43 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 427 live pages 43 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 454 live pages, 43 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 454 live pages 43 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -2494,6 +2494,222 @@
     "tags": "crops vertical farm lettuce leafy greens tipburn prevention guide html controlled environment leafy greens amp lettuce precision cea engineering guide for controlled environment leafy greens"
   },
   {
+    "title": "Australia Protected Cropping &amp; Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/australia-victoria-cea-greenhouse-energy-water-grants.html",
+    "icon": "⚙️",
+    "desc": "4 verified Australian protected-cropping incentives across Victoria, South Australia (Virginia/Adelaide Plains), NSW &amp; Queensland: CEFC green finance, VEU.",
+    "tags": "grants australia victoria cea greenhouse energy water grants html australia protected cropping amp greenhouse grants 4 verified australian protected cropping incentives across victoria south"
+  },
+  {
+    "title": "Austria Commercial Glasshouse Grants",
+    "cat": "part",
+    "url": "grants/austria-ama-aws-glashaus-waermepumpe-grants.html",
+    "icon": "⚙️",
+    "desc": "4 verified Austrian horticultural grants for Wien-Simmering, Marchfeld &amp; Styria: AMA GAP 73-01 glasshouse modernization, KPC fossil boiler replacement &amp;",
+    "tags": "grants austria ama aws glashaus waermepumpe grants html austria commercial glasshouse grants 4 verified austrian horticultural grants for wien simmering marchfeld amp styria ama gap 73 01 gl"
+  },
+  {
+    "title": "Belgium Flanders Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/belgium-flanders-vlif-glastuinbouw-chp-heat-pump-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified Belgian protected-horticulture capital grants for Mechelen, Hoogstraten &amp; Roeselare: Flanders VLIF up to 40% (50% young growers), VLAIO &amp; Wallo",
+    "tags": "grants belgium flanders vlif glastuinbouw chp heat pump grants html belgium flanders greenhouse grants verified belgian protected horticulture capital grants for mechelen hoogstraten amp roe"
+  },
+  {
+    "title": "California Greenhouse &amp; Ag Grants",
+    "cat": "part",
+    "url": "grants/california-greenhouse-grants-cdfa-sweep-reap-pge-sce.html",
+    "icon": "⚙️",
+    "desc": "Stackable California agricultural grants for commercial greenhouses &amp; nurseries: CDFA SWEEP water-energy grants, PG&amp;E/SCE/SDG&amp;E horticultural LED re",
+    "tags": "grants california greenhouse grants cdfa sweep reap pge sce html california greenhouse amp ag grants stackable california agricultural grants for commercial greenhouses amp nurseries cdfa sw"
+  },
+  {
+    "title": "Canada Commercial Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/canada-ontario-bc-greenhouse-energy-led-grants.html",
+    "icon": "⚙️",
+    "desc": "10 verified Canadian greenhouse grants across Leamington/Kingsville (ON), Fraser Valley (BC) &amp; Quebec: AAFC Clean Tech, IESO Save on Energy LED/curtains.",
+    "tags": "grants canada ontario bc greenhouse energy led grants html canada commercial greenhouse grants 10 verified canadian greenhouse grants across leamington kingsville on fraser valley bc amp que"
+  },
+  {
+    "title": "Denmark Commercial Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/denmark-groen-omstilling-vaeksthus-heat-pump-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified Danish protected-horticulture subsidies for Odense/Funen &amp; Jutland: Landbrugsstyrelsen Miljø- og klimateknologi and Energistyrelsen Erhvervspuljen.",
+    "tags": "grants denmark groen omstilling vaeksthus heat pump grants html denmark commercial greenhouse grants verified danish protected horticulture subsidies for odense funen amp jutland landbrugsst"
+  },
+  {
+    "title": "Finland Commercial Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/finland-ruokavirasto-kasvihuone-led-energy-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified Finnish glasshouse capital grants for Ostrobothnia (Närpes) &amp; southern Finland: Ruokavirasto agricultural investment grants (up to 40%) &amp; Energ",
+    "tags": "grants finland ruokavirasto kasvihuone led energy grants html finland commercial greenhouse grants verified finnish glasshouse capital grants for ostrobothnia närpes amp southern finland ruo"
+  },
+  {
+    "title": "Förderung Gewächshaus, Wärmepumpe &amp; Energieschirm",
+    "cat": "part",
+    "url": "grants/foerderung-gewaechshaus-waermepumpe-deutschland-ble-bayern.html",
+    "icon": "⚙️",
+    "desc": "Alle 39 geprüften Förderprogramme im deutschen Erwerbsgartenbau: BLE Bundesprogramm Energieeffizienz (bis 40 %), BaySL Bayern, LWK NRW, Rentenbank.",
+    "tags": "grants foerderung gewaechshaus waermepumpe deutschland ble bayern html förderung gewächshaus wärmepumpe amp energieschirm alle 39 geprüften förderprogramme im deutschen erwerbsgartenbau ble "
+  },
+  {
+    "title": "France Commercial Greenhouse Subsidies",
+    "cat": "part",
+    "url": "grants/france-franceagrimer-serre-heat-pump-cee-grants.html",
+    "icon": "⚙️",
+    "desc": "8 verified French greenhouse &amp; maraîchage sous serre grants: FranceAgriMer Plan de Souveraineté, ADEME Fonds Chaleur biomass/geothermal &amp; CEE thermal sc",
+    "tags": "grants france franceagrimer serre heat pump cee grants html france commercial greenhouse subsidies 8 verified french greenhouse amp mara chage sous serre grants franceagrimer plan de souvera"
+  },
+  {
+    "title": "Germany Commercial Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/germany-greenhouse-heat-pump-grants-ble-bavaria-nrw.html",
+    "icon": "⚙️",
+    "desc": "39 verified German horticultural &amp; Venlo glasshouse grants: Federal BLE Energy Efficiency (up to 40–55%), Rentenbank, Bavarian BaySL/KULAP, LWK NRW &amp; Me",
+    "tags": "grants germany greenhouse heat pump grants ble bavaria nrw html germany commercial greenhouse grants 39 verified german horticultural amp venlo glasshouse grants federal ble energy efficienc"
+  },
+  {
+    "title": "Global Commercial Greenhouse &amp; CEA Grants",
+    "cat": "part",
+    "url": "grants/index.html",
+    "icon": "⚙️",
+    "desc": "Static indexable directory of 260 verified commercial greenhouse, heat-pump, LED &amp; irrigation subsidies across 20 countries.",
+    "tags": "grants index html global commercial greenhouse amp cea grants static indexable directory of 260 verified commercial greenhouse heat pump led amp irrigation subsidies across 20 countries"
+  },
+  {
+    "title": "Italy Greenhouse &amp; Agrisolar Subsidies",
+    "cat": "part",
+    "url": "grants/italy-pnrr-parco-agrisolare-isismea-serre-grants.html",
+    "icon": "⚙️",
+    "desc": "5 verified Italian serre &amp; CEA capital incentives: MASAF PNRR Parco Agrisolare (up to 80% rooftop PV + storage), PNRR Precision Ag mechanization, ISMEA.",
+    "tags": "grants italy pnrr parco agrisolare isismea serre grants html italy greenhouse amp agrisolar subsidies 5 verified italian serre amp cea capital incentives masaf pnrr parco agrisolare up to 80"
+  },
+  {
+    "title": "Japan Smart Greenhouse &amp; Heat-Pump Subsidies",
+    "cat": "part",
+    "url": "grants/japan-maff-smart-greenhouse-heat-pump-subsidies.html",
+    "icon": "⚙️",
+    "desc": "16 verified Japanese facility-horticulture grants from MAFF &amp; prefectures (Ibaraki, Aichi, Kochi, Kumamoto, Shizuoka, Hokkaido): up to 50% CAPEX for heat.",
+    "tags": "grants japan maff smart greenhouse heat pump subsidies html japan smart greenhouse amp heat pump subsidies 16 verified japanese facility horticulture grants from maff amp prefectures ibaraki"
+  },
+  {
+    "title": "스마트팜·시설원예 보조금 총람: 농업용 히트펌프·에너지절감·ICT 융복합 지원사업",
+    "cat": "part",
+    "url": "grants/korea-smartfarm-greenhouse-heat-pump-subsidies-ko.html",
+    "icon": "⚙️",
+    "desc": "농림축산식품부 스마트팜 ICT 융복합, 농업에너지이용효율화(지열·공기열 히트펌프·다겹보온커튼 최대 50~80%), 원예시설현대화 및 김제·상주·밀양·고흥 혁신밸리 보조사업 총정리 및 투자회수 계산기.",
+    "tags": "grants korea smartfarm greenhouse heat pump subsidies ko html ict ict 50 80"
+  },
+  {
+    "title": "Midwest Commercial Greenhouse Grants &amp; Utility",
+    "cat": "part",
+    "url": "grants/midwest-great-lakes-greenhouse-utility-rebates-ohio-michigan.html",
+    "icon": "⚙️",
+    "desc": "High-heating-load Midwest &amp; Great Lakes greenhouse grants across Ohio, Michigan, Illinois, Wisconsin, Minnesota &amp; Iowa: Consumers Energy, DTE, ComEd, Fo",
+    "tags": "grants midwest great lakes greenhouse utility rebates ohio michigan html midwest commercial greenhouse grants amp utility high heating load midwest amp great lakes greenhouse grants across o"
+  },
+  {
+    "title": "Netherlands Greenhouse Subsidies",
+    "cat": "part",
+    "url": "grants/netherlands-glastuinbouw-sde-plus-plus-mei-grants.html",
+    "icon": "⚙️",
+    "desc": "14 verified Dutch Venlo glasshouse &amp; Glastuinbouw grants via RVO: SDE++ geothermal/heat-pump feed-in, MEI screen/LED capital grants, EG &amp; EIA 40% tax de",
+    "tags": "grants netherlands glastuinbouw sde plus plus mei grants html netherlands greenhouse subsidies 14 verified dutch venlo glasshouse amp glastuinbouw grants via rvo sde geothermal heat pump fee"
+  },
+  {
+    "title": "New York &amp; Northeast CEA Greenhouse Grants",
+    "cat": "part",
+    "url": "grants/new-york-northeast-nyserda-masssave-cea-led-rebates.html",
+    "icon": "⚙️",
+    "desc": "Verified Northeast US CEA &amp; commercial greenhouse incentives across NY, MA, PA, NJ, VT &amp; VA: NYSERDA agriculture rebates, Mass Save DLC LED incentives &",
+    "tags": "grants new york northeast nyserda masssave cea led rebates html new york amp northeast cea greenhouse grants verified northeast us cea amp commercial greenhouse incentives across ny ma pa nj"
+  },
+  {
+    "title": "New Zealand Commercial Glasshouse Grants",
+    "cat": "part",
+    "url": "grants/new-zealand-eeca-gidif-greenhouse-boiler-conversion-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified New Zealand protected-cropping subsidies in NZD for Pukekohe (Auckland) &amp; Canterbury: EECA coal/gas boiler conversion to biomass or electric heat.",
+    "tags": "grants new zealand eeca gidif greenhouse boiler conversion grants html new zealand commercial glasshouse grants verified new zealand protected cropping subsidies in nzd for pukekohe auckland"
+  },
+  {
+    "title": "施設園芸・スマート温室の補助金総覧：ヒートポンプ・省エネ設備（農林水産省・都道府県）",
+    "cat": "part",
+    "url": "grants/shisetsu-engei-hojyokin-heatpump-shoene-maff-ja.html",
+    "icon": "⚙️",
+    "desc": "農林水産省および主要園芸県（愛知・茨城・高知・熊本・静岡・北海道など）の検証済み16制度を網羅。ヒートポンプ・多層保温カーテン・統合環境制御の補助率（最大1/2）と投資回収年数を試算。",
+    "tags": "grants shisetsu engei hojyokin heatpump shoene maff ja html 施設園芸 スマ ト温室の補助金総覧 ヒ トポンプ 省エネ設備 農林水産省 都道府県 農林水産省および主要園芸県 愛知 茨城 高知 熊本 静岡 北海道など の検証済み16制度を網羅 ヒ トポンプ 多層保温カ テン 統合環境制御の補助率 最大1 2 と投資回収年数"
+  },
+  {
+    "title": "Singapore CEA &amp; Vertical Farm Grants",
+    "cat": "part",
+    "url": "grants/singapore-sfa-agri-cluster-transformation-act-fund.html",
+    "icon": "⚙️",
+    "desc": "Verified Singapore Food Agency (SFA) Agri-Cluster Transformation (ACT) Fund co-funding up to 70% for high-efficacy LEDs, HVAC dehumidification &amp; automated.",
+    "tags": "grants singapore sfa agri cluster transformation act fund html singapore cea amp vertical farm grants verified singapore food agency sfa agri cluster transformation act fund co funding up to"
+  },
+  {
+    "title": "South Korea Smart Farm &amp; Greenhouse Energy Grants",
+    "cat": "part",
+    "url": "grants/south-korea-mafra-smartfarm-greenhouse-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified South Korean protected-horticulture grants from MAFRA &amp; 4 Smart Farm Innovation Valleys (Gimje, Sangju, Miryang, Goheung): up to 50–80% heat-pump.",
+    "tags": "grants south korea mafra smartfarm greenhouse grants html south korea smart farm amp greenhouse energy grants verified south korean protected horticulture grants from mafra amp 4 smart farm "
+  },
+  {
+    "title": "Spain Greenhouse Modernization Grants",
+    "cat": "part",
+    "url": "grants/spain-almeria-andalucia-modernizacion-invernaderos-grants.html",
+    "icon": "⚙️",
+    "desc": "8 verified Spanish greenhouse modernization, desalination drip recirculation &amp; agrivoltaic grants across Andalucía (Almería), Región de Murcia &amp; nationa",
+    "tags": "grants spain almeria andalucia modernizacion invernaderos grants html spain greenhouse modernization grants 8 verified spanish greenhouse modernization desalination drip recirculation amp ag"
+  },
+  {
+    "title": "Sweden Commercial Greenhouse Subsidies",
+    "cat": "part",
+    "url": "grants/sweden-jordbruksverket-klimatklivet-vaxthus-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified Swedish commercial greenhouse grants in SEK: Naturvårdsverket Klimatklivet fossil-free heating conversion (up to 50–70%) and Jordbruksverket.",
+    "tags": "grants sweden jordbruksverket klimatklivet vaxthus grants html sweden commercial greenhouse subsidies verified swedish commercial greenhouse grants in sek naturv rdsverket klimatklivet fossi"
+  },
+  {
+    "title": "Switzerland Greenhouse Fossil-Free Grants",
+    "cat": "part",
+    "url": "grants/switzerland-klik-gewaechshaus-decarbonization-grants.html",
+    "icon": "⚙️",
+    "desc": "5 verified Swiss protected-horticulture grants in CHF: Stiftung KliK carbon-offset heat-pump funding, BLW Strukturverbesserungen, AgroCleanTech &amp; cantonal.",
+    "tags": "grants switzerland klik gewaechshaus decarbonization grants html switzerland greenhouse fossil free grants 5 verified swiss protected horticulture grants in chf stiftung klik carbon offset h"
+  },
+  {
+    "title": "UAE AgTech &amp; Desert CEA Greenhouse Incentives",
+    "cat": "part",
+    "url": "grants/uae-abu-dhabi-adio-agtech-desert-cea-incentives.html",
+    "icon": "⚙️",
+    "desc": "Verified UAE controlled-environment agriculture incentives across Abu Dhabi &amp; Dubai: ADIO AgTech R&amp;D/CAPEX rebates, Emirates Development Bank AgriTech.",
+    "tags": "grants uae abu dhabi adio agtech desert cea incentives html uae agtech amp desert cea greenhouse incentives verified uae controlled environment agriculture incentives across abu dhabi amp du"
+  },
+  {
+    "title": "UK Commercial Greenhouse &amp; Horticulture Grants",
+    "cat": "part",
+    "url": "grants/uk-defra-fetf-greenhouse-horticulture-automation-grants.html",
+    "icon": "⚙️",
+    "desc": "Verified UK DEFRA &amp; Scottish/Welsh horticultural capital grants: Farming Equipment and Technology Fund (FETF), Improving Farm Productivity solar/robotics.",
+    "tags": "grants uk defra fetf greenhouse horticulture automation grants html uk commercial greenhouse amp horticulture grants verified uk defra amp scottish welsh horticultural capital grants farming"
+  },
+  {
+    "title": "US Commercial Greenhouse &amp; CEA Grants",
+    "cat": "part",
+    "url": "grants/united-states-greenhouse-cea-grants-usda-reap-eqip.html",
+    "icon": "⚙️",
+    "desc": "Complete statutory guide to 110 verified US greenhouse, CEA, solar, heat-pump &amp; irrigation grants: USDA REAP (up to 50%), NRCS EQIP, CDFA SWEEP &amp; utilit",
+    "tags": "grants united states greenhouse cea grants usda reap eqip html us commercial greenhouse amp cea grants complete statutory guide to 110 verified us greenhouse cea solar heat pump amp irrigati"
+  },
+  {
     "title": "CEA Biophysics &amp; Engineering Handbook (214 Ed.)",
     "cat": "article",
     "url": "handbooks/index.html",
@@ -3412,18 +3628,18 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 422 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 449 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (422)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (449)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
           <button class="inwoo-pal-tab" data-cat="article">📚 Articles (249)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
           <button class="inwoo-pal-tab" data-cat="crop">🌱 Crops (11)</button>
-          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (8)</button>
+          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (35)</button>
         </div>
         <div class="inwoo-palette-results" id="inwoo-palette-results"></div>
         <div class="inwoo-palette-footer">
@@ -3432,7 +3648,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (422 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (449 Indexed Pages)</div>
         </div>
       </div>
     `;

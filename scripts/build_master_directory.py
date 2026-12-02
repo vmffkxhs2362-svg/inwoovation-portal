@@ -52,6 +52,13 @@ def _clean_text(raw: str) -> str:
 
 
 def _extract_title(html: str, rel_path: str) -> str:
+    en_dir_meta = re.search(
+        r'<meta\s+[^>]*name=["\']inw-en-directory-title["\'][^>]*content=["\']([^"\']+)["\']',
+        html,
+        re.I,
+    )
+    if en_dir_meta:
+        return _clean_text(en_dir_meta.group(1))
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.I | re.S)
     if h1:
         t = _clean_text(h1.group(1))
@@ -110,6 +117,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
     grant_count = _live_grant_count()
     buckets: dict[str, list[dict[str, str]]] = {
         "core": [],
+        "grants": [],
         "tools": [],
         "handbooks": [],
         "benchmarks": [],
@@ -126,7 +134,9 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
         rel = rec["rel"]
         if rel == "directory.html":
             continue
-        if rel.startswith("tools/"):
+        if rel.startswith("grants/"):
+            buckets["grants"].append(rec)
+        elif rel.startswith("tools/"):
             buckets["tools"].append(rec)
         elif rel.startswith(("handbooks/", "suite/", "embed/", "podcasts/")):
             buckets["handbooks"].append(rec)
@@ -160,6 +170,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
     total_monographs = en_mono_count + de_mono_count + ja_mono_count
     sections_meta = [
         ("sec-core", "🏛️ Core Command Hubs, Subsidy Radar & Portals", buckets["core"]),
+        ("sec-grants", f"🌍 Global Commercial Greenhouse & CEA Subsidy Dossiers ({len(buckets['grants'])} Country, State & Native Guides)", buckets["grants"]),
         ("sec-tools", f"🛠️ Enterprise CEA Biophysical Calculators & 3D CAD ({calc_count} Engines + Hub)", buckets["tools"]),
         ("sec-handbooks", f"📖 Handbooks, OpenCEA Launcher, Embed SDK & Podcast ({len(buckets['handbooks'])})", buckets["handbooks"]),
         ("sec-benchmarks", f"⚖️ Hardware, Glazing & Substrate ROI Benchmarks ({len(buckets['benchmarks'])})", buckets["benchmarks"]),

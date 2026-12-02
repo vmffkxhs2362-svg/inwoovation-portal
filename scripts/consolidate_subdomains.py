@@ -224,10 +224,11 @@ def collect_sitemap_entries(portal_dir=PORTAL_DIR):
 
 
 def _priority_for(url):
-    if url in ("https://inwoovation.com/", "https://inwoovation.com/tools/venlocad-3d.html",
+    if url in ("https://inwoovation.com/", "https://inwoovation.com/grants/",
+               "https://inwoovation.com/tools/venlocad-3d.html",
                "https://inwoovation.com/tools/global-agri-subsidy-grant-navigator.html"):
         return "1.0"
-    if "/tools/" in url:
+    if "/tools/" in url or "/grants/" in url:
         return "0.9"
     if any(k in url for k in ("/crops/", "/climate/", "/benchmarks/", "/articles/")):
         return "0.8"
