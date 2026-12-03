@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 81 Volumes (243 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 82 Volumes (246 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-02`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-03`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **81 English engineering monographs** (**243 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **82 English engineering monographs** (**246 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -47,6 +47,7 @@ This open-access technical compendium organizes all **81 English engineering mon
 - **Volume 41**: [The Biochemical Farquhar (FvCB) Photosynthesis Model & CO₂ Dosing Dynamics](#chapter-41-article-41-farquhar-photosynthesis-fvcb-co2)
 - **Volume 56**: [Far-Red Photobiology (ePAR 400–750 nm) & Phytochrome Photostationary State (PSS) in Greenhouse Horticulture](#chapter-56-article-56-far-red-photobiology-epar-phytochrome-photostationary-state)
 - **Volume 79**: [Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses](#chapter-79-article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis)
+- **Volume 82**: [Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch](#chapter-82-article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -344,6 +345,14 @@ This open-access technical compendium organizes all **81 English engineering mon
 - **JA Edition**: [../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html](../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Quantitative engineering guide to dual-circuit Venlo grow pipes (Wachstumsrohr), radiative view factors, Arrhenius root-zone uptake, and pre-dawn DROP steering.
+
+## Volume 82: Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch
+<a id="chapter-82-article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch"></a>
+- **EN Monograph**: [../articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html](../articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html)
+- **DE Edition**: [../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html](../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html)
+- **JA Edition**: [../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html](../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP dispatch.
 
 ---
 

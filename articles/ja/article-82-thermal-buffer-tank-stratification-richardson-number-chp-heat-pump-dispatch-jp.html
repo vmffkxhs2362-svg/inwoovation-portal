@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー型連棟温室の温度成層型温水バッファタンク熱流体工学：リチャードソン数 (Ri 10 以上) | Inwoovation</title>
+  <meta name="description" content="施設園芸向け温度成層型温水バッファタンクの設計指針：ラジアルディフューザーによる Ri 10 以上の成層保持、エクセルギー保全、VDI 2035 窒素封入、CHP・ヒートポンプ協調運用を解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー型連棟温室の温度成層型温水バッファタンク熱流体工学：リチャードソン数 (Ri 10 以上) と CHP・ヒートポンプ協調制御 | Vol. 82">
+  <meta property="og:description" content="施設園芸向け温度成層型温水バッファタンクの設計指針：ラジアルディフューザーによる Ri 10 以上の成層保持、エクセルギー保全、VDI 2035 窒素封入、CHP・ヒートポンプ協調運用を解説。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー型連棟温室の温度成層型温水バッファタンク熱流体工学：リチャードソン数 (Ri 10 以上) と CHP・ヒートポンプ協調制御 | Vol. 82",
+      "description": "施設園芸向け温度成層型温水バッファタンクの設計指針：ラジアルディフューザーによる Ri 10 以上の成層保持、エクセルギー保全、VDI 2035 窒素封入、CHP・ヒートポンプ協調運用を解説。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 82: 温度成層型温水バッファタンク熱流体工学",
+          "item": "https://inwoovation.com/articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "商業温室の温水バッファタンクでリチャードソン数を Ri = 10 以上に維持すべき理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "リチャードソン数は高温水と低温水の密度差が生む成層安定化浮力と、流入噴流の撹乱慣性力の比を表します。Ri が 10 を下回ると流入噴流が温度躍層を突き破って冷水を巻き込み、混合層が 2 メートル以上に拡大して厳寒期ピーク暖房や排ガス潜熱回収に必要なエクセルギーが急激に失われます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3 ポート温度成層タンクは従来の 2 ポート槽と比べてヒートポンプ COP をどのように改善しますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "産業用ヒートポンプは還水を 90 度まで直接昇温すると効率が大きく低下します。タンク中段に第 3 のラジアルディフューザーを設けることで、底部 35 から 40 度の低温水を吸い上げて 50 から 55 度の中温層へ投入でき、CHP の 90 度最上層を乱さずに期間成績係数 SCOP を 3.8 前後から 4.6 以上へ向上させられます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "大容量フェンロー温室バッファで耐圧容器ではなく大気開放型窒素封入タンクが選ばれる理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "容量 300 立方メートルを超える領域では耐圧容器の鋼板肉厚と法規検査コストが急増します。15 から 35 mbar の微陽圧窒素シールを備えた大気開放型縦型タンクを採用すれば、VDI 2035 基準の溶存酸素 0.02 mg/L 未満による防食を維持しながら単位容積あたりの投資額を 45 から 60 パーセント削減できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">技術モノグラフ Vol. 82 • 温水蓄熱・ハイドロニクス工学</span>
+    <h1>フェンロー型連棟温室における温度成層型温水バッファタンクの熱流体工学：ラジアルディフューザー設計・リチャードソン数 (Ri &gt; 10) ・バイオマス CHP / ヒートポンプ協調ピークカット制御</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 82 Editions:</span>
+  <a href="/articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 03, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 読了目安 16 分</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 完全混合蓄熱の熱力学的限界と温度躍層 (Thermocline) のエクセルギー保全</h2>
+        <p>高軒高 フェンロー型 連棟ガラス温室 ( Venlo Greenhouse ) の 冬季環境制御 において、 熱供給 ・ CO<sub>2</sub> 施用 ・ 夜間ピーク暖房負荷 の 時間的非同期性 は 極めて重要な 構造課題です。 晴天日の 午前から正午 にかけては、 トマト ・ キュウリ ・ パプリカ 群落の 光合成 速度が 最大化し 800 &ndash; 1,000 ppm の 高濃度 CO<sub>2</sub> 施用 が 求められる一方、 日射取得 により 温室被覆面 からの 正味熱損失 は 大幅に 低下します。 対照的に、 放射冷却 が 強まる 22:00 &ndash; 06:00 の 夜間には DIN V 18599 基準で 160 &ndash; 240 W&middot;m<sup>&minus;2</sup> の 暖房負荷 が 発生するにもかかわらず、 気孔 が 閉鎖しているため 排ガス由来 CO<sub>2</sub> の 施用価値 は ゼロ となります。 縦型円筒状の 温度成層型 温水バッファタンク ( ドイツ語: <em>Pufferspeicher</em> / <em>Schichtenspeicher</em> ) は、 昼間の CHP ( コージェネレーション / BHKW ) 運転や 電力市場の 安値時間帯 ヒートポンプ 運転と、 夜間の 温水レールパイプ 暖房を 完全に 時間分離します。</p>
+<p>ここで 本質的なのは、 温水蓄熱が 熱力学第一法則 に基づく エンタルピー 保存 だけではなく、 第二法則 に基づく エクセルギー ( 有効仕事能力 ) 保全 の 問題であるという点です。 供給温水 <em>T</em><sub>sup</sub> = 95 &deg;C と 還水 <em>T</em><sub>ret</sub> = 40 &deg;C の 温度差 &Delta;<em>T</em> = 55 K において、 水の密度は 非線形に 変化し、 &rho;(40 &deg;C) = 992.2 kg&middot;m<sup>&minus;3</sup> から &rho;(95 &deg;C) = 961.9 kg&middot;m<sup>&minus;3</sup> まで &Delta;&rho; = 30.3 kg&middot;m<sup>&minus;3</sup> ( 約 3.05 % ) の 浮力密度差 を 生じます。 高速の 流入噴流 によって この 温度成層 が 破壊され、 タンク全体が 67.5 &deg;C の 均一温度 に 混合されると、 断熱系での 総保有熱量 は 計算上 保存されても、 厳寒期 ピーク暖房に 必要な 80 &ndash; 85 &deg;C の 高温水 が 供給不能 になり、 同時に 排ガス潜熱回収 コンデンサー や 産業用ヒートポンプ の COP を 高める 38 &ndash; 40 &deg;C の 低温還水 確保 も 崩壊します。</p>
+<div class="formula-box">
+  Q<sub>stored</sub> = V<sub>tank</sub> &middot; &rho;<sub>avg</sub> &middot; c<sub>p</sub> &middot; ( T<sub>sup</sub> &minus; T<sub>ret</sub> ) / 3,600,000 &nbsp;[ MWh ]<br>
+  &Psi;<sub>exergy</sub> = m &middot; c<sub>p</sub> &middot; [ ( T &minus; T<sub>0</sub> ) &minus; T<sub>0</sub> &middot; ln( T / T<sub>0</sub> ) ] &nbsp;[ kJ ]<br>
+  &eta;<sub>strat</sub> = ( &Psi;<sub>actual</sub> &minus; &Psi;<sub>mixed</sub> ) / ( &Psi;<sub>ideal</sub> &minus; &Psi;<sub>mixed</sub> )
+</div>
+<p>容量 2,000 m<sup>3</sup> の 大気開放型 温水バッファタンクを &Delta;<em>T</em> = 50 K ( 上層 90 &deg;C / 下層 40 &deg;C ) で 運用する場合、 1 サイクルあたりの 顕熱蓄熱容量 は 約 113.5 MWh ( 56.7 kWh&middot;m<sup>&minus;3</sup> ) に 達します。 VDI 2077 および DIN V 18599 の 蓄熱評価モデル において、 水平な 温度躍層 ( Thermocline / <em>Sprungschicht</em> ) の 厚みを &delta;<sub>tc</sub> &le; 0.35 &ndash; 0.55 m 以内に 抑え込めば、 タンク有効高さの 92 % 以上 にわたり 定格供給温度 を 維持できます。 また、 炭素鋼 ( S235JR ) 外壁に 厚さ 160 &ndash; 200 mm の ロックウール 断熱材 と アルミ折板外装 を 施して <em>U</em><sub>wall</sub> &le; 0.22 W&middot;m<sup>&minus;2</sup>&middot;K<sup>&minus;1</sup>、 縦横比 <em>H</em>/<em>D</em> = 1.8 &ndash; 2.6 に 設計すれば、 外気温 &minus;10 &deg;C でも 24 時間 放熱損失 は 0.35 % 未満 に 収まります。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. ラジアルディフューザーの流体力学：リチャードソン数 (Ri) ・フルード数 (Fr) ・ペクレ数</h2>
+        <p>大流量 の 蓄熱 ・ 放熱運転 中に 極薄の 温度躍層 を 維持するには、 上部高温ポート および 下部低温ポート での 鉛直運動量噴流 を 完全に 消去する必要があります。 出力 4 MW<sub>th</sub> の バイオマス CHP または 電極ボイラー が &Delta;<em>T</em> = 45 K で 蓄熱する際、 循環流量は 約 78 m<sup>3</sup>&middot;h<sup>&minus;1</sup> ( 0.0217 m<sup>3</sup>&middot;s<sup>&minus;1</sup> ) に 達します。 これを 単純な DN 150 ノズル から 開放流入させると、 流入流速は 1.23 m&middot;s<sup>&minus;1</sup> に 上昇し、 強力な 乱流プルーム が 周囲の 低温水を 巻き込んで 数メートル規模 の 混合層 を 形成します。 商業温室の ハイドロニクス 設計では、 タンク頂部と底部に 水平円盤型の ラジアルプレートディフューザー ( Radial Plate Diffuser ) を 対称配置することで この問題を 解決します。</p>
+<p>成層を 安定化させる 浮力ポテンシャル と 撹乱要因となる 流入慣性力 の 比率を 表す 無次元数 が タンク ・ リチャードソン数 ( Richardson Number, <em>Ri</em> ) です。 安定成層の 絶対下限は <em>Ri</em> &ge; 10 であり、 施設園芸の 高効率蓄熱槽 では 定格最大流量時 に <em>Ri</em> = 25 &ndash; 60 を 設計目標 とします。 さらに、 ディフューザー 外周スリット 出口における 局所的な 渦巻き上げを 防ぐため、 密度フルード数 ( Densimetric Froude Number, <em>Fr</em><sub>in</sub> ) を 0.75 以下 に 制限し、 流入温水が 層流重力流 として タンク全断面へ 水平展開する 条件を 満たします。</p>
+<div class="formula-box">
+  Ri = [ g &middot; &beta; &middot; ( T<sub>sup</sub> &minus; T<sub>ret</sub> ) &middot; H<sub>tank</sub> ] / u<sub>in</sub><sup>2</sup> &nbsp;&ge; 10 &nbsp;( 設計目標 : 25 &ndash; 60 )<br>
+  Fr<sub>in</sub> = u<sub>slot</sub> / [ g &middot; ( &Delta;&rho; / &rho;<sub>avg</sub> ) &middot; h<sub>slot</sub> ]<sup>0.5</sup> &nbsp;&le; 0.75<br>
+  Pe = ( u<sub>axial</sub> &middot; H<sub>tank</sub> ) / &alpha;<sub>eff</sub> &nbsp;&gt; 500 &nbsp;( 軸方向 プラグフロー 領域 )
+</div>
+<p>ここで <em>g</em> = 9.81 m&middot;s<sup>&minus;2</sup> は 重力加速度、 &beta; &asymp; 5.6 &times; 10<sup>&minus;4</sup> K<sup>&minus;1</sup> は 65 &deg;C 付近における 水の体積膨張率、 <em>H</em><sub>tank</sub> は 上下ディフューザー 間の 有効水柱高さ ( 商業温室では 通常 12 &ndash; 22 m )、 <em>u</em><sub>slot</sub> は スリット外周 流出速度、 <em>h</em><sub>slot</sub> は 平行円盤間の スリット間隔、 &alpha;<sub>eff</sub> は 水の分子熱拡散率 と 鋼板壁面の 軸方向熱伝導 を 合成した 実効熱拡散率 です。 直径 <em>D</em><sub>diff</sub> = 1.6 m、 スリット高 <em>h</em><sub>slot</sub> = 0.045 m の ラジアルディフューザー を 採用すると、 流出断面積は <em>A</em><sub>slot</sub> = &pi; &middot; <em>D</em><sub>diff</sub> &middot; <em>h</em><sub>slot</sub> = 0.226 m<sup>2</sup> へ 拡大し、 78 m<sup>3</sup>&middot;h<sup>&minus;1</sup> 時の 外周流速は 1.23 m&middot;s<sup>&minus;1</sup> から <em>u</em><sub>slot</sub> = 0.096 m&middot;s<sup>&minus;1</sup> へと 劇的に 減衰します。 <em>H</em><sub>tank</sub> = 16 m および &Delta;<em>T</em> = 50 K を 代入すると <em>Ri</em> &asymp; 476 となり、 極めて シャープな プラグフロー 成層が 確保されます。</p>
+<p>さらに 産業用ヒートポンプ を 併設する 次世代ハイブリッド熱源設備 では、 タンク高さ 40 &ndash; 50 % 位置に 第 3 の 中間ラジアルディフューザー を 追設します。 ヒートポンプは 35 &ndash; 40 &deg;C の 底部還水を 50 &ndash; 55 &deg;C の 中温層 へ 予熱投入する際に 最高効率 ( SCOP &gt; 4.6 ) を 発揮するため、 90 &deg;C の CHP 最上層 と 36 &deg;C の 低温底部 を 崩さずに 3 層温度成層 アーキテクチャ を 構築できます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. バイオマス CHP ・産業用ヒートポンプ・Power-to-Heat の協調ディスパッチと油圧設計</h2>
+        <p>欧州の 最先端 野菜ガラス温室 および 日本の 大規模次世代施設園芸 団地では、 温度成層バッファタンク が 3 種類の 異なる熱源を 統合する 油圧デカップラー として 機能します。 すなわち ( 1 ) 昼間の 光合成 CO<sub>2</sub> 施用と 売電収益を 担う バイオマス または 天然ガス CHP ( BHKW )、 ( 2 ) EU F-ガス規制 2024/573 や ドイツ 2027 年 補助金要件に 適合した 自然冷媒 ( R290 プロパン / NH<sub>3</sub> アンモニア ) 産業用ヒートポンプ、 そして ( 3 ) JEPX ・ EPEX SPOT の 太陽光余剰・負の電力価格時間帯 に 稼働する 電極ボイラー ( Power-to-Heat ) または ピークボイラー です。</p>
+<p>各熱源の 一次ポンプ 回路には、 インライン PT1000 温度センサー と 連動する 電動三方バイパス弁 ( 起動温度マッチング回路 ) の 設置が 不可欠です。 ボイラー や CHP の コールドスタート 直後に 45 &deg;C の 低温水が タンク頂部ディフューザーへ 流入すると、 高密度の 低温水塊 が 90 &deg;C の 高温層を 貫通して 底部へ 落下し、 数分間で 成層構造を 破壊します。 目標成層温度 との 偏差が &plusmn;1.5 K 以内に 達するまで 内部再循環を行う 起動ランプロジック により、 この 負浮力プルーム を 完全に 遮断できます。 また、 温室内からの 還水ヘッダー も 低温還水 ( 30 &ndash; 38 &deg;C ) は 底部ディフューザー、 高温還水 ( 55 &ndash; 62 &deg;C ) は 中間ディフューザー へ 振り分けることで、 排ガス凝縮熱回収効率 を 2.5 &ndash; 3.2 ポイント、 ヒートポンプ COP を 0.35 &ndash; 0.50 ポイント 恒常的に 引き上げます。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>熱流体 ・ 運用パフォーマンス指標</th>
+      <th>非成層 単一ノズル槽</th>
+      <th>2 ポート成層槽 ( CHP + ボイラー )</th>
+      <th>3 ポート多温度成層槽 ( CHP + HP + P2H )</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ディフューザー 外周流速 ( <em>u</em><sub>slot</sub> )</td>
+      <td>0.85 &ndash; 1.60 m&middot;s<sup>&minus;1</sup></td>
+      <td>0.08 &ndash; 0.15 m&middot;s<sup>&minus;1</sup></td>
+      <td>0.06 &ndash; 0.12 m&middot;s<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td>タンク ・ リチャードソン数 ( <em>Ri</em> )</td>
+      <td>&lt; 2.5 ( 乱流混合 )</td>
+      <td>25 &ndash; 80 ( 安定温度躍層 )</td>
+      <td>40 &ndash; 150 ( 3 層安定成層 )</td>
+    </tr>
+    <tr>
+      <td>温度躍層 厚み ( &delta;<sub>tc</sub> )</td>
+      <td>2.0 &ndash; 4.5 m</td>
+      <td>0.35 &ndash; 0.60 m</td>
+      <td>0.25 &ndash; 0.45 m</td>
+    </tr>
+    <tr>
+      <td>有効高温 エネルギー 取出率</td>
+      <td>62 &ndash; 70 %</td>
+      <td>88 &ndash; 93 %</td>
+      <td>92 &ndash; 96 %</td>
+    </tr>
+    <tr>
+      <td>ヒートポンプ 期間成績係数 ( SCOP )</td>
+      <td>3.1 &ndash; 3.5</td>
+      <td>3.8 &ndash; 4.2</td>
+      <td>4.6 &ndash; 5.3</td>
+    </tr>
+    <tr>
+      <td>昼間 CHP CO<sub>2</sub> 独立運転 時間</td>
+      <td>3.5 &ndash; 5.0 h&middot;d<sup>&minus;1</sup></td>
+      <td>8.0 &ndash; 11.0 h&middot;d<sup>&minus;1</sup></td>
+      <td>10.0 &ndash; 14.0 h&middot;d<sup>&minus;1</sup></td>
+    </tr>
+  </tbody>
+</table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. 最適容量サイジング・VDI 2035 防食管理・日独蘭 補助金投資回収比較</h2>
+        <p>商業施設園芸 における バッファタンク 最適容量は、 通常の ボイラー + CHP 日間シフト用途で 120 &ndash; 180 m<sup>3</sup>&middot;ha<sup>&minus;1</sup>、 電力市場 アービトラージ ( EPEX SPOT / JEPX ) や ヒートポンプ 蓄熱を 積極活用する 先進農場では 220 &ndash; 350 m<sup>3</sup>&middot;ha<sup>&minus;1</sup> が 基準となります。 総容量 300 m<sup>3</sup> を 超える領域では、 耐圧容器 ( ASME / PED ) ではなく 15 &ndash; 35 mbar の 微陽圧 窒素シール ( N<sub>2</sub> Blanketing ) を 施した 大気開放型 縦型鋼製タンク を 採用することで、 鋼板肉厚 と 単位容積あたり CAPEX を 45 &ndash; 60 % 削減できます。</p>
+<p>長寿命運用の 要となる 水質管理は VDI 2035 ( 第 1 部 ・ 第 2 部 ) に 準拠します。 タンク頂部 気相空間に 外気酸素 が 侵入すると 鋼板溶接部 に 孔食腐食 が 進行するため、 PSA 窒素発生装置 または 窒素ボンベ による 常時パージ で 溶存酸素 O<sub>2</sub> &lt; 0.02 mg&middot;L<sup>&minus;1</sup> を 維持します。 補給水には 電気伝導率 &lt; 100 &mu;S&middot;cm<sup>&minus;1</sup> の 純水化処理水 を 用い、 炭素鋼系では pH 8.5 &ndash; 9.5 ( アルミ熱交換器 混在時は pH 8.2 &ndash; 8.5 ) を 保持するとともに、 側流 マグネタイト 磁気フィルター で 黒錆スラッジ を 連続除去します。</p>
+<p>1.0 ha の フェンロー温室 に 250 m<sup>3</sup> 窒素封入 3 ポート 成層バッファタンク ・ 断熱外装 ・ PT1000 計測制御 を 導入する場合、 ターンキー 総投資額は 約 160,000 EUR ( 日本換算 約 2,650 万円 ) です。 ドイツでは 連邦 BMLEH / FNR 省エネ補助金 ( 最大 40 % ) および バイエルン州 BaySL 等の 地域支援策、 オランダでは EIA ( 40 % 投資税額控除 ) と スポット電力裁定、 日本では 農林水産省 ( MAFF ) みどりの食料システム戦略 省エネ機器導入支援 ( 補助率 50 % ) を 活用することで、 実質投資回収期間 は いずれの国でも 2.4 &ndash; 2.6 年 へと 劇的に 短縮されます。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>1.0 ha 基準モデル 経済性指標 ( 250 m<sup>3</sup> 槽 )</th>
+      <th>ドイツ ( BMLEH / FNR 40 % )</th>
+      <th>オランダ ( EIA + 電力裁定 )</th>
+      <th>日本 ( MAFF 省エネ補助 50 % )</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>総投資額 CAPEX ( 本体 ・ ディフューザー ・ N<sub>2</sub> ・ 計装 )</td>
+      <td>160,000 EUR</td>
+      <td>152,000 EUR</td>
+      <td>26,500,000 JPY</td>
+    </tr>
+    <tr>
+      <td>補助金 ・ 税制優遇 実質支援額</td>
+      <td>64,000 EUR ( 40 % 補助 )</td>
+      <td>31,900 EUR ( 節税効果 )</td>
+      <td>13,250,000 JPY ( 50 % 補助 )</td>
+    </tr>
+    <tr>
+      <td>実質自己負担 投資額 ( Net CAPEX )</td>
+      <td>96,000 EUR</td>
+      <td>120,100 EUR</td>
+      <td>13,250,000 JPY</td>
+    </tr>
+    <tr>
+      <td>年間 燃料費 ・ 電力裁定 ・ CO<sub>2</sub> 削減便益</td>
+      <td>38,500 EUR&middot;yr<sup>&minus;1</sup></td>
+      <td>46,200 EUR&middot;yr<sup>&minus;1</sup></td>
+      <td>5,400,000 JPY&middot;yr<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td>単純投資回収期間 ( 補助後 Payback )</td>
+      <td>2.49 年</td>
+      <td>2.60 年</td>
+      <td>2.45 年</td>
+    </tr>
+  </tbody>
+</table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 鉛直 PT1000 センサーアレイ・蓄熱充電率 (SoC) とモデル予測制御 (MPC) 統合</h2>
+        <p>物理的な 成層バッファタンク を 高度な モデル予測制御 ( MPC ) へ 接続するには、 鉛直方向の 温度プロファイル を 精密計測する 必要があります。 頂部と底部の 2 点計測 だけでは 温度躍層の 現在位置 を 判別できず、 蓄熱率 15 % と 85 % が ほぼ同一の センサー出力 となってしまいます。 そのため 商業温室 バッファタンク では、 DIN EN 60751 Class A ( 精度 &plusmn;0.15 K ) の PT1000 白金測温抵抗体 を 1.2 &ndash; 2.0 m 間隔で 鉛直方向に 6 &ndash; 12 点 配置します。</p>
+<p>各区画 <em>i</em> の 層別エンタルピー を 積分することで、 リアルタイムの 熱的充電率 ( Thermal State-of-Charge, <em>SoC</em><sub>th</sub> ) を 算出できるだけでなく、 隣接センサー間の 温度勾配 &part;<em>T</em>/&part;<em>z</em> から ディフューザー 健全性 を 自動診断できます。 最大温度勾配が 連続サイクルで 35 &ndash; 40 K&middot;m<sup>&minus;1</sup> を 下回った場合、 制御 PLC は 三方起動弁の 固着 ・ 一次ポンプの 過回転 ・ フィルター詰まり を 即座に アラーム通知し、 熱損失の 拡大を 未然に 防ぎます。</p>
+<div class="formula-box">
+  SoC<sub>th</sub>(t) = [ &Sigma;<sub>i=1..N</sub> V<sub>i</sub> &middot; &rho;<sub>i</sub> &middot; c<sub>p</sub> &middot; max( 0, T<sub>i</sub>(t) &minus; T<sub>ret,design</sub> ) ] / Q<sub>max,design</sub> &times; 100 %<br>
+  &nabla;T<sub>max</sub> = max<sub>i</sub> [ ( T<sub>i+1</sub> &minus; T<sub>i</sub> ) / &Delta;z<sub>i</sub> ] &nbsp;&ge; 40 K&middot;m<sup>&minus;1</sup> &nbsp;( 正常成層 診断下限値 )
+</div>
+<p>最終的に、 リアルタイム <em>SoC</em><sub>th</sub>(t) を 48 時間 気象予測 ( ERA5 / 気象庁 日射量 ・ 外気温 ・ 風速 ) および 翌日電力スポット価格 ( JEPX / EPEX SPOT ) と 結合することで、 二段階最適ディスパッチ が 実現します。 晴天で 午後の <em>SoC</em><sub>th</sub> が 88 % を 超過する見込みの 朝には、 早朝の 蒸散立ち上げ暖房 へ 先行放熱して 下部低温容量を 確保し、 昼間の CHP CO<sub>2</sub> 運転停止を 完全に 回避します。 逆に 厳寒夜 や 湿雪予報 の 前には、 昼間の 安値電力 で 上層 92 &deg;C ・ <em>SoC</em><sub>th</sub> 90 % 以上 へ 事前蓄熱を 完了させ、 作物生理の 安定と 融雪構造安全 を 同時に 担保します。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: 商業温室の温水バッファタンクでリチャードソン数を Ri = 10 以上に維持すべき理由は何ですか？</strong><br>リチャードソン数は高温水と低温水の密度差が生む成層安定化浮力と、流入噴流の撹乱慣性力の比を表します。Ri が 10 を下回ると流入噴流が温度躍層を突き破って冷水を巻き込み、混合層が 2 メートル以上に拡大して厳寒期ピーク暖房や排ガス潜熱回収に必要なエクセルギーが急激に失われます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 3 ポート温度成層タンクは従来の 2 ポート槽と比べてヒートポンプ COP をどのように改善しますか？</strong><br>産業用ヒートポンプは還水を 90 度まで直接昇温すると効率が大きく低下します。タンク中段に第 3 のラジアルディフューザーを設けることで、底部 35 から 40 度の低温水を吸い上げて 50 から 55 度の中温層へ投入でき、CHP の 90 度最上層を乱さずに期間成績係数 SCOP を 3.8 前後から 4.6 以上へ向上させられます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: 大容量フェンロー温室バッファで耐圧容器ではなく大気開放型窒素封入タンクが選ばれる理由は何ですか？</strong><br>容量 300 立方メートルを超える領域では耐圧容器の鋼板肉厚と法規検査コストが急増します。15 から 35 mbar の微陽圧窒素シールを備えた大気開放型縦型タンクを採用すれば、VDI 2035 基準の溶存酸素 0.02 mg/L 未満による防食を維持しながら単位容積あたりの投資額を 45 から 60 パーセント削減できます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN V 18599-5 / 18599-10: Energetische Bewertung von Gebäuden — Nutz-, End- und Primärenergiebedarf für Heizung, Kühlung, Lüftung und Wärmespeicher (Beuth Verlag, Berlin).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">VDI 2035 Blatt 1 &amp; 2: Vermeidung von Schäden in Warmwasser-Heizungsanlagen — Steinbildung und wasserseitige Korrosion (Verein Deutscher Ingenieure, Düsseldorf).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">KTBL / Kuratorium für Technik und Bauwesen in der Landwirtschaft: Energiesparen im Gartenbau — Wärmespeicher, BHKW-Kopplung und Gewächshaus-Hydraulik (Darmstadt).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Zurigat, Y. H., Liche, P. R., &amp; Ghajar, A. J. (1991): Influence of inlet geometry on mixing in thermocline thermal energy storage. International Journal of Heat and Mass Transfer, 34(1), 115&ndash;125.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR, BaySL &amp; MAFF Japan: Greenhouse Thermal Storage &amp; Renewable Energy Efficiency Grant Frameworks (2025/2027).</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">温室面積・外気設計温度・被覆材U値・保温カーテンを選択し、ピーク暖房負荷 (kW) と燃料消費量をリアルタイムに試算します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/heating-loss-widget.html" width="380" height="460" loading="lazy" title="🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-26-greenhouse-heating-load-din-v-18599-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 26: 温室暖房負荷モデリングと保温カーテン熱力学（DIN V 18599） →</a>
+    <a href="/articles/ja/article-43-greenhouse-structural-standards-en13031-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 43: 温室構造設計基準（EN 13031-1 & NEN 3859） →</a>
+    <a href="/articles/ja/article-28-greenhouse-co2-enrichment-economics-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 28: 温室CO2施用動態と経済的ROI閾値 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato Thermal & Rail-Pipe Heating Guide →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Night Temperature & Pipe-Rail Radiation Guide →</a>
+    <a href="/tools/venlocad-3d.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏗️ VenloCAD 3D Structural & EN 13031-1 BOM Architect →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ Global Agri-Subsidy & USDA REAP / German BLE Grant Navigator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 454 live pages, 43 calculators, 260 global agricultural grants (v7.0), 243 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 454 live pages 43 calculators 260 global agricultural grants v7 0 243 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 457 live pages, 43 calculators, 260 global agricultural grants (v7.0), 246 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 457 live pages 43 calculators 260 global agricultural grants v7 0 246 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 243 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 243 monographs"
+    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 246 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 246 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -718,12 +718,20 @@
     "tags": "articles article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback html venlo heat pump latent dehumidification amp mollier engineering guide to mechanical vapor r"
   },
   {
+    "title": "Stratified Thermal Buffer Tank Physics in Venlo",
+    "cat": "article",
+    "url": "articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html",
+    "icon": "📚",
+    "desc": "Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP.",
+    "tags": "articles article 82 thermal buffer tank stratification richardson number chp heat pump dispatch html stratified thermal buffer tank physics in venlo engineering guide to stratified greenhous"
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 243 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 243 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 246 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 246 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1374,12 +1382,20 @@
     "tags": "articles de article 81 waermepumpen entfeuchtung latente enthalpierueckgewinnung foerdermittel amortisation html wärmepumpen entfeuchtung amp mollier h x bilanz ingenieurleitfaden zur wärmep"
   },
   {
+    "title": "Thermische Schichtenspeicher (Pufferspeicher)",
+    "cat": "article",
+    "url": "articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html",
+    "icon": "🇩🇪",
+    "desc": "Ingenieurleitfaden für Gewächshaus-Pufferspeicher: Radialdiffusor-Auslegung (Ri über 10), Sprungschicht-Exergie, VDI 2035 Stickstoffüberlagerung.",
+    "tags": "articles de article 82 pufferspeicher temperaturschichtung richardson zahl bhkw waermepumpe html thermische schichtenspeicher pufferspeicher ingenieurleitfaden für gewächshaus pufferspeicher"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 81 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 81 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 82 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 82 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2030,12 +2046,20 @@
     "tags": "articles ja article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback jp html 半閉鎖型フェンロ 温室のヒ トポンプ潜熱除湿とh x線図 半閉鎖型フェンロ 温室におけるヒ トポンプ潜熱除湿とエンタルピ 回収の工学設計 モリエ湿り空気線図 h x線図 "
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (81 論文)",
+    "title": "フェンロー型連棟温室の温度成層型温水バッファタンク熱流体工学：リチャードソン数 (Ri 10 以上)",
+    "cat": "article",
+    "url": "articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html",
+    "icon": "🇯🇵",
+    "desc": "施設園芸向け温度成層型温水バッファタンクの設計指針：ラジアルディフューザーによる Ri 10 以上の成層保持、エクセルギー保全、VDI 2035 窒素封入、CHP・ヒートポンプ協調運用を解説。",
+    "tags": "articles ja article 82 thermal buffer tank stratification richardson number chp heat pump dispatch jp html フェンロ 型連棟温室の温度成層型温水バッファタンク熱流体工学 リチャ ドソン数 ri 10 以上 施設園芸向け温度成層型温水バッファタンクの設計指針 ラジアルディフュ"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (82 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 81 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 81 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 81 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 82 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 82 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 82 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2714,8 +2738,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 81 volumes (243 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 81 volumes 243 en de ja editions 43 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 82 volumes (246 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 82 volumes 246 en de ja editions 43 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3628,13 +3652,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 449 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 452 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (449)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (452)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (249)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (252)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3648,7 +3672,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (449 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (452 Indexed Pages)</div>
         </div>
       </div>
     `;
