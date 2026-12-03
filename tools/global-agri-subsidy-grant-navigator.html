@@ -53,7 +53,7 @@
         "name": "Inwoovation Lab",
         "url": "https://inwoovation.com/"
       },
-      "dateModified": "2026-12-02"
+      "dateModified": "2026-12-03"
     },
     {
       "@type": "Dataset",
@@ -61,7 +61,7 @@
       "description": "Structured 7-point statutory dataset covering 260 verified federal, regional/state/cantonal/prefectural, and municipal/utility agricultural and controlled-environment agriculture (CEA) grants, tax exemptions, and concessional green loans across 20 countries (US, DE, GB, CH, AT, NL, BE, FR, ES, IT, DK, SE, FI, CA, AU, NZ, JP, KR, AE, SG).",
       "url": "https://inwoovation.com/tools/global-agri-subsidy-grant-navigator.html",
       "version": "7.2.0-global-20country-ssot",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-03",
       "isAccessibleForFree": true,
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "creator": {
@@ -2474,6 +2474,9 @@
             <button class="btn-dossier-export" onclick="exportFilteredJson()" title="Download Active Filtered Subsidy Matrix as Structured JSON" style="background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); color: #7dd3fc;">
               <span>📦 JSON Feed</span>
             </button>
+            <button type="button" id="btn-copy-filtered-link" class="btn-dossier-export" onclick="copyFilteredNavigatorLink()" title="Copy Shareable Deep-Link URL for Active Country, Search &amp; Category Filters" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(6, 182, 212, 0.24)); border-color: rgba(52, 211, 153, 0.55); color: #a7f3d0;">
+              <span id="copy-filtered-link-label">🔗 Copy Filtered Link</span>
+            </button>
             <div class="feed-sort-wrapper">
               <label for="sort-select">Sort By:</label>
               <select id="sort-select" class="sort-select" onchange="handleSortChange()">
@@ -3195,6 +3198,110 @@
       applyFilters();
     }
 
+    function hydrateNavigatorFromUrl() {
+      const qs = new URLSearchParams(window.location.search);
+      const rawCountry = (qs.get("country") || "").trim().toUpperCase();
+      const rawQuery = (qs.get("q") || "").trim();
+      const rawCategory = (qs.get("category") || "").trim().toLowerCase();
+
+      if (rawCountry && rawCountry !== "ALL") {
+        const validJurisdictions = new Set((FACET_CONFIG.jurisdiction || []).map(j => j.id.toUpperCase()));
+        const validCountries = new Set((SUB_DATA.programs || []).map(p => String(p.country || "").toUpperCase()));
+        if (validJurisdictions.has(rawCountry) || validCountries.has(rawCountry) || rawCountry === "EU-MED") {
+          const targets = (rawCountry === "EU-MED") ? ["FR", "ES"] : [rawCountry];
+          activeFilters.jurisdiction = targets;
+          activeRegionPill = rawCountry;
+          const cqf = document.getElementById("country-quick-filter");
+          if (cqf) cqf.value = (/^[A-Z]{2}$/.test(rawCountry) ? rawCountry : (rawCountry.startsWith("US-") ? "US" : "ALL"));
+          targets.forEach(t => {
+            const cb = document.getElementById(`chk-jurisdiction-${t}`);
+            if (cb) cb.checked = true;
+          });
+          populateRegionSubFilter(/^[A-Z]{2}$/.test(rawCountry) ? rawCountry : (rawCountry.startsWith("US-") ? "US" : "ALL"));
+        }
+      }
+
+      if (rawCategory && rawCategory !== "all") {
+        const validTechIds = new Set((FACET_CONFIG.tech || []).map(t => t.id));
+        const requested = rawCategory.split(",").map(s => s.trim()).filter(s => validTechIds.has(s));
+        if (requested.length > 0) {
+          activeFilters.tech = requested;
+          (FACET_CONFIG.tech || []).forEach(item => {
+            const cb = document.getElementById(`chk-tech-${item.id}`);
+            if (cb) cb.checked = requested.includes(item.id);
+          });
+        }
+      }
+
+      if (rawQuery) {
+        const inp = document.getElementById("search-query");
+        if (inp) inp.value = rawQuery;
+        searchQuery = rawQuery.toLowerCase();
+        const clr = document.getElementById("search-clear-btn");
+        if (clr) clr.style.display = "block";
+      }
+    }
+
+    function buildFilteredNavigatorUrl() {
+      const params = new URLSearchParams();
+      if (activeFilters.jurisdiction && activeFilters.jurisdiction.length === 1) {
+        params.set("country", activeFilters.jurisdiction[0]);
+      } else if (activeRegionPill && activeRegionPill !== "ALL" && activeRegionPill !== "CUSTOM") {
+        params.set("country", activeRegionPill);
+      }
+      const inp = document.getElementById("search-query");
+      const qVal = inp ? inp.value.trim() : searchQuery.trim();
+      if (qVal) params.set("q", qVal);
+      if (activeFilters.tech && activeFilters.tech.length > 0) {
+        params.set("category", activeFilters.tech.join(","));
+      }
+      const baseUrl = (window.location.origin && window.location.origin !== "null")
+        ? (window.location.origin + window.location.pathname)
+        : window.location.href.split("?")[0];
+      const qStr = params.toString();
+      return qStr ? `${baseUrl}?${qStr}` : baseUrl;
+    }
+
+    function copyFilteredNavigatorLink() {
+      const shareUrl = buildFilteredNavigatorUrl();
+      const lbl = document.getElementById("copy-filtered-link-label");
+      try {
+        if (window.history && window.history.replaceState) {
+          const qIdx = shareUrl.indexOf("?");
+          window.history.replaceState(null, "", qIdx !== -1 ? shareUrl.slice(qIdx) : window.location.pathname);
+        }
+      } catch (_e) {}
+
+      const fallbackCopy = (text) => {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_e) {}
+        document.body.removeChild(ta);
+      };
+
+      const markDone = () => {
+        if (lbl) lbl.innerText = "✅ Filtered Link Copied!";
+        setTimeout(() => {
+          if (lbl) lbl.innerText = "🔗 Copy Filtered Link";
+        }, 2600);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(markDone).catch(() => {
+          fallbackCopy(shareUrl);
+          markDone();
+        });
+      } else {
+        fallbackCopy(shareUrl);
+        markDone();
+      }
+    }
+
     function initPage() {
       populateCountryQuickFilter();
       populateRegionSubFilter("ALL");
@@ -3203,6 +3310,7 @@
       renderFacetCheckboxes();
       recalcSimulator();
       recalcStacking();
+      hydrateNavigatorFromUrl();
       applyFilters();
     }
 

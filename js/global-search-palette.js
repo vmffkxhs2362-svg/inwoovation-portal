@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 457 live pages, 43 calculators, 260 global agricultural grants (v7.0), 246 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 457 live pages 43 calculators 260 global agricultural grants v7 0 246 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 469 live pages, 43 calculators, 260 global agricultural grants (v7.0), 246 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 469 live pages 43 calculators 260 global agricultural grants v7 0 246 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -2518,6 +2518,14 @@
     "tags": "crops vertical farm lettuce leafy greens tipburn prevention guide html controlled environment leafy greens amp lettuce precision cea engineering guide for controlled environment leafy greens"
   },
   {
+    "title": "Australia Victoria AgTech &amp; VEU Greenhouse Grant",
+    "cat": "part",
+    "url": "grants/australia-victoria-agtech-energy-efficiency-greenhouse-grant-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of Victorian &amp; Australian greenhouse energy incentives: Agriculture Victoria AgTech/energy grants, VEU heat-pump certificates &amp; CEFC agribus",
+    "tags": "grants australia victoria agtech energy efficiency greenhouse grant guide html australia victoria agtech amp veu greenhouse grant walkthrough of victorian amp australian greenhouse energy in"
+  },
+  {
     "title": "Australia Protected Cropping &amp; Greenhouse Grants",
     "cat": "part",
     "url": "grants/australia-victoria-cea-greenhouse-energy-water-grants.html",
@@ -2534,12 +2542,36 @@
     "tags": "grants austria ama aws glashaus waermepumpe grants html austria commercial glasshouse grants 4 verified austrian horticultural grants for wien simmering marchfeld amp styria ama gap 73 01 gl"
   },
   {
+    "title": "Bayern BaySL Gartenbau &amp; Gewächshaus Förderung",
+    "cat": "part",
+    "url": "grants/bayern-baysl-gartenbau-gewaechshaus-investitionsfoerderung-leitfaden.html",
+    "icon": "⚙️",
+    "desc": "Leitfaden zur bayerischen Gartenbau-Förderung (BaySL, StMELF, AELF): Zuschüsse für geschlossene Bewässerung, Gewächshaustechnik, Junglandwirte &amp; BLE-Abgrenz",
+    "tags": "grants bayern baysl gartenbau gewaechshaus investitionsfoerderung leitfaden html bayern baysl gartenbau amp gewächshaus förderung leitfaden zur bayerischen gartenbau förderung baysl stmelf a"
+  },
+  {
     "title": "Belgium Flanders Greenhouse Grants",
     "cat": "part",
     "url": "grants/belgium-flanders-vlif-glastuinbouw-chp-heat-pump-grants.html",
     "icon": "⚙️",
     "desc": "Verified Belgian protected-horticulture capital grants for Mechelen, Hoogstraten &amp; Roeselare: Flanders VLIF up to 40% (50% young growers), VLAIO &amp; Wallo",
     "tags": "grants belgium flanders vlif glastuinbouw chp heat pump grants html belgium flanders greenhouse grants verified belgian protected horticulture capital grants for mechelen hoogstraten amp roe"
+  },
+  {
+    "title": "BLE Bundesprogramm Energieeffizienz Gewächshaus",
+    "cat": "part",
+    "url": "grants/ble-bundesprogramm-energieeffizienz-gewaechshaus-40-prozent-leitfaden.html",
+    "icon": "⚙️",
+    "desc": "Praxisleitfaden zum BLE-Bundesprogramm Energieeffizienz im Unterglasgartenbau: bis 40–55 % Zuschuss für Wärmepumpen, Energieschirme, LED &amp; CO2-Einsparkonzep",
+    "tags": "grants ble bundesprogramm energieeffizienz gewaechshaus 40 prozent leitfaden html ble bundesprogramm energieeffizienz gewächshaus praxisleitfaden zum ble bundesprogramm energieeffizienz im u"
+  },
+  {
+    "title": "California CDFA SWEEP Greenhouse Fertigation",
+    "cat": "part",
+    "url": "grants/california-cdfa-sweep-greenhouse-fertigation-pump-grant-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of California CDFA SWEEP grants (up to USD 200,000) for commercial greenhouses &amp; nurseries: soil moisture telemetry, VFDs, SGMA bonus &amp; REAP",
+    "tags": "grants california cdfa sweep greenhouse fertigation pump grant guide html california cdfa sweep greenhouse fertigation walkthrough of california cdfa sweep grants up to usd 200 000 for comme"
   },
   {
     "title": "California Greenhouse &amp; Ag Grants",
@@ -2556,6 +2588,14 @@
     "icon": "⚙️",
     "desc": "10 verified Canadian greenhouse grants across Leamington/Kingsville (ON), Fraser Valley (BC) &amp; Quebec: AAFC Clean Tech, IESO Save on Energy LED/curtains.",
     "tags": "grants canada ontario bc greenhouse energy led grants html canada commercial greenhouse grants 10 verified canadian greenhouse grants across leamington kingsville on fraser valley bc amp que"
+  },
+  {
+    "title": "Ontario Save on Energy &amp; SCAP Greenhouse LED",
+    "cat": "part",
+    "url": "grants/canada-ontario-scarp-saveonenergy-greenhouse-led-screen-rebate-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of Ontario Leamington/Kingsville greenhouse grants: IESO Save on Energy horticultural LED incentives, Enbridge thermal curtain rebates &amp; AAFC AC",
+    "tags": "grants canada ontario scarp saveonenergy greenhouse led screen rebate guide html ontario save on energy amp scap greenhouse led walkthrough of ontario leamington kingsville greenhouse grants"
   },
   {
     "title": "Denmark Commercial Greenhouse Grants",
@@ -2580,6 +2620,14 @@
     "icon": "⚙️",
     "desc": "Alle 39 geprüften Förderprogramme im deutschen Erwerbsgartenbau: BLE Bundesprogramm Energieeffizienz (bis 40 %), BaySL Bayern, LWK NRW, Rentenbank.",
     "tags": "grants foerderung gewaechshaus waermepumpe deutschland ble bayern html förderung gewächshaus wärmepumpe amp energieschirm alle 39 geprüften förderprogramme im deutschen erwerbsgartenbau ble "
+  },
+  {
+    "title": "France FranceAgriMer &amp; CEE Greenhouse Heat-Pump",
+    "cat": "part",
+    "url": "grants/france-franceagrimer-serre-cee-pompe-a-chaleur-ecran-thermique-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of French greenhouse subsidies (Brittany, Loire, PACA): FranceAgriMer decarbonization grants (40%), CEE AGRI-TH thermal screen primes &amp; ADEME.",
+    "tags": "grants france franceagrimer serre cee pompe a chaleur ecran thermique guide html france franceagrimer amp cee greenhouse heat pump walkthrough of french greenhouse subsidies brittany loire p"
   },
   {
     "title": "France Commercial Greenhouse Subsidies",
@@ -2614,6 +2662,14 @@
     "tags": "grants italy pnrr parco agrisolare isismea serre grants html italy greenhouse amp agrisolar subsidies 5 verified italian serre amp cea capital incentives masaf pnrr parco agrisolare up to 80"
   },
   {
+    "title": "Japan MAFF Greenhouse Heat-Pump Subsidy ROI",
+    "cat": "part",
+    "url": "grants/japan-maff-shisetsu-engei-heatpump-subsidy-roi-walkthrough.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of Japan MAFF 50% greenhouse heat-pump &amp; Midori GX subsidies, fuel safety net rules, prefectural top-ups (Aichi, Kochi, Ibaraki) &amp; JPY payba",
+    "tags": "grants japan maff shisetsu engei heatpump subsidy roi walkthrough html japan maff greenhouse heat pump subsidy roi walkthrough of japan maff 50 greenhouse heat pump amp midori gx subsidies f"
+  },
+  {
     "title": "Japan Smart Greenhouse &amp; Heat-Pump Subsidies",
     "cat": "part",
     "url": "grants/japan-maff-smart-greenhouse-heat-pump-subsidies.html",
@@ -2646,6 +2702,14 @@
     "tags": "grants netherlands glastuinbouw sde plus plus mei grants html netherlands greenhouse subsidies 14 verified dutch venlo glasshouse amp glastuinbouw grants via rvo sde geothermal heat pump fee"
   },
   {
+    "title": "Netherlands SDE++ &amp; MEI Greenhouse Geothermal",
+    "cat": "part",
+    "url": "grants/netherlands-sde-plus-plus-mei-glastuinbouw-geothermal-heat-pump-guide.html",
+    "icon": "⚙️",
+    "desc": "Technical walkthrough of Dutch RVO Glastuinbouw subsidies: SDE++ 12–15yr heat feed-in, MEI/EG capital grants (up to 40%), and EIA 40% tax relief for Venlo.",
+    "tags": "grants netherlands sde plus plus mei glastuinbouw geothermal heat pump guide html netherlands sde amp mei greenhouse geothermal technical walkthrough of dutch rvo glastuinbouw subsidies sde "
+  },
+  {
     "title": "New York &amp; Northeast CEA Greenhouse Grants",
     "cat": "part",
     "url": "grants/new-york-northeast-nyserda-masssave-cea-led-rebates.html",
@@ -2660,6 +2724,14 @@
     "icon": "⚙️",
     "desc": "Verified New Zealand protected-cropping subsidies in NZD for Pukekohe (Auckland) &amp; Canterbury: EECA coal/gas boiler conversion to biomass or electric heat.",
     "tags": "grants new zealand eeca gidif greenhouse boiler conversion grants html new zealand commercial glasshouse grants verified new zealand protected cropping subsidies in nzd for pukekohe auckland"
+  },
+  {
+    "title": "NYSERDA CEA Greenhouse LED &amp; Dehumidification",
+    "cat": "part",
+    "url": "grants/nyserda-cea-greenhouse-led-dehumidification-rebate-guide.html",
+    "icon": "⚙️",
+    "desc": "Technical walkthrough of NYSERDA Agriculture &amp; CEA incentives, NY/MA utility DLC LED rebates, heat-pump dehumidification M&amp;V, and USDA REAP stacking.",
+    "tags": "grants nyserda cea greenhouse led dehumidification rebate guide html nyserda cea greenhouse led amp dehumidification technical walkthrough of nyserda agriculture amp cea incentives ny ma uti"
   },
   {
     "title": "施設園芸・スマート温室の補助金総覧：ヒートポンプ・省エネ設備（農林水産省・都道府県）",
@@ -2702,6 +2774,14 @@
     "tags": "grants sweden jordbruksverket klimatklivet vaxthus grants html sweden commercial greenhouse subsidies verified swedish commercial greenhouse grants in sek naturv rdsverket klimatklivet fossi"
   },
   {
+    "title": "Switzerland Stiftung KliK Greenhouse Heat-Pump CO2",
+    "cat": "part",
+    "url": "grants/switzerland-klik-co2-compensation-gewaechshaus-waermepumpe-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of Swiss Stiftung KliK fossil-free greenhouse heating compensation (CHF/tCO2), AgroCleanTech audits, BLW SVV credits &amp; cantonal heat-pump grants",
+    "tags": "grants switzerland klik co2 compensation gewaechshaus waermepumpe guide html switzerland stiftung klik greenhouse heat pump co2 walkthrough of swiss stiftung klik fossil free greenhouse heat"
+  },
+  {
     "title": "Switzerland Greenhouse Fossil-Free Grants",
     "cat": "part",
     "url": "grants/switzerland-klik-gewaechshaus-decarbonization-grants.html",
@@ -2726,12 +2806,28 @@
     "tags": "grants uk defra fetf greenhouse horticulture automation grants html uk commercial greenhouse amp horticulture grants verified uk defra amp scottish welsh horticultural capital grants farming"
   },
   {
+    "title": "UK DEFRA FETF &amp; Farm Productivity Greenhouse",
+    "cat": "part",
+    "url": "grants/uk-defra-fetf-improving-farm-productivity-greenhouse-robotics-led-guide.html",
+    "icon": "⚙️",
+    "desc": "Walkthrough of UK DEFRA Farming Equipment &amp; Technology Fund (FETF) and Improving Farm Productivity grants (up to GBP 500k) for glasshouse robotics, LEDs.",
+    "tags": "grants uk defra fetf improving farm productivity greenhouse robotics led guide html uk defra fetf amp farm productivity greenhouse walkthrough of uk defra farming equipment amp technology fu"
+  },
+  {
     "title": "US Commercial Greenhouse &amp; CEA Grants",
     "cat": "part",
     "url": "grants/united-states-greenhouse-cea-grants-usda-reap-eqip.html",
     "icon": "⚙️",
     "desc": "Complete statutory guide to 110 verified US greenhouse, CEA, solar, heat-pump &amp; irrigation grants: USDA REAP (up to 50%), NRCS EQIP, CDFA SWEEP &amp; utilit",
     "tags": "grants united states greenhouse cea grants usda reap eqip html us commercial greenhouse amp cea grants complete statutory guide to 110 verified us greenhouse cea solar heat pump amp irrigati"
+  },
+  {
+    "title": "USDA REAP Greenhouse Solar &amp; Heat-Pump 50% Grant",
+    "cat": "part",
+    "url": "grants/usda-reap-greenhouse-solar-heat-pump-50-percent-grant-guide.html",
+    "icon": "⚙️",
+    "desc": "Step-by-step USDA REAP grant walkthrough for commercial greenhouses: 50% renewable energy &amp; EEI caps (USD 1M / USD 500k), SAM.gov UEI filing, audits &amp; R",
+    "tags": "grants usda reap greenhouse solar heat pump 50 percent grant guide html usda reap greenhouse solar amp heat pump 50 grant step by step usda reap grant walkthrough for commercial greenhouses "
   },
   {
     "title": "CEA Biophysics &amp; Engineering Handbook (214 Ed.)",
@@ -3652,18 +3748,18 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 452 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 464 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (452)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (464)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
           <button class="inwoo-pal-tab" data-cat="article">📚 Articles (252)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
           <button class="inwoo-pal-tab" data-cat="crop">🌱 Crops (11)</button>
-          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (35)</button>
+          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (47)</button>
         </div>
         <div class="inwoo-palette-results" id="inwoo-palette-results"></div>
         <div class="inwoo-palette-footer">
@@ -3672,7 +3768,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (452 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (464 Indexed Pages)</div>
         </div>
       </div>
     `;

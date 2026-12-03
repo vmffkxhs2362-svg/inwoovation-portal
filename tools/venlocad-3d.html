@@ -29,14 +29,14 @@
       "@type": "WebApplication",
       "name": "VenloCAD 3D",
       "url": "https://inwoovation.com/tools/venlocad-3d.html",
-      "description": "Industrial Venlo greenhouse 3D parametric CAD and structural engineering engine. Real-time 3D WebGL rendering, NEN 3859 structural analysis, automated BOM quotation, 1D linear cutting stock schedule, and 2D DXF engineering export.",
+      "description": "Industrial Venlo greenhouse 3D parametric CAD, structural, and thermal-hydronic engineering engine (v4.0). Real-time 3D WebGL rendering, NEN 3859 / EN 13031-1 structural analysis, DIN V 18599 / DIN EN 12831 thermal screen & hydronic pipe-rail / Pufferspeicher sizing, automated BOM quotation, 1D linear cutting stock schedule, and 2D DXF engineering export.",
       "applicationCategory": "EngineeringApplication, CADTool",
       "operatingSystem": "All",
       "author": {
         "@type": "Person",
         "name": "Inwoovation Engineering Lab"
       },
-      "dateModified": "2026-11-26"
+      "dateModified": "2026-12-03"
     },
     {
       "@type": "BreadcrumbList",
@@ -295,7 +295,7 @@
     #sidebar::-webkit-scrollbar-thumb:hover { background: var(--accent-cyan); }
 
     .tab-nav {
-      display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-bottom: 14px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 14px;
       background: rgba(0, 0, 0, 0.35); padding: 4px; border-radius: 10px;
     }
     .tab-btn {
@@ -749,7 +749,7 @@
     </a>
     <div class="header-brand-divider"></div>
     <h1>🏛️ VenloCAD 3D</h1>
-    <span class="badge">v3.2 Commercial Master</span>
+    <span class="badge">v4.0 Thermal &amp; Hydronic Master</span>
 
     <div class="header-wizard">
       <span class="wizard-label">🧑‍🌾 Crop Preset:</span>
@@ -833,7 +833,8 @@
       <button class="tab-btn active" onclick="switchTab('tab-geo', this)">📐 Geometry</button>
       <button class="tab-btn" onclick="switchTab('tab-struct', this)">🔩 Structural</button>
       <button class="tab-btn" onclick="switchTab('tab-solar', this)">☀️ Solar</button>
-      <button class="tab-btn" onclick="switchTab('tab-vent', this)">🌬️ Ventilation</button>
+      <button class="tab-btn" onclick="switchTab('tab-vent', this)">🌬️ Vent</button>
+      <button class="tab-btn" onclick="switchTab('tab-thermal', this)">🔥 Thermal</button>
       <button class="tab-btn" onclick="switchTab('tab-export', this)">💾 Export</button>
     </div>
 
@@ -1147,6 +1148,7 @@
           <span>Natural Cooling Effect (ΔTcool):</span>
           <span id="metric-vent-cooling" class="param-val" style="color: var(--accent-gold);">-50.0 °C Drop</span>
         </div>
+      </div>
       <!-- Semi-Closed ATU Section -->
       <div style="background: rgba(56, 189, 248, 0.05); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 10px; padding: 12px; margin-top: 14px;">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
@@ -1177,7 +1179,104 @@
       </div>
     </div>
 
-    <!-- TAB 5: EXPORT & SAVE & BOM -->
+    <!-- TAB 5: THERMAL SCREEN & HYDRONIC HEATING (v4.0 DIN V 18599 / DIN EN 12831) -->
+    <div id="tab-thermal" class="tab-content" style="display: none;">
+      <div class="section-title">
+        <span>🔥 Thermal Screen &amp; Hydronic Heating</span>
+        <span style="font-size: 0.7rem; color: #fb923c;">DIN V 18599</span>
+      </div>
+
+      <div class="param-group">
+        <div class="param-header">
+          <span>Aluminized Thermal Screen Closure</span>
+          <span class="param-val" id="val-screen-closure">75 %</span>
+        </div>
+        <input type="range" id="input-screen-closure" min="0" max="100" step="5" value="75">
+      </div>
+
+      <div class="param-group">
+        <div class="param-header">
+          <span>Energy Screen Configuration</span>
+        </div>
+        <select id="select-screen-layers" style="width: 100%; padding: 8px 10px; background: #1e293b; color: #fff; border: 1px solid var(--panel-border); border-radius: 8px; outline: none; font-size: 0.8rem;">
+          <option value="1" selected>Single-Layer Aluminized Screen (1L · ~45% Max Savings)</option>
+          <option value="2">Twin-Layer Energy + Shading Screen (2L · ~59% Max Savings)</option>
+        </select>
+      </div>
+
+      <div class="param-group">
+        <div class="param-header">
+          <span>Design Outside Temperature (Winter)</span>
+          <span class="param-val" id="val-outside-temp">-10.0 °C</span>
+        </div>
+        <input type="range" id="input-outside-temp" min="-25" max="15" step="1" value="-10">
+      </div>
+
+      <div class="param-group">
+        <div class="param-header">
+          <span>Target Inside Canopy Temp</span>
+          <span class="param-val" id="val-inside-temp">19.0 °C</span>
+        </div>
+        <input type="range" id="input-inside-temp" min="10" max="28" step="1" value="19">
+      </div>
+
+      <div class="param-group">
+        <div class="param-header">
+          <span>Hydronic Supply Water Temp</span>
+          <span class="param-val" id="val-supply-temp">55.0 °C</span>
+        </div>
+        <input type="range" id="input-supply-temp" min="35" max="85" step="5" value="55">
+      </div>
+
+      <div class="toggle-grid">
+        <label class="toggle-card">
+          <span>🔥 Pipe-Rail DN51</span>
+          <input type="checkbox" id="toggle-pipe-rail" checked>
+        </label>
+        <label class="toggle-card">
+          <span>🌱 Veg Pipe Ø32</span>
+          <input type="checkbox" id="toggle-veg-pipe" checked>
+        </label>
+        <label class="toggle-card" style="grid-column: span 2;">
+          <span>🛢️ Stratified Buffer Tank (Pufferspeicher, H/D 3.2)</span>
+          <input type="checkbox" id="toggle-buffer-tank" checked>
+        </label>
+      </div>
+
+      <!-- Real-time DIN V 18599 / DIN EN 12831 Hydronic Matrix -->
+      <div style="background: rgba(251, 146, 60, 0.06); border: 1px solid rgba(251, 146, 60, 0.28); border-radius: 10px; padding: 12px; margin-top: 10px;">
+        <div style="font-size: 0.72rem; color: #fdba74; margin-bottom: 8px; font-weight: 700; display: flex; justify-content: space-between; align-items: center;">
+          <span>🔥 DIN V 18599 / EN 12831 Thermal Matrix:</span>
+          <span id="metric-therm-deltat" class="param-val" style="color: #fb923c; font-size: 0.72rem;">ΔT 29.0 K</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px;">
+          <span>Effective Envelope U-Value:</span>
+          <span id="metric-therm-u" class="param-val">4.38 W/m²·K</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px;">
+          <span>Peak Heating Load &amp; Flux:</span>
+          <span id="metric-therm-peak" class="param-val" style="color: #fb923c;">190.5 kW (248 W/m²)</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px;">
+          <span>Thermal Screen Energy Savings:</span>
+          <span id="metric-therm-savings" class="param-val" style="color: var(--accent-emerald);">30.7 %</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px;">
+          <span>Hydronic Loops (Rail / Veg):</span>
+          <span id="metric-therm-pipes" class="param-val" style="color: var(--accent-sky);">1,016m / 492m</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-bottom: 4px;">
+          <span>Pipe Emission @ Supply Temp:</span>
+          <span id="metric-therm-delivery" class="param-val" style="color: var(--accent-gold);">77.3 kW (40.6%)</span>
+        </div>
+        <div style="display: flex; justify-content: space-between; font-size: 0.76rem; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+          <span>Pufferspeicher (4h Shift):</span>
+          <span id="metric-therm-buffer" class="param-val" style="color: #38bdf8;">16.7 m³ · 0.76 MWh (Ri 85)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 6: EXPORT & SAVE & BOM -->
     <div id="tab-export" class="tab-content" style="display: none;">
       <div class="section-title">
         <span>💾 Project Storage &amp; Backup</span>
@@ -1325,6 +1424,10 @@
     <div class="hud-item">
       <span class="hud-label">ACH</span>
       <span class="hud-val hud-value" id="hud-ach">0.0 /h</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Peak Heat &amp; Screen</span>
+      <span class="hud-value" id="hud-heating" style="color: #fb923c;">0.0 kW (-0.0%)</span>
     </div>
   </div>
 
@@ -1491,7 +1594,7 @@
             </div>
             <div class="prop-meta-box">
               <div>Document No: <strong id="prop-doc-no">VCAD-CPQ-2026-ENG-01</strong></div>
-              <div>Date: <strong id="prop-date">2026-10-06</strong></div>
+              <div>Date: <strong id="prop-date">2026-12-03</strong></div>
               <div>Validity: <strong>30 Days from Issue</strong></div>
               <div>Lead Authority: <strong>Inwoovation Engineering Lab (Principal CEA Division)</strong></div>
             </div>
@@ -1542,6 +1645,8 @@
               <div class="prop-card-row"><span>Combined Airflow Rate (Gtot @ 3m/s):</span><strong id="pp-vent-gtot">180,500 m³/h</strong></div>
               <div class="prop-card-row"><span>Peak Natural Cooling Delta (ΔTcool):</span><strong id="pp-vent-cooling">-5.0 °C Drop</strong></div>
               <div class="prop-card-row"><span>Roof Light Transmittance:</span><strong id="pp-solar-trans">78.7 %</strong></div>
+              <div class="prop-card-row"><span>DIN V 18599 Peak Heat Load:</span><strong id="pp-therm-load" style="color: #ea580c;">190.5 kW (-30.7% Screen)</strong></div>
+              <div class="prop-card-row"><span>Pufferspeicher &amp; Hydronic Loops:</span><strong id="pp-therm-buffer">16.7 m³ / 0.76 MWh</strong></div>
             </div>
 
             <!-- Card 4: 1D Pipe Cutting Yield -->
@@ -1756,7 +1861,16 @@
       ventAnimate: false,
       // SOTA Semi-Closed Greenhouse ATU Module
       semiClosed: false,
-      showDucts: true
+      showDucts: true,
+      // v4.0 Thermal Screen & Hydronic Heating Master (DIN V 18599 / DIN EN 12831)
+      screenClosurePct: 75,
+      screenLayers: 1,
+      enablePipeRail: true,
+      enableVegPipe: true,
+      enableBufferTank: true,
+      designOutsideTemp: -10,
+      targetInsideTemp: 19,
+      supplyWaterTemp: 55
     };
 
     // Column Profiles DB with Elastic Modulus & Inertia
@@ -1777,6 +1891,9 @@
     // PBR Materials
     let steelMat, aluminumMat, glassMat, footingMat, warningMat, jointMat;
     let atuChamberMat, ductMat, ductRingMat;
+    let thermalScreenMat, thermalScreenLayer2Mat, screenBundleMat;
+    let pipeRailMat, vegPipeMat, bufferTankMat, bufferHotBandMat, bufferMidBandMat, bufferColdBandMat;
+    let manifoldHotMat, manifoldColdMat;
 
     function init() {
       const container = document.getElementById('canvas-container');
@@ -1859,6 +1976,48 @@
       });
       ductRingMat = new THREE.MeshStandardMaterial({
         color: 0x0284c7, metalness: 0.8, roughness: 0.2
+      });
+      // v4.0 Thermal Screen & Hydronic Heating PBR Materials
+      thermalScreenMat = new THREE.MeshStandardMaterial({
+        color: 0xe2e8f0, metalness: 0.78, roughness: 0.28,
+        transparent: true, opacity: 0.56, side: THREE.DoubleSide
+      });
+      thermalScreenLayer2Mat = new THREE.MeshStandardMaterial({
+        color: 0xbae6fd, metalness: 0.65, roughness: 0.34,
+        transparent: true, opacity: 0.38, side: THREE.DoubleSide
+      });
+      screenBundleMat = new THREE.MeshStandardMaterial({
+        color: 0xcbd5e1, metalness: 0.72, roughness: 0.35
+      });
+      pipeRailMat = new THREE.MeshStandardMaterial({
+        color: 0xf8fafc, metalness: 0.65, roughness: 0.32,
+        emissive: new THREE.Color(0x5c2308), emissiveIntensity: 0.45
+      });
+      vegPipeMat = new THREE.MeshStandardMaterial({
+        color: 0xf97316, metalness: 0.72, roughness: 0.28,
+        emissive: new THREE.Color(0x9a3412), emissiveIntensity: 0.65
+      });
+      bufferTankMat = new THREE.MeshStandardMaterial({
+        color: 0x334155, metalness: 0.75, roughness: 0.30
+      });
+      bufferHotBandMat = new THREE.MeshStandardMaterial({
+        color: 0xef4444, metalness: 0.55, roughness: 0.35,
+        emissive: new THREE.Color(0x991b1b), emissiveIntensity: 0.45
+      });
+      bufferMidBandMat = new THREE.MeshStandardMaterial({
+        color: 0xf59e0b, metalness: 0.55, roughness: 0.35,
+        emissive: new THREE.Color(0x92400e), emissiveIntensity: 0.40
+      });
+      bufferColdBandMat = new THREE.MeshStandardMaterial({
+        color: 0x0ea5e9, metalness: 0.55, roughness: 0.35,
+        emissive: new THREE.Color(0x0369a1), emissiveIntensity: 0.35
+      });
+      manifoldHotMat = new THREE.MeshStandardMaterial({
+        color: 0xea580c, metalness: 0.75, roughness: 0.25,
+        emissive: new THREE.Color(0x7c2d12), emissiveIntensity: 0.35
+      });
+      manifoldColdMat = new THREE.MeshStandardMaterial({
+        color: 0x0284c7, metalness: 0.75, roughness: 0.25
       });
 
       greenhouseGroup = new THREE.Group();
@@ -2334,6 +2493,253 @@
         }
       }
 
+      // 6. v4.0 Thermal Screen, Hydronic Pipe-Rail / Vegetation Loops & Pufferspeicher Buffer Tank
+      const thermal = computeHydronicHeatingMetrics();
+      const tempNorm = Math.min(1.0, Math.max(0.0, (thermal.supplyWaterTemp - 30.0) / 55.0));
+      if (pipeRailMat && pipeRailMat.emissive) {
+        pipeRailMat.emissive.setHSL(0.06 - 0.04 * tempNorm, 0.85, 0.08 + 0.18 * tempNorm);
+        pipeRailMat.emissiveIntensity = 0.25 + 0.55 * tempNorm;
+      }
+      if (vegPipeMat && vegPipeMat.emissive) {
+        vegPipeMat.emissive.setHSL(0.055 - 0.035 * tempNorm, 0.92, 0.14 + 0.22 * tempNorm);
+        vegPipeMat.emissiveIntensity = 0.35 + 0.65 * tempNorm;
+      }
+
+      // 6A. Retractable Semi-Transparent Aluminized Energy Screen at (H - 0.15) m
+      const screenY = Math.max(1.8, H - 0.15);
+      const screenFrac = thermal.screenClosurePct / 100.0;
+      const maxSpanW = Math.max(0.4, W - 0.28);
+      const deployedW = maxSpanW * screenFrac;
+      const bundleWidth = 0.14 + 0.16 * (1.0 - screenFrac);
+      const bundleGeo = new THREE.BoxGeometry(bundleWidth, 0.07, L - 0.2);
+      const pullBarGeo = new THREE.BoxGeometry(0.035, 0.035, L - 0.15);
+      const screenPlaneGeo = deployedW > 0.02 ? new THREE.PlaneGeometry(deployedW, L - 0.2) : null;
+
+      for (let b = 0; b < bays; b++) {
+        const bayStartX = offsetX + b * W;
+
+        // Folded cloth bundle parked at left gutter edge
+        const bundleMesh = new THREE.Mesh(bundleGeo, screenBundleMat);
+        bundleMesh.position.set(bayStartX + 0.14 + bundleWidth / 2, screenY, 0);
+        bundleMesh.userData = {
+          type: 'THERMAL_SCREEN',
+          name: `Aluminized Thermal Screen Pack (SCR-${b + 1})`,
+          spec: `${thermal.screenLayers}-Layer Aluminized Polyester Screen (DIN V 18599)`,
+          role: `Retractable infrared barrier | Closure ${thermal.screenClosurePct}% | Savings ${thermal.screenSavingsPct}%`,
+          status: thermal.screenClosurePct > 0 ? `✅ Deployed ${thermal.screenClosurePct}% (U=${thermal.uValueEffective_Wm2K} W/m²·K)` : 'Rolled Open (0%)'
+        };
+        greenhouseGroup.add(bundleMesh);
+
+        if (screenPlaneGeo) {
+          const deployedCenterX = bayStartX + 0.14 + deployedW / 2;
+          const layer1Mesh = new THREE.Mesh(screenPlaneGeo, thermalScreenMat);
+          layer1Mesh.rotation.x = -Math.PI / 2;
+          layer1Mesh.position.set(deployedCenterX, screenY, 0);
+          layer1Mesh.userData = {
+            type: 'THERMAL_SCREEN',
+            name: `Overhead Aluminized Energy Screen (SCR-${b + 1}-L1)`,
+            spec: `Aluminized Strip Energy Screen | ${thermal.screenLayers}-Layer Package`,
+            role: `Cuts radiative & convective roof loss (-${thermal.screenSavingsPct}% peak heating load)`,
+            status: `✅ ${thermal.screenClosurePct}% Closed | U_eff ${thermal.uValueEffective_Wm2K} W/m²·K`
+          };
+          greenhouseGroup.add(layer1Mesh);
+
+          // Lead-edge aluminum pull profile
+          const pullBar = new THREE.Mesh(pullBarGeo, aluminumMat);
+          pullBar.position.set(bayStartX + 0.14 + deployedW, screenY, 0);
+          greenhouseGroup.add(pullBar);
+
+          // Subtle second layer below primary screen when screenLayers === 2
+          if (thermal.screenLayers === 2) {
+            const layer2Mesh = new THREE.Mesh(screenPlaneGeo, thermalScreenLayer2Mat);
+            layer2Mesh.rotation.x = -Math.PI / 2;
+            layer2Mesh.position.set(deployedCenterX, screenY - 0.16, 0);
+            layer2Mesh.userData = {
+              type: 'THERMAL_SCREEN',
+              name: `Secondary Thermal Energy Screen (SCR-${b + 1}-L2)`,
+              spec: 'Twin-Layer Clear/Aluminized Cavity Barrier',
+              role: 'Creates secondary stagnant insulating air cushion under primary screen',
+              status: `✅ Dual-Layer Active (-${thermal.screenSavingsPct}% Savings)`
+            };
+            greenhouseGroup.add(layer2Mesh);
+          }
+        }
+      }
+
+      // 6B. Floor Twin Pipe-Rail Loops (Rohrschienenheizung DN51, y = 0.12 m)
+      const rowsPerBay = thermal.rowsPerBay;
+      const rowStepX = W / rowsPerBay;
+      const railRunLen = Math.max(1.0, L - 1.2);
+      const railGaugeHalf = Math.min(0.22, rowStepX * 0.18);
+
+      if (params.enablePipeRail) {
+        const railPipeGeo = new THREE.CylinderGeometry(0.0255, 0.0255, railRunLen, 8);
+        const uBendGeo = new THREE.TorusGeometry(railGaugeHalf, 0.0255, 8, 12, Math.PI);
+        const headerLen = bays * W;
+        const mainHeaderGeo = new THREE.CylinderGeometry(0.045, 0.045, headerLen, 10);
+
+        // Front gable supply & return main transport header manifolds
+        const supplyHeader = new THREE.Mesh(mainHeaderGeo, manifoldHotMat);
+        supplyHeader.rotation.z = Math.PI / 2;
+        supplyHeader.position.set(0, 0.16, offsetZ + 0.45);
+        supplyHeader.userData = {
+          type: 'HYDRONIC_HEADER',
+          name: 'Main Hydronic Supply Header (DN80)',
+          spec: `Insulated Steel Manifold @ ${thermal.supplyWaterTemp}°C Supply`,
+          role: 'Distributes primary hot water across all greenhouse pipe-rail loops',
+          status: `🔥 ${thermal.railHeatDelivery_kW} kW Rail Output (${thermal.railPipeLength_m} m)`
+        };
+        greenhouseGroup.add(supplyHeader);
+
+        const returnHeader = new THREE.Mesh(mainHeaderGeo, manifoldColdMat);
+        returnHeader.rotation.z = Math.PI / 2;
+        returnHeader.position.set(0, 0.09, offsetZ + 0.62);
+        greenhouseGroup.add(returnHeader);
+
+        for (let b = 0; b < bays; b++) {
+          const bayStartX = offsetX + b * W;
+          for (let r = 0; r < rowsPerBay; r++) {
+            const rowCenterX = bayStartX + (r + 0.5) * rowStepX;
+            const leftRail = new THREE.Mesh(railPipeGeo, pipeRailMat);
+            leftRail.rotation.x = Math.PI / 2;
+            leftRail.position.set(rowCenterX - railGaugeHalf, 0.12, 0);
+            leftRail.userData = {
+              type: 'PIPE_RAIL',
+              name: `Floor Pipe-Rail Loop (HYD-B${b + 1}-R${r + 1})`,
+              spec: `DN51 (Ø51×2.0mm) Rohrschienenheizung | Supply ${thermal.supplyWaterTemp}°C`,
+              role: `Twin harvest-trolley rail & radiant floor heating (${thermal.railHeatDelivery_kW} kW total)`,
+              status: `🔥 Total Rail Loop: ${thermal.railPipeLength_m} m`
+            };
+            greenhouseGroup.add(leftRail);
+
+            const rightRail = new THREE.Mesh(railPipeGeo, pipeRailMat);
+            rightRail.rotation.x = Math.PI / 2;
+            rightRail.position.set(rowCenterX + railGaugeHalf, 0.12, 0);
+            rightRail.userData = leftRail.userData;
+            greenhouseGroup.add(rightRail);
+
+            // Far-gable U-bend return header connecting twin rails
+            const uBend = new THREE.Mesh(uBendGeo, pipeRailMat);
+            uBend.rotation.x = Math.PI / 2;
+            uBend.position.set(rowCenterX, 0.12, offsetZ + L - 0.6);
+            greenhouseGroup.add(uBend);
+          }
+        }
+      }
+
+      // 6C. Mid-Canopy Vegetation Heating Pipes (Wachstumsrohr Ø32, y = 1.35 m)
+      if (params.enableVegPipe) {
+        const vegY = Math.min(1.35, H * 0.45);
+        const vegPipeGeo = new THREE.CylinderGeometry(0.016, 0.016, railRunLen, 8);
+        const vegCrossGeo = new THREE.CylinderGeometry(0.016, 0.016, rowStepX, 8);
+
+        for (let b = 0; b < bays; b++) {
+          const bayStartX = offsetX + b * W;
+          for (let r = 0; r < rowsPerBay; r++) {
+            const rowCenterX = bayStartX + (r + 0.5) * rowStepX;
+            const vegPipe = new THREE.Mesh(vegPipeGeo, vegPipeMat);
+            vegPipe.rotation.x = Math.PI / 2;
+            vegPipe.position.set(rowCenterX, vegY, 0);
+            vegPipe.userData = {
+              type: 'VEG_PIPE',
+              name: `Mid-Canopy Vegetation Pipe (VEG-B${b + 1}-R${r + 1})`,
+              spec: `Ø32mm Wachstumsrohr | Supply ${thermal.supplyWaterTemp}°C`,
+              role: `Targeted flower/fruit-zone microclimate heating (${thermal.vegHeatDelivery_kW} kW total)`,
+              status: `🔥 Total Veg Loop: ${thermal.vegPipeLength_m} m`
+            };
+            greenhouseGroup.add(vegPipe);
+
+            // Pair return cross-over loop at far gable
+            if (r % 2 === 0 && r + 1 < rowsPerBay) {
+              const vegLoop = new THREE.Mesh(vegCrossGeo, vegPipeMat);
+              vegLoop.rotation.z = Math.PI / 2;
+              vegLoop.position.set(rowCenterX + rowStepX / 2, vegY, offsetZ + L - 0.6);
+              greenhouseGroup.add(vegLoop);
+            }
+          }
+        }
+      }
+
+      // 6D. External Insulated Vertical Stratified Buffer Tank (Pufferspeicher, H/D = 3.2)
+      if (params.enableBufferTank && thermal.bufferVolume_m3 > 0) {
+        const tankR = thermal.diameter_m / 2;
+        const tankH = thermal.height_m;
+        const tankX = -offsetX + tankR + 2.2;
+        const tankZ = offsetZ + Math.max(tankR + 1.0, 2.2);
+        const plinthH = 0.30;
+
+        // Concrete ring plinth
+        const plinthGeo = new THREE.CylinderGeometry(tankR + 0.25, tankR + 0.32, plinthH, 24);
+        const plinthMesh = new THREE.Mesh(plinthGeo, footingMat);
+        plinthMesh.position.set(tankX, plinthH / 2, tankZ);
+        plinthMesh.receiveShadow = true;
+        greenhouseGroup.add(plinthMesh);
+
+        // Main vertical insulated steel tank cylinder
+        const tankBodyGeo = new THREE.CylinderGeometry(tankR, tankR, tankH, 28);
+        const tankBody = new THREE.Mesh(tankBodyGeo, bufferTankMat);
+        tankBody.position.set(tankX, plinthH + tankH / 2, tankZ);
+        tankBody.castShadow = true;
+        tankBody.receiveShadow = true;
+        tankBody.userData = {
+          type: 'BUFFER_TANK',
+          name: `Stratified Thermal Buffer Tank (Pufferspeicher ${thermal.bufferVolume_m3} m³)`,
+          spec: `H=${thermal.height_m}m × Ø${thermal.diameter_m}m (H/D=${thermal.aspectRatio}) | 150mm Rockwool Cladding`,
+          role: `CHP/Boiler thermal peak-shaving storage (${thermal.bufferCapacity_MWh} MWh @ ΔT ${thermal.bufferDeltaT_K}K)`,
+          status: `✅ Stratified Thermocline (Ri = ${thermal.richardsonNumber} > 10)`
+        };
+        greenhouseGroup.add(tankBody);
+
+        // Hemispherical top dome cap
+        const domeGeo = new THREE.SphereGeometry(tankR, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2);
+        const domeMesh = new THREE.Mesh(domeGeo, aluminumMat);
+        domeMesh.position.set(tankX, plinthH + tankH, tankZ);
+        domeMesh.userData = tankBody.userData;
+        greenhouseGroup.add(domeMesh);
+
+        // Stratified thermocline visualization bands (Hot upper / Amber thermocline / Cool lower)
+        const bandH = Math.max(0.18, tankH * 0.08);
+        const bandGeo = new THREE.CylinderGeometry(tankR + 0.025, tankR + 0.025, bandH, 28, 1, true);
+        const hotBand = new THREE.Mesh(bandGeo, bufferHotBandMat);
+        hotBand.position.set(tankX, plinthH + tankH * 0.80, tankZ);
+        hotBand.userData = tankBody.userData;
+        greenhouseGroup.add(hotBand);
+
+        const midBand = new THREE.Mesh(bandGeo, bufferMidBandMat);
+        midBand.position.set(tankX, plinthH + tankH * 0.52, tankZ);
+        midBand.userData = tankBody.userData;
+        greenhouseGroup.add(midBand);
+
+        const coldBand = new THREE.Mesh(bandGeo, bufferColdBandMat);
+        coldBand.position.set(tankX, plinthH + tankH * 0.20, tankZ);
+        coldBand.userData = tankBody.userData;
+        greenhouseGroup.add(coldBand);
+
+        // Supply (Hot Top) & Return (Cool Bottom) header manifold pipes to greenhouse gable
+        const supplyTopY = plinthH + tankH * 0.86;
+        const returnBotY = plinthH + tankH * 0.14;
+        const tieInX = -offsetX;
+        const horizRun = Math.max(0.5, tankX - tankR - tieInX);
+        const dropH = Math.max(0.5, supplyTopY - 0.16);
+
+        const riserGeo = new THREE.CylinderGeometry(0.055, 0.055, dropH, 10);
+        const hotDrop = new THREE.Mesh(riserGeo, manifoldHotMat);
+        hotDrop.position.set(tankX - tankR - 0.18, 0.16 + dropH / 2, tankZ - 0.12);
+        greenhouseGroup.add(hotDrop);
+
+        const hotBridgeGeo = new THREE.CylinderGeometry(0.055, 0.055, horizRun, 10);
+        const hotBridge = new THREE.Mesh(hotBridgeGeo, manifoldHotMat);
+        hotBridge.rotation.z = Math.PI / 2;
+        hotBridge.position.set(tieInX + horizRun / 2, 0.16, tankZ - 0.12);
+        greenhouseGroup.add(hotBridge);
+
+        const coldBridgeGeo = new THREE.CylinderGeometry(0.055, 0.055, horizRun + 0.18, 10);
+        const coldBridge = new THREE.Mesh(coldBridgeGeo, manifoldColdMat);
+        coldBridge.rotation.z = Math.PI / 2;
+        coldBridge.position.set(tieInX + (horizRun + 0.18) / 2, Math.min(returnBotY, 0.55), tankZ + 0.12);
+        greenhouseGroup.add(coldBridge);
+      }
+
       updateHUDandMetrics(structural);
       triggerAutoSave();
     }
@@ -2449,6 +2855,166 @@
       };
     }
 
+    // --- 4.6 v4.0 Thermal Screen & Hydronic Heating Engine (DIN V 18599 / DIN EN 12831) ---
+    function computeHydronicHeatingMetrics() {
+      const clampVal = (val, min, max, fallback) => {
+        const num = Number(val);
+        if (!Number.isFinite(num)) return fallback;
+        return Math.max(min, Math.min(max, num));
+      };
+
+      const W = clampVal(params.spanWidth, 2.0, 20.0, 8.0);
+      const H = clampVal(params.gutterHeight, 2.0, 12.0, 4.5);
+      const bays = Math.max(1, Math.round(clampVal(params.bays, 1, 50, 3)));
+      const L = clampVal(params.totalLength, 4.0, 500.0, 32.0);
+      const pitchDeg = clampVal(params.roofPitch, 10.0, 45.0, 22.0);
+      const radPitch = (pitchDeg * Math.PI) / 180;
+
+      const screenClosurePct = clampVal(params.screenClosurePct, 0, 100, 0);
+      const screenLayers = (Number.isFinite(Number(params.screenLayers)) && Number(params.screenLayers) >= 2) ? 2 : 1;
+      const designOutsideTemp = clampVal(params.designOutsideTemp, -45, 45, -10);
+      const targetInsideTemp = clampVal(params.targetInsideTemp, 0, 40, 19);
+      const supplyWaterTemp = clampVal(params.supplyWaterTemp, 20, 95, 55);
+      const enablePipeRail = Boolean(params.enablePipeRail);
+      const enableVegPipe = Boolean(params.enableVegPipe);
+      const enableBufferTank = Boolean(params.enableBufferTank);
+
+      // Envelope geometry (roof + perimeter walls & gables)
+      const floorArea = bays * W * L;
+      const halfSub = W / 4;
+      const subGableRise = halfSub * Math.tan(radPitch);
+      const rafterLen = Math.sqrt(halfSub * halfSub + subGableRise * subGableRise);
+      const roofArea = bays * 4 * rafterLen * L;
+      const wallArea = 2 * L * H + 2 * bays * W * (H + subGableRise / 2);
+      const envelopeArea = roofArea + wallArea;
+      const volume = floorArea * (H + subGableRise / 2);
+
+      // DIN V 18599 / DIN EN 12831 single-glass U-value & aluminized thermal screen reduction
+      const U_base = 6.40; // W/(m²·K) 4mm Venlo float glass at 4 m/s design winter wind
+      const U_roof_full = screenLayers === 2 ? 2.25 : 3.25;
+      const U_wall_full = screenLayers === 2 ? 2.85 : 3.70;
+      const fClosure = screenClosurePct / 100.0;
+      const fEff = Math.pow(fClosure, 1.15); // convective crack-bypass nonlinearity
+
+      const U_roof = U_base - (U_base - U_roof_full) * fEff;
+      const U_wall = U_base - (U_base - U_wall_full) * (0.90 * fEff);
+      const U_eff = (roofArea * U_roof + wallArea * U_wall) / Math.max(1.0, envelopeArea);
+      const uValueReductionPct = ((U_base - U_eff) / U_base) * 100.0;
+
+      // Design temperature difference (clamped non-negative)
+      const deltaT = Math.max(0, targetInsideTemp - designOutsideTemp);
+
+      // Transmission + infiltration peak heating loads (W -> kW)
+      const ACH_base = 0.65;
+      const ACH_eff = ACH_base * (1.0 - Math.min(0.38, 0.30 * fEff * (screenLayers === 2 ? 1.15 : 1.0)));
+      const rhoCp = 1.204 * 1005.0; // J/(m³·K)
+
+      const qTransUnscreenedW = envelopeArea * U_base * deltaT;
+      const qInfUnscreenedW = rhoCp * (volume * ACH_base / 3600.0) * deltaT;
+      const unscreenedPeakLoad_kW = (qTransUnscreenedW + qInfUnscreenedW) / 1000.0;
+
+      const qTransW = envelopeArea * U_eff * deltaT;
+      const qInfW = rhoCp * (volume * ACH_eff / 3600.0) * deltaT;
+      const peakHeatLoad_kW = (qTransW + qInfW) / 1000.0;
+      const heatFlux_Wm2 = (peakHeatLoad_kW * 1000.0) / Math.max(1.0, floorArea);
+      const screenSavingsPct = unscreenedPeakLoad_kW > 0
+        ? Math.max(0, ((unscreenedPeakLoad_kW - peakHeatLoad_kW) / unscreenedPeakLoad_kW) * 100.0)
+        : 0;
+      const screenArea_m2 = screenClosurePct > 0 ? (floorArea * 1.05 * screenLayers) : 0;
+
+      // Hydronic distribution: 1.6 m crop-row centers
+      const rowsPerBay = Math.max(1, Math.round(W / 1.6));
+      const totalCropRows = bays * rowsPerBay;
+
+      // Twin floor rail-pipes (Rohrschienenheizung DN51) + gable main headers
+      const railPipeLength_m = enablePipeRail
+        ? Number((totalCropRows * (2 * L + 0.5) + 2 * bays * W).toFixed(1))
+        : 0;
+      // Mid-canopy vegetation heating pipes (Wachstumsrohr Ø32)
+      const vegPipeLength_m = enableVegPipe
+        ? Number((totalCropRows * (L + 0.8)).toFixed(1))
+        : 0;
+
+      // DIN EN 442 / WUR pipe convection + radiation emission (W/m = c * dT_pipe^1.25)
+      const meanWaterTemp = supplyWaterTemp - 5.0;
+      const pipeDeltaT = Math.max(0, meanWaterTemp - targetInsideTemp);
+      const railSpecificWm = pipeDeltaT > 0 ? 0.78 * Math.pow(pipeDeltaT, 1.25) : 0;
+      const vegSpecificWm = pipeDeltaT > 0 ? 0.54 * Math.pow(pipeDeltaT, 1.25) : 0;
+      const railHeatDelivery_kW = enablePipeRail ? (railPipeLength_m * railSpecificWm) / 1000.0 : 0;
+      const vegHeatDelivery_kW = enableVegPipe ? (vegPipeLength_m * vegSpecificWm) / 1000.0 : 0;
+      const totalHydronicDelivery_kW = railHeatDelivery_kW + vegHeatDelivery_kW;
+      const hydronicCoveragePct = peakHeatLoad_kW > 0
+        ? Math.min(999, (totalHydronicDelivery_kW / peakHeatLoad_kW) * 100.0)
+        : (totalHydronicDelivery_kW > 0 ? 100.0 : 0);
+
+      // Stratified thermal buffer tank (Pufferspeicher, H/D = 3.2 >= 3.0, Richardson > 10)
+      const aspectRatioTarget = 3.2;
+      const tankTopTemp = Math.max(65.0, Math.min(95.0, supplyWaterTemp + 25.0));
+      const tankBotTemp = Math.max(30.0, Math.min(tankTopTemp - 25.0, supplyWaterTemp - 15.0));
+      const bufferDeltaT_K = enableBufferTank ? Math.max(25.0, tankTopTemp - tankBotTemp) : 0;
+      const waterVolCap_kWh_m3K = (983.0 * 4.184) / 3600.0; // 1.1425 kWh/(m³·K)
+
+      let bufferVolume_m3 = 0;
+      let diameter_m = 0;
+      let height_m = 0;
+      let aspectRatio = 0;
+      let richardsonNumber = 0;
+      let bufferCapacity_MWh = 0;
+
+      if (enableBufferTank) {
+        const storageHours = 4.0;
+        const volForLoad = (peakHeatLoad_kW * storageHours) / (waterVolCap_kWh_m3K * bufferDeltaT_K);
+        const volMin = Math.max(10.0, 0.012 * floorArea); // >= 120 m³/ha baseline (min 10 m³)
+        bufferVolume_m3 = Number(Math.max(volMin, volForLoad).toFixed(1));
+        diameter_m = Number(Math.cbrt((4.0 * bufferVolume_m3) / (Math.PI * aspectRatioTarget)).toFixed(2));
+        height_m = Number((aspectRatioTarget * diameter_m).toFixed(2));
+        aspectRatio = Number((height_m / Math.max(0.1, diameter_m)).toFixed(2));
+        bufferCapacity_MWh = Number(((bufferVolume_m3 * 983.0 * 4.184 * bufferDeltaT_K) / 3600000.0).toFixed(3));
+
+        // Richardson stratification number: Ri = g * beta * deltaT * H / v_inlet^2
+        const g = 9.81;
+        const betaWater = 0.00052; // K^-1 at ~60°C
+        const chargeFlow_m3s = Math.max(peakHeatLoad_kW, 50.0) / (983.0 * 4.184 * 20.0);
+        const diffuserSlotArea_m2 = Math.PI * (0.65 * diameter_m) * 0.020;
+        const vInlet = clampVal(chargeFlow_m3s / Math.max(0.01, diffuserSlotArea_m2), 0.08, 0.22, 0.14);
+        richardsonNumber = Number(((g * betaWater * bufferDeltaT_K * height_m) / (vInlet * vInlet)).toFixed(1));
+      }
+
+      return {
+        floorArea_m2: Number(floorArea.toFixed(1)),
+        envelopeArea_m2: Number(envelopeArea.toFixed(1)),
+        uValueBase_Wm2K: Number(U_base.toFixed(2)),
+        uValueEffective_Wm2K: Number(U_eff.toFixed(2)),
+        uValueReductionPct: Number(uValueReductionPct.toFixed(1)),
+        deltaT: Number(deltaT.toFixed(1)),
+        transmissionLoss_kW: Number((qTransW / 1000.0).toFixed(1)),
+        infiltrationLoss_kW: Number((qInfW / 1000.0).toFixed(1)),
+        unscreenedPeakLoad_kW: Number(unscreenedPeakLoad_kW.toFixed(1)),
+        peakHeatLoad_kW: Number(peakHeatLoad_kW.toFixed(1)),
+        heatFlux_Wm2: Number(heatFlux_Wm2.toFixed(1)),
+        screenSavingsPct: Number(screenSavingsPct.toFixed(1)),
+        screenArea_m2: Number(screenArea_m2.toFixed(1)),
+        screenClosurePct,
+        screenLayers,
+        rowsPerBay,
+        totalCropRows,
+        railPipeLength_m,
+        vegPipeLength_m,
+        railHeatDelivery_kW: Number(railHeatDelivery_kW.toFixed(1)),
+        vegHeatDelivery_kW: Number(vegHeatDelivery_kW.toFixed(1)),
+        totalHydronicDelivery_kW: Number(totalHydronicDelivery_kW.toFixed(1)),
+        hydronicCoveragePct: Number(hydronicCoveragePct.toFixed(1)),
+        supplyWaterTemp,
+        bufferVolume_m3,
+        height_m,
+        diameter_m,
+        aspectRatio,
+        bufferDeltaT_K: Number(bufferDeltaT_K.toFixed(1)),
+        richardsonNumber,
+        bufferCapacity_MWh
+      };
+    }
+
     // --- 4. Structural Engineering Engine ---
     // Rectangular hollow section (sharp-corner approximation) — weak-axis properties for buckling
     function rhsSectionProperties(colSpec) {
@@ -2547,10 +3113,12 @@
       const footingCost = numColumns * 65000;
       const totalEstimatedCost = steelCost + alCost + glassCost + footingCost;
 
+      const bomTotalCost = generateBOMData().reduce((acc, it) => acc + (Number.isFinite(it.totalCost) ? it.totalCost : 0), 0);
+
       document.getElementById('hud-area').innerText = `${totalArea.toFixed(0)} m² (${(totalArea * 0.000247105).toFixed(2)} ac)`;
       document.getElementById('hud-steel').innerText = `${totalSteelKg.toLocaleString()} kg`;
       document.getElementById('hud-al').innerText = `${totalAlKg.toLocaleString()} kg`;
-      document.getElementById('hud-cost').innerText = `$${Math.round(totalEstimatedCost / 1360).toLocaleString()}`;
+      document.getElementById('hud-cost').innerText = `$${Math.round(bomTotalCost / 1360).toLocaleString()}`;
 
       const sfEl = document.getElementById('hud-safety');
       const sfVal = structural.safetyFactor;
@@ -2627,6 +3195,32 @@
           vBadge.style.color = '#fbbf24';
           vBadge.style.background = 'rgba(245, 158, 11, 0.2)';
         }
+      }
+
+      // v4.0 Thermal Screen & Hydronic Heating Metrics Sync
+      const thermal = computeHydronicHeatingMetrics();
+      const hudHeatEl = document.getElementById('hud-heating');
+      if (hudHeatEl) {
+        hudHeatEl.innerText = `${thermal.peakHeatLoad_kW.toFixed(1)} kW (-${thermal.screenSavingsPct.toFixed(1)}%)`;
+        hudHeatEl.style.color = thermal.screenSavingsPct >= 35 ? '#34d399' : (thermal.screenSavingsPct >= 15 ? '#fb923c' : '#f43f5e');
+      }
+      const mDeltaT = document.getElementById('metric-therm-deltat');
+      if (mDeltaT) mDeltaT.innerText = `ΔT ${thermal.deltaT.toFixed(1)} K`;
+      const mU = document.getElementById('metric-therm-u');
+      if (mU) mU.innerText = `${thermal.uValueEffective_Wm2K.toFixed(2)} W/m²·K (-${thermal.uValueReductionPct.toFixed(1)}%)`;
+      const mPeak = document.getElementById('metric-therm-peak');
+      if (mPeak) mPeak.innerText = `${thermal.peakHeatLoad_kW.toFixed(1)} kW (${thermal.heatFlux_Wm2.toFixed(0)} W/m²)`;
+      const mSav = document.getElementById('metric-therm-savings');
+      if (mSav) mSav.innerText = `${thermal.screenSavingsPct.toFixed(1)} % (${thermal.screenLayers}L @ ${thermal.screenClosurePct}%)`;
+      const mPipes = document.getElementById('metric-therm-pipes');
+      if (mPipes) mPipes.innerText = `${Math.round(thermal.railPipeLength_m).toLocaleString()}m / ${Math.round(thermal.vegPipeLength_m).toLocaleString()}m`;
+      const mDeliv = document.getElementById('metric-therm-delivery');
+      if (mDeliv) mDeliv.innerText = `${thermal.totalHydronicDelivery_kW.toFixed(1)} kW (${thermal.hydronicCoveragePct.toFixed(0)}%)`;
+      const mBuf = document.getElementById('metric-therm-buffer');
+      if (mBuf) {
+        mBuf.innerText = thermal.bufferVolume_m3 > 0
+          ? `${thermal.bufferVolume_m3.toFixed(1)} m³ · ${thermal.bufferCapacity_MWh.toFixed(2)} MWh (Ri ${thermal.richardsonNumber.toFixed(0)})`
+          : 'Disabled (0 m³)';
       }
     }
 
@@ -2976,6 +3570,54 @@
         });
       }
 
+      // v4.0 Thermal Screen & Hydronic Heating UI Binds
+      const screenInput = document.getElementById('input-screen-closure');
+      const screenLabel = document.getElementById('val-screen-closure');
+      if (screenInput && screenLabel) {
+        screenInput.addEventListener('input', (e) => {
+          const val = parseFloat(e.target.value);
+          params.screenClosurePct = val;
+          screenLabel.innerText = `${val.toFixed(0)} %`;
+          buildGreenhouse();
+        });
+      }
+      const screenLayersSel = document.getElementById('select-screen-layers');
+      if (screenLayersSel) {
+        screenLayersSel.addEventListener('change', (e) => {
+          params.screenLayers = parseInt(e.target.value, 10) >= 2 ? 2 : 1;
+          buildGreenhouse();
+        });
+      }
+      const bindThermalRange = (id, key, unit, rebuild) => {
+        const el = document.getElementById(`input-${id}`);
+        const lbl = document.getElementById(`val-${id}`);
+        if (el && lbl) {
+          el.addEventListener('input', (e) => {
+            const val = parseFloat(e.target.value);
+            params[key] = val;
+            lbl.innerText = `${val.toFixed(1)} ${unit}`;
+            if (rebuild) buildGreenhouse();
+            else updateHUDandMetrics(computeStructuralSafety());
+          });
+        }
+      };
+      bindThermalRange('outside-temp', 'designOutsideTemp', '°C', true);
+      bindThermalRange('inside-temp', 'targetInsideTemp', '°C', true);
+      bindThermalRange('supply-temp', 'supplyWaterTemp', '°C', true);
+
+      const bindThermalToggle = (id, key) => {
+        const el = document.getElementById(`toggle-${id}`);
+        if (el) {
+          el.addEventListener('change', (e) => {
+            params[key] = e.target.checked;
+            buildGreenhouse();
+          });
+        }
+      };
+      bindThermalToggle('pipe-rail', 'enablePipeRail');
+      bindThermalToggle('veg-pipe', 'enableVegPipe');
+      bindThermalToggle('buffer-tank', 'enableBufferTank');
+
       // Buttons
       document.getElementById('btn-open-bom').addEventListener('click', openBOM);
       const btnProp = document.getElementById('btn-open-proposal');
@@ -3179,6 +3821,28 @@
         b.classList.remove('active');
         if (b.innerText.toLowerCase().includes(params.ventSide.toLowerCase())) b.classList.add('active');
       });
+      if (document.getElementById('input-screen-closure')) {
+        document.getElementById('input-screen-closure').value = params.screenClosurePct;
+        document.getElementById('val-screen-closure').innerText = `${Number(params.screenClosurePct).toFixed(0)} %`;
+      }
+      if (document.getElementById('select-screen-layers')) {
+        document.getElementById('select-screen-layers').value = String(params.screenLayers >= 2 ? 2 : 1);
+      }
+      if (document.getElementById('input-outside-temp')) {
+        document.getElementById('input-outside-temp').value = params.designOutsideTemp;
+        document.getElementById('val-outside-temp').innerText = `${Number(params.designOutsideTemp).toFixed(1)} °C`;
+      }
+      if (document.getElementById('input-inside-temp')) {
+        document.getElementById('input-inside-temp').value = params.targetInsideTemp;
+        document.getElementById('val-inside-temp').innerText = `${Number(params.targetInsideTemp).toFixed(1)} °C`;
+      }
+      if (document.getElementById('input-supply-temp')) {
+        document.getElementById('input-supply-temp').value = params.supplyWaterTemp;
+        document.getElementById('val-supply-temp').innerText = `${Number(params.supplyWaterTemp).toFixed(1)} °C`;
+      }
+      if (document.getElementById('toggle-pipe-rail')) document.getElementById('toggle-pipe-rail').checked = Boolean(params.enablePipeRail);
+      if (document.getElementById('toggle-veg-pipe')) document.getElementById('toggle-veg-pipe').checked = Boolean(params.enableVegPipe);
+      if (document.getElementById('toggle-buffer-tank')) document.getElementById('toggle-buffer-tank').checked = Boolean(params.enableBufferTank);
     }
 
     // --- 10. Save & Load System (3-Tier) ---
@@ -3186,11 +3850,11 @@
     function saveProjectFile() {
       const projectData = {
         format: "VenloCAD_Project",
-        version: "2.0",
+        version: "4.0",
         savedAt: new Date().toISOString(),
         projectName: `Venlo_${params.spanWidth}m_${params.bays}bays_${params.totalLength}m`,
         engineer: "Inwoovation Engineering Lab",
-        standards: "NEN 3859 / EN 13031-1",
+        standards: "NEN 3859 / EN 13031-1 / DIN V 18599 / DIN EN 12831",
         params: params
       };
       const jsonStr = JSON.stringify(projectData, null, 2);
@@ -3237,6 +3901,14 @@
         if (p.columnSize !== undefined) params.columnSize = p.columnSize;
         if (p.solarSeason !== undefined) params.solarSeason = p.solarSeason;
         if (p.solarHour !== undefined) params.solarHour = parseFloat(p.solarHour);
+        if (p.screenClosurePct !== undefined) params.screenClosurePct = parseFloat(p.screenClosurePct);
+        if (p.screenLayers !== undefined) params.screenLayers = parseInt(p.screenLayers, 10) >= 2 ? 2 : 1;
+        if (p.enablePipeRail !== undefined) params.enablePipeRail = Boolean(p.enablePipeRail);
+        if (p.enableVegPipe !== undefined) params.enableVegPipe = Boolean(p.enableVegPipe);
+        if (p.enableBufferTank !== undefined) params.enableBufferTank = Boolean(p.enableBufferTank);
+        if (p.designOutsideTemp !== undefined) params.designOutsideTemp = parseFloat(p.designOutsideTemp);
+        if (p.targetInsideTemp !== undefined) params.targetInsideTemp = parseFloat(p.targetInsideTemp);
+        if (p.supplyWaterTemp !== undefined) params.supplyWaterTemp = parseFloat(p.supplyWaterTemp);
 
         syncControls();
         updateSolarPosition();
@@ -3402,7 +4074,7 @@
 
     // Tier 3: Shareable URL Link
     function copyShareableLink() {
-      const hash = `#span=${params.spanWidth}&gutter=${params.gutterHeight}&bays=${params.bays}&len=${params.totalLength}&post=${params.postSpacing}&pitch=${params.roofPitch}&wind=${params.windSpeed}&snow=${params.snowDepth}&crop=${params.cropLoad}&col=${encodeURIComponent(params.columnSize)}`;
+      const hash = `#span=${params.spanWidth}&gutter=${params.gutterHeight}&bays=${params.bays}&len=${params.totalLength}&post=${params.postSpacing}&pitch=${params.roofPitch}&wind=${params.windSpeed}&snow=${params.snowDepth}&crop=${params.cropLoad}&col=${encodeURIComponent(params.columnSize)}&scr=${params.screenClosurePct}&scrl=${params.screenLayers}&tout=${params.designOutsideTemp}&tin=${params.targetInsideTemp}&tsup=${params.supplyWaterTemp}&rail=${params.enablePipeRail ? 1 : 0}&veg=${params.enableVegPipe ? 1 : 0}&buf=${params.enableBufferTank ? 1 : 0}`;
       const url = window.location.origin + window.location.pathname + hash;
       navigator.clipboard.writeText(url).then(() => {
         showToast("🔗 Shareable link copied to clipboard!");
@@ -3432,6 +4104,14 @@
         if (q.has('snow')) params.snowDepth = parseFloat(q.get('snow'));
         if (q.has('crop')) params.cropLoad = parseFloat(q.get('crop'));
         if (q.has('col')) params.columnSize = q.get('col');
+        if (q.has('scr')) params.screenClosurePct = parseFloat(q.get('scr'));
+        if (q.has('scrl')) params.screenLayers = parseInt(q.get('scrl'), 10) >= 2 ? 2 : 1;
+        if (q.has('tout')) params.designOutsideTemp = parseFloat(q.get('tout'));
+        if (q.has('tin')) params.targetInsideTemp = parseFloat(q.get('tin'));
+        if (q.has('tsup')) params.supplyWaterTemp = parseFloat(q.get('tsup'));
+        if (q.has('rail')) params.enablePipeRail = q.get('rail') === '1';
+        if (q.has('veg')) params.enableVegPipe = q.get('veg') === '1';
+        if (q.has('buf')) params.enableBufferTank = q.get('buf') === '1';
         return true;
       } catch (e) {
         return false;
@@ -3519,6 +4199,75 @@
           { id: 'DCT-01', cat: 'Sub-Gutter Duct', spec: 'Φ750mm Perforated Heavy-Duty PE Tube', len: L * 1000, qty: `${bays} Ducts (${Math.round(ductM)}m)`, unitKg: '1.25', totalKg: Math.round(ductM * 1.25), unitPrice: '$33.10/m', totalCost: ductCost },
           { id: 'FAN-01', cat: 'EC Centrifugal Fan', spec: 'High-Efficiency EC Motor Fan 2.2kW', len: 'Φ500', qty: fanCount, unitKg: '45.0', totalKg: fanCount * 45, unitPrice: '$1,360/EA', totalCost: fanCost }
         );
+      }
+
+      // v4.0 Thermal Screen, Hydronic Heating Loops & Stratified Pufferspeicher BOM Items
+      const thermal = computeHydronicHeatingMetrics();
+      if (thermal.screenClosurePct > 0 && thermal.screenArea_m2 > 0) {
+        const screenBomArea = Math.round(thermal.screenArea_m2);
+        const screenKg = Math.max(1, Math.round(screenBomArea * 0.14));
+        const screenCost = Math.round(screenBomArea * 18500);
+        items.push({
+          id: 'SCR-01',
+          cat: 'Aluminized Energy Screen',
+          spec: `${thermal.screenLayers}-Layer Aluminized Thermal Screen (DIN V 18599)`,
+          len: Math.round(L * 1000),
+          qty: `${screenBomArea} m²`,
+          unitKg: 0.14,
+          totalKg: screenKg,
+          unitPrice: '$13.60/m²',
+          totalCost: screenCost
+        });
+      }
+
+      if (params.enablePipeRail && thermal.railPipeLength_m > 0) {
+        const railLenM = Math.round(thermal.railPipeLength_m);
+        const railKg = Math.max(1, Math.round(railLenM * 2.42));
+        const railCost = Math.round(railLenM * 16500);
+        items.push({
+          id: 'HYD-01',
+          cat: 'DN51 Pipe-Rail Loop',
+          spec: 'DN51 (Ø51×2.0mm) Rohrschienenheizung Steel Loop + U-Bends',
+          len: Math.round(L * 1000),
+          qty: `${railLenM} m`,
+          unitKg: 2.42,
+          totalKg: railKg,
+          unitPrice: '$12.10/m',
+          totalCost: railCost
+        });
+      }
+
+      if (params.enableVegPipe && thermal.vegPipeLength_m > 0) {
+        const vegLenM = Math.round(thermal.vegPipeLength_m);
+        const vegKg = Math.max(1, Math.round(vegLenM * 1.48));
+        const vegCost = Math.round(vegLenM * 11500);
+        items.push({
+          id: 'HYD-02',
+          cat: 'Vegetation Heating Pipe',
+          spec: 'Ø32mm Wachstumsrohr Mid-Canopy Hydronic Loop',
+          len: Math.round(L * 1000),
+          qty: `${vegLenM} m`,
+          unitKg: 1.48,
+          totalKg: vegKg,
+          unitPrice: '$8.45/m',
+          totalCost: vegCost
+        });
+      }
+
+      if (params.enableBufferTank && thermal.bufferVolume_m3 > 0) {
+        const bufDryKg = Math.round(650 + thermal.bufferVolume_m3 * 95);
+        const bufCost = Math.round(14500000 + thermal.bufferVolume_m3 * 680000);
+        items.push({
+          id: 'BUF-01',
+          cat: 'Stratified Buffer Tank',
+          spec: `Pufferspeicher ${thermal.bufferVolume_m3} m³ (H=${thermal.height_m}m / Ø${thermal.diameter_m}m, Ri=${thermal.richardsonNumber})`,
+          len: Math.round(thermal.height_m * 1000),
+          qty: 1,
+          unitKg: bufDryKg,
+          totalKg: bufDryKg,
+          unitPrice: `$${Math.round(bufCost / 1360).toLocaleString()}/Unit`,
+          totalCost: bufCost
+        });
       }
 
       return items;
@@ -3841,10 +4590,13 @@
         { name: 'ROOF_TRUSS', color: 3 },
         { name: 'ROOF_GLAZING', color: 5 },
         { name: 'BRACING', color: 6 },
+        { name: 'THERMAL_SCREEN', color: 30 },
+        { name: 'HYDRONIC_PIPES', color: 10 },
         { name: 'DIMENSIONS', color: 7 },
         { name: 'TITLE_BLOCK', color: 2 },
         { name: 'GRID_AXIS', color: 8 }
       ];
+      const thermal = computeHydronicHeatingMetrics();
       layers.forEach(l => {
         dxf += `0\nLAYER\n2\n${l.name}\n70\n0\n62\n${l.color}\n6\nCONTINUOUS\n`;
       });
@@ -3883,6 +4635,21 @@
         dxf += addLine('ROOF_TRUSS', bx + W / 4, ridgeY, bx + W / 2, H);
         dxf += addLine('ROOF_TRUSS', bx + W / 2, H, bx + 3 * W / 4, ridgeY);
         dxf += addLine('ROOF_TRUSS', bx + 3 * W / 4, ridgeY, bx + W, H);
+
+        // v4.0 Front Elevation Thermal Screen & Hydronic Pipes
+        if (thermal.screenClosurePct > 0) {
+          const scrLenMm = (W - 300) * (thermal.screenClosurePct / 100);
+          dxf += addLine('THERMAL_SCREEN', bx + 150, H - 150, bx + 150 + scrLenMm, H - 150);
+          if (thermal.screenLayers === 2) {
+            dxf += addLine('THERMAL_SCREEN', bx + 150, H - 300, bx + 150 + scrLenMm, H - 300);
+          }
+        }
+        if (params.enablePipeRail) {
+          dxf += addLine('HYDRONIC_PIPES', bx + 200, 120, bx + W - 200, 120);
+        }
+        if (params.enableVegPipe) {
+          dxf += addLine('HYDRONIC_PIPES', bx + 200, 1350, bx + W - 200, 1350);
+        }
       }
 
       dxf += addLine('DIMENSIONS', 0, -800, bays * W, -800);
@@ -3911,6 +4678,28 @@
       dxf += addLine('BRACING', sideOffsetX, H, sideOffsetX + S, 0);
       dxf += addLine('BRACING', sideOffsetX + L - S, 0, sideOffsetX + L, H);
       dxf += addLine('BRACING', sideOffsetX + L - S, H, sideOffsetX + L, 0);
+
+      // v4.0 Side Elevation Thermal Screen, Hydronic Pipes & Pufferspeicher Buffer Tank
+      if (thermal.screenClosurePct > 0) {
+        dxf += addLine('THERMAL_SCREEN', sideOffsetX, H - 150, sideOffsetX + L, H - 150);
+      }
+      if (params.enablePipeRail) {
+        dxf += addLine('HYDRONIC_PIPES', sideOffsetX + 400, 120, sideOffsetX + L - 400, 120);
+      }
+      if (params.enableVegPipe) {
+        dxf += addLine('HYDRONIC_PIPES', sideOffsetX + 400, 1350, sideOffsetX + L - 400, 1350);
+      }
+      if (params.enableBufferTank && thermal.bufferVolume_m3 > 0) {
+        const tankX0 = sideOffsetX + L + 1800;
+        const tankDmm = thermal.diameter_m * 1000;
+        const tankHmm = thermal.height_m * 1000;
+        dxf += addLine('HYDRONIC_PIPES', tankX0, 0, tankX0 + tankDmm, 0);
+        dxf += addLine('HYDRONIC_PIPES', tankX0, tankHmm, tankX0 + tankDmm, tankHmm);
+        dxf += addLine('HYDRONIC_PIPES', tankX0, 0, tankX0, tankHmm);
+        dxf += addLine('HYDRONIC_PIPES', tankX0 + tankDmm, 0, tankX0 + tankDmm, tankHmm);
+        dxf += addLine('HYDRONIC_PIPES', sideOffsetX + L, 160, tankX0, 160);
+        dxf += addText('HYDRONIC_PIPES', tankX0, tankHmm + 300, 220, `PUFFERSPEICHER ${thermal.bufferVolume_m3}m3 (H/D=${thermal.aspectRatio})`);
+      }
 
       dxf += addLine('DIMENSIONS', sideOffsetX, -800, sideOffsetX + L, -800);
       dxf += addLine('DIMENSIONS', sideOffsetX, -600, sideOffsetX, -1000);
@@ -3942,6 +4731,18 @@
           const rx = bx + sg * (W / 2) + W / 4;
           dxf += addLine('GUTTER_RIDGE', rx, planOffsetY, rx, planBottomY);
         }
+        // v4.0 Plan View Thermal Screen & Crop-Row Pipe-Rail Loops
+        if (thermal.screenClosurePct > 0) {
+          const scrSpanMm = (W - 300) * (thermal.screenClosurePct / 100);
+          dxf += addLine('THERMAL_SCREEN', bx + 150 + scrSpanMm, planOffsetY - 200, bx + 150 + scrSpanMm, planBottomY + 200);
+        }
+        if (params.enablePipeRail || params.enableVegPipe) {
+          const rowStepMm = W / thermal.rowsPerBay;
+          for (let r = 0; r < thermal.rowsPerBay; r++) {
+            const rowX = bx + (r + 0.5) * rowStepMm;
+            dxf += addLine('HYDRONIC_PIPES', rowX, planOffsetY - 500, rowX, planBottomY + 500);
+          }
+        }
       }
 
       dxf += addLine('DIMENSIONS', -800, planOffsetY, -800, planBottomY);
@@ -3964,7 +4765,7 @@
       dxf += addText('TITLE_BLOCK', tbX + 300, tbY + 1700, 360, `VENLO 3D PARAMETRIC GREENHOUSE MASTER FABRICATION DRAWING`);
       dxf += addText('TITLE_BLOCK', tbX + 300, tbY + 1350, 220, `DRAWING NO: VCAD-2026-NURNBERG-01 | SPEC: ${bays} BAYS x ${(W / 1000).toFixed(1)}m x ${(L / 1000).toFixed(1)}m`);
       dxf += addText('TITLE_BLOCK', tbX + 300, tbY + 700, 240, `LEAD STRUCTURAL ENGINEER: INWOOVATION ENGINEERING LAB (COMMERCIAL CEA DIVISION)`);
-      dxf += addText('TITLE_BLOCK', tbX + 300, tbY + 250, 200, `DESIGN STANDARDS: NEN 3859 / EN 13031-1 | CAD ENGINE: VenloCAD 3D v3.2 | DATE: ${new Date().toISOString().slice(0, 10)}`);
+      dxf += addText('TITLE_BLOCK', tbX + 300, tbY + 250, 200, `DESIGN STANDARDS: NEN 3859 / EN 13031-1 / DIN V 18599 | CAD ENGINE: VenloCAD 3D v4.0 | DATE: ${new Date().toISOString().slice(0, 10)}`);
 
       dxf += "0\nENDSEC\n0\nEOF\n";
       downloadFile("VenloCAD_Master_Production_Drawing.dxf", "application/dxf", dxf);
@@ -4066,7 +4867,9 @@
     }
 
     function openProposalModal() {
-      // 1. Capture snapshot
+      // 1. Capture snapshot & stamp live date
+      const propDateEl = document.getElementById('prop-date');
+      if (propDateEl) propDateEl.innerText = new Date().toISOString().slice(0, 10);
       const snapshotUrl = capture3DSnapshotDataURL();
       const img = document.getElementById('prop-snapshot-img');
       if (img && snapshotUrl) img.src = snapshotUrl;
@@ -4123,6 +4926,19 @@
       const transEl = document.getElementById('metric-solar-trans');
       document.getElementById('pp-solar-trans').innerText = transEl ? transEl.innerText : '78.7 %';
 
+      // 4b. Populate v4.0 Thermal & Hydronic summary
+      const thermal = computeHydronicHeatingMetrics();
+      const ppThermLoad = document.getElementById('pp-therm-load');
+      if (ppThermLoad) {
+        ppThermLoad.innerText = `${thermal.peakHeatLoad_kW.toFixed(1)} kW (${thermal.heatFlux_Wm2.toFixed(0)} W/m² · -${thermal.screenSavingsPct.toFixed(1)}% Screen)`;
+      }
+      const ppThermBuf = document.getElementById('pp-therm-buffer');
+      if (ppThermBuf) {
+        ppThermBuf.innerText = thermal.bufferVolume_m3 > 0
+          ? `${thermal.bufferVolume_m3.toFixed(1)} m³ / ${thermal.bufferCapacity_MWh.toFixed(2)} MWh (Ri ${thermal.richardsonNumber.toFixed(0)})`
+          : `Rail ${Math.round(thermal.railPipeLength_m)}m / Veg ${Math.round(thermal.vegPipeLength_m)}m`;
+      }
+
       // 5. Populate cutting & materials
       const numPostsZ = Math.round(L / S) + 1;
       const numColumns = (bays + 1) * numPostsZ;
@@ -4172,8 +4988,20 @@
 
       items.forEach(it => {
         subtotalKRW += it.totalCost;
-        const unitLabel = it.id === 'GLS-01' ? 'm²' : (it.id === 'FND-01' || it.id === 'VNT-02' ? 'EA' : (it.id === 'ATU-01' ? 'Unit' : (it.id === 'FAN-01' ? 'EA' : (it.id === 'DCT-01' ? 'Duct' : 'Bars'))));
-        const specNote = it.id === 'COL-01' ? 'SGH400 HDG' : (it.id === 'GLS-01' ? 'Tempered Safety Glass' : (it.id === 'ATU-01' ? 'Positive Pressure ATU' : (it.id === 'DCT-01' ? 'Φ750 Perforated Duct' : (it.id === 'FAN-01' ? 'EC High-Efficiency Fan' : 'ISO 9001 Shop Quality'))));
+        const unitMap = {
+          'GLS-01': 'm²', 'SCR-01': 'm²', 'HYD-01': 'm', 'HYD-02': 'm',
+          'FND-01': 'EA', 'VNT-02': 'EA', 'FAN-01': 'EA',
+          'ATU-01': 'Unit', 'BUF-01': 'Unit', 'DCT-01': 'Duct'
+        };
+        const noteMap = {
+          'COL-01': 'SGH400 HDG', 'GLS-01': 'Tempered Safety Glass',
+          'ATU-01': 'Positive Pressure ATU', 'DCT-01': 'Φ750 Perforated Duct',
+          'FAN-01': 'EC High-Efficiency Fan', 'SCR-01': 'DIN V 18599 Energy Screen',
+          'HYD-01': 'DN51 Pipe-Rail Loop', 'HYD-02': 'Ø32 Wachstumsrohr',
+          'BUF-01': 'Stratified Pufferspeicher'
+        };
+        const unitLabel = unitMap[it.id] || 'Bars';
+        const specNote = noteMap[it.id] || 'ISO 9001 Shop Quality';
         const tr = document.createElement('tr');
         tr.innerHTML = `
           <td class="mono"><strong>${it.id}</strong></td>
@@ -4233,6 +5061,7 @@
       const grandTotal = document.getElementById('prop-grand-total').innerText;
 
       const structural = computeStructuralSafety();
+      const thermal = computeHydronicHeatingMetrics();
       const structOk = structural.safetyFactor >= 1.0 && structural.slsPass;
       const structVerdict = `SF ${structural.safetyFactor.toFixed(2)} ${structOk ? 'PASS (Safe)' : 'Reinforcement Required'}`;
 
@@ -4241,6 +5070,7 @@
         `Geometry: ${W}m span x ${bays} bays x ${L}m length (Gutter ${H}m)\n` +
         `Total Area: ${area} m² (${(area * 0.000247105).toFixed(2)} ac)\n` +
         `Structural Pre-Check (EN 1990/1993, Preliminary only): Wind ${params.windSpeed}m/s · ${structVerdict}\n` +
+        `Thermal & Hydronic (DIN V 18599 / EN 12831): Peak ${thermal.peakHeatLoad_kW.toFixed(1)} kW (-${thermal.screenSavingsPct.toFixed(1)}% Screen) · Buffer ${thermal.bufferVolume_m3.toFixed(1)} m³\n` +
         `Ventilation: Wageningen ACH ${(document.getElementById('pp-vent-ach') || {}).innerText || '-'}\n` +
         `Total Estimate: ${grandTotal} (Tax Included)\n` +
         `Lead Authority: Inwoovation Engineering Lab (Commercial CEA Division)\n` +

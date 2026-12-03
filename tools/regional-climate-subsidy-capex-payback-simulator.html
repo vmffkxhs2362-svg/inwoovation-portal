@@ -49,7 +49,7 @@
           "operatingSystem": "All",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
           "author": { "@type": "Person", "name": "Inwoo Hwang" },
-          "dateModified": "2026-12-02"
+          "dateModified": "2026-12-03"
         },
         {
           "@type": "Dataset",
@@ -57,7 +57,7 @@
           "description": "Hourly-integrated 2025 ERA5 meteorological benchmark dataset across 13 commercial greenhouse clusters (113,880 hourly observations) paired with 260 verified agricultural energy and heat-pump grants across 20 countries.",
           "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
           "version": "1.0",
-          "dateModified": "2026-12-02",
+          "dateModified": "2026-12-03",
           "isAccessibleForFree": true,
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "temporalCoverage": "2025-01-01/2025-12-31",
@@ -196,11 +196,11 @@
 
       <div class="ctrl">
         <label for="areaHa"><span>📐 Venlo Glasshouse Area</span><span id="areaVal">2.0 ha</span></label>
-        <input type="range" id="areaHa" min="0.5" max="10.0" step="0.5" value="2.0">
+        <input type="range" id="areaHa" min="0.5" max="10.0" step="0.1" value="2.0">
       </div>
       <div class="ctrl">
         <label for="capexM2"><span>🏗️ Heat-Pump + ATU Retrofit CAPEX (/m²)</span><span id="capexVal">85 /m²</span></label>
-        <input type="range" id="capexM2" min="45" max="160" step="5" value="85">
+        <input type="range" id="capexM2" min="45" max="160" step="1" value="85">
       </div>
       <div class="ctrl">
         <label for="sinkTemp"><span>💧 Hydronic Buffer Sink Temperature (Carnot Lift)</span><span id="sinkVal">44 °C (SCOP 4.62)</span></label>
@@ -208,7 +208,7 @@
       </div>
       <div class="ctrl">
         <label for="grantPct"><span>🏛️ Statutory Capital Grant Offset</span><span id="grantVal">45%</span></label>
-        <input type="range" id="grantPct" min="0" max="75" step="5" value="45">
+        <input type="range" id="grantPct" min="0" max="75" step="1" value="45">
       </div>
       <div class="ctrl">
         <label for="elecPrice"><span>⚡ Commercial Electricity Tariff (/kWh)</span><span id="elecVal">0.17</span></label>
@@ -221,6 +221,10 @@
       <div class="ctrl">
         <label for="waccPct"><span>📉 Discount Rate (WACC)</span><span id="waccVal">5.5%</span></label>
         <input type="range" id="waccPct" min="3.0" max="10.0" step="0.5" value="5.5">
+      </div>
+      <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(148, 163, 184, 0.18); display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+        <button type="button" id="btnCopyScenarioLink" class="grant-btn" style="background: linear-gradient(135deg, #0284c7, #10b981); color: #ffffff; padding: 9px 14px; font-size: 0.84rem;">🔗 Copy Shareable Scenario Link</button>
+        <span id="copyScenarioStatus" aria-live="polite" style="font-size: 0.78rem; color: #34d399; font-weight: 600;"></span>
       </div>
     </section>
 
@@ -557,9 +561,114 @@
     }).join('');
   }
 
+  function clampRangeInput(el, rawVal) {
+    if (rawVal === null || rawVal === '') return false;
+    const num = parseFloat(rawVal);
+    if (!Number.isFinite(num)) return false;
+    const minV = parseFloat(el.min);
+    const maxV = parseFloat(el.max);
+    const clamped = Math.min(maxV, Math.max(minV, num));
+    el.value = String(clamped);
+    return true;
+  }
+
+  function resolveClusterIndex(clusterParam) {
+    if (!clusterParam) return -1;
+    const norm = clusterParam.trim().toUpperCase();
+    const byId = clusters.findIndex(c => String(c.id || '').toUpperCase() === norm);
+    if (byId !== -1) return byId;
+    const byCountry = clusters.findIndex(c => String(c.country || '').toUpperCase() === norm);
+    if (byCountry !== -1) return byCountry;
+    if (/^\d+$/.test(norm)) {
+      const idx = parseInt(norm, 10);
+      if (idx >= 0 && idx < clusters.length) return idx;
+    }
+    return -1;
+  }
+
+  function buildScenarioUrl() {
+    const c = clusters[Number(sel.value) || 0];
+    const params = new URLSearchParams();
+    params.set('cluster', c.id);
+    params.set('grantPct', String(Math.round(parseFloat(grantEl.value))));
+    params.set('capex', String(Math.round(parseFloat(capexEl.value))));
+    params.set('area', parseFloat(areaEl.value).toFixed(1));
+    const baseUrl = (window.location.origin && window.location.origin !== 'null')
+      ? (window.location.origin + window.location.pathname)
+      : window.location.href.split('?')[0];
+    return `${baseUrl}?${params.toString()}`;
+  }
+
+  function hydrateFromQueryParams() {
+    const qs = new URLSearchParams(window.location.search);
+    const clusterIdx = resolveClusterIndex(qs.get('cluster'));
+    if (clusterIdx !== -1) {
+      sel.value = String(clusterIdx);
+    }
+    const c = clusters[Number(sel.value) || 0];
+    elecEl.value = c.elecPrice;
+    gasEl.value = c.gasPrice;
+    grantEl.value = Math.round((c.recommendedDefaultGrantRate || 0.4) * 100);
+
+    clampRangeInput(grantEl, qs.get('grantPct'));
+    clampRangeInput(capexEl, qs.get('capex'));
+    clampRangeInput(areaEl, qs.get('area'));
+    clampRangeInput(sinkEl, qs.get('sinkTemp'));
+    clampRangeInput(waccEl, qs.get('wacc'));
+    clampRangeInput(elecEl, qs.get('elec'));
+    clampRangeInput(gasEl, qs.get('gas'));
+    recalc();
+  }
+
+  function copyShareableScenarioLink() {
+    const url = buildScenarioUrl();
+    const btn = document.getElementById('btnCopyScenarioLink');
+    const statusEl = document.getElementById('copyScenarioStatus');
+    try {
+      if (window.history && window.history.replaceState) {
+        const qIdx = url.indexOf('?');
+        if (qIdx !== -1) window.history.replaceState(null, '', url.slice(qIdx));
+      }
+    } catch (_e) {}
+
+    const markCopied = () => {
+      if (btn) btn.textContent = '✅ Scenario Link Copied!';
+      if (statusEl) statusEl.textContent = 'Shareable URL copied to clipboard.';
+      setTimeout(() => {
+        if (btn) btn.textContent = '🔗 Copy Shareable Scenario Link';
+        if (statusEl) statusEl.textContent = '';
+      }, 2800);
+    };
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(markCopied).catch(() => {
+        fallbackCopyText(url);
+        markCopied();
+      });
+    } else {
+      fallbackCopyText(url);
+      markCopied();
+    }
+  }
+
+  function fallbackCopyText(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (_e) {}
+    document.body.removeChild(ta);
+  }
+
+  const copyBtn = document.getElementById('btnCopyScenarioLink');
+  if (copyBtn) copyBtn.addEventListener('click', copyShareableScenarioLink);
+
   sel.addEventListener('change', loadClusterDefaults);
   [areaEl, capexEl, sinkEl, grantEl, elecEl, gasEl, waccEl].forEach(el => el.addEventListener('input', recalc));
-  loadClusterDefaults();
+  hydrateFromQueryParams();
 })();
 </script>
 </body>

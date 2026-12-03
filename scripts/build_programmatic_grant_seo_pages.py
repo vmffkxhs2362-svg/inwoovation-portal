@@ -4,12 +4,16 @@ Programmatic Static HTML SEO & AdSense Monetization Hub Generator (/grants/)
 ----------------------------------------------------------------------------
 Transforms the 20-country / 260-grant statutory database (data/global_agri_subsidies.json)
 and the 13-cluster x 8,760h = 113,880h ERA5 agro-climate dataset
-(data/cluster_climate_subsidy_matrix.json) into 27 crawlable, indexable static HTML5 pages:
+(data/cluster_climate_subsidy_matrix.json) into 39 crawlable, indexable static HTML5 pages:
   - 1 Master Global Directory Hub: grants/index.html (with dual schema.org/Dataset JSON-LD)
   - 20 Country Statutory Grant & Climate ROI Pages (EN: US, DE, JP, KR, NL, CA, FR, ES, CH, IT,
     GB, AT, AU, BE, DK, SE, AE, FI, NZ, SG)
   - 3 High-CPC North American Regional / Utility Pages (California, Northeast NY/MA, Great Lakes)
   - 3 Native-Language Commercial Grower Landing Pages (DE Deutsch, JA 日本語, KO 한국어)
+  - 12 High-CPC Flagship Statutory Program & Regional Walkthrough Guides (USDA REAP, CDFA SWEEP,
+    NYSERDA CEA, German BLE 40%, Bavaria BaySL, Netherlands SDE++/MEI, UK DEFRA FETF/IFP,
+    Switzerland KliK CO2, Canada Ontario SCAP/Save on Energy, Australia Victoria AgTech,
+    France FranceAgriMer/CEE, Japan MAFF Heat-Pump ROI)
 
 Enforces 100% compliance with H1-H22 (verify_site_integrity.py), G1-G6 (audit_portal_subservices.py),
 and Rule 22 Zero-PII Air-Gap (verify_privacy_airgap.py).
@@ -23,6 +27,7 @@ import re
 import sys
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlencode
 
 PORTAL_DIR = Path(__file__).resolve().parent.parent
 HQ_DIR = PORTAL_DIR.parent.parent
@@ -51,6 +56,17 @@ CONSENT_JS = (
     "if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted',"
     "'ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}"
 )
+
+SIMULATOR_CLUSTER_FALLBACKS: dict[str, str] = {
+    "FR": "BE-VLG-MECHELEN",
+    "ES": "IT-LOM-PO-VALLEY",
+    "DK": "NL-ZH-WESTLAND",
+    "SE": "NL-ZH-WESTLAND",
+    "FI": "CA-ON-LEAMINGTON",
+    "NZ": "AU-VIC-SHEPPARTON",
+    "AE": "US-CA-SALINAS",
+    "SG": "JP-08-TSUKUBA",
+}
 
 SYNTHETIC_CLIMATE_FALLBACKS: dict[str, dict[str, Any]] = {
     "FR": {
@@ -679,6 +695,571 @@ PAGE_SPECS: list[dict[str, Any]] = [
         "tool_link": "/tools/dli-spectrum-photomorphogenesis-calculator.html",
         "article_link": "/articles/article-02-dli-vertical-farming.html",
     },
+    # --- 12 HIGH-CPC FLAGSHIP STATUTORY PROGRAM & REGIONAL WALKTHROUGH GUIDES ---
+    {
+        "slug": "usda-reap-greenhouse-solar-heat-pump-50-percent-grant-guide.html",
+        "lang": "en",
+        "country": "US",
+        "region_prefix": ("US-FED",),
+        "priority_ids": [
+            "US-FED-USDA-REAP",
+            "US-FED-USDA-NRCS-EQIP-HIGH-TUNNEL-CEA",
+            "US-FED-USDA-VAPG-PRODUCER",
+            "US-PA-SCC-REAP-TAX-CREDIT",
+        ],
+        "cluster_id": "US-NY-UPSTATE",
+        "flag": "🇺🇸",
+        "short_label": "USDA REAP 50% Greenhouse Solar & Heat-Pump Walkthrough",
+        "hub_label": "USDA REAP 50% Grant Walkthrough (Solar PV, Heat Pumps & Thermal Screens)",
+        "title": "USDA REAP Greenhouse Solar & Heat-Pump 50% Grant Guide | Inwoovation",
+        "h1": "USDA REAP 50% Commercial Greenhouse Solar PV, Heat-Pump & Energy Efficiency Grant Walkthrough",
+        "meta_desc": "Step-by-step USDA REAP grant walkthrough for commercial greenhouses: 50% renewable energy & EEI caps (USD 1M / USD 500k), SAM.gov UEI filing, audits & ROI.",
+        "focus_keywords": "USDA REAP greenhouse grant 50 percent, USDA REAP heat pump solar greenhouse, Rural Energy for America Program CEA eligibility, REAP energy audit scoring",
+        "default_capex": 600000,
+        "default_grant_pct": 50,
+        "default_savings": 128000,
+        "sim_capex_m2": 95,
+        "sim_area_ha": 2.0,
+        "currency_code": "USD",
+        "nav_country": "US",
+        "nav_query": "REAP",
+        "nav_category": "renewables",
+        "climate_link": "/climate/salinas-valley-california-salad-bowl-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=US-NY-UPSTATE&grantPct=50&capex=95&area=2.0",
+        "article_link": "/articles/article-62-us-50-state-agricultural-grant-playbook.html",
+        "walkthrough_title": "🏛️ USDA REAP (7 CFR Part 4280) Statutory Walkthrough for Commercial Glasshouses",
+        "walkthrough_sections": [
+            (
+                "Grant Ceiling Structure & IRA 50% Cost-Share Eligibility",
+                "Under the Rural Energy for America Program (REAP), agricultural producers deriving at least 50% of gross income from agricultural operations qualify nationwide (including urban and peri-urban farms), while rural small businesses qualify in non-metropolitan census tracts. Renewable Energy Systems (RES—rooftop/ground-mount solar PV, geothermal heat pumps, biomass boilers) qualify for up to USD 1,000,000 in direct grant funding, while Energy Efficiency Improvements (EEI—double aluminum thermal curtains, DLC horticultural LED retrofits, condensing hydronic buffers, VFD circulation pumps) qualify for up to USD 500,000.",
+            ),
+            (
+                "Technical Report, Energy Audit & Competitive Scoring Architecture",
+                "Projects exceeding USD 200,000 in total eligible CAPEX require an independent ASHRAE Level II / ANSI-ASABE S612 agricultural energy audit or formal energy assessment proving quantified kWh, therm, or propane reduction. Applications score highest when simple payback falls below 10 years, environmental GHG reductions exceed 25% of baseline heating fuel, and matching private equity or utility rebates (such as NYSERDA, Mass Save, or CDFA) are fully documented via signed bank commitment letters prior to the quarterly state Rural Development intake cutoff.",
+            ),
+            (
+                "Stacking Federal Section 48E ITC & State Utility Rebates Without Double-Dipping",
+                "Commercial greenhouse operators routinely pair a 25%–50% USDA REAP direct grant with the federal Investment Tax Credit (Section 48 / 48E at 30% base rate plus domestic-content or energy-community adders), MACRS 5-year accelerated depreciation, and state utility custom kWh incentives. Remember that cumulative federal grants cannot exceed 75% of total eligible project cost, and zero binding equipment deposits or site clearing may occur before USDA Rural Development completes NEPA environmental clearance.",
+            ),
+        ],
+    },
+    {
+        "slug": "california-cdfa-sweep-greenhouse-fertigation-pump-grant-guide.html",
+        "lang": "en",
+        "country": "US",
+        "region_prefix": ("US-CA", "US-FED"),
+        "priority_ids": [
+            "US-CA-CDFA-SWEEP",
+            "US-CA-CDFA-HSP",
+            "US-CA-CEC-FPIP",
+            "US-FED-USDA-REAP",
+        ],
+        "cluster_id": "US-CA-SALINAS",
+        "flag": "🌴",
+        "short_label": "California CDFA SWEEP Fertigation & Pump Grant Walkthrough",
+        "hub_label": "California CDFA SWEEP Walkthrough (Drip Telemetry, VFDs & Solar Pumps)",
+        "title": "California CDFA SWEEP Greenhouse Fertigation & Pump Grant | Inwoovation",
+        "h1": "California CDFA SWEEP Greenhouse Fertigation, VFD Pump & Solar Irrigation Grant Walkthrough",
+        "meta_desc": "Walkthrough of California CDFA SWEEP grants (up to USD 200,000) for commercial greenhouses & nurseries: soil moisture telemetry, VFDs, SGMA bonus & REAP stacking.",
+        "focus_keywords": "CDFA SWEEP greenhouse grant guide, California fertigation pump VFD subsidy, Salinas Oxnard greenhouse water efficiency grant, SWEEP GHG calculator",
+        "default_capex": 350000,
+        "default_grant_pct": 60,
+        "default_savings": 84000,
+        "sim_capex_m2": 75,
+        "sim_area_ha": 2.0,
+        "currency_code": "USD",
+        "nav_country": "US-CA",
+        "nav_query": "SWEEP",
+        "nav_category": "water",
+        "climate_link": "/climate/salinas-valley-california-salad-bowl-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=US-CA-SALINAS&grantPct=60&capex=75&area=2.0",
+        "article_link": "/articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html",
+        "walkthrough_title": "💧 CDFA SWEEP Statutory Walkthrough: Dual Water + GHG Quantification & SGMA Scoring",
+        "walkthrough_sections": [
+            (
+                "Dual Eligibility Mandate: Simultaneous Water Savings & GHG Reduction",
+                "Administered by the California Department of Food and Agriculture (CDFA) Office of Environmental Farming and Innovation, the State Water Efficiency and Enhancement Program (SWEEP) awards up to USD 200,000 per agricultural operation with zero mandatory cash match (though optional cost-share boosts scoring). Commercial greenhouses and container nurseries qualify by pairing precision drip/ebb-and-flow recirculation, substrate TDR moisture sensors, and evapotranspiration-linked fertigation controllers with pump-energy retrofits such as Variable Frequency Drives (VFDs), low-pressure boosters, or dedicated agricultural solar PV arrays.",
+            ),
+            (
+                "Pump Efficiency Tests, CARB GHG Calculator & SGMA Overdraft Priority",
+                "Every SWEEP filing must submit 12 months of baseline PG&E, SCE, or SDG&E electric pump bills (or diesel fuel logs), an accredited pump-efficiency test report (dated within 24 months for pumps over 25 hp), and verified output from the official CARB Greenhouse Gas Quantification Methodology calculator. Operations situated inside DWR Bulletin 118 Critically Overdrafted Groundwater Basins—including Monterey County (Salinas Valley), Fresno, Tulare, Kern, and Ventura coastal aquifers—plus SB 535 Disadvantaged Communities earn substantial statutory scoring advantages.",
+            ),
+            (
+                "Multi-Layer California Stacking Protocol (CDFA SWEEP + IOU Rebates + USDA REAP)",
+                "California CEA growers can legally stack CDFA SWEEP water/pump awards with utility custom energy rebates (PG&E/SCE/SDG&E horticultural LED and dehumidification incentives) and federal USDA REAP grants on distinct project line items, driving combined non-dilutive coverage to 60%–85% of total retrofit CAPEX while strictly avoiding duplicate reimbursement on identical equipment serial numbers or invoices.",
+            ),
+        ],
+    },
+    {
+        "slug": "nyserda-cea-greenhouse-led-dehumidification-rebate-guide.html",
+        "lang": "en",
+        "country": "US",
+        "region_prefix": ("US-NY", "US-MA", "US-FED"),
+        "priority_ids": [
+            "US-NY-NYSERDA-CEA-AGTECH",
+            "US-NY-NYSERDA-AEEP",
+            "US-NY-AGM-CRF",
+            "US-MA-MDAR-ENER",
+            "US-FED-USDA-REAP",
+        ],
+        "cluster_id": "US-NY-UPSTATE",
+        "flag": "🗽",
+        "short_label": "NYSERDA CEA LED & Dehumidification Rebate Walkthrough",
+        "hub_label": "NYSERDA & Northeast CEA Walkthrough (DLC LEDs, Heat Pumps & Dehumidification)",
+        "title": "NYSERDA CEA Greenhouse LED & Dehumidification Rebate Guide | Inwoovation",
+        "h1": "NYSERDA & Northeast CEA Commercial Greenhouse LED, Heat-Pump & Dehumidification Rebate Walkthrough",
+        "meta_desc": "Technical walkthrough of NYSERDA Agriculture & CEA incentives, NY/MA utility DLC LED rebates, heat-pump dehumidification M&V, and USDA REAP stacking.",
+        "focus_keywords": "NYSERDA CEA greenhouse rebate, New York horticultural LED lighting incentive, Northeast greenhouse dehumidification heat pump grant, ConEd National Grid CEA",
+        "default_capex": 540000,
+        "default_grant_pct": 50,
+        "default_savings": 118000,
+        "sim_capex_m2": 95,
+        "sim_area_ha": 2.0,
+        "currency_code": "USD",
+        "nav_country": "US-NY",
+        "nav_query": "NYSERDA",
+        "nav_category": "energy",
+        "climate_link": "/climate/leamington-ontario-canada-greenhouse-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=US-NY-UPSTATE&grantPct=50&capex=95&area=2.0",
+        "article_link": "/articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html",
+        "walkthrough_title": "💡 NYSERDA & Northeast Utility CEA Incentive Walkthrough (DLC PPE, HVAC & M&V)",
+        "walkthrough_sections": [
+            (
+                "Why Upstate New York & New England Deliver Top-Decile CEA Rebate Economics",
+                "Upstate New York and Massachusetts combine harsh winter heating degree-hours (exceeding 100,000 K·h/yr at 19.5 °C setpoint) with steep December DLI troughs (~5–7 mol/m²/day) and elevated retail commercial kWh tariffs. NYSERDA Agriculture Energy Audit Program (AEAP), NYSERDA Clean Energy Fund CEA tracks, National Grid, NYSEG/RG&E, Con Edison, and Mass Save directly subsidize high-efficacy DLC-listed horticultural LED fixtures (≥ 2.8–3.6 µmol/J replacing 1,000 W double-ended HPS), double thermal curtains, and integrated heat-pump dehumidifiers.",
+            ),
+            (
+                "Pre-Installation Technical Review & Metered kWh Savings Verification",
+                "Before issuing fixture or HVAC purchase orders, growers should schedule a no-cost NYSERDA FlexTech or Agriculture Energy Audit to establish baseline connected kW, photoperiod duty cycles, and winter boiler gas burn. Prescriptive LED rebates pay fixed USD per fixture or USD per kW reduced, whereas Custom CEA HVAC and dehumidification incentives pay based on verified first-year kWh and therm savings modeled across 8,760 hourly weather bins.",
+            ),
+            (
+                "Co-Funding NYSERDA Utility Incentives with NY AGM CRF & Federal USDA REAP",
+                "Combining utility custom incentives (covering 30%–50% of incremental LED/HVAC retrofit cost) with New York Department of Agriculture & Markets Climate Resilient Farming (CRF) grants and USDA REAP 50% grants compresses full-facility LED + dehumidification payback from 5.8 years down to 1.9–2.7 years while reducing winter summer peak demand charges.",
+            ),
+        ],
+    },
+    {
+        "slug": "ble-bundesprogramm-energieeffizienz-gewaechshaus-40-prozent-leitfaden.html",
+        "lang": "de",
+        "country": "DE",
+        "priority_ids": [
+            "DE-BLE-ENERGIE",
+            "DE-BAFA-EEW-MODUL4",
+            "DE-BLE-TORFMINDERUNG",
+            "DE-BY-BAYSL-GARTENBAU",
+        ],
+        "cluster_id": "DE-BY-KNOBLAUCHSLAND",
+        "flag": "🇩🇪",
+        "short_label": "BLE Bundesprogramm Energieeffizienz (bis 40–55 % Zuschuss)",
+        "hub_label": "Germany BLE Energy Efficiency 40% Walkthrough (Deutsch — DIN V 18599 & Heat Pumps)",
+        "title": "BLE Bundesprogramm Energieeffizienz Gewächshaus 40% Leitfaden | Inwoovation",
+        "h1": "BLE Bundesprogramm Energieeffizienz im Gartenbau: 40-%-Leitfaden für Gewächshaus-Wärmepumpen, Energieschirme & DIN V 18599",
+        "meta_desc": "Praxisleitfaden zum BLE-Bundesprogramm Energieeffizienz im Unterglasgartenbau: bis 40–55 % Zuschuss für Wärmepumpen, Energieschirme, LED & CO2-Einsparkonzept.",
+        "focus_keywords": "BLE Bundesprogramm Energieeffizienz Gewächshaus, 40 Prozent Zuschuss Wärmepumpe Gartenbau, CO2-Einsparkonzept DIN V 18599 BLE, Verbot vorzeitiger Maßnahmenbeginn",
+        "default_capex": 650000,
+        "default_grant_pct": 40,
+        "default_savings": 138000,
+        "sim_capex_m2": 90,
+        "sim_area_ha": 2.0,
+        "currency_code": "EUR",
+        "nav_country": "DE",
+        "nav_query": "BLE",
+        "nav_category": "energy",
+        "climate_link": "/climate/nuernberg-knoblauchsland-bavaria-greenhouse-climate-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=DE-BY-KNOBLAUCHSLAND&grantPct=40&capex=90&area=2.0",
+        "article_link": "/articles/de/article-78-eu-gewaechshaus-energieaudit-din-18599-ble-foerderung-hofnachfolge.html",
+        "walkthrough_title": "🏛️ BLE-Förderleitfaden (BMLEH): Einzelmaßnahmen, Systemische Konzepte & CO₂-Effizienz",
+        "walkthrough_sections": [
+            (
+                "Fördermodule im BLE-Bundesprogramm: 30 % Einzelmaßnahmen vs. 40 %–55 % Systemkonzepte",
+                "Das Bundesprogramm zur Steigerung der Energieeffizienz und CO₂-Einsparung in Landwirtschaft und Gartenbau (bewilligt durch die Bundesanstalt für Landwirtschaft und Ernährung, BLE) trennt klar zwischen Einzelmaßnahmen (z. B. moderne Mehrfach-Energieschirme, hocheffiziente LED-Assimilationsbelichtung, drehzahlgeregelte Umwälzpumpen mit typischerweise bis zu 30 % Zuschuss) und ganzheitlichen Systemkonzepten inklusive Großwärmepumpen, geschichteten Pufferspeichern (Ri > 10), Abwärmenutzung und regenerativer Wärmenetze mit bis zu 40 % bzw. bis zu 55 % Fördersatz bei Erfüllung der KMU- und Effizienzschwellen.",
+            ),
+            (
+                "Zertifizierte Energieberatung & CO₂-Einsparkonzept (Teil A & B)",
+                "Voraussetzung für systemische Fördermodule ist ein durch einen bei der BLE gelisteten Agrar-Energieberater erstelltes Energieeinsparkonzept auf Basis realer 3-Jahres-Verbrauchsdaten (Erdgas, Heizöl, Strom) und nachvollziehbarer Bilanzierung (DIN V 18599 / KTBL-Verfahren). Maßgeblich für die Bewilligung sind die geforderte Mindest-CO₂-Minderung sowie das Verhältnis aus beantragter Fördersumme je eingesparter Tonne CO₂-Äquivalent über die Nutzungsdauer.",
+            ),
+            (
+                "Striktes Verbot des vorzeitigen Maßnahmenbeginns & Kombination mit Rentenbank-Zinsverbilligung",
+                "Im deutschen Zuwendungsrecht (§ 44 BHO) gilt ausnahmslos: Weder schriftliche Auftragsbestätigungen noch Anzahlungen dürfen vor Zugang des formellen BLE-Zuwendungsbescheids erfolgen. Für die verbleibenden 60 % Restinvestition sowie die Zwischenfinanzierung bis zur Verwendungsnachweisprüfung empfiehlt sich die Kombination mit dem Programm Landwirtschaftliche Rentenbank Nachhaltigkeit über die Hausbank.",
+            ),
+        ],
+    },
+    {
+        "slug": "bayern-baysl-gartenbau-gewaechshaus-investitionsfoerderung-leitfaden.html",
+        "lang": "de",
+        "country": "DE",
+        "region_prefix": ("DE-BY", "DE-FED"),
+        "priority_ids": [
+            "DE-BY-BAYSL-GARTENBAU",
+            "DE-BLE-ENERGIE",
+            "DE-BAFA-EEW-MODUL4",
+        ],
+        "cluster_id": "DE-BY-KNOBLAUCHSLAND",
+        "flag": "🥨",
+        "short_label": "Bayern BaySL & AELF Gartenbau-Investitionsförderung",
+        "hub_label": "Bavaria BaySL Horticulture Investment Walkthrough (Deutsch — Knoblauchsland & AELF)",
+        "title": "Bayern BaySL Gartenbau & Gewächshaus Förderung Leitfaden | Inwoovation",
+        "h1": "Bayern BaySL Gartenbau- & Gewächshaus-Investitionsförderung: Leitfaden für Betriebe im Knoblauchsland & Oberbayern",
+        "meta_desc": "Leitfaden zur bayerischen Gartenbau-Förderung (BaySL, StMELF, AELF): Zuschüsse für geschlossene Bewässerung, Gewächshaustechnik, Junglandwirte & BLE-Abgrenzung.",
+        "focus_keywords": "Bayern BaySL Gartenbau Förderung, StMELF Gewächshaus Zuschuss Bayern, Knoblauchsland Agrarinvestitionsförderung AELF, Junglandwirte Zuschuss Bayern",
+        "default_capex": 580000,
+        "default_grant_pct": 35,
+        "default_savings": 122000,
+        "sim_capex_m2": 85,
+        "sim_area_ha": 1.5,
+        "currency_code": "EUR",
+        "nav_country": "DE",
+        "nav_query": "Bayern",
+        "nav_category": "energy",
+        "climate_link": "/climate/nuernberg-knoblauchsland-bavaria-greenhouse-climate-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=DE-BY-KNOBLAUCHSLAND&grantPct=35&capex=85&area=1.5",
+        "article_link": "/articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html",
+        "walkthrough_title": "🥨 Bayerisches Sonderprogramm Landwirtschaft (BaySL) & StMELF-Antragsleitfaden",
+        "walkthrough_sections": [
+            (
+                "Förderschwerpunkte im BaySL für den bayerischen Unterglas- und Freilandgartenbau",
+                "Das Bayerische Sonderprogramm Landwirtschaft (BaySL) des StMELF ergänzt das Bundesprogramm gezielt dort, wo Betriebe in moderne Gewächshaus-Klimatechnik, geschlossene Rezirkulations-Bewässerungsanlagen, Regenwasser-Rückhaltebecken, präzise Nährlösungsdosierung sowie digitale Sensorik und Jungbetriebs-Übernahmen (Hofnachfolge) investieren. Je nach Maßnahmenteil und Junglandwirte-Qualifikation (Gärtnermeister / Techniker / Agrarstudium) erreichen die direkten Zuschüsse 20 % bis 40 % der förderfähigen Netto-Investition.",
+            ),
+            (
+                "Zuständigkeit AELF, iBALIS-Betriebsnummer & Fachliche Förderprüfung",
+                "Die Antragstellung erfolgt über das jeweils zuständige Amt für Ernährung, Landwirtschaft und Forsten (AELF, z. B. AELF Fürth-Uffenheim für das Nürnberger Knoblauchsland oder AELF Kempten/München für Südbayern). Betriebe benötigen eine aktive bayerische Betriebsnummer (iBALIS), einen tragfähigen Investitions- und Liquiditätsplan nach GartMstrV-Standard sowie drei vergleichbare Fachangebote bei größeren Gewerken.",
+            ),
+            (
+                "Klare Förderabgrenzung: BaySL (Kultur- & Wassertechnik) neben BLE (Wärmepumpe & Energie)",
+                "Da EU-Beihilferecht Doppelförderungen derselben Rechnung strikt untersagt, trennen bayerische Gartenbaubetriebe Großprojekte sauber in getrennte Leistungsmodule: Heizungs-Dekarbonisierung, Wärmepumpen-Entfeuchtung und Pufferspeicher laufen über das BLE-Bundesprogramm Energieeffizienz (bis 40 %), während geschlossene Ebbe-Flut-/Tropfbewässerung, Wasseraufbereitung und Digitalisierung gesondert über BaySL beantragt werden.",
+            ),
+        ],
+    },
+    {
+        "slug": "netherlands-sde-plus-plus-mei-glastuinbouw-geothermal-heat-pump-guide.html",
+        "lang": "en",
+        "country": "NL",
+        "priority_ids": [
+            "NL-RVO-SDE",
+            "NL-RVO-MEI",
+            "NL-RVO-EG",
+            "NL-RVO-EIA-MIA",
+            "NL-RVO-SWG",
+            "NL-ZH-GREENPORT-WESTLAND-WARMTE",
+        ],
+        "cluster_id": "NL-ZH-WESTLAND",
+        "flag": "🇳🇱",
+        "short_label": "Netherlands RVO SDE++ & MEI Glastuinbouw Walkthrough",
+        "hub_label": "Netherlands RVO SDE++, MEI & EIA 40% Walkthrough (Geothermal & Heat Pumps)",
+        "title": "Netherlands SDE++ & MEI Greenhouse Geothermal Heat-Pump | Inwoovation",
+        "h1": "Netherlands Glastuinbouw SDE++, MEI & EIA 40% Walkthrough: Geothermal, Semi-Closed ATUs & Heat Pumps",
+        "meta_desc": "Technical walkthrough of Dutch RVO Glastuinbouw subsidies: SDE++ 12–15yr heat feed-in, MEI/EG capital grants (up to 40%), and EIA 40% tax relief for Venlo growers.",
+        "focus_keywords": "RVO SDE++ greenhouse geothermal heat pump, MEI subsidie glastuinbouw Westland, EIA 40 percent energy investment deduction Venlo, Kas als Energiebron",
+        "default_capex": 920000,
+        "default_grant_pct": 45,
+        "default_savings": 196000,
+        "sim_capex_m2": 105,
+        "sim_area_ha": 3.0,
+        "currency_code": "EUR",
+        "nav_country": "NL",
+        "nav_query": "SDE",
+        "nav_category": "renewables",
+        "climate_link": "/climate/westland-netherlands-greenhouse-climate-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=NL-ZH-WESTLAND&grantPct=45&capex=105&area=3.0",
+        "article_link": "/articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html",
+        "walkthrough_title": "🇳🇱 Dutch RVO Glastuinbouw Architecture: SDE++ Operating Subsidy + MEI CAPEX + EIA Tax Shield",
+        "walkthrough_sections": [
+            (
+                "SDE++ (Stimulering Duurzame Energieproductie en Klimaattransitie) Operating Tariff Mechanics",
+                "Unlike upfront CAPEX grants, RVO SDE++ compensates Dutch commercial growers for the unprofitable gap between renewable heat production cost (basisbedrag) and the wholesale market energy price (correctiebedrag) across 12 to 15 years per verified MWh of renewable heat or avoided tonne of CO₂. Eligible Venlo greenhouse technologies include deep geothermal doublets (aardwarmte), industrial air/water/aquifer heat pumps (≥ 0.5 MW_th), solar thermal collector fields, and industrial electrode Power-to-Heat boilers operating during negative EPEX SPOT hours.",
+            ),
+            (
+                "MEI & EG Capital Grants for Het Nieuwe Telen (Next Generation Growing)",
+                "Under Kas als Energiebron (RVO + Glastuinbouw Nederland), the Marktintroductie Energie-innovaties (MEI) and Energie-efficiëntie Glastuinbouw (EG) schemes award direct CAPEX subsidies (typically 25%–40%) for high-impact retrofits including semi-closed Air Treatment Units (ATUs) with latent heat recovery, triple thermal/blackout screen systems, dehumidification heat exchangers, and high-efficacy full-LED lighting installations with dimmable spectrum control.",
+            ),
+            (
+                "Fiscal Amplification via EIA (40% Deduction) & MIA/Vamil Groenlabel Kas",
+                "Investments listed on the annual RVO Energielijst qualify for Energie-investeringsaftrek (EIA), allowing growers to deduct 40% of eligible hardware and installation costs from taxable profit on top of standard depreciation (generating ~10% net cash-flow benefit at standard corporate tax rates). Crucially, EIA notifications must be submitted via eHerkenning to RVO strictly within 3 months of signing the vendor purchase agreement.",
+            ),
+        ],
+    },
+    {
+        "slug": "uk-defra-fetf-improving-farm-productivity-greenhouse-robotics-led-guide.html",
+        "lang": "en",
+        "country": "GB",
+        "priority_ids": [
+            "GB-ENG-DEFRA-FETF",
+            "GB-ENG-DEFRA-IFP-SOLAR-ROBOTICS",
+            "GB-SCT-AGRI-TRANSFORMATION",
+            "GB-WLS-HORTICULTURE-DEV",
+        ],
+        "cluster_id": "GB-ENG-THANET",
+        "flag": "🇬🇧",
+        "short_label": "UK DEFRA FETF & Improving Farm Productivity Walkthrough",
+        "hub_label": "UK DEFRA FETF & Improving Farm Productivity Walkthrough (Robotics, Solar & LEDs)",
+        "title": "UK DEFRA FETF & Farm Productivity Greenhouse Robotics Guide | Inwoovation",
+        "h1": "UK DEFRA FETF & Improving Farm Productivity Grant Walkthrough: Glasshouse Robotics, Solar PV & LEDs",
+        "meta_desc": "Walkthrough of UK DEFRA Farming Equipment & Technology Fund (FETF) and Improving Farm Productivity grants (up to GBP 500k) for glasshouse robotics, LEDs & solar.",
+        "focus_keywords": "DEFRA FETF horticulture glasshouse items, Improving Farm Productivity grant UK greenhouse robotics, DEFRA rooftop solar BESS grant, Lea Valley Thanet Earth grants",
+        "default_capex": 480000,
+        "default_grant_pct": 50,
+        "default_savings": 104000,
+        "sim_capex_m2": 90,
+        "sim_area_ha": 2.0,
+        "currency_code": "GBP",
+        "nav_country": "GB",
+        "nav_query": "DEFRA",
+        "nav_category": "smartfarm",
+        "climate_link": "/climate/westland-netherlands-greenhouse-climate-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=GB-ENG-THANET&grantPct=50&capex=90&area=2.0",
+        "article_link": "/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html",
+        "walkthrough_title": "🇬🇧 UK DEFRA RPA Dual-Track Architecture: FETF Prescriptive Grants vs. IFP Large CAPEX",
+        "walkthrough_sections": [
+            (
+                "Track 1 — DEFRA Farming Equipment and Technology Fund (FETF Productivity Items)",
+                "Administered by the Rural Payments Agency (RPA), FETF awards fast-track fixed-specification grants (GBP 1,000 to GBP 25,000–50,000 per round at 40%–60% standardized reference cost) for listed horticultural equipment including robotic transplanters, automated tray-filling/seeding lines, optical grading cameras, substrate EC/pH inline dosing skids, and precision irrigation boom manifolds. Every item must match the exact published RPA FETF technical specification sheet.",
+            ),
+            (
+                "Track 2 — Improving Farm Productivity (IFP) for Autonomous Robotics, LEDs & Rooftop Solar",
+                "For commercial glasshouses in Kent (Thanet), Lea Valley, East Yorkshire, and Lancashire scaling above GBP 35,000 CAPEX, DEFRA Improving Farm Productivity awards 25%–50% grants up to GBP 500,000 for robotic harvesting/spraying platforms, automated packinghouse vision robotics, variable-spectrum horticultural LED upgrades, and rooftop solar PV paired with on-farm Battery Energy Storage Systems (BESS). Two-stage applications start with an online Eligibility Checker before invited Full Applications.",
+            ),
+            (
+                "UK Devolved Equivalents (Scotland FFIS & Wales Horticulture Development Scheme)",
+                "Protected growers outside England access parallel non-repayable capital schemes through the Scottish Government Future Farming Investment Scheme (FFIS) and the Welsh Government Horticulture Development Scheme, all enforcing strict RPA/government written Grant Funding Agreement (GFA) execution before placing binding vendor purchase orders or paying deposits.",
+            ),
+        ],
+    },
+    {
+        "slug": "switzerland-klik-co2-compensation-gewaechshaus-waermepumpe-guide.html",
+        "lang": "en",
+        "country": "CH",
+        "priority_ids": [
+            "CH-FED-KLIK-GEWAECHSHAUSHEIZUNG",
+            "CH-FED-BLW-SVV-GEWAECHSHAUS",
+            "CH-TG-ENERGIE-UNTERGLAS",
+            "CH-ZH-ENERGIEFOERDERUNG-GEWAECHSHAUS",
+            "CH-BE-AG-SEELAND-GARTENBAU-ENERGIE",
+        ],
+        "cluster_id": "CH-TG-BODENSEE",
+        "flag": "🇨🇭",
+        "short_label": "Switzerland Stiftung KliK CO₂ & Heat-Pump Walkthrough",
+        "hub_label": "Switzerland Stiftung KliK CO2 & BLW Walkthrough (Fossil-Free Heat Pumps in CHF)",
+        "title": "Switzerland Stiftung KliK Greenhouse Heat-Pump CO2 Guide | Inwoovation",
+        "h1": "Switzerland Stiftung KliK CO₂ Compensation, BLW & Cantonal Greenhouse Heat-Pump Grant Walkthrough",
+        "meta_desc": "Walkthrough of Swiss Stiftung KliK fossil-free greenhouse heating compensation (CHF/tCO2), AgroCleanTech audits, BLW SVV credits & cantonal heat-pump grants.",
+        "focus_keywords": "Stiftung KliK Gewächshaus Wärmepumpe, Switzerland greenhouse CO2 compensation CHF, AgroCleanTech greenhouse fossil-free, BLW Strukturverbesserungen Gemüsebau",
+        "default_capex": 720000,
+        "default_grant_pct": 40,
+        "default_savings": 152000,
+        "sim_capex_m2": 115,
+        "sim_area_ha": 2.0,
+        "currency_code": "CHF",
+        "nav_country": "CH",
+        "nav_query": "KliK",
+        "nav_category": "renewables",
+        "climate_link": "/climate/nuernberg-knoblauchsland-bavaria-greenhouse-climate-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=CH-TG-BODENSEE&grantPct=40&capex=115&area=2.0",
+        "article_link": "/articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html",
+        "walkthrough_title": "🇨🇭 Swiss Stiftung KliK Carbon-Offset Revenue + BLW SVV Zero-Interest Credit Architecture",
+        "walkthrough_sections": [
+            (
+                "Stiftung KliK / ProCalor Fossil-Free Greenhouse Heating Compensation (CHF per tCO₂)",
+                "Under Switzerland's federal CO₂ Act, Stiftung KliK (Climate Protection and Carbon Offset Foundation) together with AgroCleanTech compensates Swiss vegetable, berry, and ornamental nurseries converting oil or natural-gas greenhouse boilers to industrial heat pumps, wood-chip biomass boilers, lake/groundwater thermal loops, or industrial waste-heat networks. Growers receive metered performance payments per verified tonne of avoided CO₂ over the crediting period, directly augmenting Switzerland's high CHF 120/tCO₂ fossil heating levy savings.",
+            ),
+            (
+                "Stacking Cantonal Energy Rebates (Thurgau, Zürich, Bern Seeland, Aargau) & BLW SVV",
+                "Because Swiss energy subsidies are structured across federal and cantonal tiers, nurseries must coordinate their cantonal Förderprogramm Energie application (e.g., Kanton Thurgau, Kanton Zürich, or Berner Seeland) alongside Stiftung KliK's mandatory non-double-counting attestation before signing contracts. Simultaneously, Federal Office for Agriculture (BLW) Strukturverbesserungsverordnung (SVV) provides zero-interest Investitionskredite (IK) for modernized glasshouse envelopes, rainwater cisterns, and closed-loop irrigation.",
+            ),
+            (
+                "Engineering Prerequisite: Stratified Thermal Buffer & Low-Temp Hydronics",
+                "High Swiss alpine-foothill heating degree-hours (Bodensee/Thurgau/Seeland) reward 3-port stratified hot-water buffer tanks (Richardson number Ri > 10) that let heat pumps deliver 42–52 °C base-load heat at SCOP ≥ 4.5 while preserving high-temperature boiler or biomass peak capacity for sub-zero radiative frost nights.",
+            ),
+        ],
+    },
+    {
+        "slug": "canada-ontario-scarp-saveonenergy-greenhouse-led-screen-rebate-guide.html",
+        "lang": "en",
+        "country": "CA",
+        "region_prefix": ("CA-ON",),
+        "priority_ids": [
+            "CA-ON-IESO-SAVEONENERGY-CEA-LED",
+            "CA-ON-OMAFRA-OGCII-LEAMINGTON",
+            "CA-ON-ENBRIDGE-GREENHOUSE-THERMAL",
+            "CA-AAFC-ACT",
+            "CA-ON-LEAMINGTON-KINGSVILLE-CEA-INFRA",
+        ],
+        "cluster_id": "CA-ON-LEAMINGTON",
+        "flag": "🇨🇦",
+        "short_label": "Canada Ontario SCAP & Save on Energy LED/Screen Walkthrough",
+        "hub_label": "Canada Ontario SCAP, Save on Energy & Enbridge Walkthrough (Leamington CEA)",
+        "title": "Ontario Save on Energy & SCAP Greenhouse LED Rebate Guide | Inwoovation",
+        "h1": "Canada & Ontario Commercial Greenhouse Grant Walkthrough: Save on Energy LED, Enbridge Screens & SCAP/AAFC",
+        "meta_desc": "Walkthrough of Ontario Leamington/Kingsville greenhouse grants: IESO Save on Energy horticultural LED incentives, Enbridge thermal curtain rebates & AAFC ACT.",
+        "focus_keywords": "Save on Energy horticultural LED rebate Ontario, Enbridge greenhouse thermal curtain rebate, Leamington Kingsville greenhouse grants OMAFRA SCAP, AAFC ACT greenhouse",
+        "default_capex": 780000,
+        "default_grant_pct": 45,
+        "default_savings": 168000,
+        "sim_capex_m2": 95,
+        "sim_area_ha": 2.5,
+        "currency_code": "CAD",
+        "nav_country": "CA",
+        "nav_query": "Ontario",
+        "nav_category": "energy",
+        "climate_link": "/climate/leamington-ontario-canada-greenhouse-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=CA-ON-LEAMINGTON&grantPct=45&capex=95&area=2.5",
+        "article_link": "/articles/article-22-hps-vs-led-supplemental-lighting.html",
+        "walkthrough_title": "🇨🇦 Ontario Leamington/Kingsville Triple-Stack: IESO Save on Energy + Enbridge + SCAP/AAFC",
+        "walkthrough_sections": [
+            (
+                "IESO Save on Energy Retrofit & Custom CEA Horticultural Lighting Incentives",
+                "Essex County (Leamington & Kingsville) represents North America's highest concentration of commercial Venlo glasshouses. Ontario's IESO Save on Energy Retrofit and Custom Commercial Agriculture tracks deliver substantial CAD incentives for migrating 1,000 W HPS toplighting to DLC QPL horticultural LEDs (≥ 3.0–3.6 µmol/J), installing dynamic dimming controls, and upgrading circulation fans or dehumidification drives—cutting winter evening peak demand while avoiding costly transformer feeder upgrades.",
+            ),
+            (
+                "Enbridge Gas Commercial Greenhouse Thermal Curtain & Condensing Boiler Rebates",
+                "Enbridge Gas provides dedicated agricultural natural-gas conservation rebates per square foot of newly installed single or double energy/blackout curtains (simultaneously satisfying Essex municipal light-abatement bylaws), condensing flue-gas economizers, under-gutter heat recovery loops, and stratified thermal storage buffers.",
+            ),
+            (
+                "Federal-Provincial Stacking: Sustainable CAP (SCAP) & AAFC Clean Tech Adoption",
+                "Ontario growers stack utility rebates (IESO + Enbridge) with Sustainable Canadian Agricultural Partnership (SCAP / OMAFRA) cost-share intakes and Agriculture and Agri-Food Canada (AAFC) Agricultural Clean Technology Adoption grants (up to 50% cost-share for eligible renewable/efficiency hardware), subject to standard federal-provincial stacking caps (typically 75%–85% combined public funding ceiling).",
+            ),
+        ],
+    },
+    {
+        "slug": "australia-victoria-agtech-energy-efficiency-greenhouse-grant-guide.html",
+        "lang": "en",
+        "country": "AU",
+        "priority_ids": [
+            "AU-VIC-AGVIC-ONFARM-ENERGY-ELECTRIFICATION",
+            "AU-FED-CEFC-AGRIBUSINESS-CLEAN-ENERGY",
+            "AU-NSW-RAA-FARM-INNOVATION-FUND",
+            "AU-QLD-QRIDA-SUSTAINABILITY-LOAN",
+        ],
+        "cluster_id": "AU-VIC-SHEPPARTON",
+        "flag": "🇦🇺",
+        "short_label": "Australia Victoria AgTech & VEU Greenhouse Walkthrough",
+        "hub_label": "Australia Victoria AgTech, VEU & CEFC Walkthrough (Heat Pumps, Solar & BESS)",
+        "title": "Australia Victoria AgTech & VEU Greenhouse Grant Guide | Inwoovation",
+        "h1": "Australia & Victoria Protected Cropping Grant Walkthrough: Agriculture Victoria, VEU Rebates & CEFC Green Loans",
+        "meta_desc": "Walkthrough of Victorian & Australian greenhouse energy incentives: Agriculture Victoria AgTech/energy grants, VEU heat-pump certificates & CEFC agribusiness finance.",
+        "focus_keywords": "Agriculture Victoria greenhouse energy grant, Victorian Energy Upgrades heat pump protected cropping, CEFC agribusiness clean energy loan Australia, Goulburn Valley glasshouse",
+        "default_capex": 640000,
+        "default_grant_pct": 40,
+        "default_savings": 134000,
+        "sim_capex_m2": 85,
+        "sim_area_ha": 2.0,
+        "currency_code": "AUD",
+        "nav_country": "AU",
+        "nav_query": "Victoria",
+        "nav_category": "energy",
+        "climate_link": "/climate/virginia-adelaide-plains-australia-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=AU-VIC-SHEPPARTON&grantPct=40&capex=85&area=2.0",
+        "article_link": "/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html",
+        "walkthrough_title": "🇦🇺 Victoria & Federal Australia Capital Stack: AgVic Grants + VEU VEECs + CEFC Discounted Finance",
+        "walkthrough_sections": [
+            (
+                "Agriculture Victoria On-Farm Energy, Electrification & AgTech Grants",
+                "Commercial protected-cropping operations across the Goulburn Valley (Shepparton), Mornington Peninsula, Werribee South, and Yarra Valley can leverage Agriculture Victoria energy-assessment and on-farm energy/electrification intakes to co-fund solar PV + BESS microgrids, thermal energy screens, variable-speed fertigation pumps, automated climate telemetry, and electric heat-pump conversions displacing LPG and natural gas boilers.",
+            ),
+            (
+                "Victorian Energy Upgrades (VEU) Project-Based Activities (PBA) & VEEC Creation",
+                "Through accredited VEU providers (APs), commercial greenhouses generating verifiable electricity or gas reductions via high-COP heat pumps, refrigerated dehumidification heat recovery, or thermal curtain retrofits create tradable Victorian Energy Efficiency Certificates (VEECs). Under Project-Based Activities (PBA) M&V, VEEC revenue upfront offsets 15%–35% of eligible equipment hardware costs.",
+            ),
+            (
+                "Concessional Debt Compression via CEFC Clean Energy Agribusiness Finance",
+                "For multi-hectare glasshouse expansions exceeding AUD 1M–15M, the federal Clean Energy Finance Corporation (CEFC) partners with major Australian agribusiness lenders (NAB, Rabobank, CBA, ANZ) to deliver interest-rate discounts (typically 0.50%–1.15% p.a.) on eligible energy-efficient protected-cropping structures, solar+BESS installations, and low-carbon heating infrastructure.",
+            ),
+        ],
+    },
+    {
+        "slug": "france-franceagrimer-serre-cee-pompe-a-chaleur-ecran-thermique-guide.html",
+        "lang": "en",
+        "country": "FR",
+        "priority_ids": [
+            "FR-AGRIMER-SERRE",
+            "FR-FAM-SERRE-DECARBONATION",
+            "FR-ADEME-FONDS-CHALEUR-SERRE",
+            "FR-BRE-FINISTERE-HAUT-LEON-SERRES",
+            "FR-PDL-NANTES-MARAICHAGE-SOBRIETE",
+        ],
+        "cluster_id": None,
+        "flag": "🇫🇷",
+        "short_label": "France FranceAgriMer, ADEME & CEE Serres Walkthrough",
+        "hub_label": "France FranceAgriMer, CEE & ADEME Walkthrough (Heat Pumps & Thermal Screens)",
+        "title": "France FranceAgriMer & CEE Greenhouse Heat-Pump Grant | Inwoovation",
+        "h1": "France Protected Horticulture Walkthrough: FranceAgriMer Serres, CEE Thermal Screen Premiums & ADEME Fonds Chaleur",
+        "meta_desc": "Walkthrough of French greenhouse subsidies (Brittany, Loire, PACA): FranceAgriMer decarbonization grants (40%), CEE AGRI-TH thermal screen primes & ADEME Fonds Chaleur.",
+        "focus_keywords": "FranceAgriMer subvention serre pompe a chaleur, CEE AGRI-TH ecran thermique serre, ADEME Fonds Chaleur serre maraichere, Bretagne Finistere Nantes serre subvention",
+        "default_capex": 620000,
+        "default_grant_pct": 40,
+        "default_savings": 126000,
+        "sim_capex_m2": 85,
+        "sim_area_ha": 2.0,
+        "currency_code": "EUR",
+        "nav_country": "FR",
+        "nav_query": "FranceAgriMer",
+        "nav_category": "energy",
+        "climate_link": "/climate/brittany-finistere-france-tomato-cluster-guide.html",
+        "tool_link": "/tools/global-agri-subsidy-grant-navigator.html?country=FR&q=FranceAgriMer&category=energy",
+        "article_link": "/articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html",
+        "walkthrough_title": "🇫🇷 French Serre Decarbonization Stack: FranceAgriMer + CEE Fiches AGRI-TH + ADEME Fonds Chaleur",
+        "walkthrough_sections": [
+            (
+                "FranceAgriMer Plan de Souveraineté & Modernisation des Serres (30%–40% + JA Bonus)",
+                "Under France 2030 and the Plan de Souveraineté Fruits et Légumes, FranceAgriMer administers direct capital grants (30%–40% base rate, with +10% bonus for Jeunes Agriculteurs / young growers and cooperative producer organizations) covering semi-closed Venlo glasshouses, air-to-water and dehumidification heat pumps, double thermal/shade screens, rainwater collection reservoirs, and closed-loop nutrient disinfection units.",
+            ),
+            (
+                "Certificats d'Économies d'Énergie (CEE — Fiches Standardisées AGRI-TH)",
+                "France's unique CEE white-certificate market provides immediate private utility premiums (primes CEE in EUR/kWh cumac) for standardized greenhouse measures—most notably double thermal screens (AGRI-TH-104), condensing heat-recovery economizers, dehumidification heat pumps (AGRI-TH-109 / AGRI-TH-119), and insulated hot-water buffer tanks. Crucially, the CEE prime agreement (cadre contribution) MUST be signed with an obligé/delegataire BEFORE signing any equipment vendor quote (devis).",
+            ),
+            (
+                "ADEME Fonds Chaleur & Regional PCAE / FEADER Co-Financing",
+                "Large tomato and cucumber hubs across Finistère/Haut-Léon (Brittany), Nantes/Loire-Atlantique, and PACA can combine ADEME Fonds Chaleur grants (targeting biomass boilers, geothermal, and industrial waste-heat connections exceeding 1,200 MWh/yr) with regional PCAE/FEADER envelopes while observing EU agricultural state-aid ceilings (40%–65% depending on measure and region).",
+            ),
+        ],
+    },
+    {
+        "slug": "japan-maff-shisetsu-engei-heatpump-subsidy-roi-walkthrough.html",
+        "lang": "en",
+        "country": "JP",
+        "priority_ids": [
+            "JP-MAFF-FUEL-SAFETY",
+            "JP-MAFF-MIDORI-GX",
+            "JP-MAFF-STRONG-AGRI",
+            "JP-MAFF-SMART",
+            "JP-METI-SII-PFAL",
+            "JP-NARO-BRAIN-SMART",
+        ],
+        "cluster_id": "JP-08-TSUKUBA",
+        "flag": "🇯🇵",
+        "short_label": "Japan MAFF Shisetsu-Engei Heat-Pump ROI Walkthrough",
+        "hub_label": "Japan MAFF Shisetsu-Engei Heat-Pump & GX Subsidy ROI Walkthrough (EN)",
+        "title": "Japan MAFF Greenhouse Heat-Pump Subsidy ROI Walkthrough | Inwoovation",
+        "h1": "Japan MAFF Shisetsu-Engei (Facility Horticulture) Hybrid Heat-Pump & Multi-Layer Screen Subsidy ROI Walkthrough",
+        "meta_desc": "Walkthrough of Japan MAFF 50% greenhouse heat-pump & Midori GX subsidies, fuel safety net rules, prefectural top-ups (Aichi, Kochi, Ibaraki) & JPY payback.",
+        "focus_keywords": "Japan MAFF greenhouse heat pump subsidy 50%, Shisetsu Engei energy saving grant Japan, Midori Green Food System GX greenhouse, Tsukuba Aichi Kochi horticulture ROI",
+        "default_capex": 68000000,
+        "default_grant_pct": 50,
+        "default_savings": 14800000,
+        "sim_capex_m2": 90,
+        "sim_area_ha": 1.5,
+        "currency_code": "JPY",
+        "nav_country": "JP",
+        "nav_query": "MAFF",
+        "nav_category": "energy",
+        "climate_link": "/climate/aichi-toyohashi-japan-protected-agriculture-guide.html",
+        "tool_link": "/tools/regional-climate-subsidy-capex-payback-simulator.html?cluster=JP-08-TSUKUBA&grantPct=50&capex=90&area=1.5",
+        "article_link": "/articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html",
+        "walkthrough_title": "🇯🇵 Japan MAFF Shisetsu-Engei 50% Grant Architecture & Hybrid Heat-Pump Engineering ROI",
+        "walkthrough_sections": [
+            (
+                "MAFF 1/2 (50%) Capital Cost-Share Tracks: Power-Up, Midori GX & Fuel Safety Net",
+                "Japan's Ministry of Agriculture, Forestry and Fisheries (MAFF) co-funds up to 50% (1/2) of eligible equipment CAPEX through flagship programs including the Production Area Power-Up Grant (Sanchi Seisan Kiban Power-Up), the Midori Green Food System GX Decarbonization Grant, and the Facility Horticulture Fuel Price Safety Net energy-saving track. Eligible packages prioritize hybrid agricultural heat pumps (paired with existing Bunker-A heavy-oil boilers for sub-zero peak backup), triple aluminum-polyolefin thermal curtains, integrated CO₂/VPD climate computers, and closed-loop nutrient recirculation.",
+            ),
+            (
+                "Mandatory 15%–30% Fossil-Fuel Reduction Plan & Regional Agricultural Consortium Filing",
+                "To qualify under MAFF fuel-saving guidelines, growers join a local agricultural council or JA/municipal consortium and submit a verified 3-year fuel-reduction plan committing to ≥ 15% (often ≥ 20%–30% for priority ranking) reduction in Bunker-A oil or kerosene consumption per unit floor area. Prefectures such as Aichi (Toyohashi/Tahara), Ibaraki (Tsukuba), Kochi, Kumamoto, and Shizuoka frequently layer 1/6 to 1/3 prefectural/municipal add-on grants on top of national funding.",
+            ),
+            (
+                "Strict Pre-Award Construction Ban (Kofu Kettei-Mae Chakko Kinshi) & Payback Compression",
+                "Like EU and US statutory programs, Japanese public-grant accounting strictly disqualifies any equipment ordered or installed prior to official issuance of the Grant Award Decision Notice (Kofu Kettei Tsuchisho). With 50% MAFF cost-share applied to a 1.5 ha hybrid heat-pump + triple-curtain retrofit in the Ibaraki/Aichi climate belt, grower net equity payback compresses from ~5.6 years down to ~2.3–2.8 years.",
+            ),
+        ],
+    },
 ]
 
 
@@ -708,15 +1289,21 @@ def _select_programs(all_programs: list[dict[str, Any]], spec: dict[str, Any]) -
     matches = [p for p in all_programs if p.get("country") == country]
     if country == "KR":
         matches = [p for p in matches if _is_airgap_safe_kr_program(p)]
+    priority_ids: list[str] = list(spec.get("priority_ids") or [])
+    priority_set = set(priority_ids)
     reg_prefixes = spec.get("region_prefix")
     if reg_prefixes:
         filtered = [
             p for p in matches
             if str(p.get("region", "")).startswith(reg_prefixes)
-            or p.get("id") in ("US-USDA-REAP", "US-NRCS-EQIP", "US-IRS-179D-48E")
+            or p.get("id") in priority_set
+            or p.get("id") in ("US-USDA-REAP", "US-FED-USDA-REAP", "US-NRCS-EQIP", "US-IRS-179D-48E")
         ]
         if filtered:
             matches = filtered
+    if priority_ids:
+        order_map = {pid: i for i, pid in enumerate(priority_ids)}
+        matches = sorted(matches, key=lambda p: (0, order_map[p["id"]]) if p.get("id") in order_map else (1, 0))
     return matches
 
 
@@ -758,7 +1345,7 @@ def _build_faqs(spec: dict[str, Any], progs: list[dict[str, Any]], clim: dict[st
         return [
             (
                 f"日本の施設園芸・スマート温室で利用できる主な補助金制度（検証済み{count}件）と補助率は？",
-                "農林水産省の「産地生産基盤パワーアップ事業（収益성向上対策・新市場獲得対策）」や「みどりの食料システム戦略推進交付金」、各都道府県の単独加算事業により、農業用ハイブリッドヒートポンプ、多層保温カーテン、炭酸ガス施用機、統合環境制御盤の導入に対して原則1/2以内（条件により最大50〜60%相当）の補助が適用されます。",
+                "農林水産省の「産地生産基盤パワーアップ事業（収益性向上対策・新市場獲得対策）」や「みどりの食料システム戦略推進交付金」、各都道府県の単独加算事業により、農業用ハイブリッドヒートポンプ、多層保温カーテン、炭酸ガス施用機、統合環境制御盤の導入に対して原則1/2以内（条件により最大50〜60%相当）の補助が適用されます。",
             ),
             (
                 "補助金申請において発注・契約タイミング（交付決定前着工の禁止）で注意すべき点は？",
@@ -1190,6 +1777,40 @@ def _render_jurisdiction_page(
         for idx, (q, a) in enumerate(faqs, 1)
     )
 
+    sim_cluster = spec.get("cluster_id") or SIMULATOR_CLUSTER_FALLBACKS.get(spec["country"], "DE-BY-KNOBLAUCHSLAND")
+    sim_capex_m2 = int(spec.get("sim_capex_m2", 90))
+    sim_area_ha = float(spec.get("sim_area_ha", 2.0))
+    sim_deep_params = urlencode({
+        "cluster": sim_cluster,
+        "grantPct": int(spec["default_grant_pct"]),
+        "capex": sim_capex_m2,
+        "area": f"{sim_area_ha:.1f}",
+    })
+    sim_deep_link = f"/tools/regional-climate-subsidy-capex-payback-simulator.html?{sim_deep_params}"
+
+    nav_params: dict[str, str] = {"country": spec.get("nav_country") or spec["country"]}
+    if spec.get("nav_query"):
+        nav_params["q"] = str(spec["nav_query"])
+    if spec.get("nav_category"):
+        nav_params["category"] = str(spec["nav_category"])
+    nav_deep_link = f"/tools/global-agri-subsidy-grant-navigator.html?{urlencode(nav_params)}"
+
+    walkthrough_html = ""
+    if spec.get("walkthrough_sections"):
+        wt_title = esc(spec.get("walkthrough_title") or "Statutory Program Engineering Walkthrough")
+        wt_blocks = "\n".join(
+            f"      <h3>{esc(stitle)}</h3>\n      <p>{esc(sbody)}</p>"
+            for stitle, sbody in spec["walkthrough_sections"]
+        )
+        walkthrough_html = f"""
+    <section class="panel-card" style="border-color:rgba(16,185,129,0.38);">
+      <h2>{wt_title}</h2>
+{wt_blocks}
+      <div style="margin-top:14px;">
+        <a class="cta-btn" href="{esc(sim_deep_link)}">🧮 Launch Pre-Filled {spec['default_grant_pct']}% Grant × 8,760h ERA5 Scenario →</a>
+      </div>
+    </section>"""
+
     return f"""{head_html}
 <body>
   <main class="grant-wrap">
@@ -1204,8 +1825,8 @@ def _render_jurisdiction_page(
       <h1>{esc(spec["h1"])}</h1>
       <p>{intro_p}</p>
       <div>
-        <a class="cta-btn" href="/tools/global-agri-subsidy-grant-navigator.html?country={esc(spec['country'])}">🔍 Filter All {len(progs)} {esc(spec['country'])} Programs in Interactive Navigator →</a>
-        <a class="cta-btn" href="/tools/regional-climate-subsidy-capex-payback-simulator.html" style="background:linear-gradient(135deg,#0284c7,#6366f1);">⚡ Open Full 8,760h ERA5 Climate × Subsidy Simulator →</a>
+        <a class="cta-btn" href="{esc(nav_deep_link)}">🔍 Filter All {len(progs)} {esc(spec['country'])} Programs in Interactive Navigator →</a>
+        <a class="cta-btn" href="{esc(sim_deep_link)}" style="background:linear-gradient(135deg,#0284c7,#6366f1);">⚡ Open Pre-Filled 8,760h ERA5 Climate × Subsidy Simulator →</a>
       </div>
       {alt_banner}
       <div class="kpi-strip">
@@ -1231,6 +1852,7 @@ def _render_jurisdiction_page(
         </div>
       </div>
     </header>
+{walkthrough_html}
 
     <section class="panel-card">
       <h2>{sec_table_h2}</h2>
@@ -1242,7 +1864,7 @@ def _render_jurisdiction_page(
               <th>Administering Agency</th>
               <th>Cost-Share / Subsidy Rate</th>
               <th>Statutory Cap / Ceiling</th>
-              <th>EligibleCEA / Farm Equipment</th>
+              <th>Eligible CEA / Farm Equipment</th>
               <th>Official Source</th>
             </tr>
           </thead>
@@ -1413,7 +2035,7 @@ def _render_hub_index(
     faqs = [
         (
             f"How many verified commercial greenhouse and agricultural grants are indexed in this 20-country hub?",
-            f"This directory indexes {total_programs} verified statutory federal, state/provincial/regional, and utility cost-share programs across 20 countries (United States, Germany, United Kingdom, Switzerland, Austria, Netherlands, Belgium, France, Spain, Italy, Denmark, Sweden, Finland, Canada, Australia, New Zealand, Japan, South Korea, United Arab Emirates, and Singapore), organized into 26 dedicated jurisdiction and native-language engineering guides.",
+            f"This directory indexes {total_programs} verified statutory federal, state/provincial/regional, and utility cost-share programs across 20 countries (United States, Germany, United Kingdom, Switzerland, Austria, Netherlands, Belgium, France, Spain, Italy, Denmark, Sweden, Finland, Canada, Australia, New Zealand, Japan, South Korea, United Arab Emirates, and Singapore), organized into {len(specs_with_counts)} dedicated jurisdiction, flagship statutory walkthrough, and native-language engineering guides.",
         ),
         (
             "Can researchers and growers download the underlying machine-readable subsidy and 8,760h ERA5 climate datasets?",
@@ -1527,14 +2149,17 @@ def _render_hub_index(
     cards_html_lines = []
     table_rows_lines = []
     for sp, cnt, clim in specs_with_counts:
-        # Keep hub page strictly English/German Hangul-free for G6 gate!
-        label_clean = _clean_currency_for_html(sp["short_label"], "en")
-        if sp["lang"] == "ko":
+        # Keep hub page strictly English/Latin Hangul-free for G6 gate!
+        if sp.get("hub_label"):
+            label_clean = _clean_currency_for_html(sp["hub_label"], "en")
+        elif sp["lang"] == "ko":
             label_clean = "South Korea (Korean Native Edition — MAFRA & Innovation Valleys)"
         elif sp["lang"] == "ja":
             label_clean = "Japan (Japanese Native Edition — MAFF Power-Up & Heat Pumps)"
-        elif sp["lang"] == "de":
+        elif sp["slug"] == "foerderung-gewaechshaus-waermepumpe-deutschland-ble-bayern.html":
             label_clean = "Germany (German Native Edition — BLE, Bayern, NRW & AFBG)"
+        else:
+            label_clean = _clean_currency_for_html(sp["short_label"], "en")
         hdh = int(round(clim["heatingDegreeHours19_5C"]))
         lat_mwh = clim["latentRecoverableMWhPerHa"]
         search_tok = f"{label_clean} {sp['country']} {sp['focus_keywords']}".lower()
@@ -1592,8 +2217,8 @@ def _render_hub_index(
 
     <!-- INW-LIVE-WIDGET-START -->
     <section class="panel-card">
-      <h2>🔎 Filter 26 Country, State &amp; Native-Language Subsidy Dossiers</h2>
-      <input id="hub-filter" type="search" placeholder="Filter by country, state, agency or keyword (e.g., California, Germany, BLE, NYSERDA, UK DEFRA, Netherlands SDE++, Japan, Korea)..." style="width:100%;box-sizing:border-box;padding:14px 16px;border-radius:12px;border:1px solid rgba(56,189,248,0.4);background:#0f172a;color:#f8fafc;font-size:1rem;margin-bottom:18px;">
+      <h2>🔎 Filter {len(specs_with_counts)} Country, State, Native-Language &amp; Flagship Program Subsidy Dossiers</h2>
+      <input id="hub-filter" type="search" placeholder="Filter by country, state, statutory program or agency (e.g., USDA REAP, CDFA SWEEP, NYSERDA, BLE 40%, BaySL, SDE++, DEFRA FETF, KliK, Ontario Save on Energy, Victoria VEU, FranceAgriMer, MAFF)..." style="width:100%;box-sizing:border-box;padding:14px 16px;border-radius:12px;border:1px solid rgba(56,189,248,0.4);background:#0f172a;color:#f8fafc;font-size:1rem;margin-bottom:18px;">
       <div id="hub-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;">
 {chr(10).join(cards_html_lines)}
       </div>
