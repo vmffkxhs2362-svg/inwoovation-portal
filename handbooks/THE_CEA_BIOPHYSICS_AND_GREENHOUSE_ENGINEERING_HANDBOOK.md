@@ -352,7 +352,7 @@ This open-access technical compendium organizes all **82 English engineering mon
 - **DE Edition**: [../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html](../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html)
 - **JA Edition**: [../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html](../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP dispatch.
+- **Synopsis**: Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP.
 
 ---
 

@@ -26,8 +26,8 @@
     "cat": "article",
     "url": "guides.html",
     "icon": "📚",
-    "desc": "78-volume (214 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
-    "tags": "guides html cea amp greenhouse engineering articles 78 volume 214 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart g"
+    "desc": "82-volume (246 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
+    "tags": "guides html cea amp greenhouse engineering articles 82 volume 246 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart g"
   },
   {
     "title": "Inwoovation Lab",
@@ -58,8 +58,8 @@
     "cat": "tool",
     "url": "store.html",
     "icon": "🛠️",
-    "desc": "Free open-access AgTech vault: Python fertigation solvers, 192 global &amp; USDA grant playbooks, VenloCAD 3D tools, and 42 biophysical calculators.",
-    "tags": "store html open access agtech engineering repository free open access agtech vault python fertigation solvers 192 global amp usda grant playbooks venlocad 3d tools and 42 biophysical calcula"
+    "desc": "Free open-access AgTech vault: Python fertigation solvers, 260 global &amp; USDA grant playbooks across 20 countries, VenloCAD 3D tools, and 43 biophysical.",
+    "tags": "store html open access agtech engineering repository free open access agtech vault python fertigation solvers 260 global amp usda grant playbooks across 20 countries venlocad 3d tools and 43"
   },
   {
     "title": "Greenhouse Climate Troubleshooting",
