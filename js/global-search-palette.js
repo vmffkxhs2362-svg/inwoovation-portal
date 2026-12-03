@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 42 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 192 global agricultural grants across 8 countries, and 246 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 42 free cea biophysics calculators venlocad 3d glasshouse cad 192 global agricultural grants across 8 countries and 246 monographs"
+    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 246 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 246 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",

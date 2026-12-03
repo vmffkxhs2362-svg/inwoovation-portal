@@ -2,7 +2,9 @@ import os
 import shutil
 import glob
 import re
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from xml.sax.saxutils import escape as xml_escape
 
 HQ_DIR = r"g:\Meine Ablage\Antigravity\Headquater"
 PORTAL_DIR = os.path.join(HQ_DIR, r"Career\Inwoovation_Portal")
@@ -235,20 +237,157 @@ def _priority_for(url):
     return "0.7"
 
 
+TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.I | re.S)
+META_DESC_RE = re.compile(
+    r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)["\']|'
+    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']description["\']',
+    re.I | re.S,
+)
+HANGUL_RE = re.compile(r"[가-힣]")
+
+
+def _classify_sitemap_bucket(url):
+    if "/grants/" in url:
+        return "sitemap-grants.xml"
+    if "/articles/" in url or "/handbooks/" in url:
+        return "sitemap-articles.xml"
+    if any(seg in url for seg in ("/climate/", "/crops/", "/benchmarks/", "/wiki/", "/smartfarm/", "/parts/", "/podcasts/")):
+        return "sitemap-climate-crops.xml"
+    return "sitemap-tools.xml"
+
+
+def _render_urlset_xml(entries):
+    xml = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for url, lastmod in entries:
+        xml += [
+            "  <url>",
+            f"    <loc>{url}</loc>",
+            f"    <lastmod>{lastmod}</lastmod>",
+            "    <changefreq>weekly</changefreq>",
+            f"    <priority>{_priority_for(url)}</priority>",
+            "  </url>",
+        ]
+    xml.append("</urlset>")
+    return "\n".join(xml) + "\n"
+
+
+def update_section_sitemaps_and_rss(entries, portal_dir=PORTAL_DIR):
+    """Emit section-sharded sitemaps, sitemap-index.xml, and a valid RSS 2.0 feed."""
+    buckets = {
+        "sitemap-tools.xml": [],
+        "sitemap-grants.xml": [],
+        "sitemap-articles.xml": [],
+        "sitemap-climate-crops.xml": [],
+    }
+    for url, lastmod in entries:
+        buckets[_classify_sitemap_bucket(url)].append((url, lastmod))
+
+    index_lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    shard_updates = 0
+    for fname, shard_entries in buckets.items():
+        if _write_if_changed(os.path.join(portal_dir, fname), _render_urlset_xml(shard_entries)):
+            shard_updates += 1
+        max_lastmod = max((lm for _, lm in shard_entries), default=TODAY_ISO)
+        index_lines += [
+            "  <sitemap>",
+            f"    <loc>https://inwoovation.com/{fname}</loc>",
+            f"    <lastmod>{max_lastmod}</lastmod>",
+            "  </sitemap>",
+        ]
+    index_lines.append("</sitemapindex>")
+    idx_wrote = _write_if_changed(
+        os.path.join(portal_dir, "sitemap-index.xml"), "\n".join(index_lines) + "\n"
+    )
+
+    # Build RSS 2.0 feed of the 50 freshest English/multilingual guides, grants, and simulators
+    rss_candidates = []
+    for url, lastmod in entries:
+        rel = url.replace("https://inwoovation.com/", "")
+        if not rel or rel.endswith("/"):
+            rel_file = rel + "index.html"
+        else:
+            rel_file = rel
+        if not any(rel_file.startswith(p) for p in ("grants/", "tools/", "articles/")):
+            continue
+        if rel_file.endswith("/index.html"):
+            continue
+        abs_path = os.path.join(portal_dir, rel_file.replace("/", os.sep))
+        if not os.path.isfile(abs_path):
+            continue
+        rss_candidates.append((lastmod, url, abs_path, rel_file))
+
+    rss_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    rss_items = []
+    for lastmod, url, abs_path, rel_file in rss_candidates:
+        if len(rss_items) >= 50:
+            break
+        with open(abs_path, "r", encoding="utf-8", errors="ignore") as fh:
+            html = fh.read()
+        t_m = TITLE_RE.search(html)
+        d_m = META_DESC_RE.search(html)
+        title = re.sub(r"\s+", " ", t_m.group(1)).strip() if t_m else rel_file
+        desc = re.sub(r"\s+", " ", (d_m.group(1) or d_m.group(2))).strip() if d_m else title
+        if HANGUL_RE.search(title) or HANGUL_RE.search(desc):
+            continue
+        try:
+            dt = datetime.strptime(lastmod, "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc)
+        except ValueError:
+            dt = datetime.now(timezone.utc)
+        cat = "Agricultural Subsidies" if rel_file.startswith("grants/") else (
+            "CEA Calculators & Simulators" if rel_file.startswith("tools/") else "CEA Engineering Monographs"
+        )
+        rss_items.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(title)}</title>\n"
+            f"      <link>{xml_escape(url)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{xml_escape(url)}</guid>\n"
+            f"      <category>{xml_escape(cat)}</category>\n"
+            f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+
+    latest_date = max((lm for _, lm in entries), default=TODAY_ISO)
+    try:
+        build_dt = datetime.strptime(latest_date, "%Y-%m-%d").replace(hour=12, tzinfo=timezone.utc)
+    except ValueError:
+        build_dt = datetime.now(timezone.utc)
+
+    rss_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>Inwoovation Lab — CEA Biophysics, Greenhouse CAD &amp; Global Agri-Grants</title>\n"
+        "    <link>https://inwoovation.com/</link>\n"
+        '    <atom:link href="https://inwoovation.com/rss.xml" rel="self" type="application/rss+xml" />\n'
+        "    <description>Latest open-access controlled environment agriculture calculators, 20-country agricultural grant walkthroughs, and engineering monographs from Inwoovation Lab.</description>\n"
+        "    <language>en-us</language>\n"
+        f"    <lastBuildDate>{format_datetime(build_dt)}</lastBuildDate>\n"
+        + "\n".join(rss_items)
+        + "\n  </channel>\n</rss>\n"
+    )
+    rss_wrote = _write_if_changed(os.path.join(portal_dir, "rss.xml"), rss_xml)
+    print(
+        f"  ✅ Section sitemaps ({len(buckets)} shards, {shard_updates} updated) + "
+        f"sitemap-index.xml ({'updated' if idx_wrote else 'unchanged'}) + "
+        f"rss.xml ({len(rss_items)} items, {'updated' if rss_wrote else 'unchanged'}) verified."
+    )
+
+
 def update_unified_sitemap():
-    print("\n🗺️ Generating Unified Sitemap for inwoovation.com (filesystem-derived)...")
+    print("\n🗺️ Generating Unified Sitemap, Section Shards & RSS 2.0 Feed for inwoovation.com...")
     sitemap_path = os.path.join(PORTAL_DIR, "sitemap.xml")
     entries = collect_sitemap_entries()
-    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for url, lastmod in entries:
-        xml += ["  <url>", f"    <loc>{url}</loc>", f"    <lastmod>{lastmod}</lastmod>",
-                "    <changefreq>weekly</changefreq>", f"    <priority>{_priority_for(url)}</priority>",
-                "  </url>"]
-    xml.append('</urlset>')
-    wrote = _write_if_changed(sitemap_path, "\n".join(xml))
+    wrote = _write_if_changed(sitemap_path, _render_urlset_xml(entries))
     status = "updated" if wrote else "unchanged"
     print(f"  ✅ Unified sitemap verified ({status}) with {len(entries)} URLs at {sitemap_path}")
+    update_section_sitemaps_and_rss(entries, PORTAL_DIR)
 
 if __name__ == "__main__":
     print("=" * 60)

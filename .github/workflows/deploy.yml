@@ -74,6 +74,21 @@ jobs:
             exit 1
           fi
 
+      - name: Validate XML feeds, sitemaps & H1 dead-host gate
+        run: |
+          python3 - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          for xml_rel in ("sitemap.xml", "sitemap-index.xml", "sitemap-tools.xml", "sitemap-grants.xml", "sitemap-articles.xml", "sitemap-climate-crops.xml", "rss.xml", "podcasts/feed.xml"):
+              p = pathlib.Path(xml_rel)
+              if p.exists():
+                  ET.parse(p)
+                  print(f"✅ Valid XML: {xml_rel}")
+          bad = [str(p) for p in pathlib.Path(".").rglob("*.html") if ".git" not in p.parts and "smartfarm.inwoovation.com" in p.read_text(encoding="utf-8", errors="ignore")]
+          if bad:
+              raise SystemExit(f"❌ Dead host smartfarm.inwoovation.com found in: {bad[:5]}")
+          print("✅ Zero dead-host leaks across HTML files")
+          PY
+
       - name: Check meta tags coverage
         run: |
           echo "🏷️ Checking SEO meta tags..."
@@ -110,3 +125,45 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify IndexNow Search Engines (Zero-Cost Cloud Ping)
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import datetime, json, pathlib, urllib.request, xml.etree.ElementTree as ET
+          key_file = pathlib.Path("a8f4e2c91b7d43059e6c12f8a3b5d7e9.txt")
+          sm_file = pathlib.Path("sitemap.xml")
+          if not (key_file.exists() and sm_file.exists()):
+              print("ℹ️ IndexNow key or sitemap missing; skipping ping.")
+              raise SystemExit(0)
+          key = key_file.read_text(encoding="utf-8").strip()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          cutoff = datetime.date.today() - datetime.timedelta(days=14)
+          urls, fallback = [], []
+          for u in ET.parse(sm_file).getroot().findall("sm:url", ns):
+              loc = u.findtext("sm:loc", default="", namespaces=ns).strip()
+              lm = u.findtext("sm:lastmod", default="", namespaces=ns).strip()[:10]
+              if not loc:
+                  continue
+              fallback.append(loc)
+              try:
+                  if lm and datetime.date.fromisoformat(lm) >= cutoff:
+                      urls.append(loc)
+              except ValueError:
+                  pass
+          target_urls = (urls or fallback)[:500]
+          payload = json.dumps({
+              "host": "inwoovation.com",
+              "key": key,
+              "keyLocation": f"https://inwoovation.com/{key_file.name}",
+              "urlList": target_urls,
+          }).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              method="POST",
+              headers={"Content-Type": "application/json; charset=utf-8"},
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"✅ [Cloud IndexNow] Pinged {len(target_urls)} URLs -> HTTP {resp.status}")
+          PY

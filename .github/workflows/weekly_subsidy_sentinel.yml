@@ -33,3 +33,31 @@ jobs:
             git commit -m "chore(subsidies): weekly zero-cost 20-country deadline window refresh"
             git push
           fi
+
+      - name: Ping IndexNow for updated grant hub & navigator (Non-Blocking)
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.request
+          key_file = pathlib.Path("a8f4e2c91b7d43059e6c12f8a3b5d7e9.txt")
+          if key_file.exists():
+              key = key_file.read_text(encoding="utf-8").strip()
+              payload = json.dumps({
+                  "host": "inwoovation.com",
+                  "key": key,
+                  "keyLocation": f"https://inwoovation.com/{key_file.name}",
+                  "urlList": [
+                      "https://inwoovation.com/grants/",
+                      "https://inwoovation.com/tools/global-agri-subsidy-grant-navigator.html",
+                      "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
+                  ],
+              }).encode("utf-8")
+              req = urllib.request.Request(
+                  "https://api.indexnow.org/indexnow",
+                  data=payload,
+                  method="POST",
+                  headers={"Content-Type": "application/json; charset=utf-8"},
+              )
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  print(f"✅ [Weekly Subsidy IndexNow] HTTP {resp.status}")
+          PY

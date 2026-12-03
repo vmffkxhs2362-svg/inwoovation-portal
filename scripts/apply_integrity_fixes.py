@@ -797,37 +797,111 @@ def iter_targets():
                 yield path, os.path.relpath(path, PORTAL_DIR).replace("\\", "/")
 
 
-def run_all(dry_run=False):
+def _extract_title_desc_keys(html_text):
+    t_m = re.search(r"<title[^>]*>(.*?)</title>", html_text, re.I | re.S)
+    d_m = re.search(
+        r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']*)["\']|'
+        r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+name=["\']description["\']',
+        html_text,
+        re.I | re.S,
+    )
+    t_val = html_lib.unescape(re.sub(r"\s+", " ", t_m.group(1)).strip()).lower() if t_m else ""
+    d_raw = (d_m.group(1) or d_m.group(2)) if d_m else ""
+    d_val = html_lib.unescape(re.sub(r"\s+", " ", d_raw).strip()).lower() if d_raw else ""
+    return t_val, d_val
+
+
+def run_all(dry_run=False, force=False):
+    import json as _json
     from concurrent.futures import ThreadPoolExecutor
+
+    hq_dir = os.path.dirname(os.path.dirname(PORTAL_DIR))
+    cache_path = os.path.join(hq_dir, "Engine", "Data", "portal_integrity_clean_hashes.json")
+    prev_cache = {}
+    if not force and os.path.isfile(cache_path):
+        try:
+            with open(cache_path, "r", encoding="utf-8") as cfh:
+                prev_cache = _json.load(cfh)
+        except Exception:
+            prev_cache = {}
+
     targets = sorted(iter_targets(), key=lambda item: item[1])
 
-    def _read_target(item):
+    def _stat_target(item):
         path, rel_path = item
-        with open(path, encoding="utf-8", newline="") as fh:
-            return path, rel_path, fh.read()
+        st = os.stat(path)
+        return path, rel_path, f"{st.st_mtime_ns}:{st.st_size}"
 
     with ThreadPoolExecutor(max_workers=16) as pool:
-        loaded = list(pool.map(_read_target, targets))
+        statted = list(pool.map(_stat_target, targets))
 
     used_titles = set()
     used_descs = set()
+    to_process = []
+    next_cache = {}
+    skipped = 0
+
+    for path, rel_path, sig in statted:
+        cached = prev_cache.get(rel_path)
+        if (
+            not force
+            and isinstance(cached, dict)
+            and cached.get("sig") == sig
+            and (not cached.get("title") or cached["title"] not in used_titles)
+            and (not cached.get("desc") or cached["desc"] not in used_descs)
+        ):
+            if cached.get("title"):
+                used_titles.add(cached["title"])
+            if cached.get("desc"):
+                used_descs.add(cached["desc"])
+            next_cache[rel_path] = cached
+            skipped += 1
+        else:
+            to_process.append((path, rel_path, sig))
+
+    def _read_target(item):
+        path, rel_path, sig = item
+        with open(path, encoding="utf-8", newline="") as fh:
+            return path, rel_path, sig, fh.read()
+
+    loaded = []
+    if to_process:
+        with ThreadPoolExecutor(max_workers=16) as pool:
+            loaded = list(pool.map(_read_target, to_process))
+
     changed = []
-    for path, rel_path, original in loaded:
+    for path, rel_path, sig, original in loaded:
         updated = (
             fix_dead_host(original)
             if rel_path.endswith(".js")
             else transform(rel_path, original, used_titles=used_titles, used_descs=used_descs)
         )
+        final_text = original
+        final_sig = sig
         if updated != original:
             changed.append(rel_path)
             if not dry_run:
                 with open(path, "w", encoding="utf-8", newline="") as fh:
                     fh.write(updated)
-    print(f"{'[DRY-RUN] ' if dry_run else ''}Integrity fixes changed {len(changed)} file(s)")
+                st_after = os.stat(path)
+                final_sig = f"{st_after.st_mtime_ns}:{st_after.st_size}"
+                final_text = updated
+        t_key, d_key = ("", "") if rel_path.endswith(".js") else _extract_title_desc_keys(final_text)
+        next_cache[rel_path] = {"sig": final_sig, "title": t_key, "desc": d_key}
+
+    if not dry_run and next_cache != prev_cache:
+        os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+        with open(cache_path, "w", encoding="utf-8", newline="\n") as cfh:
+            _json.dump(dict(sorted(next_cache.items())), cfh, indent=1)
+
+    print(
+        f"{'[DRY-RUN] ' if dry_run else ''}Integrity fixes changed {len(changed)} file(s) "
+        f"(cache skipped {skipped}/{len(statted)} unchanged)"
+    )
     for rel_path in changed[:15]:
         print(f"  ~ {rel_path}")
     return changed
 
 
 if __name__ == "__main__":
-    run_all(dry_run="--dry-run" in sys.argv)
+    run_all(dry_run="--dry-run" in sys.argv, force="--force" in sys.argv)
