@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 82 Volumes (246 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 83 Volumes (249 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-03`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-04`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **82 English engineering monographs** (**246 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **83 English engineering monographs** (**249 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -67,6 +67,7 @@ This open-access technical compendium organizes all **82 English engineering mon
 - **Volume 60**: [Real-Time Ion-Selective Electrode (ISE) Arrays, Nicolsky-Eisenman Potentiometry & Closed-Loop Autonomous Nutrient Dosing in Commercial High-Wire Hydroponics](#chapter-60-article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics)
 - **Volume 73**: [Closed-Loop Hydroponic Drainage Recirculation: Davies Chemical Speciation, Multi-Cycle Ballast Ion (Na⁺/Cl⁻) Accumulation Kinetics, and German DüV Zero-Discharge Economics](#chapter-73-article-73-closed-loop-nutrient-recirculation-davies-ion-balance)
 - **Volume 75**: [Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pump Integration in Commercial Greenhouses](#chapter-75-article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse)
+- **Volume 83**: [Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis](#chapter-83-article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -485,6 +486,14 @@ This open-access technical compendium organizes all **82 English engineering mon
 - **JA Edition**: [../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html](../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on Aquifer Thermal Energy Storage (ATES) doublet hydraulics, VDI 4640 plume sizing, SCOP 5.2+ heat pumps, and BEW/IRA greenhouse grants.
+
+## Volume 83: Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis
+<a id="chapter-83-article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do"></a>
+- **EN Monograph**: [../articles/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do.html](../articles/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do.html)
+- **DE Edition**: [../articles/de/article-83-uvc-drainwasser-desinfektion-tobrfv-uv-transmission-eisenchelat-sauerstoff.html](../articles/de/article-83-uvc-drainwasser-desinfektion-tobrfv-uv-transmission-eisenchelat-sauerstoff.html)
+- **JA Edition**: [../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html](../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering guide to 254 nm UV-C drain-water disinfection in closed-loop Venlo greenhouses: ToBRFV 250 mJ/cm2 fluence, UVT%, Fe-chelate photolysis, and DO.
 
 ---
 
