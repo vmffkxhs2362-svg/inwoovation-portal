@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 83 Volumes (249 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 84 Volumes (252 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-04`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-05`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **83 English engineering monographs** (**249 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **84 English engineering monographs** (**252 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -48,6 +48,7 @@ This open-access technical compendium organizes all **83 English engineering mon
 - **Volume 56**: [Far-Red Photobiology (ePAR 400–750 nm) & Phytochrome Photostationary State (PSS) in Greenhouse Horticulture](#chapter-56-article-56-far-red-photobiology-epar-phytochrome-photostationary-state)
 - **Volume 79**: [Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses](#chapter-79-article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis)
 - **Volume 82**: [Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch](#chapter-82-article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch)
+- **Volume 84**: [Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback](#chapter-84-article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -354,6 +355,14 @@ This open-access technical compendium organizes all **83 English engineering mon
 - **JA Edition**: [../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html](../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP.
+
+## Volume 84: Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback
+<a id="chapter-84-article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue"></a>
+- **EN Monograph**: [../articles/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue.html](../articles/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue.html)
+- **DE Edition**: [../articles/de/article-84-venlo-diffusglas-antireflexbeschichtung-haze-hemisphaerische-transmission-lichtnutzung.html](../articles/de/article-84-venlo-diffusglas-antireflexbeschichtung-haze-hemisphaerische-transmission-lichtnutzung.html)
+- **JA Edition**: [../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html](../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on Venlo low-iron diffuse AR glazing: NEN 2675 hemispherical PAR transmission, Fresnel etching, Beer-Lambert extinction, and ROI.
 
 ---
 
