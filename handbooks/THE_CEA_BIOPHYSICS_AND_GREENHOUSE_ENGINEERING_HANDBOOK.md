@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 84 Volumes (252 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 85 Volumes (255 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-05`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-06`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **84 English engineering monographs** (**252 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **85 English engineering monographs** (**255 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -69,6 +69,7 @@ This open-access technical compendium organizes all **84 English engineering mon
 - **Volume 73**: [Closed-Loop Hydroponic Drainage Recirculation: Davies Chemical Speciation, Multi-Cycle Ballast Ion (Na⁺/Cl⁻) Accumulation Kinetics, and German DüV Zero-Discharge Economics](#chapter-73-article-73-closed-loop-nutrient-recirculation-davies-ion-balance)
 - **Volume 75**: [Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pump Integration in Commercial Greenhouses](#chapter-75-article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse)
 - **Volume 83**: [Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis](#chapter-83-article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do)
+- **Volume 85**: [Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses](#chapter-85-article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -503,6 +504,14 @@ This open-access technical compendium organizes all **84 English engineering mon
 - **JA Edition**: [../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html](../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering guide to 254 nm UV-C drain-water disinfection in closed-loop Venlo greenhouses: ToBRFV 250 mJ/cm2 fluence, UVT%, Fe-chelate photolysis, and DO.
+
+## Volume 85: Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses
+<a id="chapter-85-article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo"></a>
+- **EN Monograph**: [../articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html](../articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html)
+- **DE Edition**: [../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html](../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html)
+- **JA Edition**: [../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html](../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Design multi-zone Venlo greenhouse heating circuits with VDI 2073 valve authority (av ≥ 0.5), equal-percentage kvs sizing, Tichelmann hydraulic balancing, and cascade PI-P dead-time control.
 
 ---
 

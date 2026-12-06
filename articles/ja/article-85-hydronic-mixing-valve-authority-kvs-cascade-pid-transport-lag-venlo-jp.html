@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー温室の三方混合弁バルブオーソリティ (av ≥ 0.5)・等百分率 kvs | Inwoovation</title>
+  <meta name="description" content="DIN EN 60534・VDI 2073 に基づくフェンロー型連棟温室の温水暖房三方弁設計: バルブオーソリティ 0.5 以上、等百分率 kvs 選定、ティッヘルマン配管バランス、輸送無駄時間カスケード PI-P 制御と 5.0 ha 投資回収。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー温室の三方混合弁バルブオーソリティ (av ≥ 0.5)・等百分率 kvs 線形化と無駄時間カスケード制御 | Inwoovation Lab">
+  <meta property="og:description" content="DIN EN 60534・VDI 2073 に基づくフェンロー型連棟温室の温水暖房三方弁設計: バルブオーソリティ 0.5 以上、等百分率 kvs 選定、ティッヘルマン配管バランス、輸送無駄時間カスケード PI-P 制御と 5.0 ha 投資回収。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー温室の三方混合弁バルブオーソリティ (av ≥ 0.5)・等百分率 kvs 線形化と無駄時間カスケード制御 | Inwoovation Lab",
+      "description": "DIN EN 60534・VDI 2073 に基づくフェンロー型連棟温室の温水暖房三方弁設計: バルブオーソリティ 0.5 以上、等百分率 kvs 選定、ティッヘルマン配管バランス、輸送無駄時間カスケード PI-P 制御と 5.0 ha 投資回収。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-06",
+      "dateModified": "2026-12-06",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "第85巻: 混合弁オーソリティ & カスケード制御",
+          "item": "https://inwoovation.com/articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "フェンロー温室の三方混合弁を配管口径より 1〜2 サイズ小さく選定する理由は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "配管口径と同一サイズの弁を選ぶと kvs 値が過大になり、全開圧損が 5 kPa 未満へ低下してバルブオーソリティが 0.15 以下へ崩壊します。配管より 1〜2 サイズ小径化して VDI 2073 基準のオーソリティ 0.50 以上を確保することで、5%〜100% の全暖房負荷域でハンチングのない滑らかな温度制御が可能になります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "51 mm 温水パイプレールにリニア特性弁ではなく等百分率 (EQP) 弁を組み合わせるのはなぜですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "鋼管パイプレールは放熱指数 n 約 1.28 の強い凸型放熱特性を持ち、一次温水流量を 25% まで絞っても定格の 55% 以上の熱を放出します。制御ポートに等百分率特性弁を採用すると低開度域の流量増加が緩やかに抑えられ、パイプ側の非線形性と数学的に相殺し合って年間を通じほぼ直線的な制御ゲインを実現できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "カスケード制御における往き水温 PT1000 センサの最適な設置位置はどこですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "二次側循環ポンプの吐出側から 1.5〜2.5 m 下流の伝熱サーモウェル内に浸漬式 PT1000 センサを設置するのが最適です。ポンプ羽根車による完全な乱流混合直後でありながら輸送無駄時間を 2〜4 秒に抑えられるため、内側 PI ループが熱源水温やヘッダ差圧の外乱を作物群落へ届く前に高速遮断できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">第85巻 · フェンロー温水暖房油圧・弁選定・カスケード制御工学</span>
+    <h1>フェンロー温室における三方混合弁バルブオーソリティ (a<sub>v</sub> &ge; 0.5)・等百分率 k<sub>vs</sub> 線形化およびパイプ暖房輸送無駄時間カスケード制御</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 85 Editions:</span>
+  <a href="/articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 06, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 15 分読了</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 高性能環境制御コンピュータを導入しても温水暖房ハンチングが止まらない根本原因</h2>
+        
+        <p>オランダ・ドイツ・日本の大型フェンロー型連棟温室 (Venlo Greenhouse) において、床面 51 mm 温水パイプ (パイプレール / <em>Rohrschiene</em>) と群落内 28–35 mm 成長点暖房管 (<em>Wachstumsrohr</em>) を組み合わせた閉鎖循環式温水暖房ネットワークは、精密な温度・飽差 (VPD)・結露防除を支える中核インフラである。しかし最新の環境制御コンピュータ (Priva、Hoogendoorn、Ridder、RAM、国産統合環境制御盤) と高効率ヒートポンプ・温度成層蓄熱槽を導入した施設であっても、春先や晩秋の軽負荷時間帯に往き水温が &plusmn;4 〜 &plusmn;9 K で周期的に振動する「ハンチング (Hunting / 限界振動)」が頻発する。この現象は、トマト・パプリカ果房表面の露点割れによる灰色かび病 (<em>Botrytis cinerea</em>) の誘発、戻り水温の上昇による蓄熱槽温度躍層 (Thermocline) の破壊、さらに電動アクチュエータの早期摩耗という三重の経営損失をもたらす。</p>
+        <p>多棟商業温室における現場油圧監査 (Hydraulic Audit) の結果、この振動の主因は制御ソフトウェアのチューニング不足ではなく、設備設計段階に埋め込まれた三つの物理的欠陥であることが明らかになっている。第一に、配管口径と同一サイズの過大な三方混合弁を選定したことによる<strong>バルブオーソリティ (Valve Authority, <em>a<sub>v</sub></em>)</strong> の低下 (<em>a<sub>v</sub></em> &lt; 0.15)、第二に、強い非線形放熱特性 (放熱指数 <em>n</em> &approx; 1.28) を持つ 51 mm 鋼管パイプレールに対するリニア弁特性の不整合、第三に、長さ 80〜120 m の温室棟を一周するのに要する 180〜360 秒もの<strong>油圧輸送無駄時間 (Transport Dead Time, <em>&tau;<sub>d</sub></em>)</strong> を無視した単一ループ PID 制御である。過大選定された混合弁が開度 8〜18% の極小領域で常時運転されると、開度わずか 1% の動作で熱出力が 10〜25% 急変し、比例制御系が事実上のオン・オフ制御へと劣化する。</p>
+        <p>本技術モノグラフでは、工業プロセス制御弁規格 <strong>DIN EN 60534-2-1</strong>、ドイツ技術者協会の油圧バランス指針 <strong>VDI 2073</strong>、および建築エネルギー評価規格 <strong>DIN V 18599</strong> に準拠し、一次ヘッダ差圧配分・等百分率 <em>k<sub>vs</sub></em> 線形化・ティッヘルマン (Tichelmann) 逆リターン配管バランス・内外二段カスケード PI-P 制御および 5.0 ha 商業温室における改修 ROI・日独蘭補助金モデルまでを体系的に導出する。</p>
+            
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. VDI 2073 準拠のバルブオーソリティ (a<sub>v</sub> &ge; 0.5) と k<sub>vs</sub> 定量選定</h2>
+        
+        <p>フェンロー温室の標準的な三方混合回路 (二次側ゾーン循環ポンプによる定流量循環と、一次側高温ヘッダからの変流量注入を組み合わせたミキシンググループ) において、三方弁が全ストローク 0〜100% にわたり精密に熱量を調量できる能力は、<strong>バルブオーソリティ <em>a<sub>v</sub></em></strong> によって定量化される。これは制御弁全開時の制御ポート圧力損失 (<em>&Delta;p<sub>v,100</sub></em>) を、一次側変流量経路全体にかかる有効差圧 (<em>&Delta;p<sub>v,100</sub> + &Delta;p<sub>var</sub></em>) で除した無次元指標である。</p>
+        <div class="formula-box">
+          a<sub>v</sub> = &Delta;p<sub>v,100</sub> / (&Delta;p<sub>v,100</sub> + &Delta;p<sub>var</sub>) = &Delta;p<sub>v,100</sub> / &Delta;p<sub>avail</sub> &ge; 0.50 (VDI 2073 設計目標)<br>
+          V&#775; = k<sub>v</sub> &middot; &radic;(&Delta;p<sub>v</sub> / &rho;<sub>rel</sub>) &nbsp;&nbsp;[ k<sub>v</sub>: m<sup>3</sup>/h, &Delta;p<sub>v</sub>: bar, &rho;<sub>rel</sub> = &rho; / 1000 ]<br>
+          k<sub>vs,req</sub> = V&#775;<sub>prim,max</sub> / &radic;(&Delta;p<sub>v,100</sub>) &nbsp;&nbsp;[ &Delta;p = 1.0 bar 基準流量係数 ]
+        </div>
+        <p>ここで実務上もっとも重要な点は、分母の <em>&Delta;p<sub>var</sub></em> に含まれるのが「混合弁の制御ポート (A–AB) と同一の変流量が通過する一次側枝管・仕切弁・ストレーナ・主ヘッダ摩擦損失のみ」であるという油圧分離の原則である。二次側 51 mm パイプレール群は混合 T 字管の下流で専用の二次循環ポンプにより定流量駆動されるため、適切にデカップリングされた三方混合回路では二次側パイプ損失は <em>&Delta;p<sub>var</sub></em> に入らない。しかしボイラー室から 150 m 離れた最遠端ハウスへ延びる一次主配管に差圧制御弁 (DPCV) が無い場合、隣接ゾーンの開閉に伴うヘッダ差圧変動がそのまま遠端バルブのオーソリティを崩壊させる。</p>
+        <p>例えばピーク熱負荷 505 kW (0.40 ha ゾーン、一次温度差 &Delta;T<sub>prim</sub> = 30 K、最大一次流量 14.5 m<sup>3</sup>/h) の回路に対し、配管径に合わせて安易に DN 65 弁 (<em>k<sub>vs</sub></em> = 63 m<sup>3</sup>/h) を設置すると、全開圧損は &Delta;p<sub>v,100</sub> = (14.5 / 63)<sup>2</sup> = 0.053 bar (5.3 kPa) まで落ち込む。一次経路圧損 35.0 kPa に対するバルブオーソリティは <em>a<sub>v</sub></em> = 5.3 / (5.3 + 35.0) = <strong>0.131</strong> に激減し、開度 25% で既に定格熱量の 65% 超を放出する暴走特性となる。一方、配管径より 2 サイズ小さい DN 40 弁 (<em>k<sub>vs</sub></em> = 25 m<sup>3</sup>/h) を選定すれば全開圧損は 33.6 kPa となり、差圧安定化ヘッダ (&Delta;p<sub>var</sub> = 25.0 kPa) との組み合わせで <em>a<sub>v</sub></em> = 33.6 / (33.6 + 25.0) = <strong>0.573</strong> を達成し、VDI 2073 基準 0.50 を余裕をもって満たす。</p>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>油圧設計パラメータ</th>
+              <th>配管同径の過大選定 (不良事例)</th>
+              <th>VDI 2073 準拠の適正選定 (推奨設計)</th>
+              <th>フェンロー温室ゾーンへの運転影響</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>呼び径 / k<sub>vs</sub> 値</td>
+              <td>DN 65 / k<sub>vs</sub> = 63 m<sup>3</sup>/h</td>
+              <td>DN 40 / k<sub>vs</sub> = 25 m<sup>3</sup>/h</td>
+              <td>ヘッダ管径より 1〜2 サイズ小径選定が原則</td>
+            </tr>
+            <tr>
+              <td>最大一次流量 V&#775;<sub>prim,max</sub></td>
+              <td>14.5 m<sup>3</sup>/h (&Delta;T<sub>prim</sub> = 30 K)</td>
+              <td>14.5 m<sup>3</sup>/h (&Delta;T<sub>prim</sub> = 30 K)</td>
+              <td>505 kW 暖房負荷 (0.40 ha 連棟ゾーン) に対応</td>
+            </tr>
+            <tr>
+              <td>全開時バルブ圧損 &Delta;p<sub>v,100</sub></td>
+              <td>5.3 kPa (0.053 bar)</td>
+              <td>33.6 kPa (0.336 bar)</td>
+              <td>5〜100% 全負荷域で高精度な流量調量を維持</td>
+            </tr>
+            <tr>
+              <td>一次変流量経路圧損 &Delta;p<sub>var</sub></td>
+              <td>35.0 kPa (ヘッダ・継手合計)</td>
+              <td>25.0 kPa (DPCV 差圧安定化ヘッダ)</td>
+              <td>他ゾーン開閉時の油圧相互干渉を遮断</td>
+            </tr>
+            <tr>
+              <td>実測バルブオーソリティ a<sub>v</sub></td>
+              <td><strong>0.131 (深刻な特性歪み)</strong></td>
+              <td><strong>0.573 (VDI 2073 適合)</strong></td>
+              <td>軽負荷時の水温ハンチングと短周期開閉を解消</td>
+            </tr>
+            <tr>
+              <td>開度 20% 時の熱出力比</td>
+              <td>定格の約 58%</td>
+              <td>定格の約 21%</td>
+              <td>年間を通じほぼ線形な実効暖房ゲインを実現</td>
+            </tr>
+          </tbody>
+        </table>
+            
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 51 mm パイプレール非線形放熱特性に対する等百分率 (EQP) 弁の線形化機構</h2>
+        
+        <p>高いバルブオーソリティを確保しても、温水パイプ自体の熱力学的非線形性を補償しなければ制御ループの安定性は完結しない。温室内の 51 mm 鋼管パイプレールは、自然対流 (Churchill-Chu 相関式、&Delta;T<sup>1.25–1.33</sup> に比例) と長波熱放射 (Stefan-Boltzmann 則 <em>T<sub>p</sub><sup>4</sup> &minus; T<sub>c</sub><sup>4</sup></em>) の複合伝熱によって作物群落と温室空気へ放熱する。一次側温水流量を絞るとループ内の滞留時間が長くなり往き・戻り温度差が拡大するため、相対流量 <em>m&#775;<sub>rel</sub></em> に対する定常放熱出力 <em>Q&#775;<sub>rel</sub></em> は低流量域で急峻に立ち上がり高流量域で飽和する強い凸型曲線を描く。</p>
+        <div class="formula-box">
+          Q&#775;<sub>rail</sub> / Q&#775;<sub>design</sub> = (&Delta;T<sub>ln</sub> / &Delta;T<sub>ln,design</sub>)<sup>n</sup> &nbsp;&nbsp;(水平 51 mm 鋼管の放熱指数 n &approx; 1.28)<br>
+          k<sub>v</sub>(h) / k<sub>vs</sub> = R<sup>(h &minus; 1)</sup> &nbsp;&nbsp;(等百分率特性 EQP: レンジアビリティ R = 30–50, 開度 h &isin; [0, 1])<br>
+          総合実効ゲイン: &nbsp; dQ&#775;<sub>rel</sub> / dh = (dQ&#775;<sub>rel</sub> / dm&#775;<sub>rel</sub>) &middot; (dm&#775;<sub>rel</sub> / dk<sub>v,rel</sub>) &middot; (dk<sub>v,rel</sub> / dh) &approx; 一定
+        </div>
+        <p>設計往き水温 75 &deg;C・戻り水温 55 &deg;C・室温 19 &deg;C (&Delta;T<sub>design</sub> = 46 K) の標準パイプレール回路では、一次側高温水流量を定格の 25% まで絞った状態でも、ゾーン全体からはなお定格の <strong>54〜62% の熱量</strong>が放出される。この強い凸型放熱体に対しリニア (直線) 特性弁 (<em>k<sub>v</sub>(h) = k<sub>vs</sub> &middot; h</em>) を組み合わせると、開度 10〜25% の軽負荷領域における総合ゲイン <em>dQ&#775;<sub>rel</sub>/dh</em> が全負荷領域 (80〜100%) の 4〜6 倍に達し、厳冬期に最適化した PID パラメータが春・秋に激しい発振を引き起こす。</p>
+        <p>これに対し、制御ポート (A–AB) に<strong>等百分率特性 (Equal-Percentage / EQP, 独: <em>gleichprozentig</em>)</strong>、バイパスポート (B–AB) にリニア特性 (中間開度 50% での二次流量低下を防ぐため <em>k<sub>vs</sub></em> を A–AB の 70–80% に抑えた仕様) を採用すると、開度 20% における相対流量係数が 0.06〜0.08 へと精密に抑制される。その結果、指数型バルブ特性と凸型パイプレール放熱特性という二つの逆非線形性が数学的に相殺し合い、熱出力 10% から 95% の全域でほぼ直線の総合制御特性が得られる。さらに DIN EN 60534-4 に基づく<strong>シートリーク等級 (Class IV または Class VI, &le; 0.01% k<sub>vs</sub>)</strong> と一次側逆止弁の併用により、夏季晴天時の高温水漏れ (8〜15 kW/ha) による不要換気および CO<sub>2</sub> 施用ロスを完全に遮断できる。</p>
+            
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. ティッヘルマン逆リターン配管バランスと IE5 インバータ循環ポンプの下限流速設計</h2>
+        
+        <p>混合弁出口の往き水温を 52.0 &deg;C に安定制御できても、長さ 60〜120 m の温室棟内に並列配置された数十本のパイプレール間で油圧不均衡が存在すれば、妻面 (Gable) 近傍に局所的な低温ポケットと結露・灰色かび病が発生する。単純なダイレクト・リターン (二管式並列はしご配管) では、ポンプ直近のループが定格流量の 140〜170% を奪い、最遠端ループには 55〜65% しか流れないため、同一ゾーン内で戻り水温に 5〜8 K もの温度偏差が生じる。</p>
+        <p>オランダ・ドイツの商業フェンロー設計では、往きヘッダと戻りヘッダを同方向に流して「往きで最初に分岐したループを戻りで最後に合流させる」<strong>ティッヘルマン逆リターン方式 (Tichelmann-System)</strong> を標準採用する。これにより全並列ループの「往きヘッダ長 + ループ長 + 戻りヘッダ長」の総和が幾何学的に等しくなり、過剰な絞り圧損を伴わず各ループ流量が &plusmn;3% 以内に自然均衡する。変則区画や外周妻面ブースター配管で対称性が崩れる枝管には、ベンチュリ測定ポート付き定流量バランス弁または圧力独立型制御弁 (PICV) を設置し、赤外線サーモグラフィと超音波流量計を用いて全ループ戻り温度差を <strong>1.5 K 以内 (VDI 2073 基準)</strong> に調整する。</p>
+        <div class="formula-box">
+          &Delta;p<sub>f</sub> = &lambda; &middot; (L / d<sub>i</sub>) &middot; (&rho; &middot; v<sub>w</sub><sup>2</sup> / 2) &nbsp;&nbsp;[Pa] &nbsp;(ダルシー・ワイスバッハ摩擦損失式)<br>
+          ティッヘルマン対称条件: &nbsp; L<sub>sup,i</sub> + L<sub>loop,i</sub> + L<sub>ret,i</sub> = const. &nbsp; &rArr; &nbsp; &Delta;T<sub>return,max&minus;min</sub> &le; 1.5 K<br>
+          推奨管内流速: &nbsp; v<sub>w</sub> = 0.45–0.85 m/s &nbsp;(乱流 Re &approx; 3.5 &times; 10<sup>4</sup>–7.0 &times; 10<sup>4</sup> · 空気だまり掃流確保)
+        </div>
+        <p>また省エネ目的で二次側循環ポンプに <strong>IE5 永久磁石同期モータ搭載インバータ (VFD) ポンプ</strong>を導入する際は、回転数の三乗則 (<em>P<sub>el</sub> &prop; N<sup>3</sup></em>) に任せて流速を過度 に落としてはならない。51 mm 鋼管内の流速が 0.25 m/s を下回ると、油圧輸送無駄時間が 180 秒から 700 秒超へ増大し、往き・戻り温度差が 28 K 以上へ拡大して作物列末端の冷害と管内エアロックを引き起こす。実運用では暖房稼働中の最小インバータ下限を <strong>定格回転数の 55–65% (流速 &ge; 0.45 m/s)</strong> に固定し、無暖房の昼間帯のみ完全停止または間欠循環へ切り替える制御が不可欠である。</p>
+            
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 輸送無駄時間 (&tau;<sub>d</sub>) 動特性と内外二段カスケード PI-P 環境制御アーキテクチャ</h2>
+        
+        <p>フェンロー温水暖房系は典型的な<strong>無駄時間支配プロセス (Dead-Time-Dominated Process)</strong> である。全長 100 m の栽培ベッド往復 200 m のパイプレールを流速 <em>v<sub>w</sub></em> = 0.65 m/s で循環する場合、混合弁で注入した温水波面が戻り温度計に到達するだけでも <strong>&tau;<sub>d,loop</sub> = 200 / 0.65 = 308 秒 (5.1 分)</strong> を要し、さらに鋼管壁 (肉厚 2.0–2.3 mm)・保有水量 (51 mm 管あたり 1.72 L/m)・温室空間空気の熱容量により、室温センサが 1.0 K 応答するまで 14〜22 分の時定数が加算される。室温センサ出力を直接混合弁へ接続する単一 PID ループでは、遅延時間中に積分項が 100% へ張り付くインテグラル・ワインドアップ (Integral Windup) が発生し、75 &deg;C の過熱温水が全管路へ充満した後、室温が +3.5 K オーバーシュートして天窓換気を誘発する「同時暖房・換気ロス」に陥る。</p>
+        <div class="formula-box">
+          油圧輸送無駄時間: &nbsp; &tau;<sub>d</sub> = L<sub>path</sub> / v<sub>w</sub> &nbsp;&nbsp;[s]<br>
+          管路熱容量時定数: &nbsp; &tau;<sub>th</sub> = (m<sub>w</sub>&middot;c<sub>p,w</sub> + m<sub>s</sub>&middot;c<sub>p,s</sub>) / (U<sub>pipe</sub> &middot; A<sub>pipe</sub>) &nbsp;&approx; 14–22 分 (51 mm パイプ)<br>
+          内側スレーブ (往き水温 T<sub>sup</sub>): &nbsp; u(t) = K<sub>p,in</sub> &middot; [ e<sub>T</sub>(t) + (1 / T<sub>i,in</sub>) &int; e<sub>T</sub>(&tau;) d&tau; ] &nbsp;(周期 5–10 s, ポンプ吐出後 1.5–2.5 m 浸漬式)<br>
+          外側マスター (室温 T<sub>air</sub>): &nbsp; T<sub>sup,SP</sub> = T<sub>air</sub> + K<sub>p,out</sub> &middot; (T<sub>air,SP</sub> &minus; T<sub>air</sub>) + フィードフォワード (I<sub>rad</sub>, T<sub>out</sub>, v<sub>wind</sub>, カーテン開度)
+        </div>
+        <p>これを克服するのが<strong>二層カスケード制御 (Cascade Control / <em>Kaskadenregelung</em>)</strong> と気象フィードフォワードの統合設計である。内側の高速スレーブ制御器は、二次循環ポンプ吐出側から <strong>1.5〜2.5 m 下流の伝熱サーモウェル内に挿入した浸漬式 PT1000 センサ</strong> (応答時定数 &lt; 4 秒) を用いて往き水温を 5–10 秒周期の純粋 PI 制御 (微分なし) で追従させる。ポンプ羽根車による完全乱流混合直後かつ輸送遅延 2–4 秒の位置で計測するため、一次ヘッダ差圧や熱源水温の外乱を作物群落へ到達する前に 15〜30 倍速く遮断できる。外側のマスター制御器は 60 秒周期で日射量・外気温・風速・保温カーテン開閉率 (<em>DIN V 18599</em> U値変化) の物理フィードフォワードを加味して目標往き水温 <em>T<sub>sup,SP</sub></em> を算出し、日の出 25–35 分前からの予測ランプダウン (&minus;1.0〜&minus;1.5 K/分) とアンチワインドアップ制限により、朝日による自然昇温とパイプ余熱減衰を滑らかにバトンタッチさせる。</p>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>カスケード制御階層</th>
+              <th>検出変数・センサ仕様</th>
+              <th>代表無駄時間 &tau;<sub>d</sub></th>
+              <th>推奨チューニング範囲</th>
+              <th>防止すべき典型的不具合</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>内側スレーブ (混合弁制御)</td>
+              <td>混合往き水温 T<sub>sup</sub> (浸漬 PT1000, ポンプ後 1.5–2.5 m)</td>
+              <td>2 – 5 秒</td>
+              <td>比例帯 12–20 K; T<sub>i</sub> = 45–90 秒; T<sub>d</sub> = 0 秒</td>
+              <td>表面貼付センサや 8 m 超遠方配置による 30 秒遅延振動</td>
+            </tr>
+            <tr>
+              <td>外側マスター (群落温湿度)</td>
+              <td>強制通風式百葉箱 T<sub>air</sub> (PT1000, &plusmn;0.1 K)</td>
+              <td>180 – 360 秒</td>
+              <td>P ゲイン 4–8 K<sub>pipe</sub>/K<sub>air</sub>; T<sub>i</sub> = 25–45 分; FF 有効</td>
+              <td>カーテン開放時の積分飽和による暖房・換気同時運転</td>
+            </tr>
+            <tr>
+              <td>一次ヘッダ差圧制御 (DPCV)</td>
+              <td>最遠端回路差圧 &Delta;p (ピエゾ圧力伝送器)</td>
+              <td>&lt; 1 秒</td>
+              <td>設定値 = 1.2 &times; (&Delta;p<sub>v,100</sub> + &Delta;p<sub>branch</sub>)</td>
+              <td>無制御一次ポンプ揚程による部分負荷オーソリティ低下</td>
+            </tr>
+            <tr>
+              <td>成層蓄熱槽インターフェース</td>
+              <td>ゾーン戻り水温 T<sub>ret</sub> (混合 T 管上流 PT1000)</td>
+              <td>200 – 350 秒</td>
+              <td>戻り上限 &le; 42–45 &deg;C (HP) / &le; 55 &deg;C (潜熱回収)</td>
+              <td>バイパス短絡による高水温戻りと温度躍層破壊</td>
+            </tr>
+          </tbody>
+        </table>
+            
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 5.0 ha 商業フェンロー温室の油圧・混合弁改修 ROI と日独蘭エネルギー補助金比較</h2>
+        
+        <p>ドイツ園芸マイスター試験第 II 部 (<em>&sect; 4 GartMstrV</em> 経営管理・投資計算) および日本の大型施設園芸省エネ改修計画の標準モデルとして、年間暖房熱需要 <strong>14.5 GWh<sub>th</sub>/年</strong> (290 kWh/m<sup>2</sup>&middot;年, 限界熱単価 &euro;0.068/kWh<sub>th</sub> = &euro;986,000/年) および定速循環ポンプ電力 210 MWh<sub>el</sub>/年 (&euro;50,400/年) を消費する <strong>5.0 ha (50,000 m<sup>2</sup>) トマト生産フェンロー温室 (12 暖房ゾーン)</strong> の一括改修モデルを評価する。改修前の調査では、DN 65–80 過大混合弁 7 基 (<em>a<sub>v</sub></em> = 0.09–0.16)、25 秒遅延の表面接触式温度計、および棟内 6.4 K の戻り温度偏差が確認されていた。</p>
+        <p>改修パッケージは、(1) 全 12 ゾーンの混合弁を適正口径 DN 32–50 等百分率・高密閉 (Class IV/VI, <em>a<sub>v</sub></em> = 0.55–0.65) 電動弁へ更新、(2) 全ポンプ吐出側 2.0 m への浸漬 PT1000 設置、(3) 12 台の二次ポンプおよび 2 台の一次ポンプの IE5 インバータ化、(4) 全 120 パイプレールに対する VDI 2073 油圧バランス調整、(5) 環境制御盤のカスケード PI-P・気象フィードフォワード再調整で構成される。</p>
+        <table class="eng-table">
+          <thead>
+            <tr>
+              <th>財務・省エネ評価指標 (5.0 ha フェンロー改修)</th>
+              <th>補助金なし (全額自己負担)</th>
+              <th>独 BMLEH / FNR 40% 補助適用</th>
+              <th>技術・栽培上の根拠</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>総設備投資額 CAPEX (12 混合群 + IE5 ポンプ + センサ + バランス調整)</td>
+              <td>&euro;138,000</td>
+              <td>総額 &euro;138,000 / <strong>実質 &euro;82,800</strong></td>
+              <td>ゾーンあたり &euro;11,500 (VDI 2073 調整費込み)</td>
+            </tr>
+            <tr>
+              <td>暖房燃料削減 (6.2%: オーバーシュート解消・潜熱回収増・漏水遮断)</td>
+              <td>899 MWh<sub>th</sub>/年 (&euro;61,132/年)</td>
+              <td>899 MWh<sub>th</sub>/年 (&euro;61,132/年)</td>
+              <td>暖房・換気干渉の解消と戻り水温低下効果</td>
+            </tr>
+            <tr>
+              <td>循環ポンプ電力削減 (42%: IE5 VFD 三乗則制御)</td>
+              <td>88.2 MWh<sub>el</sub>/年 (&euro;21,168/年)</td>
+              <td>88.2 MWh<sub>el</sub>/年 (&euro;21,168/年)</td>
+              <td>下限流速 v<sub>w</sub> &ge; 0.45 m/s を厳守し冷害防止</td>
+            </tr>
+            <tr>
+              <td>弁アクチュエータ保守低減・灰色かび病局所ロス回避</td>
+              <td>&euro;14,500/年</td>
+              <td>&euro;14,500/年</td>
+              <td>作動回数 70% 超削減・棟内戻り温度差 &le; 1.5 K</td>
+            </tr>
+            <tr>
+              <td><strong>年間キャッシュフロー改善合計</strong></td>
+              <td><strong>&euro;96,800 / 年</strong></td>
+              <td><strong>&euro;96,800 / 年</strong></td>
+              <td>熱量計・電力サブメータによる前後検証可能</td>
+            </tr>
+            <tr>
+              <td><strong>単純投資回収期間 (Payback)</strong></td>
+              <td><strong>1.43 年</strong></td>
+              <td><strong>0.86 年 (10.3 か月)</strong></td>
+              <td>独 BMLEH/FNR 40% · 蘭 RVO EIA · 日 農水省 50% 補助</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>ドイツ連邦食料農業省 (<strong>BMLEH / FNR</strong>) の農業・園芸省エネルギーおよび CO<sub>2</sub> 削減連邦補助プログラムでは、油圧バランス調整・IE5 高効率ポンプ・精密 MSR 制御弁更新に対し最大 <strong>30–40% の返済不要補助金</strong> (必ず発注前申請・<em>vor Maßnahmenbeginn</em> が要件) が交付される。同様にオランダでは <strong>RVO EIA (エネルギー投資税額控除)</strong>、日本では<strong>農林水産省 (MAFF) 産地生産基盤パワーアップ事業・施設園芸省エネルギー生産管理推進事業</strong> (補助率 1/2 以内) が活用可能であり、補助適用後の投資回収期間は 1 年未満に達する。混合弁オーソリティとカスケード制御の適正化は、大型熱源更新に先立ち最優先で着手すべき高 ROI の施設園芸基盤エンジニアリングである。</p>
+            
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: フェンロー温室の三方混合弁を配管口径より 1〜2 サイズ小さく選定する理由は何ですか？</strong><br>配管口径と同一サイズの弁を選ぶと kvs 値が過大になり、全開圧損が 5 kPa 未満へ低下してバルブオーソリティが 0.15 以下へ崩壊します。配管より 1〜2 サイズ小径化して VDI 2073 基準のオーソリティ 0.50 以上を確保することで、5%〜100% の全暖房負荷域でハンチングのない滑らかな温度制御が可能になります。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 51 mm 温水パイプレールにリニア特性弁ではなく等百分率 (EQP) 弁を組み合わせるのはなぜですか？</strong><br>鋼管パイプレールは放熱指数 n 約 1.28 の強い凸型放熱特性を持ち、一次温水流量を 25% まで絞っても定格の 55% 以上の熱を放出します。制御ポートに等百分率特性弁を採用すると低開度域の流量増加が緩やかに抑えられ、パイプ側の非線形性と数学的に相殺し合って年間を通じほぼ直線的な制御ゲインを実現できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: カスケード制御における往き水温 PT1000 センサの最適な設置位置はどこですか？</strong><br>二次側循環ポンプの吐出側から 1.5〜2.5 m 下流の伝熱サーモウェル内に浸漬式 PT1000 センサを設置するのが最適です。ポンプ羽根車による完全な乱流混合直後でありながら輸送無駄時間を 2〜4 秒に抑えられるため、内側 PI ループが熱源水温やヘッダ差圧の外乱を作物群落へ届く前に高速遮断できます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN EN 60534-2-1: 工業プロセス制御弁 — 第2-1部: 流量容量 — 設置条件下での流体流量サイジング方程式.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN EN 60534-4: 工業プロセス制御弁 — 第4部: 検査および日常試験 (シートリーク等級 IV–VI).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">VDI 2073 (Blatt 1 &amp; 2): 建築設備における温水ネットワークの油圧設計 — 油圧バランスおよびバルブオーソリティ.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN V 18599: 建築物のエネルギー評価 — 暖房・冷房・換気における有効・最終・一次エネルギー需要計算.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Bakker, J. C., Bot, G. P. A., Challa, H., &amp; Van de Braak, N. J. (1995): Greenhouse Climate Control — An Integrated Approach. Wageningen Pers.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR &amp; 農林水産省 (MAFF) (2026): 施設園芸省エネルギー生産管理推進および独連邦園芸エネルギー効率補助指針.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">温室面積・外気設計温度・被覆材U値・保温カーテンを選択し、ピーク暖房負荷 (kW) と燃料消費量をリアルタイムに試算します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/heating-loss-widget.html" width="380" height="460" loading="lazy" title="🔥 DIN V 18599 温室ピーク暖房負荷 & 保温カーテン省エネシミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-26-greenhouse-heating-load-din-v-18599-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 26: 温室暖房負荷モデリングと保温カーテン熱力学（DIN V 18599） →</a>
+    <a href="/articles/ja/article-43-greenhouse-structural-standards-en13031-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 43: 温室構造設計基準（EN 13031-1 & NEN 3859） →</a>
+    <a href="/articles/ja/article-28-greenhouse-co2-enrichment-economics-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 28: 温室CO2施用動態と経済的ROI閾値 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 Commercial High-Wire Tomato Thermal & Rail-Pipe Heating Guide →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Night Temperature & Pipe-Rail Radiation Guide →</a>
+    <a href="/tools/venlocad-3d.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏗️ VenloCAD 3D Structural & EN 13031-1 BOM Architect →</a>
+    <a href="/tools/global-agri-subsidy-grant-navigator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🏛️ Global Agri-Subsidy & USDA REAP / German BLE Grant Navigator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
