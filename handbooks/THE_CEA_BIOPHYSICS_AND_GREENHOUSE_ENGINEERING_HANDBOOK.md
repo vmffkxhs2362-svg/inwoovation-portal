@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 85 Volumes (255 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 86 Volumes (258 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-06`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-07`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **85 English engineering monographs** (**255 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **86 English engineering monographs** (**258 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -70,6 +70,7 @@ This open-access technical compendium organizes all **85 English engineering mon
 - **Volume 75**: [Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pump Integration in Commercial Greenhouses](#chapter-75-article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse)
 - **Volume 83**: [Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis](#chapter-83-article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do)
 - **Volume 85**: [Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses](#chapter-85-article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo)
+- **Volume 86**: [Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation](#chapter-86-article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -511,7 +512,15 @@ This open-access technical compendium organizes all **85 English engineering mon
 - **DE Edition**: [../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html](../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html)
 - **JA Edition**: [../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html](../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Design multi-zone Venlo greenhouse heating circuits with VDI 2073 valve authority (av ≥ 0.5), equal-percentage kvs sizing, Tichelmann hydraulic balancing, and cascade PI-P dead-time control.
+- **Synopsis**: Design multi-zone Venlo greenhouse heating circuits with VDI 2073 valve authority (av ≥ 0.5), equal-percentage kvs sizing, Tichelmann hydraulic balancing.
+
+## Volume 86: Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation
+<a id="chapter-86-article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo"></a>
+- **EN Monograph**: [../articles/article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo.html](../articles/article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo.html)
+- **DE Edition**: [../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html](../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html)
+- **JA Edition**: [../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html](../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering guide to pressure-compensating dripper labyrinth hydraulics, ISO 9261 CVm, DU_lq audits, Darcy-Weisbach 20 mm lateral sizing, and H2O2 biofilm control in Venlo rockwool fertigation.
 
 ---
 
