@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 86 Volumes (258 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 87 Volumes (261 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-07`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-08`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **86 English engineering monographs** (**258 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **87 English engineering monographs** (**261 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -33,6 +33,7 @@ This open-access technical compendium organizes all **86 English engineering mon
 - **Volume 74**: [Semi-Closed Greenhouse Corridor Air Treatment Units (ATU): Positive-Pressure Insect Exclusion (+20~25 Pa), Mollier Enthalpy Balancing, and 1-Click VenloCAD 3D Integration](#chapter-74-article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration)
 - **Volume 76**: [High-Tech Venlo Greenhouse Climate Engineering & Biocontrol Cybernetics in Knoblauchsland](#chapter-76-article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd)
 - **Volume 80**: [Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction](#chapter-80-article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control)
+- **Volume 87**: [Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery](#chapter-87-article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -257,6 +258,14 @@ This open-access technical compendium organizes all **86 English engineering mon
 - **JA Edition**: [../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html](../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion.
+
+## Volume 87: Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery
+<a id="chapter-87-article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics"></a>
+- **EN Monograph**: [../articles/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics.html](../articles/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics.html)
+- **DE Edition**: [../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html](../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html)
+- **JA Edition**: [../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html](../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on Venlo greenhouse roof condensation: dropwise vs. filmwise contact angle optics, 8-14% PAR light loss, Nusselt condensate runoff, Botrytis drip prevention, and condensate enthalpy recovery.
 
 ---
 
@@ -520,7 +529,7 @@ This open-access technical compendium organizes all **86 English engineering mon
 - **DE Edition**: [../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html](../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html)
 - **JA Edition**: [../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html](../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering guide to pressure-compensating dripper labyrinth hydraulics, ISO 9261 CVm, DU_lq audits, Darcy-Weisbach 20 mm lateral sizing, and H2O2 biofilm control in Venlo rockwool fertigation.
+- **Synopsis**: Engineering guide to pressure-compensating dripper labyrinth hydraulics, ISO 9261 CVm, DU_lq audits, Darcy-Weisbach 20 mm lateral sizing, and H2O2 biofilm.
 
 ---
 

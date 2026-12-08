@@ -114,17 +114,54 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Detect GitHub Pages build_type
+        id: pages_mode
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          repo = os.environ["GITHUB_REPOSITORY"]
+          token = os.environ.get("GITHUB_TOKEN", "")
+          build_type = "legacy"
+          try:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{repo}/pages",
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+                  build_type = str(data.get("build_type") or "legacy")
+          except Exception as exc:
+              print(f"ℹ️ Could not query Pages API ({exc}); assuming branch (legacy) deployment.")
+          print(f"🔍 Detected GitHub Pages build_type: {build_type}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"build_type={build_type}\n")
+          PY
+
       - name: Setup Pages
+        if: steps.pages_mode.outputs.build_type == 'workflow'
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
+        if: steps.pages_mode.outputs.build_type == 'workflow'
         uses: actions/upload-pages-artifact@v3
         with:
           path: '.'
 
       - name: Deploy to GitHub Pages
+        if: steps.pages_mode.outputs.build_type == 'workflow'
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Confirm Branch Pages Active (Legacy Mode)
+        if: steps.pages_mode.outputs.build_type != 'workflow'
+        run: |
+          echo "✅ GitHub Pages is configured in branch (legacy) mode (main:/)."
+          echo "   Native 'pages build and deployment' handles publishing automatically — skipping duplicate Actions Pages artifact deploy."
 
       - name: Notify IndexNow Search Engines (Zero-Cost Cloud Ping)
         continue-on-error: true
