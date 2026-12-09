@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー温室の天窓換気流体力学と防虫ネットForchheimer圧損設計 | Inwoovation Lab</title>
+  <meta name="description" content="フェンロー型連棟温室の自然換気物理を徹底解説。浮力と風圧の重ね合わせ（Boulardモデル）、風下優先（Leeward）制御、アザミウマ防虫ネットのダルシー・フォルヒハイマー圧力損失、蛇腹プリーツ改善、CO2漏洩経済性とPバンド制御。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー温室の天窓換気流体力学と防虫ネットForchheimer圧損設計 | Inwoovation Lab">
+  <meta property="og:description" content="フェンロー型連棟温室の自然換気物理を徹底解説。浮力と風圧の重ね合わせ（Boulardモデル）、風下優先（Leeward）制御、アザミウマ防虫ネットのダルシー・フォルヒハイマー圧力損失、蛇腹プリーツ改善、CO2漏洩経済性とPバンド制御。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー温室の天窓換気流体力学と防虫ネットForchheimer圧損設計 | Inwoovation Lab",
+      "description": "フェンロー型連棟温室の自然換気物理を徹底解説。浮力と風圧の重ね合わせ（Boulardモデル）、風下優先（Leeward）制御、アザミウマ防虫ネットのダルシー・フォルヒハイマー圧力損失、蛇腹プリーツ改善、CO2漏洩経済性とPバンド制御。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 88: 天窓換気流体力学と防虫ネット圧損",
+          "item": "https://inwoovation.com/articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "0.15mm アザミウマ防虫ネットはフェンロー天窓の換気風量をどの程度低下させますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "平面展張ではダルシー・フォルヒハイマー圧力損失により自然換気風量が54%〜62%低下しますが、表面積を2.2倍に拡大した蛇腹プリーツ構造を採用すれば通過面風速が半減して慣性圧損が約80%減少し、流量維持率66%〜74%（夏季温度上昇+1.9K以内）まで回復できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "なぜ天窓換気では常に風下側（Leeward）を風上側より先に開けるべきなのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "風下側天窓は棟背面の負圧吸引で暖湿空気を静かに排出するため、寒冷外気がジェット流となって作物の生長点へ直接落下する低温ショックや局所的な灰色かび病結露を防げるからです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "フェンロー温室で風力換気が温度差浮力換気を上回る臨界風速はどれくらいですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有効開口高さ0.85〜1.25mの標準フェンロー天窓では、屋外風速1.2〜1.8m/s付近で風圧項が浮力項を逆転します。2.5m/s以上では風速にほぼ比例して換気量が急増するため、風速連動Pバンド拡張が不可欠です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "天窓開度に応じてCO2施用設定値はどのように連動させるべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "液化CO2購入温室では開度5%未満で900〜1,000ppmを維持し、5%〜20%にかけて650ppmへ線形減衰、30%以上では外気下回り防止の450〜500ppmへ落とすことで限界利益を最大化できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">施設園芸工学モノグラフ Vol. 88 · 温室流体力学・IPM物理</span>
+    <h1>フェンロー温室の天窓換気流体力学と防虫ネット物理：浮力・風圧重ね合わせ、Forchheimer圧損および無衝撃ラック＆ピニオン制御</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 88 Editions:</span>
+  <a href="/articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 09, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 15分 技術解説</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. フェンロー型連棟温室における天窓自然換気の流体力学的役割</h2>
+        <p>ハイワイヤー 方式 の トマト ・ キュウリ ・ パプリカ 商業 フェンロー 温室 に おい て 、 棟部 の 連続 天窓 換気 装置 （ ラック ＆ ピニオン 駆動 ） は 、 年間 8 〜 10 か月 に わたり 顕熱 排出 、 蒸散 水蒸気 の 除湿 、 および CO<sub>2</sub> 交換 を 担う 最大 の 環境 制御 アクチュエータ です 。 標準 的 な フェンロー 構造 （ スパン 幅 3.20 m / 4.00 m / 4.80 m ） で は 幾何 学 的 開口 率 14 % 〜 28 % を 確保 し て い ます 。</p>
+<p>しかし 総合 的 病害虫 管理 （ IPM ） の ため に 、 ミカンキイロアザミウマ （ Frankliniella occidentalis ） や コナジラミ 類 （ Bemisia tabaci ） 、 トマト キバガ （ Tuta absoluta ） の 侵入 を 防ぐ 細目 防虫 ネット を 天窓 開口 部 に 設置 する と 、 重大 な 流体 力学 的 トレードオフ が 発生 し ます 。 目合い 0.15 mm 級 の 抗 アザミウマ ネット を 平面 展張 し た 場合 、 有効 流量 係数 は 38 % 〜 62 % も 急減 し 、 盛夏 期 の 群落 温度 が 3.5 〜 6.5 K 上昇 する リスク が 生じ ます 。 本 モノグラフ で は 、 浮力 と 風圧 の 合成 換気 モデル 、 ダルシー ・ フォルヒハイマー （ Darcy-Forchheimer ） 多孔質 圧損 式 、 蛇腹 プリーツ 化 に よる 圧損 80 % 削減 メカニズム 、 CO<sub>2</sub> 施用 と 換気 漏洩 の 損益 分岐 点 、 および 風速 連動 P バンド 制御 を 体系 化 し ます 。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 浮力・風圧の重ね合わせ（Boulard-Baille モデル）と風下優先制御</h2>
+        <p>フェンロー 天窓 を 通過 する 自然 換気 風量 Q<sub>v</sub> は 、 温室内外 の 空気 密度 差 に よる 温度 差 換気 （ 煙突 効果 ） と 、 連棟 ノコギリ 屋根 を 越える 屋外 風速 U<sub>out</sub> に よる 風力 換気 の 二乗和 平方根 で 記述 さ れ ます （ Boulard &amp; Baille 1995 ） 。</p>
+<div class="formula-box">
+  Q<sub>v</sub> = (A<sub>v,eff</sub> / 2) &middot; C<sub>d</sub> &middot; [ 2 &middot; g &middot; (&Delta;T / T<sub>mean</sub>) &middot; (H<sub>v</sub> / 4) + C<sub>w</sub> &middot; U<sub>out</sub><sup>2</sup> ]<sup>1/2</sup>  [m<sup>3</sup> s<sup>&minus;1</sup>]<br>
+  換気 回数 (ACH) : N<sub>ach</sub> = (3600 &middot; Q<sub>v</sub>) / V<sub>gh</sub>  [h<sup>&minus;1</sup>]<br>
+  風力 支配 遷移 風速 : U<sub>crit</sub> = [ (g &middot; &Delta;T &middot; H<sub>v</sub>) / (2 &middot; T<sub>mean</sub> &middot; C<sub>w</sub>) ]<sup>1/2</sup>  &approx; 1.2 &minus; 1.8 m s<sup>&minus;1</sup>
+</div>
+<p>天窓 有効 開口 高 さ H<sub>v</sub> &approx; 0.85 〜 1.25 m の 温室 で は 、 純粋 な 浮力 換気 が 支配 的 と なる の は 無風 に 近い 1.5 m s<sup>&minus;1</sup> 未満 に 限ら れ 、 2.0 〜 2.5 m s<sup>&minus;1</sup> 以上 で は 風圧 項 C<sub>w</sub> &middot; U<sub>out</sub><sup>2</sup> が 支配 的 と なり ます 。 ここ で <strong>風下 側 天窓 （ Leeward ）</strong> を 優先 開放 すれ ば 、 棟 背面 の 負圧 吸引 に より 暖 湿 空気 が 穏やか に 排出 さ れ 、 冷気 が 直接 生長 点 へ 吹き込む 低温 ショック を 防止 でき ます 。 逆 に <strong>風上 側 天窓 （ Windward ）</strong> は 同一 開度 で 換気 量 を 45 〜 85 % 増幅 する ため 、 厳夏 の 高 日射 時 に のみ 段階 開放 し 、 寒冷 期 の 強風 下 で は 厳重 に 制限 する の が 鉄則 です 。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 防虫ネット多孔質流体力学：Forchheimer 圧損とアコーディオン・プリーツ化</h2>
+        <p>モノフィラメント 防虫 ネット の 圧力 損失 &Delta;P<sub>screen</sub> は 、 低速 粘性 抵抗 （ ダルシー 項 ） と 糸 背面 の 渦 剥離 に よる 慣性 抵抗 （ フォルヒハイマー 二次 項 ） の 和 で 表さ れ ます 。</p>
+<div class="formula-box">
+  &Delta;P<sub>screen</sub> = (&mu; / K<sub>p</sub>) &middot; t<sub>s</sub> &middot; v<sub>s</sub> + &rho;<sub>a</sub> &middot; (Y<sub>f</sub> / K<sub>p</sub><sup>1/2</sup>) &middot; t<sub>s</sub> &middot; v<sub>s</sub><sup>2</sup>  [Pa]<br>
+  防虫 ネット 装着 時 合成 流量 係数 : C<sub>d,net</sub> = [ (1 / C<sub>d,0</sub><sup>2</sup>) + (K<sub>loss,screen</sub> / &Phi;<sub>eff</sub><sup>2</sup>) ]<sup>&minus;1/2</sup><br>
+  プリーツ 表面積 拡大 倍率 : &eta;<sub>pleat</sub> = A<sub>screen,accordion</sub> / A<sub>vent,frame</sub>  (商業 標準 : 1.8 &minus; 2.6 倍)
+</div>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>対象 害虫 クラス</th>
+      <th>標準 目合い (mm)</th>
+      <th>開口 率 (&Phi;)</th>
+      <th>平面 展張 流量 維持 率</th>
+      <th>蛇腹 2.2 倍 流量 維持 率</th>
+      <th>夏季 ピーク 室温 上昇 &Delta;T （ 平面 vs 蛇腹 ）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>防虫 ネット なし （ 基準 ）</strong></td>
+      <td>全開 開口</td>
+      <td>100 %</td>
+      <td>100 % （ 基準 ）</td>
+      <td>100 %</td>
+      <td>0.0 K / 0.0 K</td>
+    </tr>
+    <tr>
+      <td><strong>マルハナバチ ・ キバガ 対策</strong></td>
+      <td>0.80 &times; 0.90 mm</td>
+      <td>62 % 〜 68 %</td>
+      <td>78 % 〜 84 %</td>
+      <td>91 % 〜 95 %</td>
+      <td>+0.8 K / +0.3 K</td>
+    </tr>
+    <tr>
+      <td><strong>アブラムシ ・ コナジラミ 対策</strong></td>
+      <td>0.26 &times; 0.78 mm</td>
+      <td>38 % 〜 45 %</td>
+      <td>56 % 〜 64 %</td>
+      <td>77 % 〜 83 %</td>
+      <td>+2.4 K / +1.0 K</td>
+    </tr>
+    <tr>
+      <td><strong>アザミウマ 完全 防除 ネット</strong></td>
+      <td>0.15 &times; 0.15 mm</td>
+      <td>22 % 〜 28 %</td>
+      <td><strong>38 % 〜 46 %</strong></td>
+      <td><strong>66 % 〜 74 %</strong></td>
+      <td><strong>+4.8 K / +1.9 K</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p>圧力 損失 は 面 風速 v<sub>s</sub> の 二乗 に 比例 する ため 、 同一 天窓 枠 内 に 表面積 2.2 倍 の アコーディオン 蛇腹 プリーツ ネット を 収納 する と 、 通過 面 風速 が 55 % 低下 し 、 Forchheimer 慣性 抵抗 が 約 80 % 激減 し ます 。 これ に より アザミウマ 物理 防除 と 夏季 高温 抑制 （ +1.9 K 以内 ） を 両立 でき ます 。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. CO2 施用漏洩と換気除湿の経済トレードオフ</h2>
+        <p>春季 の 晴天 低温 時 に は 、 高 濃度 CO<sub>2</sub> （ 800 〜 1,000 ppm ） に よる 光合成 促進 と 天窓 換気 に よる CO<sub>2</sub> 流出 損失 の 均衡 制御 が 利益 を 左右 し ます 。 換気 回数 3.5 h<sup>&minus;1</sup> ・ 平均 軒高 6.0 m ・ 室内 850 ppm で の 漏洩 速度 は 約 18.6 g CO<sub>2</sub> m<sup>&minus;2</sup> h<sup>&minus;1</sup> に 達し 、 液化 炭酸 ガス 単価 （ 220 〜 350 ユーロ / t ） 下 で 天窓 開度 25 % 以上 で 高 濃度 施用 を 続ける と 75 % 以上 が 大気 へ 散逸 し ます 。 したがって 開度 5 % 未満 で 950 〜 1,000 ppm 、 5 〜 20 % で 650 ppm へ 線形 逓減 、 30 % 超 で 450 〜 500 ppm の 欠乏 防止 モード へ 移行 する 開度 連動 ランプ 制御 が 標準 と なり ます 。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 風速・外気温連動 Pバンド制御とラック＆ピニオン保守指針</h2>
+        <p>固定 P バンド （ 例 : 4 K ） で は 寒冷 強風 時 に 天窓 が 急 開閉 を 繰り返し 、 3 〜 5 K の 温度 ハンチング と 果実 結露 を 招き ます 。 高度 環境 制御 コンピュータ （ Priva / Hoogendoorn / Ridder ） で は 、 ① 低温 強風 時 （ 外気 5 &deg;C 未満 ・ 風速 6 m s<sup>&minus;1</sup> 超 ） に 風下 P バンド を 3 K から 12 〜 18 K へ 自動 拡張 、 ② 風下 側 15 〜 35 % 先行 開放 後に のみ 風上 側 を 許可 し 風速 10 〜 12 m s<sup>&minus;1</sup> で 風上 強制 全閉 （ DIN EN 13031-1 風 荷重 保護 ） 、 ③ 最小 ステップ 1.5 〜 2.0 % ・ 最小 動作 間隔 120 〜 180 秒 で ギア モータ と ガラス 端部 の 疲労 破損 を 防止 し ます 。 また 年 1 回 の 低圧 水洗 （ 20 bar 以下 ） に より 花粉 ・ 粉塵 の 目詰まり を 除去 し 、 毎 秋 の 風向 センサー 校正 と EPDM パッキン 点検 で 閉鎖 時 隙間 換気 率 0.35 h<sup>&minus;1</sup> 以下 を 維持 し ます 。</p>
+<p>さらに 冬季 の 保温 カーテン 運用 に おい て は 、 2 〜 6 % の 除湿 隙間 （ Moisture Gap ） と 風下 天窓 の 連動 制御 が 不可欠 です 。 カーテン を 完全 密閉 し た まま 氷点下 の 外気 で 天窓 を 開く と 、 妻面 の わずかな 隙間 から 冷気 が 一気 に 落下 し 、 施設 内 に 4 K 以上 の 水平 温度 ムラ と 灰色 かび 病 の 局所 結露 を 引き起こし ます 。 暖房 管 温度 を 5 〜 8 K 緩やか に 引き上げ つつ 3 % の 均一 隙間 を 設ける こと で 、 穏やか な 上昇 対流 に より 蒸散 水蒸気 （ 80 〜 140 g H<sub>2</sub>O m<sup>&minus;2</sup> h<sup>&minus;1</sup> ） を 露点 割れ なく 風下 側 へ 排出 でき ます 。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 2.0 ha フェンロー温室における夏季換気設計の数値計算例</h2>
+        <p>実務 設計 の 定量 評価 と し て 、 面積 2.0 ha （ 20,000 m<sup>2</sup> ・ 平均 軒高 6.0 m ・ 施設 容積 V<sub>gh</sub> = 120,000 m<sup>3</sup> ・ 天窓 開口 率 20 % = 4,000 m<sup>2</sup> ） の ハイワイヤー トマト 温室 を 想定 し ます 。 盛夏 の 午後 （ 外気温 28.0 &deg;C ・ 室内 31.0 &deg;C ・ 屋外 風速 3.0 m s<sup>&minus;1</sup> ・ H<sub>v</sub> = 1.10 m ・ C<sub>w</sub> = 0.085 ） に おい て 、 防虫 ネット なし （ C<sub>d,0</sub> = 0.66 ） の 換気 風量 は Q<sub>v,0</sub> &approx; 1,245 m<sup>3</sup> s<sup>&minus;1</sup> （ 換気 回数 37.4 h<sup>&minus;1</sup> ） に 達し 、 蒸散 潜熱 冷却 と 相まっ て 室内 温度 上昇 を +2.4 K 以内 に 抑え られ ます 。</p>
+<p>しかし 同一 枠 に 0.15 mm アザミウマ 防虫 ネット （ 開口 率 25 % ） を 平面 展張 する と 、 合成 流量 係数 が C<sub>d,net</sub> &approx; 0.28 へ 急落 し 、 換気 風量 は 528 m<sup>3</sup> s<sup>&minus;1</sup> （ 15.8 h<sup>&minus;1</sup> ） まで 半減 し て 室温 が 35.2 &deg;C を 突破 し 、 花粉 稔性 低下 と 尻 腐れ 果 を 誘発 し ます 。 ここ で 表面積 2.2 倍 の アコーディオン 蛇腹 カセット へ 転換 すれ ば 、 有効 流量 係数 が C<sub>d,pleat</sub> &approx; 0.47 へ 回復 し 、 換気 風量 887 m<sup>3</sup> s<sup>&minus;1</sup> （ 26.6 h<sup>&minus;1</sup> ） を 確保 でき ます 。 高圧 細霧 冷房 （ 150 〜 200 g m<sup>&minus;2</sup> h<sup>&minus;1</sup> ） を 併用 すれ ば 、 殺虫 剤 散布 を 85 % 以上 削減 し ながら 夏季 ピーク 室温 を 29.8 &deg;C 以下 に 安定 維持 する こと が 可能 と なり ます 。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: 0.15mm アザミウマ防虫ネットはフェンロー天窓の換気風量をどの程度低下させますか？</strong><br>平面展張ではダルシー・フォルヒハイマー圧力損失により自然換気風量が54%〜62%低下しますが、表面積を2.2倍に拡大した蛇腹プリーツ構造を採用すれば通過面風速が半減して慣性圧損が約80%減少し、流量維持率66%〜74%（夏季温度上昇+1.9K以内）まで回復できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: なぜ天窓換気では常に風下側（Leeward）を風上側より先に開けるべきなのですか？</strong><br>風下側天窓は棟背面の負圧吸引で暖湿空気を静かに排出するため、寒冷外気がジェット流となって作物の生長点へ直接落下する低温ショックや局所的な灰色かび病結露を防げるからです。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: フェンロー温室で風力換気が温度差浮力換気を上回る臨界風速はどれくらいですか？</strong><br>有効開口高さ0.85〜1.25mの標準フェンロー天窓では、屋外風速1.2〜1.8m/s付近で風圧項が浮力項を逆転します。2.5m/s以上では風速にほぼ比例して換気量が急増するため、風速連動Pバンド拡張が不可欠です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: 天窓開度に応じてCO2施用設定値はどのように連動させるべきですか？</strong><br>液化CO2購入温室では開度5%未満で900〜1,000ppmを維持し、5%〜20%にかけて650ppmへ線形減衰、30%以上では外気下回り防止の450〜500ppmへ落とすことで限界利益を最大化できます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Boulard, T. & Baille, A. (1995). Modelling of air exchange rate in a greenhouse equipped with continuous roof vents. Journal of Agricultural Engineering Research, 61(1), 37-47.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Teitel, M. (2007). The effect of screened openings on greenhouse microclimate. Agricultural and Forest Meteorology, 143(3-4), 159-175.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Kittas, C., Boulard, T., Bartzanas, T., Katsoulas, N., & Mermier, M. (2002). Influence of an insect screen on greenhouse ventilation. Transactions of the ASAE, 45(4), 1083-1090.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN EN 13031-1:2020 — Commercial production greenhouses: wind load classes, vent sash safety, and drive mechanics.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Miguel, A. F. (1998). Airflow through porous screens: from theory to practical considerations. Energy and Buildings, 28(1), 63-69.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">気温・相対湿度・葉温オフセットを調整し、群落の飽差 (kPa) と蒸散ストレスをリアルタイムに検証できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-01-vpd-masterclass-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 01: 施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス →</a>
+    <a href="/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 72: 半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar →</a>
+    <a href="/articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 20: 非接触赤外線葉温計測と葉面エネルギー収支 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

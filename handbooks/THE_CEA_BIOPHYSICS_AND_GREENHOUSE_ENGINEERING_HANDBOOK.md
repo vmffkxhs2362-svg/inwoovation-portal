@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 87 Volumes (261 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 88 Volumes (264 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-08`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-09`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **87 English engineering monographs** (**261 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **88 English engineering monographs** (**264 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -34,6 +34,7 @@ This open-access technical compendium organizes all **87 English engineering mon
 - **Volume 76**: [High-Tech Venlo Greenhouse Climate Engineering & Biocontrol Cybernetics in Knoblauchsland](#chapter-76-article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd)
 - **Volume 80**: [Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction](#chapter-80-article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control)
 - **Volume 87**: [Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery](#chapter-87-article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics)
+- **Volume 88**: [Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control](#chapter-88-article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -265,7 +266,15 @@ This open-access technical compendium organizes all **87 English engineering mon
 - **DE Edition**: [../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html](../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html)
 - **JA Edition**: [../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html](../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on Venlo greenhouse roof condensation: dropwise vs. filmwise contact angle optics, 8-14% PAR light loss, Nusselt condensate runoff, Botrytis drip prevention, and condensate enthalpy recovery.
+- **Synopsis**: Engineering monograph on Venlo greenhouse roof condensation: dropwise vs. filmwise contact angle optics, 8-14% PAR light loss, Nusselt condensate runoff.
+
+## Volume 88: Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control
+<a id="chapter-88-article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics"></a>
+- **EN Monograph**: [../articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html](../articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html)
+- **DE Edition**: [../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html](../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html)
+- **JA Edition**: [../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html](../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs. leeward discharge coefficients, Thrips micro-mesh Forchheimer pressure drop, CO2 loss trade-offs, and P-band rack-and-pinion control.
 
 ---
 

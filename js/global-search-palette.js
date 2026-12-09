@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 484 live pages, 43 calculators, 260 global agricultural grants (v7.0), 261 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 484 live pages 43 calculators 260 global agricultural grants v7 0 261 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 487 live pages, 43 calculators, 260 global agricultural grants (v7.0), 264 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 487 live pages 43 calculators 260 global agricultural grants v7 0 264 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 261 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 261 monographs"
+    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 264 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 264 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -766,12 +766,20 @@
     "tags": "articles article 87 venlo roof condensation anti drip light transmission gutter recovery physics html venlo roof condensation physics engineering monograph on venlo greenhouse roof condensat"
   },
   {
+    "title": "Venlo Roof Vent Aerodynamics &amp; Insect-Screen",
+    "cat": "article",
+    "url": "articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html",
+    "icon": "📚",
+    "desc": "Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs.",
+    "tags": "articles article 88 venlo roof vent aerodynamics insect screen forchheimer discharge physics html venlo roof vent aerodynamics amp insect screen engineering monograph on commercial venlo gre"
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 261 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 261 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 264 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 264 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1470,12 +1478,20 @@
     "tags": "articles de article 87 venlo dachkondensation antitropf lichttransmission kondensatrueckgewinnung html venlo dachkondensation technische fachmonografie zur dachkondensation im venlo gewächsh"
   },
   {
+    "title": "Venlo-Dachlüftung &amp; Insektenschutznetz",
+    "cat": "article",
+    "url": "articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html",
+    "icon": "🇩🇪",
+    "desc": "Technische Fachmonografie zur Dachlüftung im Venlo-Gewächshaus: Auftriebs- und Windüberlagerung (Boulard-Modell), Luv/Lee-Staffelung.",
+    "tags": "articles de article 88 venlo dachlueftung aerodynamik insektenschutznetz forchheimer stroemung html venlo dachlüftung amp insektenschutznetz technische fachmonografie zur dachlüftung im venl"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 87 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 87 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 88 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 88 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2174,12 +2190,20 @@
     "tags": "articles ja article 87 venlo roof condensation anti drip light transmission gutter recovery jp html フェンロ 温室の屋根結露物理 親水膜光学 par透過損失 結露樋回収設計 フェンロ 型連棟ガラス温室の冬季屋根結露を徹底解析 滴状結露と膜状結露の接触角 全反射光学 par透過率8"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (87 論文)",
+    "title": "フェンロー温室の天窓換気流体力学と防虫ネットForchheimer圧損設計",
+    "cat": "article",
+    "url": "articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html",
+    "icon": "🇯🇵",
+    "desc": "フェンロー型連棟温室の自然換気物理を徹底解説。浮力と風圧の重ね合わせ（Boulardモデル）、風下優先（Leeward）制御、アザミウマ防虫ネットのダルシー・フォルヒハイマー圧力損失、蛇腹プリーツ改善、CO2漏洩経済性とPバンド制御。",
+    "tags": "articles ja article 88 venlo roof vent aerodynamics insect screen forchheimer discharge jp html フェンロ 温室の天窓換気流体力学と防虫ネットforchheimer圧損設計 フェンロ 型連棟温室の自然換気物理を徹底解説 浮力と風圧の重ね合わせ boulardモデル 風下優先 leewa"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (88 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 87 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 87 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 87 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 88 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 88 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 88 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -2954,8 +2978,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 87 volumes (261 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 87 volumes 261 en de ja editions 43 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 88 volumes (264 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 88 volumes 264 en de ja editions 43 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3868,13 +3892,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 479 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 482 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (479)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (482)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (267)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (270)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3888,7 +3912,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (479 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (482 Indexed Pages)</div>
         </div>
       </div>
     `;
