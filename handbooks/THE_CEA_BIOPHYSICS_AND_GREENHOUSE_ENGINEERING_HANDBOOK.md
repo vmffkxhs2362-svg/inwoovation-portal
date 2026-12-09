@@ -274,7 +274,7 @@ This open-access technical compendium organizes all **88 English engineering mon
 - **DE Edition**: [../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html](../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html)
 - **JA Edition**: [../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html](../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs. leeward discharge coefficients, Thrips micro-mesh Forchheimer pressure drop, CO2 loss trade-offs, and P-band rack-and-pinion control.
+- **Synopsis**: Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs.
 
 ---
 

@@ -2,6 +2,7 @@ import os
 import shutil
 import glob
 import re
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape as xml_escape
@@ -62,13 +63,22 @@ def _write_if_changed(path, text):
         return True
     return False
 
+def _sync_redirect_pairs(pairs):
+    """Write 301 redirect HTML files in parallel across DriveFS only when content differs."""
+    if not pairs:
+        return 0
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        results = list(pool.map(lambda item: _write_if_changed(item[0], make_redirect_html(item[1])), pairs))
+    return sum(1 for changed in results if changed)
+
+
 def ensure_legacy_301_redirectors():
     print("\n🔀 Verifying and enforcing 301 Meta-Refresh & Canonical Redirectors in legacy repos...")
     
     # 1. Smart Farm legacy redirects (never overwrite _template.html!)
     sf_html_files = [f for f in glob.glob(os.path.join(SMARTFARM_DIR, "*.html")) 
                      if not os.path.basename(f).startswith(("_", "old_", "naverbce", "google"))]
-    sf_writes = 0
+    sf_pairs = []
     for f in sf_html_files:
         filename = os.path.basename(f)
         if filename == "index.html":
@@ -79,8 +89,8 @@ def ensure_legacy_301_redirectors():
             dest_url = "https://inwoovation.com/terms-of-service.html"
         else:
             dest_url = f"https://inwoovation.com/smartfarm/{filename}"
-        if _write_if_changed(f, make_redirect_html(dest_url)):
-            sf_writes += 1
+        sf_pairs.append((f, dest_url))
+    sf_writes = _sync_redirect_pairs(sf_pairs)
     print(f"  ✅ Verified {len(sf_html_files)} 301 redirects in Passive_Income_Hub ({sf_writes} updated)")
 
     sf_sitemap = os.path.join(SMARTFARM_DIR, "sitemap.xml")
@@ -97,12 +107,11 @@ def ensure_legacy_301_redirectors():
     # 2. Wiki legacy redirects
     wiki_html_files = [f for f in glob.glob(os.path.join(WIKI_DIR, "*.html")) 
                        if not os.path.basename(f).startswith("_")]
-    wiki_writes = 0
-    for f in wiki_html_files:
-        filename = os.path.basename(f)
-        dest_url = "https://inwoovation.com/wiki/" if filename == "index.html" else f"https://inwoovation.com/wiki/{filename}"
-        if _write_if_changed(f, make_redirect_html(dest_url)):
-            wiki_writes += 1
+    wiki_pairs = [
+        (f, "https://inwoovation.com/wiki/" if os.path.basename(f) == "index.html" else f"https://inwoovation.com/wiki/{os.path.basename(f)}")
+        for f in wiki_html_files
+    ]
+    wiki_writes = _sync_redirect_pairs(wiki_pairs)
     print(f"  ✅ Verified {len(wiki_html_files)} 301 redirects in AgTech_Wiki ({wiki_writes} updated)")
 
     if os.path.exists(WIKI_DIR):
@@ -117,7 +126,7 @@ def ensure_legacy_301_redirectors():
             print(f"  ✅ Synced clean empty AgTech_Wiki/sitemap.xml ({TODAY_ISO})")
 
     # 3. AgriMaster legacy redirects & Passive_Income_Hub sub-directory redirects
-    am_writes = 0
+    am_pairs = []
     agrimaster_dests = {
         "index.html": "https://inwoovation.com/parts/",
         "report.html": "https://inwoovation.com/parts/",
@@ -127,8 +136,7 @@ def ensure_legacy_301_redirectors():
     for item, dest_url in agrimaster_dests.items():
         f = os.path.join(AGRIMASTER_DIR, item)
         if os.path.exists(f):
-            if _write_if_changed(f, make_redirect_html(dest_url)):
-                am_writes += 1
+            am_pairs.append((f, dest_url))
     if os.path.exists(AGRIMASTER_DIR):
         am_sitemap = os.path.join(AGRIMASTER_DIR, "sitemap.xml")
         clean_am_sitemap = (
@@ -156,8 +164,7 @@ def ensure_legacy_301_redirectors():
                     pih_subdir_dests.append((os.path.join(src_pages_dir, fn), dest))
         for fp, dest_url in pih_subdir_dests:
             if os.path.exists(fp):
-                if _write_if_changed(fp, make_redirect_html(dest_url)):
-                    am_writes += 1
+                am_pairs.append((fp, dest_url))
 
     # 4. Inwoovation_Portal duplicate legal pages -> canonical policy URLs (noindex redirect stubs)
     dup_policy_dests = {
@@ -173,8 +180,8 @@ def ensure_legacy_301_redirectors():
     }
     for fp, dest_url in dup_policy_dests.items():
         if os.path.exists(fp):
-            if _write_if_changed(fp, make_redirect_html(dest_url)):
-                am_writes += 1
+            am_pairs.append((fp, dest_url))
+    am_writes = _sync_redirect_pairs(am_pairs)
     print(f"  ✅ Verified 301 redirects in AgriMaster_Portal & legacy sub-paths ({am_writes} updated)")
 
 SITEMAP_SKIP_DIRS = {".git", "__pycache__", "node_modules", "scripts", "data",
@@ -197,9 +204,8 @@ def _is_publishable(rel_path, html):
     return not re.search(r'http-equiv=["\']refresh', html, re.I)
 
 
-def collect_sitemap_entries(portal_dir=PORTAL_DIR):
-    """Walk the portal and return sorted [(url, lastmod)] derived purely from files on disk."""
-    from concurrent.futures import ThreadPoolExecutor
+def collect_sitemap_entries_with_meta(portal_dir=PORTAL_DIR):
+    """Walk the portal ONCE in parallel and return sorted [(url, lastmod, rel_path, title, desc)]."""
     candidates = []
     for root, dirs, files in os.walk(portal_dir):
         dirs[:] = [d for d in dirs if d not in SITEMAP_SKIP_DIRS]
@@ -218,11 +224,21 @@ def collect_sitemap_entries(portal_dir=PORTAL_DIR):
             return None
         url_path = rel_path[:-len("index.html")] if name == "index.html" else rel_path
         match = DATE_MODIFIED_RE.search(html)
-        return (f"https://inwoovation.com/{url_path}", match.group(1) if match else TODAY_ISO)
+        lastmod = match.group(1) if match else TODAY_ISO
+        t_m = TITLE_RE.search(html)
+        d_m = META_DESC_RE.search(html)
+        title = re.sub(r"\s+", " ", t_m.group(1)).strip() if t_m else rel_path
+        desc = re.sub(r"\s+", " ", (d_m.group(1) or d_m.group(2))).strip() if d_m else title
+        return (f"https://inwoovation.com/{url_path}", lastmod, rel_path, title, desc)
 
     with ThreadPoolExecutor(max_workers=16) as pool:
         entries = [res for res in pool.map(_inspect, candidates) if res is not None]
     return sorted(entries)
+
+
+def collect_sitemap_entries(portal_dir=PORTAL_DIR):
+    """Walk the portal and return sorted [(url, lastmod)] derived purely from files on disk."""
+    return [(url, lastmod) for url, lastmod, _, _, _ in collect_sitemap_entries_with_meta(portal_dir)]
 
 
 def _priority_for(url):
@@ -274,7 +290,7 @@ def _render_urlset_xml(entries):
     return "\n".join(xml) + "\n"
 
 
-def update_section_sitemaps_and_rss(entries, portal_dir=PORTAL_DIR):
+def update_section_sitemaps_and_rss(entries, portal_dir=PORTAL_DIR, meta_entries=None):
     """Emit section-sharded sitemaps, sitemap-index.xml, and a valid RSS 2.0 feed."""
     buckets = {
         "sitemap-tools.xml": [],
@@ -306,52 +322,80 @@ def update_section_sitemaps_and_rss(entries, portal_dir=PORTAL_DIR):
     )
 
     # Build RSS 2.0 feed of the 50 freshest English/multilingual guides, grants, and simulators
-    rss_candidates = []
-    for url, lastmod in entries:
-        rel = url.replace("https://inwoovation.com/", "")
-        if not rel or rel.endswith("/"):
-            rel_file = rel + "index.html"
-        else:
-            rel_file = rel
-        if not any(rel_file.startswith(p) for p in ("grants/", "tools/", "articles/")):
-            continue
-        if rel_file.endswith("/index.html"):
-            continue
-        abs_path = os.path.join(portal_dir, rel_file.replace("/", os.sep))
-        if not os.path.isfile(abs_path):
-            continue
-        rss_candidates.append((lastmod, url, abs_path, rel_file))
-
-    rss_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
     rss_items = []
-    for lastmod, url, abs_path, rel_file in rss_candidates:
-        if len(rss_items) >= 50:
-            break
-        with open(abs_path, "r", encoding="utf-8", errors="ignore") as fh:
-            html = fh.read()
-        t_m = TITLE_RE.search(html)
-        d_m = META_DESC_RE.search(html)
-        title = re.sub(r"\s+", " ", t_m.group(1)).strip() if t_m else rel_file
-        desc = re.sub(r"\s+", " ", (d_m.group(1) or d_m.group(2))).strip() if d_m else title
-        if HANGUL_RE.search(title) or HANGUL_RE.search(desc):
-            continue
-        try:
-            dt = datetime.strptime(lastmod, "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc)
-        except ValueError:
-            dt = datetime.now(timezone.utc)
-        cat = "Agricultural Subsidies" if rel_file.startswith("grants/") else (
-            "CEA Calculators & Simulators" if rel_file.startswith("tools/") else "CEA Engineering Monographs"
-        )
-        rss_items.append(
-            "    <item>\n"
-            f"      <title>{xml_escape(title)}</title>\n"
-            f"      <link>{xml_escape(url)}</link>\n"
-            f"      <guid isPermaLink=\"true\">{xml_escape(url)}</guid>\n"
-            f"      <category>{xml_escape(cat)}</category>\n"
-            f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
-            f"      <description>{xml_escape(desc)}</description>\n"
-            "    </item>"
-        )
+    if meta_entries is not None:
+        rss_candidates = [
+            (lastmod, url, rel_path, title, desc)
+            for url, lastmod, rel_path, title, desc in meta_entries
+            if any(rel_path.startswith(p) for p in ("grants/", "tools/", "articles/"))
+            and not rel_path.endswith("/index.html")
+        ]
+        rss_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+        for lastmod, url, rel_file, title, desc in rss_candidates:
+            if len(rss_items) >= 50:
+                break
+            if HANGUL_RE.search(title) or HANGUL_RE.search(desc):
+                continue
+            try:
+                dt = datetime.strptime(lastmod, "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc)
+            except ValueError:
+                dt = datetime.now(timezone.utc)
+            cat = "Agricultural Subsidies" if rel_file.startswith("grants/") else (
+                "CEA Calculators & Simulators" if rel_file.startswith("tools/") else "CEA Engineering Monographs"
+            )
+            rss_items.append(
+                "    <item>\n"
+                f"      <title>{xml_escape(title)}</title>\n"
+                f"      <link>{xml_escape(url)}</link>\n"
+                f"      <guid isPermaLink=\"true\">{xml_escape(url)}</guid>\n"
+                f"      <category>{xml_escape(cat)}</category>\n"
+                f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
+                f"      <description>{xml_escape(desc)}</description>\n"
+                "    </item>"
+            )
+    else:
+        rss_candidates = []
+        for url, lastmod in entries:
+            rel = url.replace("https://inwoovation.com/", "")
+            rel_file = rel + "index.html" if (not rel or rel.endswith("/")) else rel
+            if not any(rel_file.startswith(p) for p in ("grants/", "tools/", "articles/")):
+                continue
+            if rel_file.endswith("/index.html"):
+                continue
+            abs_path = os.path.join(portal_dir, rel_file.replace("/", os.sep))
+            if not os.path.isfile(abs_path):
+                continue
+            rss_candidates.append((lastmod, url, abs_path, rel_file))
+
+        rss_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+        for lastmod, url, abs_path, rel_file in rss_candidates:
+            if len(rss_items) >= 50:
+                break
+            with open(abs_path, "r", encoding="utf-8", errors="ignore") as fh:
+                html = fh.read()
+            t_m = TITLE_RE.search(html)
+            d_m = META_DESC_RE.search(html)
+            title = re.sub(r"\s+", " ", t_m.group(1)).strip() if t_m else rel_file
+            desc = re.sub(r"\s+", " ", (d_m.group(1) or d_m.group(2))).strip() if d_m else title
+            if HANGUL_RE.search(title) or HANGUL_RE.search(desc):
+                continue
+            try:
+                dt = datetime.strptime(lastmod, "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc)
+            except ValueError:
+                dt = datetime.now(timezone.utc)
+            cat = "Agricultural Subsidies" if rel_file.startswith("grants/") else (
+                "CEA Calculators & Simulators" if rel_file.startswith("tools/") else "CEA Engineering Monographs"
+            )
+            rss_items.append(
+                "    <item>\n"
+                f"      <title>{xml_escape(title)}</title>\n"
+                f"      <link>{xml_escape(url)}</link>\n"
+                f"      <guid isPermaLink=\"true\">{xml_escape(url)}</guid>\n"
+                f"      <category>{xml_escape(cat)}</category>\n"
+                f"      <pubDate>{format_datetime(dt)}</pubDate>\n"
+                f"      <description>{xml_escape(desc)}</description>\n"
+                "    </item>"
+            )
 
     latest_date = max((lm for _, lm in entries), default=TODAY_ISO)
     try:
@@ -383,11 +427,12 @@ def update_section_sitemaps_and_rss(entries, portal_dir=PORTAL_DIR):
 def update_unified_sitemap():
     print("\n🗺️ Generating Unified Sitemap, Section Shards & RSS 2.0 Feed for inwoovation.com...")
     sitemap_path = os.path.join(PORTAL_DIR, "sitemap.xml")
-    entries = collect_sitemap_entries()
+    meta_entries = collect_sitemap_entries_with_meta()
+    entries = [(url, lastmod) for url, lastmod, _, _, _ in meta_entries]
     wrote = _write_if_changed(sitemap_path, _render_urlset_xml(entries))
     status = "updated" if wrote else "unchanged"
     print(f"  ✅ Unified sitemap verified ({status}) with {len(entries)} URLs at {sitemap_path}")
-    update_section_sitemaps_and_rss(entries, PORTAL_DIR)
+    update_section_sitemaps_and_rss(entries, PORTAL_DIR, meta_entries=meta_entries)
 
 if __name__ == "__main__":
     print("=" * 60)
