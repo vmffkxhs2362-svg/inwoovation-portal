@@ -33,7 +33,7 @@ PART_DEFS = [
         "Part I: Atmospheric Thermodynamics, Psychrometrics &amp; Transpiration",
         "Part I: Atmospheric Thermodynamics, Psychrometrics & Transpiration",
         "VPD psychrometrics, Stanghellini & Penman-Monteith evapotranspiration, high-pressure fogging, HAF ventilation CFD, and multi-layer thermal screen energy transfer.",
-        {"01", "04", "05", "10", "11", "18", "26", "29", "31", "35", "61"},
+        {"01", "04", "05", "10", "11", "18", "26", "29", "31", "35", "61", "89"},
     ),
     (
         "part-2",

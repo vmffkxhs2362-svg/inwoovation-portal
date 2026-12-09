@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="フェンロー温室 51mmレール暖房管と28mm成長管の放射・対流伝熱および露点防除モデル">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07101e"/>
+      <stop offset="100%" stop-color="#0f1d33"/>
+    </linearGradient>
+    <linearGradient id="plumeGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.06"/>
+    </linearGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="0" y="0" width="960" height="6" fill="#0284c7"/>
+
+  <text x="480" y="38" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">フェンロー温室 レール暖房管 (51 mm) 対 成長管 (28 mm)：放射・対流熱配分と露点制御</text>
+  <text x="480" y="59" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Stefan-Boltzmann 形態係数 ・ Churchill-Chu 自然対流 ・ 灰色かび病 (Botrytis) 結露防止マージン</text>
+
+  <!-- Left Cutaway Chamber: Venlo Canopy + Pipes -->
+  <rect x="34" y="80" width="530" height="356" rx="10" fill="#0b1526" stroke="#334155" stroke-width="1.5"/>
+  <!-- Venlo Glass Roof Line -->
+  <polyline points="48,124 134,88 220,124 306,88 392,124 478,88 552,124" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+  <!-- Thermal Screen -->
+  <line x1="52" y1="138" x2="548" y2="138" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="8,5"/>
+  <text x="300" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#cbd5e1">夜間・早朝 保温カーテン密閉層 (Thermal Screen)</text>
+
+  <!-- Convective Upward Plume -->
+  <path d="M 185,402 C 192,320 220,250 232,155 L 368,155 C 380,250 408,320 415,402 Z" fill="url(#plumeGrad)"/>
+
+  <!-- High-Wire Tomato Canopy Columns (Left & Right) -->
+  <rect x="108" y="172" width="118" height="196" rx="28" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="2"/>
+  <rect x="374" y="172" width="118" height="196" rx="28" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="2"/>
+
+  <!-- Ripening Tomato Trusses -->
+  <circle cx="195" cy="278" r="10" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="210" cy="292" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="405" cy="278" r="10" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="390" cy="292" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+
+  <!-- Mid-Canopy 28 mm Growth Pipe (Wachstumsrohr) -->
+  <circle cx="256" cy="285" r="11" fill="#f59e0b" stroke="#fef3c7" stroke-width="2.5"/>
+  <circle cx="344" cy="285" r="11" fill="#f59e0b" stroke="#fef3c7" stroke-width="2.5"/>
+  <line x1="242" y1="285" x2="218" y2="285" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <line x1="358" y1="285" x2="382" y2="285" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <text x="300" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fbbf24">28 mm 成長管 (成長点・果房帯)</text>
+  <text x="300" y="314" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#fde68a">35-48 C | 形態係数 F_crop = 0.78-0.86</text>
+
+  <!-- Floor Foil & Lower 51 mm Rail Heating Pipes -->
+  <line x1="50" y1="416" x2="550" y2="416" stroke="#64748b" stroke-width="3"/>
+  <circle cx="235" cy="396" r="16" fill="#dc2626" stroke="#fecaca" stroke-width="2.5"/>
+  <circle cx="365" cy="396" r="16" fill="#dc2626" stroke="#fecaca" stroke-width="2.5"/>
+  <text x="300" y="401" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fca5a5">51 mm レール暖房管 (床面)</text>
+  <text x="300" y="431" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">45-60 C | 放射 45-52% / 対流 48-55%</text>
+
+  <!-- Convective Flow Arrows -->
+  <line x1="274" y1="238" x2="274" y2="170" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrowCyan)"/>
+  <line x1="326" y1="238" x2="326" y2="170" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrowCyan)"/>
+  <text x="300" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7dd3fc">上昇対流による群落内除湿プルーム</text>
+
+  <!-- Canopy Margin Callout -->
+  <rect x="64" y="184" width="150" height="50" rx="6" fill="#064e3b" fill-opacity="0.88" stroke="#34d399" stroke-width="1.2"/>
+  <text x="139" y="204" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ecfdf5">灰色かび病 結露安全余裕</text>
+  <text x="139" y="222" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">T_fruit - T_dp &gt;= +1.5 K</text>
+
+  <!-- Right Panel: Quantitative Energy & View-Factor Cards -->
+  <rect x="588" y="80" width="338" height="106" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="606" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#fbbf24">1. 放射伝熱と自然対流の配分比率</text>
+  <text x="606" y="128" font-family="Consolas, monospace" font-size="11.5" fill="#f8fafc">q&apos;_tot = q&apos;_rad + q&apos;_conv [W/m]</text>
+  <text x="606" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">51 mm レール管 (55 C): 赤外放射 約48%・自然対流 約52%</text>
+  <text x="606" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">28 mm 成長管は果房への形態係数 F ~ 0.82 で直接加温</text>
+
+  <rect x="588" y="202" width="338" height="108" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="606" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">2. 日の出前 露点マージンと果実熱慣性</text>
+  <text x="606" y="250" font-family="Consolas, monospace" font-size="11.5" fill="#f8fafc">Nu_D = f(Ra_D, Pr) [Churchill-Chu]</text>
+  <text x="606" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">大玉トマト果実は室温上昇より 45-90 分遅れて昇温</text>
+  <text x="606" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">日の出2時間前から +0.8-1.2 K/h で先行予熱し結露回避</text>
+
+  <rect x="588" y="326" width="338" height="110" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="606" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#34d399">3. ヒートポンプ低温水 (38-44 C) 転換</text>
+  <text x="606" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">固定 55 C 最低管温トラップを廃止し低温大面積放熱へ</text>
+  <text x="606" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">二系統分割制御で燃料 11-18% 削減・JAZ 4.2 以上達成</text>
+  <text x="606" y="416" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">設計指針: 固定最低管温から動的露点・VPD制御へ</text>
+
+  <!-- Bottom Attribution & Physics Spec Strip -->
+  <rect x="34" y="452" width="892" height="46" rx="8" fill="#111c30" stroke="#334155" stroke-width="1"/>
+  <text x="480" y="472" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Inwoovation Lab Vol. 89 技術図面 | 国際基準 (Stanghellini 1987, Churchill-Chu, VDI-Waermeatlas)</text>
+  <text x="480" y="489" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.8" fill="#94a3b8">床面レール管と群落内成長管の二層制御により、室内過昇温を防ぎながら果実表面露点割れを根絶します。</text>
+</svg>

@@ -1,5 +1,5 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 88 Volumes (264 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 89 Volumes (267 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
@@ -8,7 +8,7 @@
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **88 English engineering monographs** (**264 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **89 English engineering monographs** (**267 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -35,6 +35,7 @@ This open-access technical compendium organizes all **88 English engineering mon
 - **Volume 80**: [Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction](#chapter-80-article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control)
 - **Volume 87**: [Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery](#chapter-87-article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics)
 - **Volume 88**: [Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control](#chapter-88-article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics)
+- **Volume 89**: [Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics](#chapter-89-article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -275,6 +276,14 @@ This open-access technical compendium organizes all **88 English engineering mon
 - **JA Edition**: [../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html](../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs.
+
+## Volume 89: Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics
+<a id="chapter-89-article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics"></a>
+- **EN Monograph**: [../articles/article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics.html](../articles/article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics.html)
+- **DE Edition**: [../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html](../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html)
+- **JA Edition**: [../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html](../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on commercial Venlo greenhouse hydronic rail pipes (51 mm) vs. intracanopy growth pipes (28 mm): radiative-convective split, Churchill-Chu Nusselt convection, fruit thermal lag, Botrytis dewpoint margin, and low-temp heat-pump retrofit economics.
 
 ---
 

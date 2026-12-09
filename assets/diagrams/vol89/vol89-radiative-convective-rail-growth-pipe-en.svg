@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Venlo 51 mm rail pipe vs 28 mm growth pipe radiative and convective heat split diagram">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07101e"/>
+      <stop offset="100%" stop-color="#0f1d33"/>
+    </linearGradient>
+    <linearGradient id="plumeGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.06"/>
+    </linearGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="14" fill="url(#bgGrad)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="0" y="0" width="960" height="6" fill="#0284c7"/>
+
+  <text x="480" y="38" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#f8fafc">VENLO HYDRONIC RAIL PIPE (51 mm) vs. GROWTH PIPE (28 mm) HEAT-TRANSFER SPLIT</text>
+  <text x="480" y="59" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">Stefan-Boltzmann Canopy View Factor, Churchill-Chu Natural Convection, and Botrytis Dewpoint Margin</text>
+
+  <!-- Left Cutaway Chamber: Venlo Canopy + Pipes -->
+  <rect x="34" y="80" width="530" height="356" rx="10" fill="#0b1526" stroke="#334155" stroke-width="1.5"/>
+  <!-- Venlo Glass Roof Line -->
+  <polyline points="48,124 134,88 220,124 306,88 392,124 478,88 552,124" fill="none" stroke="#38bdf8" stroke-width="2.4"/>
+  <!-- Thermal Screen -->
+  <line x1="52" y1="138" x2="548" y2="138" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="8,5"/>
+  <text x="300" y="132" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#cbd5e1">Closed Thermal Energy Screen (Night / Pre-Dawn)</text>
+
+  <!-- Convective Upward Plume -->
+  <path d="M 185,402 C 192,320 220,250 232,155 L 368,155 C 380,250 408,320 415,402 Z" fill="url(#plumeGrad)"/>
+
+  <!-- High-Wire Tomato Canopy Columns (Left & Right) -->
+  <rect x="108" y="172" width="118" height="196" rx="28" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="2"/>
+  <rect x="374" y="172" width="118" height="196" rx="28" fill="#10b981" fill-opacity="0.22" stroke="#34d399" stroke-width="2"/>
+
+  <!-- Ripening Tomato Trusses -->
+  <circle cx="195" cy="278" r="10" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="210" cy="292" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="405" cy="278" r="10" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+  <circle cx="390" cy="292" r="9" fill="#ef4444" stroke="#fca5a5" stroke-width="1.5"/>
+
+  <!-- Mid-Canopy 28 mm Growth Pipe (Wachstumsrohr) -->
+  <circle cx="256" cy="285" r="11" fill="#f59e0b" stroke="#fef3c7" stroke-width="2.5"/>
+  <circle cx="344" cy="285" r="11" fill="#f59e0b" stroke="#fef3c7" stroke-width="2.5"/>
+  <line x1="242" y1="285" x2="218" y2="285" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <line x1="358" y1="285" x2="382" y2="285" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+  <text x="300" y="266" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fbbf24">28 mm Growth Pipe</text>
+  <text x="300" y="314" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#fde68a">35-48 C | F_crop = 0.78-0.86</text>
+
+  <!-- Floor Foil & Lower 51 mm Rail Heating Pipes -->
+  <line x1="50" y1="416" x2="550" y2="416" stroke="#64748b" stroke-width="3"/>
+  <circle cx="235" cy="396" r="16" fill="#dc2626" stroke="#fecaca" stroke-width="2.5"/>
+  <circle cx="365" cy="396" r="16" fill="#dc2626" stroke="#fecaca" stroke-width="2.5"/>
+  <text x="300" y="401" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#fca5a5">51 mm Rail Pipe</text>
+  <text x="300" y="431" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#cbd5e1">45-60 C | q_rad 45-52% / q_conv 48-55%</text>
+
+  <!-- Convective Flow Arrows -->
+  <line x1="274" y1="238" x2="274" y2="170" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrowCyan)"/>
+  <line x1="326" y1="238" x2="326" y2="170" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arrowCyan)"/>
+  <text x="300" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7dd3fc">Convective Moisture Sweep (q_conv)</text>
+
+  <!-- Canopy Margin Callout -->
+  <rect x="64" y="184" width="150" height="50" rx="6" fill="#064e3b" fill-opacity="0.88" stroke="#34d399" stroke-width="1.2"/>
+  <text x="139" y="204" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ecfdf5">Botrytis Safety Margin</text>
+  <text x="139" y="222" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">T_fruit - T_dp &gt;= +1.5 K</text>
+
+  <!-- Right Panel: Quantitative Energy & View-Factor Cards -->
+  <rect x="588" y="80" width="338" height="106" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="606" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#fbbf24">1. Radiative vs. Convective Split</text>
+  <text x="606" y="128" font-family="Consolas, monospace" font-size="11.5" fill="#f8fafc">q&apos;_tot = q&apos;_rad + q&apos;_conv [W/m]</text>
+  <text x="606" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">51 mm rail pipe (55 C): ~48% IR radiation, ~52% convection</text>
+  <text x="606" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">28 mm growth pipe intercepts trusses directly (F_crop ~ 0.82)</text>
+
+  <rect x="588" y="202" width="338" height="108" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="606" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#38bdf8">2. Pre-Dawn Dewpoint &amp; Fruit Lag</text>
+  <text x="606" y="250" font-family="Consolas, monospace" font-size="11.5" fill="#f8fafc">Nu_D = f(Ra_D, Pr) [Churchill-Chu]</text>
+  <text x="606" y="270" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Cold fruit skins lag air warming by 45-90 min after sunrise</text>
+  <text x="606" y="290" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Ramp growth pipe +0.8 to 1.2 K/h 2 h before sunrise</text>
+
+  <rect x="588" y="326" width="338" height="110" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="606" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#34d399">3. Heat-Pump Low-Temp Conversion</text>
+  <text x="606" y="374" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Replace high-temp 55 C min-pipe trap with low-temp 38-44 C</text>
+  <text x="606" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#cbd5e1">Dual-pipe split saves 11-18% gas &amp; raises JAZ &gt;= 4.2</text>
+  <text x="606" y="416" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">Target: Mindestrohr -&gt; Dynamic VPD/Dewpoint Control</text>
+
+  <!-- Bottom Attribution & Physics Spec Strip -->
+  <rect x="34" y="452" width="892" height="46" rx="8" fill="#111c30" stroke="#334155" stroke-width="1"/>
+  <text x="480" y="472" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Inwoovation Lab Vol. 89 Engineering Schematic | SI Standards (Stanghellini 1987, Churchill-Chu, VDI-Waermeatlas)</text>
+  <text x="480" y="489" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.8" fill="#94a3b8">Dual-layer rail + vegetation pipe architecture decouples fruit surface warming from bulk air overheating.</text>
+</svg>
