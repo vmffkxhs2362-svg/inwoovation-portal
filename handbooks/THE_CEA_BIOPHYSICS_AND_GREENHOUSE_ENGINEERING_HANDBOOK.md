@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 89 Volumes (267 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 90 Volumes (270 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-09`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-10`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **89 English engineering monographs** (**267 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **90 English engineering monographs** (**270 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -74,6 +74,7 @@ This open-access technical compendium organizes all **89 English engineering mon
 - **Volume 83**: [Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis](#chapter-83-article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do)
 - **Volume 85**: [Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses](#chapter-85-article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo)
 - **Volume 86**: [Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation](#chapter-86-article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo)
+- **Volume 90**: [Venlo Hanging-Gutter Rockwool Water-Content (WC%), Matric Potential & Dry-Back Steering Physics: Hilhorst FDR Sensing, Osmotic Pressure, and 4-Phase Irrigation](#chapter-90-article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -283,7 +284,7 @@ This open-access technical compendium organizes all **89 English engineering mon
 - **DE Edition**: [../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html](../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html)
 - **JA Edition**: [../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html](../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on commercial Venlo greenhouse hydronic rail pipes (51 mm) vs. intracanopy growth pipes (28 mm): radiative-convective split, Churchill-Chu Nusselt convection, fruit thermal lag, Botrytis dewpoint margin, and low-temp heat-pump retrofit economics.
+- **Synopsis**: Engineering monograph on commercial Venlo greenhouse hydronic rail pipes (51 mm) vs.
 
 ---
 
@@ -548,6 +549,14 @@ This open-access technical compendium organizes all **89 English engineering mon
 - **JA Edition**: [../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html](../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering guide to pressure-compensating dripper labyrinth hydraulics, ISO 9261 CVm, DU_lq audits, Darcy-Weisbach 20 mm lateral sizing, and H2O2 biofilm.
+
+## Volume 90: Venlo Hanging-Gutter Rockwool Water-Content (WC%), Matric Potential & Dry-Back Steering Physics: Hilhorst FDR Sensing, Osmotic Pressure, and 4-Phase Irrigation
+<a id="chapter-90-article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering"></a>
+- **EN Monograph**: [../articles/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering.html](../articles/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering.html)
+- **DE Edition**: [../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html](../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html)
+- **JA Edition**: [../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html](../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on Venlo greenhouse hanging-gutter stone-wool slab water-content (WC%), Hilhorst FDR pore-water EC, matric potential, and 4-phase dry-back steering.
 
 ---
 

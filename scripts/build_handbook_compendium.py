@@ -47,7 +47,7 @@ PART_DEFS = [
         "Part III: Closed-Loop Hydroponics, Ion Speciation &amp; Substrates",
         "Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates",
         "Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.",
-        {"06", "14", "17", "21", "22", "23", "25", "30", "38", "39", "42", "49", "55", "60"},
+        {"06", "14", "17", "21", "22", "23", "25", "30", "38", "39", "42", "49", "55", "60", "90"},
     ),
     (
         "part-4",
