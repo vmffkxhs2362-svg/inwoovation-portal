@@ -108,8 +108,8 @@ def _live_grant_count() -> int:
             progs = json.loads(grant_json.read_text(encoding="utf-8")).get("programs", [])
             if progs:
                 return len(progs)
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"  ⚠️ [build_master_directory] grant count read fallback: {exc}")
     return 192
 
 

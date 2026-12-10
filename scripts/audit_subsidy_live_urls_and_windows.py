@@ -73,8 +73,8 @@ def refresh_windows(today: datetime.date, check_http: bool = False, http_limit: 
                 with urllib.request.urlopen(req, timeout=8) as resp:
                     if resp.status < 400:
                         ok_http += 1
-            except Exception:
-                pass
+            except Exception as exc:
+                print(f"  ⚠️ [HTTP Spot-Check skip] {url}: {exc}")
         print(f"🌐 [HTTP Spot-Check] {ok_http}/{checked} official government endpoints responded cleanly.")
 
     if is_dict:

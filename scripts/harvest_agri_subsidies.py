@@ -40,8 +40,8 @@ from bs4 import BeautifulSoup
 if hasattr(sys.stdout, "reconfigure"):
     try:
         sys.stdout.reconfigure(encoding="utf-8")
-    except Exception:
-        pass
+    except Exception as exc:
+        sys.stderr.write(f"[harvest_agri_subsidies] stdout UTF-8 reconfigure skipped: {exc}\n")
 
 # Configuration Paths
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -981,8 +981,8 @@ def is_sticky_or_outdated(title, date_str, is_pinned_dom, max_age_days=60):
                 age_days = (datetime.now() - parsed_date).days
                 if age_days > max_age_days:
                     return True, f"Post age ({age_days} days) exceeds threshold ({max_age_days} days)"
-        except Exception:
-            pass
+        except Exception as exc:
+            sys.stderr.write(f"[harvest_agri_subsidies] notice date parse skipped: {exc}\n")
 
     return False, "Valid new notice"
 

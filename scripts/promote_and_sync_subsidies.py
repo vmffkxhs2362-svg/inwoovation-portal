@@ -702,8 +702,8 @@ def sync_all():
                     if delta_days <= 14 and win.get("status") == "open":
                         win["status"] = "closing_soon"
                         win["statusLabel"] = f"🟡 Closing Soon (D-{delta_days})"
-            except ValueError:
-                pass
+            except ValueError as exc:
+                print(f"  ⚠️ [promote_and_sync_subsidies] skipped unparseable deadline date: {exc}")
 
     # Ensure 100% applicationPlaybook coverage via v6.0 synthesizer if any new entry lacks one
     try:
