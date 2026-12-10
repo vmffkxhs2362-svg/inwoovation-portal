@@ -109,8 +109,8 @@ def _live_grant_count() -> int:
             if progs:
                 return len(progs)
         except Exception as exc:
-            print(f"  ⚠️ [build_master_directory] grant count read fallback: {exc}")
-    return 192
+            raise RuntimeError(f"Corrupt global_agri_subsidies.json ({grant_json}): {exc}") from exc
+    return 260
 
 
 def render_directory_html(records: list[dict[str, str]], date_modified: str) -> str:

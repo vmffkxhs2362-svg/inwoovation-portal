@@ -36,12 +36,13 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from bs4 import BeautifulSoup
 
-# Ensure UTF-8 stdout on Windows consoles
-if hasattr(sys.stdout, "reconfigure"):
-    try:
-        sys.stdout.reconfigure(encoding="utf-8")
-    except Exception as exc:
-        sys.stderr.write(f"[harvest_agri_subsidies] stdout UTF-8 reconfigure skipped: {exc}\n")
+# Ensure UTF-8 stdout & stderr on Windows consoles
+for _stream_name, _stream in (("stdout", sys.stdout), ("stderr", sys.stderr)):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception as exc:
+            sys.stderr.write(f"[harvest_agri_subsidies] {_stream_name} UTF-8 reconfigure skipped: {exc}\n")
 
 # Configuration Paths
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
