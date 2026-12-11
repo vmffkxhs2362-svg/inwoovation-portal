@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 90 Volumes (270 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 91 Volumes (273 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-10`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-11`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **90 English engineering monographs** (**270 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **91 English engineering monographs** (**273 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -36,6 +36,7 @@ This open-access technical compendium organizes all **90 English engineering mon
 - **Volume 87**: [Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery](#chapter-87-article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics)
 - **Volume 88**: [Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control](#chapter-88-article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics)
 - **Volume 89**: [Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics](#chapter-89-article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics)
+- **Volume 91**: [Venlo Greenhouse Active Dehumidification & Latent Heat Recovery Physics: Mollier Enthalpy Loops, R290 Heat-Pump SMER, Spark-Spread Economics, and 2027 Policy Gates](#chapter-91-article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -285,6 +286,14 @@ This open-access technical compendium organizes all **90 English engineering mon
 - **JA Edition**: [../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html](../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on commercial Venlo greenhouse hydronic rail pipes (51 mm) vs.
+
+## Volume 91: Venlo Greenhouse Active Dehumidification & Latent Heat Recovery Physics: Mollier Enthalpy Loops, R290 Heat-Pump SMER, Spark-Spread Economics, and 2027 Policy Gates
+<a id="chapter-91-article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland"></a>
+- **EN Monograph**: [../articles/article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland.html](../articles/article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland.html)
+- **DE Edition**: [../articles/de/article-91-entfeuchtung-waermerueckgewinnung-venlo-gewaechshaus-enthalpie-waermepumpe-knoblauchsland.html](../articles/de/article-91-entfeuchtung-waermerueckgewinnung-venlo-gewaechshaus-enthalpie-waermepumpe-knoblauchsland.html)
+- **JA Edition**: [../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html](../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on Venlo greenhouse active dehumidification, latent heat recovery (0.683 kWh/kg), R290 heat-pump SMER, spark-spread ROI, and VPD control.
 
 ---
 
@@ -556,7 +565,7 @@ This open-access technical compendium organizes all **90 English engineering mon
 - **DE Edition**: [../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html](../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html)
 - **JA Edition**: [../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html](../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on Venlo greenhouse hanging-gutter stone-wool slab water-content (WC%), Hilhorst FDR pore-water EC, matric potential, and 4-phase dry-back steering.
+- **Synopsis**: Engineering monograph on Venlo greenhouse hanging-gutter stone-wool slab water-content (WC%), Hilhorst FDR pore-water EC, matric potential, and 4-phase.
 
 ---
 
