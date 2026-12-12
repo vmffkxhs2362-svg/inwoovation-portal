@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 496 live pages, 43 calculators, 260 global agricultural grants (v7.0), 273 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 496 live pages 43 calculators 260 global agricultural grants v7 0 273 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 499 live pages, 43 calculators, 260 global agricultural grants (v7.0), 276 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 499 live pages 43 calculators 260 global agricultural grants v7 0 276 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 273 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 273 monographs"
+    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 276 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 276 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -798,12 +798,20 @@
     "tags": "articles article 91 venlo active dehumidification latent heat recovery cop mollier knoblauchsland html venlo active dehumidification amp latent heat engineering monograph on venlo greenhouse"
   },
   {
+    "title": "Venlo Rainwater Basin Sizing, Sodium Kinetics",
+    "cat": "article",
+    "url": "articles/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control.html",
+    "icon": "📚",
+    "desc": "Engineering monograph on Venlo greenhouse rainwater basin sizing, siphonic roof runoff hydraulics (DIN 1986-100), closed-loop sodium balance.",
+    "tags": "articles article 92 venlo rainwater basin sizing roof runoff sodium balance algae control html venlo rainwater basin sizing sodium kinetics engineering monograph on venlo greenhouse rainwate"
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 273 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 273 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 276 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 276 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1534,12 +1542,20 @@
     "tags": "articles de article 91 entfeuchtung waermerueckgewinnung venlo gewaechshaus enthalpie waermepumpe knoblauchsland html venlo entfeuchtung amp wärmerückgewinnung fachmonografie zu aktiv entfeu"
   },
   {
+    "title": "Regenwasserbecken im Venlo-Gewächshaus",
+    "cat": "article",
+    "url": "articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html",
+    "icon": "🇩🇪",
+    "desc": "Ingenieur-Fachartikel zur Regenwasserbecken-Dimensionierung im Venlo-Gewächshaus: DIN 1986-100 Dachabfluss, Natrium-Akkumulationskinetik (WHG/DüV).",
+    "tags": "articles de article 92 regenwasserbecken dimensionierung venlo dachabfluss natriumbilanz algenkontrolle html regenwasserbecken im venlo gewächshaus ingenieur fachartikel zur regenwasserbecke"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 91 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 91 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 92 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 92 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2270,12 +2286,20 @@
     "tags": "articles ja article 91 venlo active dehumidification latent heat recovery heat pump mollier jp html フェンロ 温室の能動除湿と潜熱回収工学 vol 91 フェンロ 型連棟温室における能動除湿と潜熱回収 0 683 kwh kg r290ヒ トポンプlbkのsmer実測値 スパ ク"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (91 論文)",
+    "title": "フェンロー型温室の雨水貯留池設計・ナトリウム蓄積動力学・藻類制御",
+    "cat": "article",
+    "url": "articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html",
+    "icon": "🇯🇵",
+    "desc": "フェンロー型温室の雨水貯留池容量設計 (500〜3,500 m3/ha)、DIN 1986-100 サイフォン屋根排水、閉鎖型養液栽培の Na+ 蓄積式、遮光浮蓋と UV-C 藻類病原菌制御を解説。",
+    "tags": "articles ja article 92 venlo rainwater basin sizing roof runoff sodium balance algae control jp html フェンロ 型温室の雨水貯留池設計 ナトリウム蓄積動力学 藻類制御 フェンロ 型温室の雨水貯留池容量設計 500 3 500 m3 ha din 1986 100 サイフォン屋根排"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (92 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 91 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 91 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 91 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 92 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 92 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 92 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -3050,8 +3074,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 91 volumes (273 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 91 volumes 273 en de ja editions 43 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 92 volumes (276 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 92 volumes 276 en de ja editions 43 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3964,13 +3988,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 491 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 494 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (491)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (494)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (279)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (282)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -3984,7 +4008,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (491 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (494 Indexed Pages)</div>
         </div>
       </div>
     `;

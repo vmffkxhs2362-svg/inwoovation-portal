@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 91 Volumes (273 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 92 Volumes (276 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-11`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-12`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **91 English engineering monographs** (**273 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **92 English engineering monographs** (**276 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -110,6 +110,7 @@ This open-access technical compendium organizes all **91 English engineering mon
 - **Volume 67**: [Deep Geothermal Heating & Industrial Heat Pumps in Commercial Venlo Greenhouses: German Meister Engineering (VDI 4640 / DIN EN 13031) vs. US DOE & USDA REAP Grants](#chapter-67-article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse)
 - **Volume 68**: [Direct Air Capture (DAC) & Low-Temperature Solid-Amine CO₂ Desorption in Decarbonized Venlo Greenhouses: Resolving the Carbon Deficit via Heat Pump Thermal Cascading & 45Q Grants](#chapter-68-article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps)
 - **Volume 77**: [High-Tech Greenhouse Postharvest Intralogistics & Cold Chain Engineering](#chapter-77-article-77-greenhouse-postharvest-intralogistics-cold-chain-quality)
+- **Volume 92**: [Venlo Greenhouse Rainwater Harvesting Basin Hydraulics, Closed-Loop Sodium Kinetics & Floating-Cover Algae Control](#chapter-92-article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control)
 
 ### Part VI: Transatlantic & Global CEA Agricultural Subsidy Playbooks
 *Verified federal, state/Land, and municipal grant stacking frameworks covering US USDA REAP/CDFA SWEEP/TX TWDB, German BLE/BAFA/KfW/AFP/Hofnachfolge, and European CAP modernization.*
@@ -798,6 +799,14 @@ This open-access technical compendium organizes all **91 English engineering mon
 - **JA Edition**: [../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html](../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on CEA postharvest logistics: AGV/FTS 30-min harvest transit, forced-air precooling kinetics, 12 C chilling floor, and ToBRFV biosecurity.
+
+## Volume 92: Venlo Greenhouse Rainwater Harvesting Basin Hydraulics, Closed-Loop Sodium Kinetics & Floating-Cover Algae Control
+<a id="chapter-92-article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control"></a>
+- **EN Monograph**: [../articles/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control.html](../articles/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control.html)
+- **DE Edition**: [../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html](../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html)
+- **JA Edition**: [../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html](../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering monograph on Venlo greenhouse rainwater basin sizing, siphonic roof runoff hydraulics (DIN 1986-100), closed-loop sodium balance, and floating-cover algae control.
 
 ---
 
