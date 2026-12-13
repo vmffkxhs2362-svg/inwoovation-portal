@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Venlo Drainwater UV-C Disinfection & Fe-Chelate Photolysis</title>
+  <meta name="description" content="Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Venlo Drainwater UV-C Disinfection & Fe-Chelate Photolysis">
+  <meta property="og:description" content="Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.">
+  <meta property="og:url" content="https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Venlo Drainwater UV-C Disinfection & Fe-Chelate Photolysis",
+      "description": "Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "mainEntityOfPage": "https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 93: Venlo Drainwater UV-C & Iron-Chelate Photolysis",
+          "item": "https://inwoovation.com/articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What UV-C fluence dose is required to inactivate ToBRFV and Pythium in greenhouse drainwater?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While motile Pythium and Phytophthora zoospores are inactivated by 80 to 100 mJ/cm2, stable tobamoviruses such as Tomato Brown Rugose Fruit Virus (ToBRFV) and Cucumber Green Mottle Mosaic Virus (CGMMV) require a validated Reduction Equivalent Dose (RED) of at least 250 mJ/cm2 measured at the lowest seasonal 254 nm UV transmittance (UVT10)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does UV-C disinfection destroy iron chelates and how should Tank A fertigation be adjusted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Synthetic ferric chelates (Fe-EDTA, Fe-DTPA, Fe-EDDHA) strongly absorb 253.7 nm photons via ligand-to-metal charge transfer, triggering photodecarboxylation that degrades 54% to 68% of Fe-DTPA and up to 85% of Fe-EDTA during a single 250 mJ/cm2 pass while precipitating Fe(OH)3 onto quartz sleeves. Growers should favor Fe-DTPA over UV-blocking Fe-EDDHA at pH 5.5 to 5.8, deploy automated acid-wiper quartz cleaning, and enrich Tank A Fe-DTPA by +20% to +28% based on bi-weekly ICP-OES drain lab tests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do dirty- and clean-drain buffer silos reduce UV-C reactor CAPEX in a Venlo greenhouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Midday solar transpiration concentrates 75% of daily drainage into 6 to 7 peak hours (14 to 18 m3/h on 4.0 ha). Installing an upstream dirty-drain buffer silo (15 to 20 m3/ha) and downstream disinfected-drain silo (20 to 25 m3/ha) decouples collection from sterilization, allowing a 6.1 m3/h UV-C reactor running 19 hours per day to process the entire daily load—cutting reactor CAPEX and peak kVA electrical demand by over 60%."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Back to Engineering Guides Archive</a>
+    </div>
+    <span class="badge-pill">Vol. 93 · Closed-Loop Water Disinfection & Photochemistry</span>
+    <h1>Venlo Closed-Loop Drainwater UV-C Disinfection Physics, Beer-Lambert UVT254 Attenuation & Iron-Chelate Photolysis</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 93 Editions:</span>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇬🇧 English Edition (Active)</span>
+  <a href="/articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <a href="/articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 14, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 17 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Zero-Discharge Recirculation & Target Pathogen Fluence Thresholds</h2>
+        <p>In high-wire Venlo glasshouse production of tomato (<em>Solanum lycopersicum</em>), sweet pepper (<em>Capsicum annuum</em>), and cucumber (<em>Cucumis sativus</em>), drip fertigation systems deliberately apply a 20% to 35% drainage over-irrigation fraction to flush accumulated root-zone salts and compensate for emitter coefficient-of-variation disparities across 100-meter hanging gutters. Under the German Federal Water Act (<em>Wasserhaushaltsgesetz</em>, WHG), the Fertilizer Ordinance (<em>Düngeverordnung</em>, DüV), and the Dutch zero-emissions greenhouse mandate, discharging this nitrate- and phosphate-rich drainwater into surface ditches or groundwater aquifers is strictly prohibited. Consequently, commercial facilities must capture, sterilize, re-blend, and recirculate 100% of recoverable drainwater back to the drip manifold—saving 28% to 38% of annual water consumption and 32% to 45% of soluble mineral fertilizer expenditure.</p>
+<p>Yet closed-loop recirculation transforms the central mixing tank into a hydraulic amplifier for root-borne and mechanically transmitted pathogens. Without an engineered disinfection barrier capable of achieving at least a 3-log (99.9%) to 4-log (99.99%) reduction per pass, a single localized root infection on one rockwool slab can inoculate an entire 4.0-hectare irrigation zone within 48 hours. Crucially, the ultraviolet germicidal irradiation (UV-C, 253.7 nm) fluence required for reliable pathogen inactivation spans nearly an order of magnitude depending on nucleic acid architecture, capsid robustness, and spore melanization:</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Target Pathogen Group</th>
+      <th>Representative Horticultural Species</th>
+      <th>99.9% (3-Log) UV-C Dose [mJ/cm<sup>2</sup>]</th>
+      <th>Commercial Design Fluence [mJ/cm<sup>2</sup>]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Motile Oomycete Zoospores</td>
+      <td><em>Pythium aphanidermatum</em>, <em>Phytophthora cryptogea</em></td>
+      <td>25 &ndash; 45</td>
+      <td>80 &ndash; 100 (Selective Fungal Tier)</td>
+    </tr>
+    <tr>
+      <td>Vascular Wilt Fungi &amp; Conidia</td>
+      <td><em>Fusarium oxysporum</em>, <em>Verticillium dahliae</em></td>
+      <td>70 &ndash; 125</td>
+      <td>140 &ndash; 160 (Broad Fungal Tier)</td>
+    </tr>
+    <tr>
+      <td>Bacterial Wilt &amp; Canker</td>
+      <td><em>Clavibacter michiganensis</em>, <em>Ralstonia solanacearum</em></td>
+      <td>40 &ndash; 85</td>
+      <td>100 &ndash; 130 (Bacterial Tier)</td>
+    </tr>
+    <tr>
+      <td>Root-Mat Agrobacteria</td>
+      <td><em>Rhizobium radiobacter</em> (Crazy Roots Ti/Ri plasmid)</td>
+      <td>65 &ndash; 110</td>
+      <td>130 &ndash; 150 (Plasmid Tier)</td>
+    </tr>
+    <tr>
+      <td>Stable Tobamoviruses</td>
+      <td><em>Tomato Brown Rugose Fruit Virus</em> (ToBRFV), TMV, CGMMV</td>
+      <td>180 &ndash; 220</td>
+      <td>250 &ndash; 300 (Total Viral Sterilization Tier)</td>
+    </tr>
+  </tbody>
+</table>
+<p>Historically, Dutch and German greenhouses designed UV-C units around 80 to 100 mJ/cm<sup>2</sup> selective fungal doses when oomycetes represented the primary threat. Since the global emergence of <em>Tomato Brown Rugose Fruit Virus</em> (ToBRFV) and <em>Cucumber Green Mottle Mosaic Virus</em> (CGMMV)—whose rigid rod-shaped coat proteins shield single-stranded RNA from pyrimidine dimerization—modern solanaceous and cucurbit Venlo complexes specify a certified Reduction Equivalent Dose (RED) of at least 250 mJ/cm<sup>2</sup> across the worst-case optical condition of the season.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Beer-Lambert UVT254 Optical Physics & Radial Annular Reactor Hydraulics</h2>
+        <p>Unlike municipal drinking water where 10 mm ultraviolet transmittance at 254 nm (UVT<sub>254</sub> or T<sub>10</sub>) routinely exceeds 95% to 98%, horticultural drainwater is optically dense. Root exudates, fulvic and humic acids leached from organic propagation blocks (peat or coco coir), dissolved nitrate ions, and—above all—synthetic ferric chelates strongly absorb 253.7 nm photons. By the Beer-Lambert law, the decadic UV transmittance across a standardized <em>d</em> = 1.0 cm quartz cuvette path length defines the Naperian absorption coefficient <em>&alpha;</em><sub>e</sub> (cm<sup>&minus;1</sup>) governing photon penetration inside an annular reactor:</p>
+<div class="formula-box">T<sub>10</sub> = I(1 cm) / I<sub>0</sub> = 10<sup>&minus;a<sub>254</sub> &middot; 1 cm</sup> &nbsp;&rArr;&nbsp; &alpha;<sub>e</sub> = &minus;ln(T<sub>10</sub>) / 1.0 cm = 2.3026 &middot; a<sub>254</sub> &nbsp;&nbsp;[cm<sup>&minus;1</sup>]</div>
+<p>Consider the dramatic physical consequence of T<sub>10</sub> degradation inside a cylindrical UV-C chamber with quartz sleeve outer radius <em>r</em><sub>q</sub> = 2.0 cm and stainless-steel reactor wall radius <em>r</em><sub>w</sub> = 6.0 cm (annular water gap &Delta;<em>r</em> = 4.0 cm). The local radial irradiance <em>E</em>(<em>r</em>) (mW/cm<sup>2</sup>) combines geometric cylindrical divergence with exponential Beer-Lambert attenuation and quartz sleeve fouling factor <em>f</em><sub>sleeve</sub> &isin; (0, 1]:</p>
+<div class="formula-box">E(r) = f<sub>sleeve</sub> &middot; [ P<sub>UVC</sub> / (2 &middot; &pi; &middot; r &middot; L<sub>arc</sub>) ] &middot; exp( &minus;&alpha;<sub>e</sub> &middot; (r &minus; r<sub>q</sub>) ) &nbsp;&nbsp;[mW/cm<sup>2</sup>]</div>
+<p>When clean rainwater (T<sub>10</sub> = 90%, <em>&alpha;</em><sub>e</sub> = 0.105 cm<sup>&minus;1</sup>) flows through that 4.0 cm annulus, exponential absorption removes only 34% of photons across the gap. When aged rockwool drainwater enriched with 25 &mu;mol/L Fe-EDDHA and humic tannins drops to T<sub>10</sub> = 50% (<em>&alpha;</em><sub>e</sub> = 0.693 cm<sup>&minus;1</sup>), exponential attenuation extinguishes 93.8% of photons before they reach the outer wall at &Delta;<em>r</em> = 4.0 cm! At T<sub>10</sub> = 35% (typical of coco-peat strawberry drainwater without carbon polishing), 98.5% of germicidal radiation vanishes within 4.0 cm, creating a dark peripheral dead zone along the reactor shell.</p>
+<p>If flow through the annulus were laminar or unbaffled axial plug flow, virions traveling near the outer wall <em>r</em><sub>w</sub> would receive less than 5% of the dose absorbed by virions skimming the quartz sleeve <em>r</em><sub>q</sub>. Because pathogen survival follows log-linear Chick-Watson inactivation kinetics, overall reactor log-reduction is dictated almost entirely by the minimum-dose hydraulic streamlines rather than the volumetric average irradiance. Let 99% of fluid receive 500 mJ/cm<sup>2</sup> while just 1% bypasses through a low-irradiance boundary layer receiving 15 mJ/cm<sup>2</sup>: the maximum achievable reactor inactivation collapses below 2.0-log regardless of lamp wattage! Consequently, high-transmittance potable-water UV reactors fail catastrophically on greenhouse drainwater. Horticultural UV-C chambers enforce narrow annular gaps (8 to 18 mm) or static helical vortex baffles operating at Reynolds numbers Re &gt; 15,000, generating secondary Dean vortices that force every fluid parcel to cycle repeatedly between the outer wall and the high-intensity quartz boundary layer during its residence time <em>&tau;</em><sub>res</sub>.</p>
+<p>Furthermore, suspended root hairs, peat fibers, and precipitated calcium phosphate particles shield embedded virions from UV photons (particle-shadowing tailing). Mandatory pre-filtration ahead of any horticultural UV-C train requires a two-stage mechanical cascade: an automatic self-backwashing 130 &mu;m disc filter followed by a 25 &mu;m to 40 &mu;m fine pleated cartridge, stainless wedge-wire screen, or continuous rapid sand filter, maintaining turbidity below 2.0 NTU before drainwater enters the UV optical sensor cell.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Iron-Chelate Photolysis Kinetics (Fe-EDTA, Fe-DTPA, Fe-EDDHA) & Quartz Fouling</h2>
+        <p>The single most expensive operational pitfall in greenhouse UV-C disinfection is the photochemical interaction between 253.7 nm radiation and synthetic iron chelates. Above pH 4.5 in aerated nutrient solutions, unchelated ferric ions (Fe<sup>3+</sup>) hydrolyze and precipitate rapidly as insoluble ferric oxyhydroxide, Fe(OH)<sub>3</sub>. To keep 15 to 35 &mu;mol/L (0.85 to 1.95 mg/L) of iron plant-available at root-zone pH 5.5 to 6.2, growers complex Fe<sup>3+</sup> with aminopolycarboxylate ligands: EDTA (stable up to pH 6.0), DTPA (standard rockwool ligand, stable up to pH 6.5), or EDDHA / HBED (phenolic ligands stable up to pH 8.5, characterized by intense crimson-red charge-transfer bands).</p>
+<p>Unfortunately, the ligand-to-metal charge-transfer (LMCT) absorption bands of all three ferric chelates overlap heavily with 254 nm UV-C emission. When a ferric aminopolycarboxylate complex absorbs a 254 nm photon (photon energy 471 kJ/mol), an electron transfers from a carboxylate oxygen to the central Fe<sup>3+</sup> ion, triggering intramolecular photodecarboxylation (photo-Kolbe reaction) that irreversibly cleaves the organic chelating ring into formaldehyde, CO<sub>2</sub>, and lower-denticity amine fragments while reducing Fe<sup>3+</sup> to Fe<sup>2+</sup>. Upon re-oxidation by dissolved oxygen inside the mixing tank, liberated iron precipitates out of solution as colloidal Fe(OH)<sub>3</sub> and ferric phosphate (FePO<sub>4</sub>).</p>
+<div class="formula-box">C<sub>Fe-chelate,out</sub> = C<sub>Fe-chelate,in</sub> &middot; exp( &minus;k<sub>photo</sub> &middot; H<sub>RED</sub> ) &nbsp;&nbsp;[&mu;mol/L]</div>
+<p>Empirical first-order photolysis rate constants <em>k</em><sub>photo</sub> measured in Wageningen University &amp; Research (WUR) closed-loop trials reveal striking trade-offs among standard greenhouse chelates at a viral sterilization dose of <em>H</em><sub>RED</sub> = 250 mJ/cm<sup>2</sup>:</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Iron Chelate Species</th>
+      <th>pH Stability Window</th>
+      <th>UVT<sub>254</sub> Depression per 20 &mu;mol/L Fe</th>
+      <th>Single-Pass Loss at 100 mJ/cm<sup>2</sup></th>
+      <th>Single-Pass Loss at 250 mJ/cm<sup>2</sup></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fe-EDTA (13% Fe)</td>
+      <td>4.0 &ndash; 6.0</td>
+      <td>&minus;11% to &minus;15%p</td>
+      <td>42% &ndash; 55%</td>
+      <td>76% &ndash; 88%</td>
+    </tr>
+    <tr>
+      <td>Fe-DTPA (6% &ndash; 11% Fe)</td>
+      <td>4.0 &ndash; 6.5</td>
+      <td>&minus;14% to &minus;19%p</td>
+      <td>28% &ndash; 38%</td>
+      <td>54% &ndash; 68%</td>
+    </tr>
+    <tr>
+      <td>o,o-Fe-EDDHA (6% Fe)</td>
+      <td>4.0 &ndash; 9.0</td>
+      <td>&minus;24% to &minus;34%p (Severe UV Shield)</td>
+      <td>14% &ndash; 22%</td>
+      <td>30% &ndash; 44%</td>
+    </tr>
+    <tr>
+      <td>Fe-HEEDTA / Fe-HBED Blends</td>
+      <td>4.0 &ndash; 7.5</td>
+      <td>&minus;16% to &minus;22%p</td>
+      <td>20% &ndash; 30%</td>
+      <td>42% &ndash; 56%</td>
+    </tr>
+  </tbody>
+</table>
+<p>Two critical engineering rules emerge directly from these kinetics. First, although <em>o,o</em>-Fe-EDDHA exhibits higher structural resistance to complete photolysis than Fe-EDTA, its conjugated phenolic rings depress T<sub>10</sub> transmittance nearly twice as severely per micromole—forcing the UV-C reactor to consume 45% to 70% more electrical power to deliver 250 mJ/cm<sup>2</sup>! Therefore, in pH 5.5 to 5.8 rockwool vegetable systems, sodium-free potassium or ammonium Fe-DTPA remains the optimal primary chelate, paired with deterministic post-UV iron compensation in Tank A.</p>
+<p>Second, liberated Fe<sup>2+</sup>/Fe<sup>3+</sup> nucleates directly onto the warm quartz lamp sleeve (<em>Quarzglas-Verockerung</em>), forming a reddish-brown ferric hydroxide and calcium scale film just micrometers thick that can slash sleeve UV transmittance <em>f</em><sub>sleeve</sub> by 40% within 72 hours. Every commercial greenhouse UV-C reactor must therefore integrate an automated mechanical-chemical wiper system—combining PTFE/Viton scraper rings driven every 30 to 60 minutes with an automated weak nitric or citric acid flush cycle (pH 2.2 soak at the end of each daily batch)—alongside a calibrated 254 nm silicon-carbide (SiC) photodiode sensor peering through the entire water gap to modulate flow rate in real time whenever T<sub>10</sub> or lamp output drifts.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. Low-Pressure Amalgam vs. Medium-Pressure UV, Ozone/AOP & Slow Sand Filtration</h2>
+        <p>Selecting the optimal drainwater disinfection technology requires balancing viral security, specific electrical energy consumption (kWh/m<sup>3</sup>), chelate preservation, and rhizosphere microbiome ecology across four commercial platforms:</p>
+<p><strong>1. Low-Pressure High-Output Amalgam UV-C (LP-HO, 253.7 nm monochromatic):</strong> Modern indium-mercury amalgam lamps emit 33% to 38% of input electrical watts directly at the 253.7 nm resonance line—closely matching the 260 nm peak absorption of viral RNA and fungal DNA—with a rated lamp life of 12,000 to 16,000 operating hours (less than 15% end-of-life depreciation). Operating at modest sleeve skin temperatures (40&deg;C to 55&deg;C), LP-HO amalgam reactors minimize thermal calcium scaling and consume only 0.18 to 0.35 kWh/m<sup>3</sup> for 250 mJ/cm<sup>2</sup> when T<sub>10</sub> &ge; 60%, rising to 0.45 to 0.65 kWh/m<sup>3</sup> at T<sub>10</sub> = 45%. For 1.0 to 10.0 ha Venlo complexes, LP-HO amalgam turbulent-baffle trains represent the lowest total-cost-of-ownership benchmark.</p>
+<p><strong>2. Medium-Pressure Polychromatic UV (MP-UV, 200 to 300 nm broadband):</strong> High-intensity medium-pressure mercury arcs pack 2,000 to 7,000 W into a single compact 30 cm quartz tube, making them attractive where machine-room footprint is severely constrained or flow exceeds 30 m<sup>3</sup>/h at T<sub>10</sub> &lt; 40%. Because MP lamps emit across 200 to 240 nm as well as 254 nm, they inflict dual damage on viral capsid proteins and nucleic acids, inhibiting photoreactivation repair. However, electrical-to-germicidal efficiency is only 12% to 16% (0.85 to 1.65 kWh/m<sup>3</sup>), lamp lifetimes are shorter (4,000 to 8,000 hours), sleeve temperatures exceed 200&deg;C (accelerating inorganic scale without continuous flow), and sub-240 nm wavelengths photolyze nitrate (NO<sub>3</sub><sup>&minus;</sup>) into phytotoxic nitrite (NO<sub>2</sub><sup>&minus;</sup>) if flow stagnates—requiring strict minimum-flow interlocks keeping effluent nitrite below 0.15 mg/L.</p>
+<p><strong>3. Ozone &amp; Advanced Oxidation Processes (O<sub>3</sub> / UV-H<sub>2</sub>O<sub>2</sub> AOP):</strong> Venturi injection of 8 to 15 g O<sub>3</sub> per m<sup>3</sup> of drainwater inside pressurized reaction towers maintained at an Oxidation-Reduction Potential (ORP) of 750 to 800 mV for 30 to 45 minutes achieves exceptional double-duty performance: complete 4-log ToBRFV inactivation, oxygenation of drainwater up to 18 to 25 mg/L DO, and oxidative bleaching of humic colorants—actively lifting UVT<sub>254</sub> from 45% back above 85%! The downsides are higher CAPEX (oxygen concentrator, corona-discharge generator, catalytic off-gas destructor), near-100% destruction of all organic Fe and Mn chelates (requiring full micronutrient re-dosing downstream), and worker ozone-exposure safety interlocks (&lt; 0.05 ppm ambient).</p>
+<p><strong>4. Biological Slow Sand Filtration (<em>Langsamsandfilter</em>):</strong> Operating by gravity percolation through a 0.80 to 1.10 m fine quartz sand bed (<em>d</em><sub>10</sub> = 0.15 to 0.30 mm, uniformity coefficient <em>U</em> = <em>d</em><sub>60</sub>/<em>d</em><sub>10</sub> &lt; 3.0) at a Darcy superficial velocity of <em>v</em><sub>f</sub> = 0.10 to 0.25 m/h, slow sand biofilters consume virtually zero electricity (&lt; 0.03 kWh/m<sup>3</sup> pumping head), preserve 100% of Fe-DTPA chelates, and cultivate a biologically active surface <em>Schmutzdecke</em> that eliminates 99.5% of <em>Pythium</em> and <em>Phytophthora</em> zoospores while retaining beneficial antagonistic rhizobacteria (<em>Pseudomonas fluorescens</em>, <em>Bacillus subtilis</em>). However, slow sand filters achieve only 65% to 90% (0.5 to 1.0 log) removal of stable tobamoviruses like ToBRFV. Consequently, leading German organic-integrated and hydroponic Venlo estates deploy a hybrid cascade: slow sand filtration upstream to clarify humic organics and remove oomycetes, followed by a compact LP-HO UV-C polishing stage operating at elevated T<sub>10</sub>.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Hydraulic Buffer Sizing & Mass-Balance Design for a 4.0 ha Venlo Block</h2>
+        <p>A frequent capital-budgeting mistake is sizing the UV-C reactor directly for the instantaneous midday irrigation flow rate. On a clear July afternoon in Bavaria (global solar radiation 850 W/m<sup>2</sup>, daily transpiration 6.2 L&middot;m<sup>&minus;2</sup>&middot;d<sup>&minus;1</sup>, 30% drain fraction), a 4.0 ha Venlo tomato block applies roughly 355 m<sup>3</sup>/d of gross drip solution and generates 106.5 m<sup>3</sup>/d of raw drainwater—but 75% of that drainwater arrives during a compressed 7-hour solar peak at instantaneous surges of 14 to 18 m<sup>3</sup>/h.</p>
+<p>By decoupling drain collection from disinfection via an asymmetric dual-silo architecture—a raw dirty-drain buffer silo (<em>Schmutzdränsilo</em>) upstream and a clean disinfected-drain silo (<em>Reindränsilo</em>) downstream—the UV-C train runs continuously at a steady, optimal hydraulic load across <em>t</em><sub>op</sub> = 18 to 20 h/d:</p>
+<div class="formula-box">Q<sub>UV,design</sub> = [ A<sub>crop</sub> &middot; I<sub>gross,max</sub> &middot; f<sub>drain,max</sub> ] / t<sub>op</sub> = [ 40,000 m<sup>2</sup> &times; 9.0 L/(m<sup>2</sup>&middot;d) &times; 0.32 &times; 10<sup>&minus;3</sup> ] / 19 h = 6.06 m<sup>3</sup>/h</div>
+<p>Decoupling slashes required reactor capacity from 18.0 m<sup>3</sup>/h down to 6.1 m<sup>3</sup>/h—cutting UV chamber CAPEX and peak electrical kVA demand by more than 60% while eliminating start-stop lamp thermal cycling! To prevent untreated drain overflow during three consecutive sunny days or a 12-hour maintenance window, minimum silo active volumes scale at 15 to 20 m<sup>3</sup>/ha for raw drain (60 to 80 m<sup>3</sup> for 4.0 ha) and 20 to 25 m<sup>3</sup>/ha for disinfected drain (80 to 100 m<sup>3</sup> for 4.0 ha), strictly separated by physical air-gap backflow preventers (DIN EN 1717 Category 5) so raw drain can never cross-contaminate the clean manifold.</p>
+<p>Downstream at the A/B/Acid fertigation mixer, automated EC blending mixes disinfected drainwater (typically EC 3.2 to 4.2 dS/m) with pure rainwater (EC &lt; 0.05 dS/m) to hit an intermediate pre-blend EC (e.g., 1.0 to 1.3 dS/m), after which fresh A/B stock concentrates lift total feed EC to the crop target (e.g., 2.8 dS/m). Because UV-C photolysis destroyed fraction <em>X</em><sub>photo</sub> of the iron inside the recycled drain fraction <em>r</em><sub>rec</sub>, Tank A iron concentration must be enriched above standard open-loop Hoagland/Sonneveld recipes by the closed-loop photolysis compensation factor &Phi;<sub>Fe</sub>:</p>
+<div class="formula-box">&Phi;<sub>Fe</sub> = 1 + [ r<sub>rec</sub> &middot; X<sub>photo</sub> / (1 &minus; r<sub>rec</sub> &middot; (1 &minus; f<sub>uptake,Fe</sub>)) ]</div>
+<p>For <em>r</em><sub>rec</sub> = 0.30, single-pass Fe-DTPA photolysis loss <em>X</em><sub>photo</sub> = 0.60 at 250 mJ/cm<sup>2</sup>, and crop root iron uptake fraction <em>f</em><sub>uptake,Fe</sub> = 0.25, &Phi;<sub>Fe</sub> evaluates to 1.23—meaning Tank A Fe-DTPA mass must be increased by +23% (verified bi-weekly via ICP-OES slab-extract lab analysis) to prevent upper-canopy interveinal iron chlorosis.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. Collective Water Associations & German GAK-Rahmenplan 2027–2030 Synergy</h2>
+        <p>Closed-loop on-farm UV-C recirculation achieves maximum thermodynamic and economic resilience when integrated with regional inter-farm raw-water infrastructure. In semi-continental production clusters such as the Nuremberg <em>Knoblauchsland</em> (1,900 ha vegetable triangle between Nuremberg, Fürth, and Erlangen, mean precipitation ~650 mm/a), roof-harvested rainwater covers 68% to 74% of annual Venlo demand, leaving a structural June-to-August deficit that historically strained local shallow groundwater aquifers with rising electrical conductivity and sodium levels.</p>
+<p>Through public-law collective irrigation associations such as the <em>Wasserverband Knoblauchsland KöR</em>, low-salinity surface and canal water (<em>Main-Donau-Kanal</em> / Regnitz system) is centrally abstracted, filtered, and distributed via pressurized underground ring mains to member greenhouse estates, while coordinated groundwater-elevation management (<em>Grundwasseranhebung</em>) stabilizes regional water tables. Because collective association water enters the farm with far lower sodium and bicarbonate loads than private deep-well brines, combining rainwater basins (Vol. 92), association make-up water, and 250 mJ/cm<sup>2</sup> UV-C drain sterilization allows large Bavarian Venlo complexes (30+ ha) to operate at &gt; 97% water-loop closure without triggering sodium bleed-off penalties.</p>
+<p>From an investment-planning perspective, on December 9, 2026, the German Joint Federal-State Planning Committee for Agricultural Structure and Coastal Protection (<em>PLANAK</em> / BMLEH) adopted the new <strong>GAK-Rahmenplan 2027&ndash;2030</strong> backed by approximately 1.039 billion EUR in federal funds for 2027 (819 million EUR regular BMLEH budget plus 170 million EUR Climate and Transformation Fund KTF and 50 million EUR BMUKN). Crucially for commercial horticulture, the 2027&ndash;2030 GAK framework extends federal-state co-financing for <em>überbetriebliche landwirtschaftliche Wasserinfrastrukturen</em> (collective water storage, groundwater recharge, and water-saving inter-farm supply networks) for five years, expands eligibility to medium-sized producer organizations, and underpins the Q1 2027 relaunch of state farm-investment schemes such as Bavaria's <em>BayAFP</em> alongside FNR energy-efficiency grants (noting routine federal treasury disbursement pauses during mid-December to mid-January year-end <em>Bundeskasse</em> closing). Aligning closed-loop UV-C hydraulic retrofits with these water-protection and energy-efficiency frameworks shortens simple payback periods from 4.8 years to under 2.9 years while guaranteeing full WHG, DüV, and GlobalG.A.P. phytosanitary compliance.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Frequently Asked Engineering Questions (FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: What UV-C fluence dose is required to inactivate ToBRFV and Pythium in greenhouse drainwater?</strong><br>While motile Pythium and Phytophthora zoospores are inactivated by 80 to 100 mJ/cm2, stable tobamoviruses such as Tomato Brown Rugose Fruit Virus (ToBRFV) and Cucumber Green Mottle Mosaic Virus (CGMMV) require a validated Reduction Equivalent Dose (RED) of at least 250 mJ/cm2 measured at the lowest seasonal 254 nm UV transmittance (UVT10).</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: Why does UV-C disinfection destroy iron chelates and how should Tank A fertigation be adjusted?</strong><br>Synthetic ferric chelates (Fe-EDTA, Fe-DTPA, Fe-EDDHA) strongly absorb 253.7 nm photons via ligand-to-metal charge transfer, triggering photodecarboxylation that degrades 54% to 68% of Fe-DTPA and up to 85% of Fe-EDTA during a single 250 mJ/cm2 pass while precipitating Fe(OH)3 onto quartz sleeves. Growers should favor Fe-DTPA over UV-blocking Fe-EDDHA at pH 5.5 to 5.8, deploy automated acid-wiper quartz cleaning, and enrich Tank A Fe-DTPA by +20% to +28% based on bi-weekly ICP-OES drain lab tests.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: How do dirty- and clean-drain buffer silos reduce UV-C reactor CAPEX in a Venlo greenhouse?</strong><br>Midday solar transpiration concentrates 75% of daily drainage into 6 to 7 peak hours (14 to 18 m3/h on 4.0 ha). Installing an upstream dirty-drain buffer silo (15 to 20 m3/ha) and downstream disinfected-drain silo (20 to 25 m3/ha) decouples collection from sterilization, allowing a 6.1 m3/h UV-C reactor running 19 hours per day to process the entire daily load—cutting reactor CAPEX and peak kVA electrical demand by over 60%.</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Scientific References & Engineering Standards</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Runia, W. T. (1994). Disinfection of recirculation water from closed cultivation systems with ozone and UV radiation. Acta Horticulturae, 361, 388-400.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., Bontsema, J., & de Koning, A. (2019). Water & Nutrient Management in Closed-Loop Glasshouse Horticulture. Wageningen University & Research (WUR).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Aalbregtse, P., & van Os, E. A. (2022). Validation of UV-C fluence thresholds (250 mJ/cm2) against Tomato Brown Rugose Fruit Virus (ToBRFV) in hydroponic drainwater. WUR Greenhouse Horticulture Report.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Albano, J. P., & Miller, W. B. (2001). Photodegradation of Fe-DTPA and Fe-EDTA in nutrient solutions and ferric hydroxide precipitation kinetics. HortScience, 36(2), 313-316.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DVGW Arbeitsblatt W 294 (2023). UV-Geräte zur Desinfektion in der Wasserversorgung: Anforderungen, Prüfung und biodosimetrische Zertifizierung.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / PLANAK (2026). Rahmenplan der Gemeinschaftsaufgabe Verbesserung der Agrarstruktur und des Küstenschutzes (GAK) 2027-2030 (Beschluss vom 09.12.2026).</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🧪 Interactive Hydroponic A/B Stock Tank & EC Blending Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Compute A/B stock tank injection liters and dissolved fertilizer salt mass to hit target root-zone EC from raw source water.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/fertigation-ec-widget.html" width="380" height="460" loading="lazy" title="🧪 Interactive Hydroponic A/B Stock Tank & EC Blending Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Validated Engineering Monographs, Crop Guides & Simulators</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Explore the governing physical derivations, crop-specific microclimate targets, and full-screen engineering solvers connected to this page:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/article-06-hydroponic-nutrient-formulation.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 06: Hydroponic A/B Nutrient Formulation & Electroneutrality →</a>
+    <a href="/articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 73: Closed-Loop Recirculation & Davies Ion Speciation Physics →</a>
+    <a href="/articles/article-18-recirculating-nutrient-sterilization.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 18: Recirculating Drain UV-C & Ozone Pathogen Disinfection →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Calcium Transport & Blossom-End Rot Prevention Guide →</a>
+    <a href="/crops/greenhouse-cut-flower-rose-microclimate-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌹 Cut-Flower Rose Substrate EC & Recirculation Steering Guide →</a>
+    <a href="/tools/hydroponic-nutrient-solution-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🧪 A/B Tank Hydroponic Nutrient & Ion Balance Calculator →</a>
+    <a href="/tools/soil-matrix-water-potential-matric-suction-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌱 Van Genuchten Substrate Water Potential & Dryback Calculator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Horticultural & CEA Systems Engineer — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Specializing in commercial Venlo greenhouse thermodynamics (DIN V 18599), photobiology (DLI/PPFD), closed-loop fertigation chemistry, and deterministic crop modeling.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

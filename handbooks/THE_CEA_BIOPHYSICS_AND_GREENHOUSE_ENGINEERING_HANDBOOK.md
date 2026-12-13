@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 92 Volumes (276 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 93 Volumes (279 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-12`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-14`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **92 English engineering monographs** (**276 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **93 English engineering monographs** (**279 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -76,6 +76,7 @@ This open-access technical compendium organizes all **92 English engineering mon
 - **Volume 85**: [Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses](#chapter-85-article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo)
 - **Volume 86**: [Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation](#chapter-86-article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo)
 - **Volume 90**: [Venlo Hanging-Gutter Rockwool Water-Content (WC%), Matric Potential & Dry-Back Steering Physics: Hilhorst FDR Sensing, Osmotic Pressure, and 4-Phase Irrigation](#chapter-90-article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering)
+- **Volume 93**: [Venlo Closed-Loop Drainwater UV-C Disinfection Physics, Beer-Lambert UVT254 Attenuation & Iron-Chelate Photolysis](#chapter-93-article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -568,6 +569,14 @@ This open-access technical compendium organizes all **92 English engineering mon
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse hanging-gutter stone-wool slab water-content (WC%), Hilhorst FDR pore-water EC, matric potential, and 4-phase.
 
+## Volume 93: Venlo Closed-Loop Drainwater UV-C Disinfection Physics, Beer-Lambert UVT254 Attenuation & Iron-Chelate Photolysis
+<a id="chapter-93-article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis"></a>
+- **EN Monograph**: [../articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html](../articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html)
+- **DE Edition**: [../articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html](../articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html)
+- **JA Edition**: [../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html](../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html)
+- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Synopsis**: Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.
+
 ---
 
 # Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
@@ -806,7 +815,7 @@ This open-access technical compendium organizes all **92 English engineering mon
 - **DE Edition**: [../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html](../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html)
 - **JA Edition**: [../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html](../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html)
 - **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering monograph on Venlo greenhouse rainwater basin sizing, siphonic roof runoff hydraulics (DIN 1986-100), closed-loop sodium balance, and floating-cover algae control.
+- **Synopsis**: Engineering monograph on Venlo greenhouse rainwater basin sizing, siphonic roof runoff hydraulics (DIN 1986-100), closed-loop sodium balance.
 
 ---
 

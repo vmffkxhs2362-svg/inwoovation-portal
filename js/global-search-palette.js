@@ -18,8 +18,8 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 499 live pages, 43 calculators, 260 global agricultural grants (v7.0), 276 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 499 live pages 43 calculators 260 global agricultural grants v7 0 276 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 502 live pages, 43 calculators, 260 global agricultural grants (v7.0), 279 EN/DE/JA monographs, crop guides, and 40 climate.",
+    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 502 live pages 43 calculators 260 global agricultural grants v7 0 279 en de ja monographs crop gu"
   },
   {
     "title": "CEA &amp; Greenhouse Engineering Articles",
@@ -34,8 +34,8 @@
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 276 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 276 monographs"
+    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 279 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 279 monographs"
   },
   {
     "title": "Gärtnermeister &amp; KTBL Rechner",
@@ -806,12 +806,20 @@
     "tags": "articles article 92 venlo rainwater basin sizing roof runoff sodium balance algae control html venlo rainwater basin sizing sodium kinetics engineering monograph on venlo greenhouse rainwate"
   },
   {
+    "title": "Venlo Drainwater UV-C Disinfection & Fe-Chelate Photolysis",
+    "cat": "article",
+    "url": "articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html",
+    "icon": "📚",
+    "desc": "Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.",
+    "tags": "articles article 93 venlo drainwater uvc disinfection beer lambert iron chelate photolysis html venlo drainwater uv c disinfection fe chelate photolysis engineering guide to venlo closed loo"
+  },
+  {
     "title": "CEA &amp; Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 276 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 276 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "desc": "Multilingual library of 279 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 279 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1550,12 +1558,20 @@
     "tags": "articles de article 92 regenwasserbecken dimensionierung venlo dachabfluss natriumbilanz algenkontrolle html regenwasserbecken im venlo gewächshaus ingenieur fachartikel zur regenwasserbecke"
   },
   {
+    "title": "Venlo-Dränwasser UV-C-Desinfektion & Eisenchelat-Photolyse",
+    "cat": "article",
+    "url": "articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html",
+    "icon": "🇩🇪",
+    "desc": "Ingenieurleitfaden zur geschlossenen Venlo-Dränwasserdesinfektion mit UV-C (250 mJ/cm2 ToBRFV), Beer-Lambert-UVT254, Fe-DTPA-Photolyse und GAK 2027.",
+    "tags": "articles de article 93 draenwasser uvc desinfektion beer lambert eisenchelat photolyse venlo html venlo dränwasser uv c desinfektion eisenchelat photolyse ingenieurleitfaden zur geschlossene"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 92 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 92 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 93 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 93 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2294,12 +2310,20 @@
     "tags": "articles ja article 92 venlo rainwater basin sizing roof runoff sodium balance algae control jp html フェンロ 型温室の雨水貯留池設計 ナトリウム蓄積動力学 藻類制御 フェンロ 型温室の雨水貯留池容量設計 500 3 500 m3 ha din 1986 100 サイフォン屋根排"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (92 論文)",
+    "title": "フェンロー温室 排液UV-C殺菌・鉄キレート光分解工学",
+    "cat": "article",
+    "url": "articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html",
+    "icon": "🇯🇵",
+    "desc": "閉鎖型フェンロー温室における排液UV-C殺菌（ToBRFV対応 250 mJ/cm2）、ランベルト・ベールUVT254透過率、Fe-DTPA光分解と石英スリーブ防汚設計を体系化した技術モノグラフ。",
+    "tags": "articles ja article 93 venlo drainwater uvc disinfection beer lambert iron chelate photolysis jp html フェンロ 温室 排液uv c殺菌 鉄キレ ト光分解工学 閉鎖型フェンロ 温室における排液uv c殺菌 tobrfv対応 250 mj cm2 ランベルト ベ ルuvt254透過"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (93 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 92 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 92 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 92 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 93 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 93 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 93 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -3074,8 +3098,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 92 volumes (276 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 92 volumes 276 en de ja editions 43 live biophysical calculators an"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 93 volumes (279 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 93 volumes 279 en de ja editions 43 live biophysical calculators an"
   },
   {
     "title": "AgriMaster",
@@ -3988,13 +4012,13 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 494 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 497 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (494)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (497)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (282)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (285)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -4008,7 +4032,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (494 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (497 Indexed Pages)</div>
         </div>
       </div>
     `;
