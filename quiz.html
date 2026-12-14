@@ -34,7 +34,7 @@
       "url": "https://inwoovation.com/quiz.html",
       "description": "30-question multi-track horticultural biophysics, German Gärtnermeister (KTBL/DIN), and closed-loop hydrochemistry certification exam.",
       "educationalLevel": "Professional / Advanced",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-14",
       "provider": {
         "@type": "Organization",
         "name": "Inwoovation Lab",
@@ -95,7 +95,7 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
   <script>
-     if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+     if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
     window.dataLayer = window.dataLayer || [];
      function gtag(){dataLayer.push(arguments);}
      gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
@@ -328,12 +328,12 @@
 
   <!-- Site Navigation Bar -->
   <header style="max-width: 1200px; margin: 0 auto; width: 100%; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;">
-    <a href="index.html" style="font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:800; color:#ffffff; text-decoration:none; display:flex; align-items:center; gap:8px;">
+    <a href="/" style="font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:800; color:#ffffff; text-decoration:none; display:flex; align-items:center; gap:8px;">
       🌱 Inwoo<span>vation Lab</span>
       <span style="font-size:0.75rem; background:linear-gradient(135deg,#06b6d4,#10b981); color:#030712; font-weight:800; padding:2px 8px; border-radius:4px;">ACADEMY</span>
     </a>
     <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-      <a href="tools/index.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🛠️ 42 Tools</a>
+      <a href="/tools/" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🛠️ 42 Tools</a>
       <a href="troubleshoot.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🔍 Diagnostic</a>
       <a href="meister.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🇩🇪 Meister Hub</a>
       <a href="quiz.html" style="color:#38bdf8; text-decoration:none; font-size:0.9rem; font-weight:800;">🏆 30-Q Quiz</a>
@@ -446,7 +446,7 @@
           A score of 70% or higher is required to unlock the verifiable certificate. Review our free 42 tools and retake the test!
         </p>
         <div style="display:flex; justify-content:center; gap:12px;">
-          <a href="tools/index.html" class="share-btn" style="background:#0284c7; color:white; text-decoration:none;">🛠️ Review 42 Tools</a>
+          <a href="/tools/" class="share-btn" style="background:#0284c7; color:white; text-decoration:none;">🛠️ Review 42 Tools</a>
           <button class="share-btn btn-download" onclick="resetQuiz()">🔄 Retake Assessment</button>
         </div>
       </div>
@@ -510,8 +510,8 @@
       <p style="color:#94a3b8; font-size:0.92rem; line-height:1.65; margin:0 0 16px 0;">Strengthen weak domains with hands-on greenhouse calculators, German Fachdeutsch audio episodes, 186 downloadable technical handbooks, and 20 symptom protocols:</p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px;">
         <a href="/meister.html" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(245,158,11,0.3); border-radius:10px; color:#fbbf24; text-decoration:none; font-weight:700; font-size:0.88rem;">🇩🇪 Meister Hub (DE/KTBL) →</a>
-        <a href="/handbooks/index.html" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(56,189,248,0.3); border-radius:10px; color:#38bdf8; text-decoration:none; font-weight:700; font-size:0.88rem;">📖 186 Technical Handbooks →</a>
-        <a href="/podcasts/index.html" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(245,158,11,0.3); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:700; font-size:0.88rem;">🎙️ Meisterfunk Audio Study →</a>
+        <a href="/handbooks/" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(56,189,248,0.3); border-radius:10px; color:#38bdf8; text-decoration:none; font-weight:700; font-size:0.88rem;">📖 186 Technical Handbooks →</a>
+        <a href="/podcasts/" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(245,158,11,0.3); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:700; font-size:0.88rem;">🎙️ Meisterfunk Audio Study →</a>
         <a href="/troubleshoot.html" style="display:block; padding:12px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(16,185,129,0.3); border-radius:10px; color:#34d399; text-decoration:none; font-weight:700; font-size:0.88rem;">🔍 20-Protocol Troubleshooter →</a>
       </div>
     </section>
@@ -539,9 +539,9 @@
 
   <footer style="text-align:center; padding:30px 20px; color:#64748b; font-size:0.85rem; border-top:1px solid rgba(255,255,255,0.06); margin-top:auto;">
     © 2026 Inwoovation Engineering Lab (Nürnberg Knoblauchsland &amp; Seoul). 100% Free &amp; Open Source under MIT License.<br>
-    <a href="index.html" style="color:#94a3b8;">Home</a> | <a href="tools/index.html" style="color:#94a3b8;">Tools Suite</a> | <a href="quiz.html" style="color:#38bdf8;">Biophysics Quiz</a> | <a href="privacy-policy.html" style="color:#94a3b8;">Privacy</a>
+    <a href="/" style="color:#94a3b8;">Home</a> | <a href="/tools/" style="color:#94a3b8;">Tools Suite</a> | <a href="quiz.html" style="color:#38bdf8;">Biophysics Quiz</a> | <a href="privacy-policy.html" style="color:#94a3b8;">Privacy</a>
       <div class="inw-trust-links" style="margin-top:16px; padding-top:14px; border-top:1px solid rgba(148,163,184,0.16); display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:16px; font-size:0.84rem; color:#94a3b8;">
-      <a href="/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
+      <a href="/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
       <a href="/about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
       <a href="/contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
       <a href="/privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>

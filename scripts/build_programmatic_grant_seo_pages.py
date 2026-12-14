@@ -42,10 +42,19 @@ HANGUL_RE = re.compile(r"[가-힣]+")
 DOLLAR_AMOUNT_RE = re.compile(r"\$(\d)")
 
 BOT_GUARD_JS = (
-    "if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) "
-    "|| location.hostname === 'localhost' || location.hostname === '127.0.0.1' "
-    "|| (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) "
-    "{ window['ga-disable-G-V4RYJBMEDE'] = true; }"
+    "if ((function(){try{"
+    "if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)"
+    "||location.hostname==='localhost'||location.hostname==='127.0.0.1'"
+    "||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000"
+    "||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)"
+    "||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)"
+    "||(/Chrome\\//i.test(navigator.userAgent)&&!window.chrome)"
+    "||(!navigator.languages||navigator.languages.length===0))return true;"
+    "if(/X11;\\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){"
+    "var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');"
+    "if(g){var d=g.getExtension('WEBGL_debug_renderer_info');"
+    "if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}"
+    "}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }"
 )
 
 CONSENT_JS = (

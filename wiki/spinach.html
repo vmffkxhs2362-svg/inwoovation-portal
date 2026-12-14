@@ -26,7 +26,7 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
     <script>
-       if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+       if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
     window.dataLayer = window.dataLayer || [];
        function gtag(){dataLayer.push(arguments);}
        gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
@@ -364,7 +364,7 @@
         "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=800&q=80"
       ],
       "datePublished": "2026-08-05",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-14",
       "author": {
         "@type": "Person",
         "name": "Inwoo Hwang",
@@ -450,7 +450,7 @@
         <div style="display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap;">
             <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
             <a href="/" style="color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; border: 1px solid var(--border); padding: 0.35rem 0.75rem; border-radius: 8px;">← Inwoovation Portal</a>
-            <a href="index.html" class="logo">🌍 Agri<span>Atlas</span> Wiki</a>
+            <a href="/wiki/" class="logo">🌍 Agri<span>Atlas</span> Wiki</a>
             <a href="research.html" style="color: var(--primary); font-weight: 700; text-decoration: none; font-size: 0.95rem; background: rgba(56, 189, 248, 0.1); padding: 0.4rem 0.9rem; border-radius: 20px; border: 1px solid rgba(56, 189, 248, 0.3); display: flex; align-items: center; gap: 0.4rem;">🔬 <span>Scientific Research</span></a>
         </div>
         
@@ -470,9 +470,9 @@
             <a href="/" class="nav-link">🏠 Inwoovation Hub Home</a>
             <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" class="nav-link">🌡️ VPD &amp; Psychrometric Engine</a>
             <a href="/tools/greenhouse-heating-load-thermal-screen-calculator.html" class="nav-link">🔥 DIN V 18599 Heat Load</a>
-            <a href="/crops/index.html" class="nav-link">🌱 Crop Steering Guides</a>
-            <a href="/handbooks/index.html" class="nav-link">📘 Master Engineering Handbook</a>
-            <a href="/benchmarks/index.html" class="nav-link">⚖️ Hardware Benchmarks</a>
+            <a href="/crops/" class="nav-link">🌱 Crop Steering Guides</a>
+            <a href="/handbooks/" class="nav-link">📘 Master Engineering Handbook</a>
+            <a href="/benchmarks/" class="nav-link">⚖️ Hardware Benchmarks</a>
             <a href="/troubleshoot.html" class="nav-link">🩺 Symptom Diagnostics</a>
             <a href="/directory.html" class="nav-link">🗂️ Full Portal Directory</a>
         </div>
@@ -509,7 +509,7 @@
         
         <div class="breadcrumb">
             <a href="https://inwoovation.com/" style="color: var(--primary); text-decoration: none;">Inwoovation</a>
-            <span>/</span> <a href="index.html" style="color: var(--primary); text-decoration: none;">AgriAtlas Wiki</a> 
+            <span>/</span> <a href="/wiki/" style="color: var(--primary); text-decoration: none;">AgriAtlas Wiki</a> 
             <span>/</span> <span style="color: var(--text-muted);">Spinach (Spinacia oleracea)</span>
         </div>
         
@@ -686,9 +686,9 @@
             <div style="display: flex; gap: 0.85rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.8rem;">
                 <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display: inline-block; background: var(--primary); color: #0f172a; font-weight: bold; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">🌡️ Run VPD Engine</a>
                 <a href="/tools/greenhouse-heating-load-thermal-screen-calculator.html" style="display: inline-block; background: transparent; border: 2px solid var(--accent-green); color: var(--accent-green); font-weight: bold; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">🔥 Calculate Heat Load</a>
-                <a href="/crops/index.html" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">🌱 Crop Steering Guides</a>
-                <a href="/handbooks/index.html" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">📘 Master Handbook</a>
-                <a href="/benchmarks/index.html" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">⚖️ Benchmarks</a>
+                <a href="/crops/" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">🌱 Crop Steering Guides</a>
+                <a href="/handbooks/" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">📘 Master Handbook</a>
+                <a href="/benchmarks/" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">⚖️ Benchmarks</a>
                 <a href="/troubleshoot.html" style="display: inline-block; background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #f8fafc; font-weight: 600; padding: 0.85rem 1.4rem; border-radius: 8px; text-decoration: none; font-size: 0.96rem;">🩺 Diagnostics</a>
             </div>
             <div id="live-biophysics-widget" style="max-width: 760px; margin: 0 auto; text-align: left;">
@@ -706,9 +706,9 @@
             <div style="display: flex; flex-direction: column; gap: 0.4rem;">
                 <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="color: #e2e8f0; text-decoration: none;">🌡️ VPD &amp; Psychrometric Engine →</a>
                 <a href="/tools/greenhouse-heating-load-thermal-screen-calculator.html" style="color: #e2e8f0; text-decoration: none;">🔥 DIN V 18599 Heat Load →</a>
-                <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">🌱 Crop Steering Guides →</a>
-                <a href="/benchmarks/index.html" style="color: #e2e8f0; text-decoration: none;">⚖️ Hardware Benchmarks →</a>
-                <a href="/handbooks/index.html" style="color: #e2e8f0; text-decoration: none;">📘 Master Engineering Handbook →</a>
+                <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">🌱 Crop Steering Guides →</a>
+                <a href="/benchmarks/" style="color: #e2e8f0; text-decoration: none;">⚖️ Hardware Benchmarks →</a>
+                <a href="/handbooks/" style="color: #e2e8f0; text-decoration: none;">📘 Master Engineering Handbook →</a>
             </div>
         </div>
     
@@ -762,7 +762,7 @@
 <!-- INW-TSUKUBA-FUNNEL-END -->
 
 <footer style="margin-top: 4rem; padding: 2rem 1rem; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 0.85rem;">
-    <p>© 2026 Inwoovation Lab (Inwoo Hwang — Horticultural &amp; CEA Systems Engineer). AgriAtlas Wiki. All rights reserved. | <a href="/directory.html" style="color: var(--primary); text-decoration: none; font-weight: 700;">Directory</a> | <a href="/tools/index.html" style="color: var(--primary); text-decoration: none;">42 Calculators</a> | <a href="/handbooks/index.html" style="color: var(--primary); text-decoration: none;">Handbook</a> | <a href="/podcasts/" style="color: var(--primary); text-decoration: none;">Podcasts</a> | <a href="/privacy-policy.html" style="color: var(--primary); text-decoration: none;">Privacy Policy</a> | <a href="/terms-of-service.html" style="color: var(--primary); text-decoration: none;">Terms of Service</a> | <a href="/about.html" style="color: var(--primary); text-decoration: none;">About</a> | <a href="/contact.html" style="color: var(--primary); text-decoration: none;">Contact</a> | <a href="https://forms.gle/SC3ehhA4r6sPEZxV7" target="_blank" style="color: var(--primary); font-weight: 700; text-decoration: none;">Send Feedback 📩</a></p>
+    <p>© 2026 Inwoovation Lab (Inwoo Hwang — Horticultural &amp; CEA Systems Engineer). AgriAtlas Wiki. All rights reserved. | <a href="/directory.html" style="color: var(--primary); text-decoration: none; font-weight: 700;">Directory</a> | <a href="/tools/" style="color: var(--primary); text-decoration: none;">42 Calculators</a> | <a href="/handbooks/" style="color: var(--primary); text-decoration: none;">Handbook</a> | <a href="/podcasts/" style="color: var(--primary); text-decoration: none;">Podcasts</a> | <a href="/privacy-policy.html" style="color: var(--primary); text-decoration: none;">Privacy Policy</a> | <a href="/terms-of-service.html" style="color: var(--primary); text-decoration: none;">Terms of Service</a> | <a href="/about.html" style="color: var(--primary); text-decoration: none;">About</a> | <a href="/contact.html" style="color: var(--primary); text-decoration: none;">Contact</a> | <a href="https://forms.gle/SC3ehhA4r6sPEZxV7" target="_blank" style="color: var(--primary); font-weight: 700; text-decoration: none;">Send Feedback 📩</a></p>
 </footer>
 
 <!-- Floating Feedback Button (FAB) -->

@@ -64,7 +64,7 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
   <script>
-     if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+     if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
     window.dataLayer = window.dataLayer || [];
      function gtag(){dataLayer.push(arguments);}
      gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
@@ -178,12 +178,12 @@
 <body>
   <div class="container">
     <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin:20px 0;">
-      <a href="../index.html" style="color:#38bdf8; text-decoration:none; font-weight:700;">← Return to Inwoovation Lab Home</a>
+      <a href="/" style="color:#38bdf8; text-decoration:none; font-weight:700;">← Return to Inwoovation Lab Home</a>
       <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-        <a href="../tools/index.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🛠️ Full 42-Calculator Suite</a>
+        <a href="/tools/" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🛠️ Full 42-Calculator Suite</a>
         <a href="../guides.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">📚 279 Multilingual Monographs</a>
-        <a href="../handbooks/index.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">📖 Compendium</a>
-        <a href="../suite/index.html" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🚀 OpenCEA Launcher</a>
+        <a href="/handbooks/" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">📖 Compendium</a>
+        <a href="/suite/" style="color:#94a3b8; text-decoration:none; font-size:0.9rem; font-weight:600;">🚀 OpenCEA Launcher</a>
         <button class="nav-search-trigger" onclick="window.InwooPalette.open()"><span>🔍 Spotlight Search</span> <kbd>Ctrl+K</kbd></button>
       </div>
     </div>
@@ -382,7 +382,7 @@
           Each widget automatically adapts to mobile viewports down to <code>300px</code> width. When embedding inside fluid Markdown columns (WordPress, Ghost, Notion, or Hugo/Jekyll static sites), set <code>width="100%"</code> with <code>style="max-width:360px; border-radius:16px;"</code> and <code>loading="lazy"</code> to preserve Core Web Vitals (LCP &amp; CLS = 0.00).
         </p>
         <p style="margin-bottom:24px;">
-          <strong>⚖️ Open-Source Widget License &amp; Fair Use:</strong> Inwoovation Lab widgets are 100% free for educational, commercial farm, extension service, and editorial use. Attribution back to <a href="https://inwoovation.com/" style="color:#38bdf8;">inwoovation.com</a> is included in the compact widget footer. Need offline desktop workflows or the full 42-engine portal launcher? Explore the <a href="../suite/index.html" style="color:#38bdf8;">OpenCEA Command Launcher</a> and the <a href="../handbooks/index.html" style="color:#38bdf8;">CEA Biophysics Compendium</a>. For custom OEM partnerships, visit <a href="../contact.html" style="color:#38bdf8;">Contact &amp; Engineering Inquiries</a>.
+          <strong>⚖️ Open-Source Widget License &amp; Fair Use:</strong> Inwoovation Lab widgets are 100% free for educational, commercial farm, extension service, and editorial use. Attribution back to <a href="https://inwoovation.com/" style="color:#38bdf8;">inwoovation.com</a> is included in the compact widget footer. Need offline desktop workflows or the full 42-engine portal launcher? Explore the <a href="/suite/" style="color:#38bdf8;">OpenCEA Command Launcher</a> and the <a href="/handbooks/" style="color:#38bdf8;">CEA Biophysics Compendium</a>. For custom OEM partnerships, visit <a href="../contact.html" style="color:#38bdf8;">Contact &amp; Engineering Inquiries</a>.
         </p>
 
         <h3>4. Frequently Asked Integration Questions (FAQ)</h3>
@@ -404,11 +404,11 @@
 
       <footer style="margin-top:48px; padding-top:24px; border-top:1px solid rgba(148,163,184,0.18); text-align:center; color:#64748b; font-size:0.85rem;">
         <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:18px; margin-bottom:10px;">
-          <a href="../index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
-          <a href="../tools/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">42 Calculators</a>
+          <a href="/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
+          <a href="/tools/" style="color:#94a3b8; text-decoration:none; font-weight:600;">42 Calculators</a>
           <a href="../guides.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">279 Monographs</a>
-          <a href="../handbooks/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Handbook</a>
-          <a href="../suite/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">OpenCEA Launcher</a>
+          <a href="/handbooks/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Handbook</a>
+          <a href="/suite/" style="color:#94a3b8; text-decoration:none; font-weight:600;">OpenCEA Launcher</a>
           <a href="../about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
           <a href="../contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
           <a href="../privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>

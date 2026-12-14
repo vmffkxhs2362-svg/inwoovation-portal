@@ -25,7 +25,7 @@
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
 <script>
-   if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+   if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
     window.dataLayer = window.dataLayer || [];
    function gtag(){dataLayer.push(arguments);}
    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
@@ -118,7 +118,7 @@
 <main class="container">
 <header>
 <div class="header-top-bar" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.8rem;">
-<div class="badge" id="header-badge">Last Updated: November 26, 2026</div>
+<div class="badge" id="header-badge">Last Updated: December 14, 2026</div>
 <div style="display: flex; gap: 0.5rem; align-items: center;">
     <button class="lang-btn" id="btn-farm-profile" onclick="toggleFarmProfileDrawer()" style="border-color: var(--primary); color: var(--primary); display: inline-flex; align-items: center; gap: 0.3rem; font-weight: 600; padding: 0.4rem 0.8rem; border-radius: 10px; cursor: pointer; background: transparent; border: 1px solid;">
         📋 <span>My Farm</span>
@@ -130,13 +130,13 @@
 <button type="button" class="nav-search-trigger" onclick="window.InwooPalette && window.InwooPalette.open()" title="Open Spotlight Search (Ctrl+K)" style="background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); color: #e2e8f0; border-radius: 100px; padding: 0.4rem 0.85rem; cursor: pointer; font-weight: 700; font-size: 0.82rem;">🔍 Search <kbd>Ctrl+K</kbd></button>
 </div>
 </div>
-<div id="header-title" onclick="location.href='index.html'" style="cursor: pointer; font-size: 2em; font-weight: bold; margin: 0.67em 0;">Smart Farm Engineering Lab</div>
+<div id="header-title" onclick="location.href='/smartfarm/'" style="cursor: pointer; font-size: 2em; font-weight: bold; margin: 0.67em 0;">Smart Farm Engineering Lab</div>
 <p id="header-desc">High-precision online engineering simulation & modeling suite for modern greenhouse designers, growers, and agricultural engineers.</p>
 </header>
 
 <div class="tabs-container">
 <div class="tabs">
-<a class="tab-btn" href="index.html">🏠 Dashboard Home</a>
+<a class="tab-btn" href="/smartfarm/">🏠 Dashboard Home</a>
 <a class="tab-btn" href="vpd.html">VPD Calculator</a>
 <a class="tab-btn" href="dli_calculator.html">💡 DLI ROI</a>
 <a class="tab-btn active" href="co2_calculator.html">🧪 CO2 Sizer</a>
@@ -388,20 +388,20 @@ Targeting 1200 ppm CO2 under 0.75 ACH air exchange provides optimal carbon satur
   <div style="display: flex; flex-wrap: wrap; gap: 10px;">
     <a href="/tools/greenhouse-co2-enrichment-optimizer.html" style="background: linear-gradient(135deg, #38bdf8, #10b981); color: #020617; font-weight: 800; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-size: 0.9rem;">💨 Launch v2026 CO2 Enrichment &amp; Ventilation Loss Model →</a>
     <a href="/tools/crop-yield-biomass-dli-forecaster.html" style="background: rgba(30, 41, 59, 0.9); color: #f8fafc; border: 1px solid rgba(56, 189, 248, 0.35); font-weight: 700; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-size: 0.9rem;">🌾 Crop Yield & Assimilation Forecaster →</a>
-    <a href="/crops/index.html" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">🌱 Crops Hub</a>
-    <a href="/wiki/index.html" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">🧬 AgriAtlas Wiki</a>
-    <a href="/handbooks/index.html" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">📘 Master Handbook</a>
-    <a href="/suite/index.html" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">⚡ OpenCEA Suite</a>
+    <a href="/crops/" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">🌱 Crops Hub</a>
+    <a href="/wiki/" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">🧬 AgriAtlas Wiki</a>
+    <a href="/handbooks/" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">📘 Master Handbook</a>
+    <a href="/suite/" style="background: rgba(30, 41, 59, 0.8); color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.14); font-weight: 600; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem;">⚡ OpenCEA Suite</a>
   </div>
 </section>
 <!-- INW-SMARTFARM-V2026-BRIDGE-END -->
 <footer>
 <div style="display: flex; justify-content: center; gap: 1.25rem; margin-bottom: 0.8rem; flex-wrap: wrap; font-size: 0.9rem;">
-<a href="/index.html" style="color: var(--text-gray); text-decoration: none; font-weight: 700;">🏠 Portal Home</a>
-<a href="index.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">🌐 SmartFarm Hub</a>
-<a href="/tools/index.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">⚡ 42 Simulators</a>
-<a href="/handbooks/index.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">📘 Handbook</a>
-<a href="/wiki/index.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">🧬 Wiki</a>
+<a href="/" style="color: var(--text-gray); text-decoration: none; font-weight: 700;">🏠 Portal Home</a>
+<a href="/smartfarm/" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">🌐 SmartFarm Hub</a>
+<a href="/tools/" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">⚡ 42 Simulators</a>
+<a href="/handbooks/" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">📘 Handbook</a>
+<a href="/wiki/" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">🧬 Wiki</a>
 <a href="/directory.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">🗂️ Directory</a>
 <a href="/about.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">About</a>
 <a href="/contact.html" style="color: var(--text-gray); text-decoration: none; font-weight: 600;">Contact</a>

@@ -134,7 +134,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-01-vpd-master-class.html](../articles/article-01-vpd-master-class.html)
 - **DE Edition**: [../articles/de/article-01-vpd-meisterklasse.html](../articles/de/article-01-vpd-meisterklasse.html)
 - **JA Edition**: [../articles/ja/article-01-vpd-masterclass-jp.html](../articles/ja/article-01-vpd-masterclass-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Mastering VPD (kPa) computation over relative humidity (RH%) to eliminate crop stress, balance stomatal conductance, and drive transpirational xylem flow.
 
 ## Volume 04: Greenhouse Envelope Peak Heat Loss Coefficients (U-Values) & Thermodynamic Thermal Screen Modeling
@@ -142,7 +142,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-04-greenhouse-heating-loss.html](../articles/article-04-greenhouse-heating-loss.html)
 - **DE Edition**: [../articles/de/article-04-gewaechshaus-waermeverlust-u-wert-energieschirme.html](../articles/de/article-04-gewaechshaus-waermeverlust-u-wert-energieschirme.html)
 - **JA Edition**: [../articles/ja/article-04-greenhouse-heat-loss-u-value-thermal-screen-design.html](../articles/ja/article-04-greenhouse-heat-loss-u-value-thermal-screen-design.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering greenhouse heating loads using Q = U·A·ΔT heat transfer dynamics, cover glazing U-values, wind infiltration friction, and multilayer.
 
 ## Volume 05: Hourly Penman-Monteith Evapotranspiration (ET0) Modeling & Stomatal Resistance Kinetics
@@ -150,15 +150,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-05-penman-monteith-transpiration.html](../articles/article-05-penman-monteith-transpiration.html)
 - **DE Edition**: [../articles/de/article-05-penman-monteith-transpiration-automatisierung-ram-priva.html](../articles/de/article-05-penman-monteith-transpiration-automatisierung-ram-priva.html)
 - **JA Edition**: [../articles/ja/article-05-penman-monteith-transpiration-vpd-environmental-control.html](../articles/ja/article-05-penman-monteith-transpiration-vpd-environmental-control.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Mathematical implementation of the FAO-56 Penman-Monteith equation for commercial greenhouse irrigation steering, canopy energy balance, and solar.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Mathematical implementation of the FAO-56 Penman-Monteith equation for commercial greenhouse irrigation steering, canopy energy balance, and solar radiation.
 
 ## Volume 10: Commercial Vertical Farming HVAC Sizing: Dehumidification Latent Loads & Microclimate Fluid Dynamics
 <a id="chapter-10-article-10-vertical-farm-hvac-design"></a>
 - **EN Monograph**: [../articles/article-10-vertical-farm-hvac-design.html](../articles/article-10-vertical-farm-hvac-design.html)
 - **DE Edition**: [../articles/de/article-10-vertikale-landwirtschaft-hlk-entfeuchtung-psychrometrie.html](../articles/de/article-10-vertikale-landwirtschaft-hlk-entfeuchtung-psychrometrie.html)
 - **JA Edition**: [../articles/ja/article-10-vertical-farm-hvac-design-jp.html](../articles/ja/article-10-vertical-farm-hvac-design-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: HVAC and psychrometric dehumidification engineering for commercial indoor vertical farms: calculating sensible vs latent cooling loads, airflow.
 
 ## Volume 11: High-Wire Strawberry Greenhouse Microclimate: Flower Bud Differentiation & Diurnal Temperature Integration
@@ -166,7 +166,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-11-strawberry-greenhouse-climate.html](../articles/article-11-strawberry-greenhouse-climate.html)
 - **DE Edition**: [../articles/de/article-11-erdbeeranbau-unterglas-blueteninduktion-dif-klimafuehrung.html](../articles/de/article-11-erdbeeranbau-unterglas-blueteninduktion-dif-klimafuehrung.html)
 - **JA Edition**: [../articles/ja/article-11-strawberry-high-bench-flower-bud-differentiation-dif-crown-heating-jp.html](../articles/ja/article-11-strawberry-high-bench-flower-bud-differentiation-dif-crown-heating-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Precision microclimate management for day-neutral and short-day greenhouse strawberries: chilling hour accumulation, flower bud initiation, and diurnal.
 
 ## Volume 18: Closed-Loop Hydroponic Drain Water Disinfection: UV-C, Ozone, Heat & Ultrafiltration
@@ -174,15 +174,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-18-recirculating-nutrient-sterilization.html](../articles/article-18-recirculating-nutrient-sterilization.html)
 - **DE Edition**: [../articles/de/article-18-rezirkulierende-naehrloesungsentkeimung-uv-c-ozon-ultrafiltration-chelat.html](../articles/de/article-18-rezirkulierende-naehrloesungsentkeimung-uv-c-ozon-ultrafiltration-chelat.html)
 - **JA Edition**: [../articles/ja/article-18-recirculating-nutrient-sterilization-uvc-ozone-uf-jp.html](../articles/ja/article-18-recirculating-nutrient-sterilization-uvc-ozone-uf-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering recirculating hydroponic drain water disinfection: UV-C irradiance dosage (mJ/cm2), ozone oxidation redox potential (ORP), and automated climate.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering recirculating hydroponic drain water disinfection: UV-C irradiance dosage (mJ/cm2), ozone oxidation redox potential (ORP), and biofilm control.
 
 ## Volume 26: Greenhouse Heating Load Modeling & Thermal Screen Dynamics under DIN V 18599 Standards
 <a id="chapter-26-article-26-greenhouse-heating-load-din-v-18599"></a>
 - **EN Monograph**: [../articles/article-26-greenhouse-heating-load-din-v-18599.html](../articles/article-26-greenhouse-heating-load-din-v-18599.html)
 - **DE Edition**: [../articles/de/article-26-gewaechshaus-heizlast-din-v-18599.html](../articles/de/article-26-gewaechshaus-heizlast-din-v-18599.html)
 - **JA Edition**: [../articles/ja/article-26-greenhouse-heating-load-din-v-18599-jp.html](../articles/ja/article-26-greenhouse-heating-load-din-v-18599-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Comprehensive engineering analysis of peak heat transmission, thermal screen radiative resistance, and pipe rail hydraulics in commercial Venlo.
 
 ## Volume 29: Hourly Penman-Monteith Evapotranspiration Modeling & Stomatal Resistance Dynamics
@@ -190,15 +190,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-29-hourly-penman-monteith-evapotranspiration.html](../articles/article-29-hourly-penman-monteith-evapotranspiration.html)
 - **DE Edition**: [../articles/de/article-29-stundengenaue-penman-monteith-evapotranspiration.html](../articles/de/article-29-stundengenaue-penman-monteith-evapotranspiration.html)
 - **JA Edition**: [../articles/ja/article-29-hourly-penman-monteith-evapotranspiration-jp.html](../articles/ja/article-29-hourly-penman-monteith-evapotranspiration-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering analysis of hourly crop evapotranspiration (ETc), stomatal resistance (rs), aerodynamic boundary layer resistance (ra), and precision.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering analysis of hourly crop evapotranspiration (ETc), stomatal resistance (rs), aerodynamic boundary layer resistance (ra), and irrigation control.
 
 ## Volume 31: High-Pressure (70 bar) Fogging Physics & Sauter Droplet Evaporative Cooling
 <a id="chapter-31-article-31-high-pressure-fogging-droplet-physics"></a>
 - **EN Monograph**: [../articles/article-31-high-pressure-fogging-droplet-physics.html](../articles/article-31-high-pressure-fogging-droplet-physics.html)
 - **DE Edition**: [../articles/de/article-31-hochdruck-nebel-tropfenphysik.html](../articles/de/article-31-hochdruck-nebel-tropfenphysik.html)
 - **JA Edition**: [../articles/ja/article-31-high-pressure-fogging-droplet-physics-jp.html](../articles/ja/article-31-high-pressure-fogging-droplet-physics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial engineering analysis of 70 bar high-pressure fogging, Sauter Mean Diameter (D32 < 10µm), flash evaporative cooling, and VPD.
 
 ## Volume 35: Computational Fluid Dynamics (CFD) of Horizontal Air Flow (HAF) Fans
@@ -206,7 +206,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-35-greenhouse-haf-fan-cfd-modeling.html](../articles/article-35-greenhouse-haf-fan-cfd-modeling.html)
 - **DE Edition**: [../articles/de/article-35-gewaechshaus-haf-ventilatoren-cfd.html](../articles/de/article-35-gewaechshaus-haf-ventilatoren-cfd.html)
 - **JA Edition**: [../articles/ja/article-35-greenhouse-haf-fan-cfd-modeling-jp.html](../articles/ja/article-35-greenhouse-haf-fan-cfd-modeling-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial CFD modeling of Horizontal Air Flow (HAF) fan spacing, jet velocity decay, Bernoulli air entrainment, and canopy boundary layer.
 
 ## Volume 61: Dynamic Thermal Screen Gap Control, Evaporative Transpiration Latent Heat & Psychrometric Energy Optimization in Semi-Closed Venlo Greenhouses
@@ -214,7 +214,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html](../articles/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy.html)
 - **DE Edition**: [../articles/de/article-61-energieschirm-spaltoeffnung-transpiration-latente-waerme-kaltluftabfall.html](../articles/de/article-61-energieschirm-spaltoeffnung-transpiration-latente-waerme-kaltluftabfall.html)
 - **JA Edition**: [../articles/ja/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy-jp.html](../articles/ja/article-61-thermal-screen-gap-transpiration-latent-heat-greenhouse-energy-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Thermodynamic modeling of thermal screen gaps, Rayleigh-Bénard downdrafts, crop latent heat transpiration, and heat-pump dehumidification in greenhouses.
 
 ## Volume 69: Biomass-Fired CHP District Energy Integration in Venlo Greenhouses: High-Temperature Flue Gas Cleaning, Substrate Heating, and Cross-Sector Municipal Heat Sharing
@@ -222,7 +222,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse.html](../articles/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse.html)
 - **DE Edition**: [../articles/de/article-69-biomasse-bhkw-rauchgasreinigung-scr-fernwaerme-gewaechshaus.html](../articles/de/article-69-biomasse-bhkw-rauchgasreinigung-scr-fernwaerme-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse-jp.html](../articles/ja/article-69-biomass-chp-flue-gas-scr-district-heating-greenhouse-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering whitepaper on biomass-fired CHP in Venlo greenhouses: fluidized bed combustion, catalytic SCR DeNOx flue-gas cleaning, and district heat.
 
 ## Volume 71: Horizontal Air Flow (HAF) Aerodynamics & Boundary Layer Decoupling in Venlo Greenhouses: Microclimate Stratification, Sherwood Mass Transfer Kinetics, and Heat Recovery Dehumidification
@@ -230,7 +230,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html](../articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html)
 - **DE Edition**: [../articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html](../articles/de/article-71-horizontallueftung-haf-grenzschicht-mikroklima-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html](../articles/ja/article-71-haf-fan-microclimate-boundary-layer-dynamics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): leaf boundary-layer resistance, Sherwood mass transfer, and heat-pump dehumidifiers.
 
 ## Volume 72: Thermodynamic Optimization of Semi-Closed Venlo Greenhouses: High-Pressure Fogging, Active Mechanical Dehumidification, and Latent Heat Recovery
@@ -238,7 +238,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html](../articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html)
 - **DE Edition**: [../articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html](../articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html)
 - **JA Edition**: [../articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html](../articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on semi-closed Venlo greenhouses: overpressure air ducts, Mollier h-x psychrometric latent heat recovery, and 70-bar adiabatic fog.
 
 ## Volume 74: Semi-Closed Greenhouse Corridor Air Treatment Units (ATU): Positive-Pressure Insect Exclusion (+20~25 Pa), Mollier Enthalpy Balancing, and 1-Click VenloCAD 3D Integration
@@ -246,7 +246,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration.html](../articles/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration.html)
 - **DE Edition**: [../articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html](../articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html)
 - **JA Edition**: [../articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html](../articles/ja/article-74-semi-closed-greenhouse-atu-mollier-venlocad-integration-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on semi-closed greenhouse corridor Air Treatment Units (ATU): +20–25 Pa insect exclusion, Mollier enthalpy balance, and VenloCAD 3D.
 
 ## Volume 76: High-Tech Venlo Greenhouse Climate Engineering & Biocontrol Cybernetics in Knoblauchsland
@@ -254,7 +254,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd.html](../articles/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd.html)
 - **DE Edition**: [../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html](../articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html)
 - **JA Edition**: [../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html](../articles/ja/article-76-knoblauchsland-greenhouse-climate-vpd-biocontrol-oecd-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Nuremberg Knoblauchsland Venlo greenhouses: double-AR diffuse glass (96.2% PAR, 25% haze), 35/30 C hydronics, VPD IPM, and OECD.
 
 ## Volume 80: Venlo Greenhouse Gutter Snow-Melt Hydronics, DIN EN 13031-1 Asymmetric Drift Physics & Predictive Thermal Screen Retraction
@@ -262,7 +262,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control.html](../articles/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control.html)
 - **DE Edition**: [../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html](../articles/de/article-80-rinnenheizung-schneelastabtauung-din-en-13031-energieschirm-notoeffnung.html)
 - **JA Edition**: [../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html](../articles/ja/article-80-venlo-gutter-snow-melt-hydronics-en13031-screen-retraction-control-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Quantitative engineering guide to Venlo greenhouse under-gutter snow-melt hydronics (Rinnenheizung), DIN EN 13031-1 valley drift loads, enthalpy of fusion.
 
 ## Volume 87: Venlo Glasshouse Roof Condensation Physics: Anti-Drip Hydrophilic Film Optics, PAR Transmission Attenuation, and Gutter Condensate Mass-Enthalpy Recovery
@@ -270,7 +270,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics.html](../articles/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-physics.html)
 - **DE Edition**: [../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html](../articles/de/article-87-venlo-dachkondensation-antitropf-lichttransmission-kondensatrueckgewinnung.html)
 - **JA Edition**: [../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html](../articles/ja/article-87-venlo-roof-condensation-anti-drip-light-transmission-gutter-recovery-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse roof condensation: dropwise vs. filmwise contact angle optics, 8-14% PAR light loss, Nusselt condensate runoff.
 
 ## Volume 88: Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control
@@ -278,7 +278,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html](../articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html)
 - **DE Edition**: [../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html](../articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html)
 - **JA Edition**: [../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html](../articles/ja/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs.
 
 ## Volume 89: Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics
@@ -286,7 +286,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics.html](../articles/article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics.html)
 - **DE Edition**: [../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html](../articles/de/article-89-venlo-schienenheizung-wachstumsrohr-strahlungs-konvektions-taupunkt-physik.html)
 - **JA Edition**: [../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html](../articles/ja/article-89-venlo-rail-growth-pipe-radiative-convective-dewpoint-physics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on commercial Venlo greenhouse hydronic rail pipes (51 mm) vs.
 
 ## Volume 91: Venlo Greenhouse Active Dehumidification & Latent Heat Recovery Physics: Mollier Enthalpy Loops, R290 Heat-Pump SMER, Spark-Spread Economics, and 2027 Policy Gates
@@ -294,7 +294,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland.html](../articles/article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland.html)
 - **DE Edition**: [../articles/de/article-91-entfeuchtung-waermerueckgewinnung-venlo-gewaechshaus-enthalpie-waermepumpe-knoblauchsland.html](../articles/de/article-91-entfeuchtung-waermerueckgewinnung-venlo-gewaechshaus-enthalpie-waermepumpe-knoblauchsland.html)
 - **JA Edition**: [../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html](../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse active dehumidification, latent heat recovery (0.683 kWh/kg), R290 heat-pump SMER, spark-spread ROI, and VPD control.
 
 ---
@@ -306,7 +306,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-02-dli-vertical-farming.html](../articles/article-02-dli-vertical-farming.html)
 - **DE Edition**: [../articles/de/article-02-dli-tageslichtintegral-vertikale-landwirtschaft-led-roi.html](../articles/de/article-02-dli-tageslichtintegral-vertikale-landwirtschaft-led-roi.html)
 - **JA Edition**: [../articles/ja/article-02-dli-vertical-farming-led-photobiology-jp.html](../articles/ja/article-02-dli-vertical-farming-led-photobiology-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Calculated PPFD (µmol/m²/s) and DLI (mol/m²/day) formulations for indoor LED vertical farming to maximize dry biomass yield per kWh of electricity.
 
 ## Volume 07: Photomorphogenesis & PAR Spectral Quality: Red/Blue Ratios and Emerson Enhancement Effect
@@ -314,7 +314,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-07-indoor-plant-lighting-spectrum.html](../articles/article-07-indoor-plant-lighting-spectrum.html)
 - **DE Edition**: [../articles/de/article-07-belichtungsspektrum-par-epar-photomorphogenese-led-gartenbau.html](../articles/de/article-07-belichtungsspektrum-par-epar-photomorphogenese-led-gartenbau.html)
 - **JA Edition**: [../articles/ja/article-07-horticultural-lighting-spectrum-par-epar-photomorphogenesis-jp.html](../articles/ja/article-07-horticultural-lighting-spectrum-par-epar-photomorphogenesis-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Photobiological plant responses across McCree action spectra, phytochrome photoequilibria (Pfr/Pr), far-red Emerson enhancement, and spectral tailoring.
 
 ## Volume 09: Stomatal Conductance Dynamics & Farquhar-von Caemmerer-Berry (FvCB) Photosynthesis Coupling
@@ -322,7 +322,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-09-stomata-conductance-photosynthesis.html](../articles/article-09-stomata-conductance-photosynthesis.html)
 - **DE Edition**: [../articles/de/article-09-stomata-leitfaehigkeit-co2-assimilation-gaswechsel-kinetik.html](../articles/de/article-09-stomata-leitfaehigkeit-co2-assimilation-gaswechsel-kinetik.html)
 - **JA Edition**: [../articles/ja/article-09-stomata-conductance-photosynthesis-jp.html](../articles/ja/article-09-stomata-conductance-photosynthesis-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Coupled Farquhar-von Caemmerer-Berry photosynthesis and Ball-Berry stomatal conductance models under elevated CO2 enrichment and light-saturated.
 
 ## Volume 24: Optimizing Far-Red (730nm) & Deep-Red (660nm) Spectral Ratios for Commercial Greenhouse Crops
@@ -330,7 +330,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-24-far-red-deep-red-led-spectrum-optimization.html](../articles/article-24-far-red-deep-red-led-spectrum-optimization.html)
 - **DE Edition**: [../articles/de/article-24-far-red-deep-red-spektrum-optimierung.html](../articles/de/article-24-far-red-deep-red-spektrum-optimierung.html)
 - **JA Edition**: [../articles/ja/article-24-far-red-deep-red-led-spectrum-optimization-jp.html](../articles/ja/article-24-far-red-deep-red-led-spectrum-optimization-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: A comprehensive engineering masterclass on the Emerson Enhancement Effect, Photosystem I/II excitation balance, and Far-Red (730nm) spectrum.
 
 ## Volume 27: Predictive Biomass Accumulation & Light Use Efficiency (LUE) Under Dynamic DLI
@@ -338,7 +338,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-27-crop-yield-biomass-light-use-efficiency.html](../articles/article-27-crop-yield-biomass-light-use-efficiency.html)
 - **DE Edition**: [../articles/de/article-27-pflanzenertrag-biomasse-lichtnutzungseffizienz.html](../articles/de/article-27-pflanzenertrag-biomasse-lichtnutzungseffizienz.html)
 - **JA Edition**: [../articles/ja/article-27-crop-yield-biomass-light-use-efficiency-jp.html](../articles/ja/article-27-crop-yield-biomass-light-use-efficiency-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Commercial greenhouse yield forecasting based on cumulative DLI, Light Use Efficiency (LUE = 2.8 - 3.4 g/mol), and Harvest Index (HI) modeling.
 
 ## Volume 32: Horticultural LED Fixture Thermal Management & Diode Junction Temperature (Tj) Dynamics
@@ -346,7 +346,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-32-horticultural-led-thermal-junction-temperature.html](../articles/article-32-horticultural-led-thermal-junction-temperature.html)
 - **DE Edition**: [../articles/de/article-32-led-waermemanagement-sperrschichttemperatur.html](../articles/de/article-32-led-waermemanagement-sperrschichttemperatur.html)
 - **JA Edition**: [../articles/ja/article-32-horticultural-led-thermal-junction-temperature-jp.html](../articles/ja/article-32-horticultural-led-thermal-junction-temperature-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering analysis of LED diode junction temperature (Tj), thermal resistance (Rth), spectral photon efficacy derating, and canopy convective heat.
 
 ## Volume 33: Precision Crop Steering Dynamics: Balancing Generative vs Vegetative Growth
@@ -354,7 +354,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-33-precision-crop-steering-dif-vpd-drydown.html](../articles/article-33-precision-crop-steering-dif-vpd-drydown.html)
 - **DE Edition**: [../articles/de/article-33-praezisions-pflanzensteuerung-dif-vpd.html](../articles/de/article-33-praezisions-pflanzensteuerung-dif-vpd.html)
 - **JA Edition**: [../articles/ja/article-33-precision-crop-steering-dif-vpd-drydown-jp.html](../articles/ja/article-33-precision-crop-steering-dif-vpd-drydown-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial crop steering masterclass: Balancing vegetative stem growth vs generative flowering using 24h DIF, diurnal VPD differentials, and slab.
 
 ## Volume 40: Canopy Light Extinction (Beer-Lambert Law) & Diffuse Glass Transmission
@@ -362,7 +362,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-40-beer-lambert-canopy-light-extinction.html](../articles/article-40-beer-lambert-canopy-light-extinction.html)
 - **DE Edition**: [../articles/de/article-40-beer-lambert-lichtextinktion-diffusglas.html](../articles/de/article-40-beer-lambert-lichtextinktion-diffusglas.html)
 - **JA Edition**: [../articles/ja/article-40-beer-lambert-canopy-light-extinction-jp.html](../articles/ja/article-40-beer-lambert-canopy-light-extinction-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial plant physiology analysis of Beer-Lambert light extinction, canopy extinction coefficient (k), Leaf Area Index (LAI), and diffuse glass.
 
 ## Volume 41: The Biochemical Farquhar (FvCB) Photosynthesis Model & CO₂ Dosing Dynamics
@@ -370,7 +370,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-41-farquhar-photosynthesis-fvcb-co2.html](../articles/article-41-farquhar-photosynthesis-fvcb-co2.html)
 - **DE Edition**: [../articles/de/article-41-farquhar-fvcb-photosynthese-co2.html](../articles/de/article-41-farquhar-fvcb-photosynthese-co2.html)
 - **JA Edition**: [../articles/ja/article-41-farquhar-photosynthesis-fvcb-co2-jp.html](../articles/ja/article-41-farquhar-photosynthesis-fvcb-co2-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial plant physiology analysis of the Farquhar-von Caemmerer-Berry (FvCB) model, Rubisco kinetics (Vcmax), electron transport (Jmax), and CO2.
 
 ## Volume 56: Far-Red Photobiology (ePAR 400–750 nm) & Phytochrome Photostationary State (PSS) in Greenhouse Horticulture
@@ -378,7 +378,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-56-far-red-photobiology-epar-phytochrome-photostationary-state.html](../articles/article-56-far-red-photobiology-epar-phytochrome-photostationary-state.html)
 - **DE Edition**: [../articles/de/article-56-dunkelrot-photobiologie-epar-phytochrom-photostationaerer-zustand.html](../articles/de/article-56-dunkelrot-photobiologie-epar-phytochrom-photostationaerer-zustand.html)
 - **JA Edition**: [../articles/ja/article-56-far-red-photobiology-epar-phytochrome-photostationary-state-jp.html](../articles/ja/article-56-far-red-photobiology-epar-phytochrome-photostationary-state-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering biophysics of far-red photon efficacy, ePAR extended photosynthetic range (400-750 nm), phytochrome photostationary state (PSS), and automated.
 
 ## Volume 79: Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses
@@ -386,7 +386,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html](../articles/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis.html)
 - **DE Edition**: [../articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html](../articles/de/article-79-vegetationsheizung-wachstumsrohr-strahlungsformfaktor-dif-drop-thermomorphogenese.html)
 - **JA Edition**: [../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html](../articles/ja/article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Quantitative engineering guide to dual-circuit Venlo grow pipes (Wachstumsrohr), radiative view factors, Arrhenius root-zone uptake, and pre-dawn DROP steering.
 
 ## Volume 82: Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch
@@ -394,7 +394,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html](../articles/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch.html)
 - **DE Edition**: [../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html](../articles/de/article-82-pufferspeicher-temperaturschichtung-richardson-zahl-bhkw-waermepumpe.html)
 - **JA Edition**: [../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html](../articles/ja/article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to stratified greenhouse hot-water buffer tanks: radial diffuser Richardson number (Ri above 10), exergy preservation, VDI 2035, and CHP/HP.
 
 ## Volume 84: Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback
@@ -402,7 +402,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue.html](../articles/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue.html)
 - **DE Edition**: [../articles/de/article-84-venlo-diffusglas-antireflexbeschichtung-haze-hemisphaerische-transmission-lichtnutzung.html](../articles/de/article-84-venlo-diffusglas-antireflexbeschichtung-haze-hemisphaerische-transmission-lichtnutzung.html)
 - **JA Edition**: [../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html](../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo low-iron diffuse AR glazing: NEN 2675 hemispherical PAR transmission, Fresnel etching, Beer-Lambert extinction, and ROI.
 
 ---
@@ -414,7 +414,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-06-hydroponic-nutrient-formulation.html](../articles/article-06-hydroponic-nutrient-formulation.html)
 - **DE Edition**: [../articles/de/article-06-naehrloesungsberechnung-stammbehaelter-ab-ec-duengung.html](../articles/de/article-06-naehrloesungsberechnung-stammbehaelter-ab-ec-duengung.html)
 - **JA Edition**: [../articles/ja/article-06-hydroponic-nutrient-formulation-ab-stock-tank-ec-ph-jp.html](../articles/ja/article-06-hydroponic-nutrient-formulation-ab-stock-tank-ec-ph-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Precision closed-loop hydroponic nutrient balancing: milliequivalent calculations, Steiner cation-anion stoichiometry, salt solubility products.
 
 ## Volume 14: Dual Horticultural Education & Vocational Engineering in Germany: Gärtner Ausbildung to Meister
@@ -422,7 +422,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-14-ausbildung-horticulture-germany.html](../articles/article-14-ausbildung-horticulture-germany.html)
 - **DE Edition**: [../articles/de/article-14-duale-ausbildung-gaertnermeister-karriere-gehalt-deutschland.html](../articles/de/article-14-duale-ausbildung-gaertnermeister-karriere-gehalt-deutschland.html)
 - **JA Edition**: [../articles/ja/article-14-ausbildung-horticulture-germany-jp.html](../articles/ja/article-14-ausbildung-horticulture-germany-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Comprehensive structural guide to Germany's dual vocational education system (Duale Ausbildung) in commercial production horticulture (Gartenbau).
 
 ## Volume 17: Biophysical Soil Physics: Air Porosity, Water Retention Curves & Root Zone Aeration
@@ -430,7 +430,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-17-indoor-plant-soil-aeration-porosity.html](../articles/article-17-indoor-plant-soil-aeration-porosity.html)
 - **DE Edition**: [../articles/de/article-17-substratphysik-luftkapazitaet-wasserretention-wurzelbelueftung.html](../articles/de/article-17-substratphysik-luftkapazitaet-wasserretention-wurzelbelueftung.html)
 - **JA Edition**: [../articles/ja/article-17-substrate-physics-air-filled-porosity-root-aeration-jp.html](../articles/ja/article-17-substrate-physics-air-filled-porosity-root-aeration-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering potting media physics: Total Porosity, Container Capacity (CC), and Air-Filled Porosity (AFP) to eliminate root hypoxia in containerized.
 
 ## Volume 21: Chlorophyll a Fluorescence Kinetics (Fv/Fm & OJIP) & Pre-Symptomatic Stress Metrology
@@ -438,7 +438,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-21-chlorophyll-a-fluorescence-fvfm-stress.html](../articles/article-21-chlorophyll-a-fluorescence-fvfm-stress.html)
 - **DE Edition**: [../articles/de/article-21-chlorophyllfluoreszenz-fvfm-quantenausbeute-pflanzenstress-pam.html](../articles/de/article-21-chlorophyllfluoreszenz-fvfm-quantenausbeute-pflanzenstress-pam.html)
 - **JA Edition**: [../articles/ja/article-21-chlorophyll-fluorescence-fvfm-pam-stress-diagnostics-jp.html](../articles/ja/article-21-chlorophyll-fluorescence-fvfm-pam-stress-diagnostics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Photosystem II maximum quantum yield (Fv/Fm), OJIP induction curves, and non-photochemical quenching (NPQ) for real-time non-destructive plant stress.
 
 ## Volume 22: HPS vs. LED Supplemental Lighting Physics: Photon Efficacy, Far-Red Kinetics & Greenhouse Heat Balance
@@ -446,7 +446,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-22-hps-vs-led-supplemental-lighting.html](../articles/article-22-hps-vs-led-supplemental-lighting.html)
 - **DE Edition**: [../articles/de/article-22-hps-vs-led-assimilation-belichtung-strahlungsheizung-wirtschaftlichkeit.html](../articles/de/article-22-hps-vs-led-assimilation-belichtung-strahlungsheizung-wirtschaftlichkeit.html)
 - **JA Edition**: [../articles/ja/article-22-hps-vs-led-assimilation-lighting-radiant-heat-economics-jp.html](../articles/ja/article-22-hps-vs-led-assimilation-lighting-radiant-heat-economics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Comparative biophysics of High-Pressure Sodium (HPS) and LED supplemental fixtures: PAR photon efficacy (µmol/J), Far-Red Emerson enhancement, and automated.
 
 ## Volume 23: Closed-Loop DWC & Micro-Dosing Automation: Dissolved Oxygen, Ion-Selective ORP Metrology & PID Fertigation
@@ -454,7 +454,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-23-closed-loop-dwc-automation.html](../articles/article-23-closed-loop-dwc-automation.html)
 - **DE Edition**: [../articles/de/article-23-geschlossene-tiefwasserkultur-dwc-sauerstoffsaettigung-venturi-automatisierung.html](../articles/de/article-23-geschlossene-tiefwasserkultur-dwc-sauerstoffsaettigung-venturi-automatisierung.html)
 - **JA Edition**: [../articles/ja/article-23-closed-loop-dwc-dissolved-oxygen-venturi-automation-jp.html](../articles/ja/article-23-closed-loop-dwc-dissolved-oxygen-venturi-automation-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering recirculating Deep Water Culture (DWC) systems: Henry's Law dissolved oxygen (DO) dynamics, ion-selective electrode (ISE) feedback.
 
 ## Volume 25: Closed-Loop Nutrient Recirculation & Nanobubble Dissolved Oxygen Kinetics in Commercial Greenhouses
@@ -462,15 +462,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-25-closed-loop-hydroponic-nanobubble-oxygenation.html](../articles/article-25-closed-loop-hydroponic-nanobubble-oxygenation.html)
 - **DE Edition**: [../articles/de/article-25-geschlossene-hydrokultur-nanoblasen-sauerstoff.html](../articles/de/article-25-geschlossene-hydrokultur-nanoblasen-sauerstoff.html)
 - **JA Edition**: [../articles/ja/article-25-closed-loop-hydroponic-nanobubble-oxygenation-jp.html](../articles/ja/article-25-closed-loop-hydroponic-nanobubble-oxygenation-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering analysis of closed-loop hydroponic recirculation, rhizosphere dissolved oxygen (DO > 8.5 mg/L), and Pythium root-rot suppression in commercial.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering analysis of closed-loop hydroponic recirculation, rhizosphere dissolved oxygen (DO > 8.5 mg/L), and Pythium root-rot suppression in CEA systems.
 
 ## Volume 30: Rockwool Slab Hydrodynamics, TDR Moisture Sensors & Drainage EC Balancing
 <a id="chapter-30-article-30-rockwool-slab-tdr-moisture-drain-ec"></a>
 - **EN Monograph**: [../articles/article-30-rockwool-slab-tdr-moisture-drain-ec.html](../articles/article-30-rockwool-slab-tdr-moisture-drain-ec.html)
 - **DE Edition**: [../articles/de/article-30-steinwolle-tdr-feuchte-drain-ec.html](../articles/de/article-30-steinwolle-tdr-feuchte-drain-ec.html)
 - **JA Edition**: [../articles/ja/article-30-rockwool-slab-tdr-moisture-drain-ec-jp.html](../articles/ja/article-30-rockwool-slab-tdr-moisture-drain-ec-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering analysis of volumetric water content (VWC %), overnight dry-down kinetics, and drainage EC balancing in commercial rockwool hydroponics.
 
 ## Volume 38: Xylem Calcium Transport Dynamics & Blossom-End Rot (BER) Prevention
@@ -478,7 +478,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-38-xylem-calcium-flux-blossom-end-rot.html](../articles/article-38-xylem-calcium-flux-blossom-end-rot.html)
 - **DE Edition**: [../articles/de/article-38-xylem-kalzium-bluetenendfaeule.html](../articles/de/article-38-xylem-kalzium-bluetenendfaeule.html)
 - **JA Edition**: [../articles/ja/article-38-xylem-calcium-flux-blossom-end-rot-jp.html](../articles/ja/article-38-xylem-calcium-flux-blossom-end-rot-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Plant physiology analysis of xylem transpirational calcium flux, distal fruit cell membrane stability, and Blossom-End Rot (BER) prevention via VPD.
 
 ## Volume 39: Closed-Loop Reverse Osmosis (RO) Desalination & Sodium (Na+) Rejection Kinetics
@@ -486,7 +486,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-39-closed-loop-ro-desalination-energy.html](../articles/article-39-closed-loop-ro-desalination-energy.html)
 - **DE Edition**: [../articles/de/article-39-umkehrosmose-entsalzung-energieeffizienz.html](../articles/de/article-39-umkehrosmose-entsalzung-energieeffizienz.html)
 - **JA Edition**: [../articles/ja/article-39-closed-loop-ro-desalination-energy-jp.html](../articles/ja/article-39-closed-loop-ro-desalination-energy-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial engineering analysis of greenhouse reverse osmosis (RO) membrane flux (LMH), sodium (Na+) rejection (99.2%), energy recovery devices (PX).
 
 ## Volume 42: Substrate Matric Potential (Ψm), pF Water Retention Curves & van Genuchten Physics
@@ -494,7 +494,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-42-substrate-matric-potential-pf-curves.html](../articles/article-42-substrate-matric-potential-pf-curves.html)
 - **DE Edition**: [../articles/de/article-42-substrat-matrixpotential-pf-kurven.html](../articles/de/article-42-substrat-matrixpotential-pf-kurven.html)
 - **JA Edition**: [../articles/ja/article-42-substrate-matric-potential-pf-curves-jp.html](../articles/ja/article-42-substrate-matric-potential-pf-curves-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial agricultural physics analysis of substrate matric suction potential (Psi_m), pF retention curves, van Genuchten hydraulic models, and plant.
 
 ## Volume 49: Hydroponic Chemical Speciation, Debye-Hückel Activity & Saturation Indices
@@ -502,7 +502,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-49-hydroponic-chemical-speciation-debye-huckel.html](../articles/article-49-hydroponic-chemical-speciation-debye-huckel.html)
 - **DE Edition**: [../articles/de/article-49-hydrokultur-chemische-speziation-debye-hueckel.html](../articles/de/article-49-hydrokultur-chemische-speziation-debye-hueckel.html)
 - **JA Edition**: [../articles/ja/article-49-hydroponic-chemical-speciation-debye-huckel-jp.html](../articles/ja/article-49-hydroponic-chemical-speciation-debye-huckel-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Chemical thermodynamics of closed-loop hydroponic nutrient solutions: Debye-Hückel ionic strength, ion activity coefficients, and Saturation Index (SI).
 
 ## Volume 55: Nutrient Uptake Concentration Factor (UCF) in Recirculating Hydroponics: Closed-Loop Mass Balance & Ion Dynamics
@@ -510,15 +510,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-55-nutrient-uptake-concentration-factor-recirculating-hydroponics.html](../articles/article-55-nutrient-uptake-concentration-factor-recirculating-hydroponics.html)
 - **DE Edition**: [../articles/de/article-55-naehrstoff-aufnahmekonzentrationsfaktor-geschlossene-hydrokultur.html](../articles/de/article-55-naehrstoff-aufnahmekonzentrationsfaktor-geschlossene-hydrokultur.html)
 - **JA Edition**: [../articles/ja/article-55-nutrient-uptake-concentration-factor-recirculating-hydroponics-jp.html](../articles/ja/article-55-nutrient-uptake-concentration-factor-recirculating-hydroponics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering mass balance formulation of nutrient uptake concentration factors (UCF), ion accumulation kinetics, sodium salinity limits, and optimal.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering mass balance formulation of nutrient uptake concentration factors (UCF), ion accumulation kinetics, sodium salinity limits, and drain recycling.
 
 ## Volume 60: Real-Time Ion-Selective Electrode (ISE) Arrays, Nicolsky-Eisenman Potentiometry & Closed-Loop Autonomous Nutrient Dosing in Commercial High-Wire Hydroponics
 <a id="chapter-60-article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics"></a>
 - **EN Monograph**: [../articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html](../articles/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics.html)
 - **DE Edition**: [../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html](../articles/de/article-60-potentiometrische-ionenselektive-elektroden-ise-geschlossene-hydroponik.html)
 - **JA Edition**: [../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html](../articles/ja/article-60-potentiometric-ion-selective-electrode-ise-closed-loop-hydroponics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering principles of real-time multi-ion ISE sensing (NO3-, K+, Ca2+, Mg2+, H2PO4-), Nikolsky-Eisenman matrix inversion, Davies activity correction.
 
 ## Volume 73: Closed-Loop Hydroponic Drainage Recirculation: Davies Chemical Speciation, Multi-Cycle Ballast Ion (Na⁺/Cl⁻) Accumulation Kinetics, and German DüV Zero-Discharge Economics
@@ -526,7 +526,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html](../articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html)
 - **DE Edition**: [../articles/de/article-73-geschlossene-naehrloesungsrezirkulation-davies-ionenbilanz-steinwolle.html](../articles/de/article-73-geschlossene-naehrloesungsrezirkulation-davies-ionenbilanz-steinwolle.html)
 - **JA Edition**: [../articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html](../articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Technical engineering monograph on closed-loop hydroponic drainage recirculation: Davies ionic activity speciation, Na+/Cl- TUR kinetics, and DüV compliance.
 
 ## Volume 75: Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pump Integration in Commercial Greenhouses
@@ -534,7 +534,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse.html](../articles/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse.html)
 - **DE Edition**: [../articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html](../articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html](../articles/ja/article-75-ates-aquifer-thermal-energy-storage-heat-pumps-greenhouse-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Aquifer Thermal Energy Storage (ATES) doublet hydraulics, VDI 4640 plume sizing, SCOP 5.2+ heat pumps, and BEW/IRA greenhouse grants.
 
 ## Volume 83: Low-Pressure UV-C (254 nm) Drain-Water Disinfection & Root-Zone Dissolved Oxygen Kinetics in Closed-Loop Venlo Greenhouses: ToBRFV Fluence (250 mJ/cm²), UVT% Attenuation, and Fe-Chelate Photolysis
@@ -542,7 +542,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do.html](../articles/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do.html)
 - **DE Edition**: [../articles/de/article-83-uvc-drainwasser-desinfektion-tobrfv-uv-transmission-eisenchelat-sauerstoff.html](../articles/de/article-83-uvc-drainwasser-desinfektion-tobrfv-uv-transmission-eisenchelat-sauerstoff.html)
 - **JA Edition**: [../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html](../articles/ja/article-83-uvc-drain-water-disinfection-tobrfv-fluence-uvt-chelate-photolysis-do-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to 254 nm UV-C drain-water disinfection in closed-loop Venlo greenhouses: ToBRFV 250 mJ/cm2 fluence, UVT%, Fe-chelate photolysis, and DO.
 
 ## Volume 85: Hydronic 3-Way Mixing Valve Authority (av ≥ 0.5), Equal-Percentage kvs Linearization & Pipe-Rail Dead-Time Cascade Control in Venlo Greenhouses
@@ -550,7 +550,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html](../articles/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo.html)
 - **DE Edition**: [../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html](../articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html)
 - **JA Edition**: [../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html](../articles/ja/article-85-hydronic-mixing-valve-authority-kvs-cascade-pid-transport-lag-venlo-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Design multi-zone Venlo greenhouse heating circuits with VDI 2073 valve authority (av ≥ 0.5), equal-percentage kvs sizing, Tichelmann hydraulic balancing.
 
 ## Volume 86: Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation
@@ -558,7 +558,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo.html](../articles/article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo.html)
 - **DE Edition**: [../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html](../articles/de/article-86-druckkompensierende-tropfer-labyrinth-iso9261-verteilgenauigkeit-biofilm-venlo-de.html)
 - **JA Edition**: [../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html](../articles/ja/article-86-pc-drip-emitter-labyrinth-iso9261-uniformity-biofilm-venlo-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to pressure-compensating dripper labyrinth hydraulics, ISO 9261 CVm, DU_lq audits, Darcy-Weisbach 20 mm lateral sizing, and H2O2 biofilm.
 
 ## Volume 90: Venlo Hanging-Gutter Rockwool Water-Content (WC%), Matric Potential & Dry-Back Steering Physics: Hilhorst FDR Sensing, Osmotic Pressure, and 4-Phase Irrigation
@@ -566,7 +566,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering.html](../articles/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering.html)
 - **DE Edition**: [../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html](../articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html)
 - **JA Edition**: [../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html](../articles/ja/article-90-venlo-hanging-gutter-rockwool-water-content-dryback-steering-physics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse hanging-gutter stone-wool slab water-content (WC%), Hilhorst FDR pore-water EC, matric potential, and 4-phase.
 
 ## Volume 93: Venlo Closed-Loop Drainwater UV-C Disinfection Physics, Beer-Lambert UVT254 Attenuation & Iron-Chelate Photolysis
@@ -574,7 +574,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html](../articles/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis.html)
 - **DE Edition**: [../articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html](../articles/de/article-93-draenwasser-uvc-desinfektion-beer-lambert-eisenchelat-photolyse-venlo.html)
 - **JA Edition**: [../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html](../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.
 
 ---
@@ -586,7 +586,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-03-pollinator-safety-rei.html](../articles/article-03-pollinator-safety-rei.html)
 - **DE Edition**: [../articles/de/article-03-hummelbestaeubung-nuetzlinge-wartezeit-pflanzenschutz-gewaechshaus.html](../articles/de/article-03-hummelbestaeubung-nuetzlinge-wartezeit-pflanzenschutz-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-03-pollinator-safety-bumblebee-ipm-rei-jp.html](../articles/ja/article-03-pollinator-safety-bumblebee-ipm-rei-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Biological pollinator stewardship in commercial greenhouses: protecting Bombus terrestris from pesticide residue toxicity, REI mathematical models.
 
 ## Volume 13: Precision Agricultural Sensor Calibration: NDIR CO2, TDR Soil Moisture, EC & pH Electrochemistry
@@ -594,7 +594,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-13-smartfarm-sensor-calibration.html](../articles/article-13-smartfarm-sensor-calibration.html)
 - **DE Edition**: [../articles/de/article-13-sensorkalibrierung-messunsicherheit-pt100-ndir-fd-smartfarm.html](../articles/de/article-13-sensorkalibrierung-messunsicherheit-pt100-ndir-fd-smartfarm.html)
 - **JA Edition**: [../articles/ja/article-13-smartfarm-sensor-calibration-nernst-tdr-ndir-jp.html](../articles/ja/article-13-smartfarm-sensor-calibration-nernst-tdr-ndir-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering calibration protocols for CEA instrumentation: NDIR dual-beam optical drift, two-point pH/EC Nernstian slope correction, and dielectric.
 
 ## Volume 19: Photon Use Efficiency (PUE) & Electric Power to Fresh Biomass Kinetics in Vertical Farming
@@ -602,7 +602,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-19-vertical-farm-biomass-conversion-efficiency.html](../articles/article-19-vertical-farm-biomass-conversion-efficiency.html)
 - **DE Edition**: [../articles/de/article-19-vertikale-landwirtschaft-biomasse-konversionseffizienz-lue-ernteindex.html](../articles/de/article-19-vertikale-landwirtschaft-biomasse-konversionseffizienz-lue-ernteindex.html)
 - **JA Edition**: [../articles/ja/article-19-vertical-farm-biomass-conversion-efficiency-lue-jp.html](../articles/ja/article-19-vertical-farm-biomass-conversion-efficiency-lue-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Quantifying photon use efficiency (g/mol) and energy yield (g/kWh) in indoor plant factories with artificial lighting (PFAL) across leafy greens.
 
 ## Volume 20: Leaf Temperature Infrared Thermometry & Crop Water Stress Index (CWSI) Sensing
@@ -610,23 +610,23 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-20-leaf-temperature-infrared-thermometry.html](../articles/article-20-leaf-temperature-infrared-thermometry.html)
 - **DE Edition**: [../articles/de/article-20-blatttemperatur-infrarot-thermometrie-emissionsgrad-energiebilanz.html](../articles/de/article-20-blatttemperatur-infrarot-thermometrie-emissionsgrad-energiebilanz.html)
 - **JA Edition**: [../articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html](../articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Physics of infrared canopy radiometry: Stefan-Boltzmann law, leaf-to-air temperature differential (ΔT), and Crop Water Stress Index (CWSI) for commercial.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Physics of infrared canopy radiometry: Stefan-Boltzmann law, leaf-to-air temperature differential (ΔT), and Crop Water Stress Index (CWSI) for greenhouses.
 
 ## Volume 34: Closed-Loop UV-C Disinfection & Viral Pathogen Inactivation Kinetics
 <a id="chapter-34-article-34-closed-loop-uvc-drain-disinfection"></a>
 - **EN Monograph**: [../articles/article-34-closed-loop-uvc-drain-disinfection.html](../articles/article-34-closed-loop-uvc-drain-disinfection.html)
 - **DE Edition**: [../articles/de/article-34-uvc-entkeimung-geschlossene-hydrokultur.html](../articles/de/article-34-uvc-entkeimung-geschlossene-hydrokultur.html)
 - **JA Edition**: [../articles/ja/article-34-closed-loop-uvc-drain-disinfection-jp.html](../articles/ja/article-34-closed-loop-uvc-drain-disinfection-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Engineering analysis of UV-C radiation dose (250 mJ/cm2), UVT% transmission correction, and viral/fungal log-reduction in recirculating greenhouse.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering analysis of UV-C radiation dose (250 mJ/cm2), UVT% transmission correction, and viral/fungal log-reduction in recirculating hydroponic drains.
 
 ## Volume 44: Meister-Deutsch: Open-Source Horticultural German SRS & Phonetic Engine
 <a id="chapter-44-article-44-meister-deutsch-open-source-srs-engine"></a>
 - **EN Monograph**: [../articles/article-44-meister-deutsch-open-source-srs-engine.html](../articles/article-44-meister-deutsch-open-source-srs-engine.html)
 - **DE Edition**: [../articles/de/article-44-meister-deutsch-open-source-srs-lernsystem.html](../articles/de/article-44-meister-deutsch-open-source-srs-lernsystem.html)
 - **JA Edition**: [../articles/ja/article-44-meister-deutsch-open-source-srs-engine-jp.html](../articles/ja/article-44-meister-deutsch-open-source-srs-engine-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Open-source Spaced Repetition System (SRS) for German Meisterprüfung horticulture, Web Speech API pronunciation synthesis, and botanical taxonomy.
 
 ## Volume 47: Computer Vision & Multispectral Disease Diagnostics in Protected Cropping
@@ -634,7 +634,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-47-computer-vision-crop-disease-diagnostics.html](../articles/article-47-computer-vision-crop-disease-diagnostics.html)
 - **DE Edition**: [../articles/de/article-47-computer-vision-pflanzenkrankheiten-diagnostik.html](../articles/de/article-47-computer-vision-pflanzenkrankheiten-diagnostik.html)
 - **JA Edition**: [../articles/ja/article-47-computer-vision-crop-disease-diagnostics-jp.html](../articles/ja/article-47-computer-vision-crop-disease-diagnostics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Computer vision edge algorithms for early detection of Botrytis cinerea, iron chlorosis, and foliar necrotic lesions in commercial high-wire greenhouses.
 
 ## Volume 50: Smart Greenhouse Edge IoT & MQTT Fleet Telemetry Architecture
@@ -642,7 +642,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-50-smart-greenhouse-mqtt-edge-iot-fleet.html](../articles/article-50-smart-greenhouse-mqtt-edge-iot-fleet.html)
 - **DE Edition**: [../articles/de/article-50-smart-gewaechshaus-mqtt-edge-iot-flotte.html](../articles/de/article-50-smart-gewaechshaus-mqtt-edge-iot-flotte.html)
 - **JA Edition**: [../articles/ja/article-50-smart-greenhouse-mqtt-edge-iot-fleet-jp.html](../articles/ja/article-50-smart-greenhouse-mqtt-edge-iot-fleet-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial IoT architecture for commercial protected cropping: LoRaWAN, MQTT broker topologies, JSON schema telemetry, and edge anomaly detection.
 
 ## Volume 51: Autonomous Greenhouse AI: Reinforcement Learning & Model Predictive Control
@@ -650,7 +650,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-51-autonomous-greenhouse-ai-mpc-reinforcement-learning.html](../articles/article-51-autonomous-greenhouse-ai-mpc-reinforcement-learning.html)
 - **DE Edition**: [../articles/de/article-51-autonome-gewaechshaeuser-ki-mpc-reinforcement-learning.html](../articles/de/article-51-autonome-gewaechshaeuser-ki-mpc-reinforcement-learning.html)
 - **JA Edition**: [../articles/ja/article-51-autonomous-greenhouse-ai-mpc-reinforcement-learning-jp.html](../articles/ja/article-51-autonomous-greenhouse-ai-mpc-reinforcement-learning-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Autonomous climate computer optimization using Reinforcement Learning and Model Predictive Control (MPC).
 
 ## Volume 54: AI-Driven Model Predictive Control (MPC) in Commercial Venlo Greenhouses: Real-Time Energy-Yield Optimization
@@ -658,7 +658,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-54-ai-model-predictive-control-mpc-venlo-greenhouse.html](../articles/article-54-ai-model-predictive-control-mpc-venlo-greenhouse.html)
 - **DE Edition**: [../articles/de/article-54-ki-modellpraediktive-regelung-mpc-venlo-gewaechshaus.html](../articles/de/article-54-ki-modellpraediktive-regelung-mpc-venlo-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-54-ai-model-predictive-control-mpc-venlo-greenhouse-jp.html](../articles/ja/article-54-ai-model-predictive-control-mpc-venlo-greenhouse-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering mathematical formulation of Model Predictive Control (MPC), transient thermodynamic microclimate modeling, VPD condensation control, and EPEX.
 
 ---
@@ -670,7 +670,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-08-monstera-deliciosa-care-guide.html](../articles/article-08-monstera-deliciosa-care-guide.html)
 - **DE Edition**: [../articles/de/article-08-monstera-deliciosa-kulturfuehrung-epiphyten-substrat-vpd.html](../articles/de/article-08-monstera-deliciosa-kulturfuehrung-epiphyten-substrat-vpd.html)
 - **JA Edition**: [../articles/ja/article-08-monstera-deliciosa-epiphyte-substrate-fenestration-vpd-jp.html](../articles/ja/article-08-monstera-deliciosa-epiphyte-substrate-fenestration-vpd-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Commercial tropical foliage engineering: hydroponic cultivation of Monstera deliciosa, leaf marginal necrosis prevention via VPD steering, and automated.
 
 ## Volume 12: Xylem Calcium Partitioning & Transpirational Prevention of Blossom-End Rot (BER) in Greenhouse Tomatoes
@@ -678,7 +678,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-12-tomato-blossom-end-rot-calcium.html](../articles/article-12-tomato-blossom-end-rot-calcium.html)
 - **DE Edition**: [../articles/de/article-12-tomate-bluetenendfaeule-kalziumtransport-xylem-vpd.html](../articles/de/article-12-tomate-bluetenendfaeule-kalziumtransport-xylem-vpd.html)
 - **JA Edition**: [../articles/ja/article-12-tomato-blossom-end-rot-calcium-xylem-transport-night-vpd-jp.html](../articles/ja/article-12-tomato-blossom-end-rot-calcium-xylem-transport-night-vpd-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Apoplastic calcium transport mechanics, xylem-to-phloem immobility, root hydraulic pressure, and nighttime VPD steering to prevent Blossom-End Rot.
 
 ## Volume 15: Biophilic Architecture & Indoor Environmental Physics in Commercial Living Spaces
@@ -686,7 +686,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-15-plant-interior-biophilic-design.html](../articles/article-15-plant-interior-biophilic-design.html)
 - **DE Edition**: [../articles/de/article-15-innenraumbegruenung-biophiles-design-lichtkompensationspunkt-voc.html](../articles/de/article-15-innenraumbegruenung-biophiles-design-lichtkompensationspunkt-voc.html)
 - **JA Edition**: [../articles/ja/article-15-biophilic-architecture-indoor-light-compensation-voc-jp.html](../articles/ja/article-15-biophilic-architecture-indoor-light-compensation-voc-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Architectural integration of living vegetation in high-performance buildings: daylight factor modeling, sub-irrigation hydraulics, particulate matter.
 
 ## Volume 16: German Master Grower (Gärtnermeister) Greenhouse Climate Steering Strategy for Solanaceae
@@ -694,7 +694,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-16-german-meister-greenhouse-climate.html](../articles/article-16-german-meister-greenhouse-climate.html)
 - **DE Edition**: [../articles/de/article-16-gaertnermeister-gewaechshaus-klimasteuerung-taupunkt-heizrohr.html](../articles/de/article-16-gaertnermeister-gewaechshaus-klimasteuerung-taupunkt-heizrohr.html)
 - **JA Edition**: [../articles/ja/article-16-german-meister-greenhouse-climate-dewpoint-jp.html](../articles/ja/article-16-german-meister-greenhouse-climate-dewpoint-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Advanced European greenhouse climate steering: 24-hour temperature integration (RTI), pre-night temperature drops (DIP), and 3-way mixing valve heating.
 
 ## Volume 28: Greenhouse CO₂ Enrichment Kinetics & Economic Thresholds under Dynamic Ventilation
@@ -702,7 +702,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-28-greenhouse-co2-enrichment-economics.html](../articles/article-28-greenhouse-co2-enrichment-economics.html)
 - **DE Edition**: [../articles/de/article-28-gewaechshaus-co2-duengung-oekonomie.html](../articles/de/article-28-gewaechshaus-co2-duengung-oekonomie.html)
 - **JA Edition**: [../articles/ja/article-28-greenhouse-co2-enrichment-economics-jp.html](../articles/ja/article-28-greenhouse-co2-enrichment-economics-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial analysis of pure liquid CO2 vs CHP flue gas dosing, ventilation exchange losses, and net economic ROI thresholds in commercial horticulture.
 
 ## Volume 36: Combined Heat & Power (CHP) Flue Gas SCR Denitrification & Safe CO₂ Dosing
@@ -710,7 +710,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-36-chp-flue-gas-scr-denitrification.html](../articles/article-36-chp-flue-gas-scr-denitrification.html)
 - **DE Edition**: [../articles/de/article-36-bhkw-rauchgas-scr-entstickung.html](../articles/de/article-36-bhkw-rauchgas-scr-entstickung.html)
 - **JA Edition**: [../articles/ja/article-36-chp-flue-gas-scr-denitrification-jp.html](../articles/ja/article-36-chp-flue-gas-scr-denitrification-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial engineering analysis of gas engine Selective Catalytic Reduction (SCR), stoichiometric urea injection, NOx < 5 ppm elimination, and automated.
 
 ## Volume 37: Hot Water Buffer Tank Stratification & Thermal Energy Storage Sizing
@@ -718,7 +718,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-37-thermal-buffer-tank-stratification-sizing.html](../articles/article-37-thermal-buffer-tank-stratification-sizing.html)
 - **DE Edition**: [../articles/de/article-37-waermepufferspeicher-schichtung-auslegung.html](../articles/de/article-37-waermepufferspeicher-schichtung-auslegung.html)
 - **JA Edition**: [../articles/ja/article-37-thermal-buffer-tank-stratification-sizing-jp.html](../articles/ja/article-37-thermal-buffer-tank-stratification-sizing-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Industrial engineering analysis of greenhouse hot-water thermal buffer tanks, thermocline Richardson number stability, and night peak heating discharge.
 
 ## Volume 43: Greenhouse Structural Standards (EN 13031-1 & NEN 3859): Wind, Snow & Crop Loads
@@ -726,7 +726,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-43-greenhouse-structural-standards-en13031.html](../articles/article-43-greenhouse-structural-standards-en13031.html)
 - **DE Edition**: [../articles/de/article-43-gewaechshaus-tragwerksplanung-din-en-13031.html](../articles/de/article-43-gewaechshaus-tragwerksplanung-din-en-13031.html)
 - **JA Edition**: [../articles/ja/article-43-greenhouse-structural-standards-en13031-jp.html](../articles/ja/article-43-greenhouse-structural-standards-en13031-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Civil engineering analysis of commercial Venlo greenhouse structural design according to EN 13031-1 and NEN 3859, wind suction (qw), snow drift.
 
 ## Volume 45: AgriQuant: Open-Source Greenhouse Energy & Commodity Quant Terminal
@@ -734,7 +734,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-45-agriquant-energy-commodity-quant-terminal.html](../articles/article-45-agriquant-energy-commodity-quant-terminal.html)
 - **DE Edition**: [../articles/de/article-45-agriquant-energie-rohstoff-quant-terminal.html](../articles/de/article-45-agriquant-energie-rohstoff-quant-terminal.html)
 - **JA Edition**: [../articles/ja/article-45-agriquant-energy-commodity-quant-terminal-jp.html](../articles/ja/article-45-agriquant-energy-commodity-quant-terminal-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Open-source financial engineering and energy analytics terminal for commercial greenhouses. Simulates Dutch TTF natural gas spark spreads, electricity.
 
 ## Volume 46: OpenCEA: Open-Source Python Micro-Framework for Greenhouse Physics
@@ -742,15 +742,15 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-46-opencea-python-micro-framework-release.html](../articles/article-46-opencea-python-micro-framework-release.html)
 - **DE Edition**: [../articles/de/article-46-opencea-python-framework-veroeffentlichung.html](../articles/de/article-46-opencea-python-framework-veroeffentlichung.html)
 - **JA Edition**: [../articles/ja/article-46-opencea-python-micro-framework-release-jp.html](../articles/ja/article-46-opencea-python-micro-framework-release-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
-- **Synopsis**: Release of OpenCEA, an open-source Python micro-framework for commercial greenhouse physics, crop photobiology, substrate hydrodynamics, and climate.
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Release of OpenCEA, an open-source Python micro-framework for commercial greenhouse physics, crop photobiology, substrate hydrodynamics, and climate control.
 
 ## Volume 48: Commercial Greenhouse 10-Year CapEx, OpEx & IRR Investment Modeling
 <a id="chapter-48-article-48-greenhouse-capex-opex-irr-npv-financial-model"></a>
 - **EN Monograph**: [../articles/article-48-greenhouse-capex-opex-irr-npv-financial-model.html](../articles/article-48-greenhouse-capex-opex-irr-npv-financial-model.html)
 - **DE Edition**: [../articles/de/article-48-gewaechshaus-capex-opex-irr-investitionsrechnung.html](../articles/de/article-48-gewaechshaus-capex-opex-irr-investitionsrechnung.html)
 - **JA Edition**: [../articles/ja/article-48-greenhouse-capex-opex-irr-npv-financial-model-jp.html](../articles/ja/article-48-greenhouse-capex-opex-irr-npv-financial-model-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Bankable financial feasibility analysis for high-tech commercial Venlo glasshouse projects: Turnkey CapEx (180-320/m²), Discounted Cash Flows.
 
 ## Volume 52: Aquifer Thermal Energy Storage (ATES) & Industrial Heat Pumps in Dutch Venlo Greenhouses
@@ -758,7 +758,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-52-aquifer-thermal-energy-storage-ates-heat-pump.html](../articles/article-52-aquifer-thermal-energy-storage-ates-heat-pump.html)
 - **DE Edition**: [../articles/de/article-52-aquifer-waermespeicher-ates-waermepumpen.html](../articles/de/article-52-aquifer-waermespeicher-ates-waermepumpen.html)
 - **JA Edition**: [../articles/ja/article-52-aquifer-thermal-energy-storage-ates-heat-pump-jp.html](../articles/ja/article-52-aquifer-thermal-energy-storage-ates-heat-pump-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Thermodynamic modeling of Aquifer Thermal Energy Storage (ATES / WKO) doublet systems, seasonal heat recovery efficiency, and high-temperature.
 
 ## Volume 53: Biomass CHP Flue Gas SCR Cleaning & Biogenic CO2 Direct Enrichment in Venlo Glasshouses
@@ -766,7 +766,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-53-biomass-chp-scr-co2-recovery-horticulture.html](../articles/article-53-biomass-chp-scr-co2-recovery-horticulture.html)
 - **DE Edition**: [../articles/de/article-53-biomasse-bhkw-scr-co2-rueckgewinnung-gartenbau.html](../articles/de/article-53-biomasse-bhkw-scr-co2-rueckgewinnung-gartenbau.html)
 - **JA Edition**: [../articles/ja/article-53-biomass-chp-scr-co2-recovery-horticulture-jp.html](../articles/ja/article-53-biomass-chp-scr-co2-recovery-horticulture-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Thermodynamic modeling of biomass CHP flue gas SCR DeNOx, Pt/Pd ethylene oxidation catalysis, and biogenic CO2 enrichment in commercial Venlo glasshouses.
 
 ## Volume 58: Dynamic CO2 Enrichment Kinetics & RuBisCO Carboxylation Thermodynamics in High-Wire Venlo Greenhouses
@@ -774,7 +774,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo.html](../articles/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo.html)
 - **DE Edition**: [../articles/de/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo.html](../articles/de/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo.html)
 - **JA Edition**: [../articles/ja/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo-jp.html](../articles/ja/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering biophysics and microeconomic modeling of dynamic CO2 enrichment, Farquhar-FvCB RuBisCO carboxylation kinetics, ventilation loss, and CHP dosing.
 
 ## Volume 59: EPEX Spot Negative Day-Ahead Arbitrage, Hybrid BESS Sizing & Power-to-Heat Thermal Buffering in Modern European Venlo Greenhouses
@@ -782,7 +782,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse.html](../articles/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse.html)
 - **DE Edition**: [../articles/de/article-59-epex-spot-negativstrompreise-bess-power-to-heat-elektrokessel-venlo.html](../articles/de/article-59-epex-spot-negativstrompreise-bess-power-to-heat-elektrokessel-venlo.html)
 - **JA Edition**: [../articles/ja/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse-jp.html](../articles/ja/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering thermodynamics and quantitative energy arbitrage: electrode boilers, heat pump integration, atmospheric thermocline buffer tanks, and BESS.
 
 ## Volume 67: Deep Geothermal Heating & Industrial Heat Pumps in Commercial Venlo Greenhouses: German Meister Engineering (VDI 4640 / DIN EN 13031) vs. US DOE & USDA REAP Grants
@@ -790,7 +790,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html](../articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html)
 - **DE Edition**: [../articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html](../articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html)
 - **JA Edition**: [../articles/ja/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse-jp.html](../articles/ja/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to deep geothermal doublets, R717/R1233zd(E) industrial heat pumps, VDI 4640 cascaded hydraulics, and USDA REAP / BEW subsidies.
 
 ## Volume 68: Direct Air Capture (DAC) & Low-Temperature Solid-Amine CO₂ Desorption in Decarbonized Venlo Greenhouses: Resolving the Carbon Deficit via Heat Pump Thermal Cascading & 45Q Grants
@@ -798,7 +798,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html](../articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html)
 - **DE Edition**: [../articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html](../articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html)
 - **JA Edition**: [../articles/ja/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps-jp.html](../articles/ja/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to solid-amine TVSA Direct Air Capture (DAC) coupled with 65–85°C heat pump waste heat for fossil-free Venlo greenhouse CO₂ dosing.
 
 ## Volume 77: High-Tech Greenhouse Postharvest Intralogistics & Cold Chain Engineering
@@ -806,7 +806,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html](../articles/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality.html)
 - **DE Edition**: [../articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html](../articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html)
 - **JA Edition**: [../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html](../articles/ja/article-77-greenhouse-postharvest-intralogistics-cold-chain-quality-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on CEA postharvest logistics: AGV/FTS 30-min harvest transit, forced-air precooling kinetics, 12 C chilling floor, and ToBRFV biosecurity.
 
 ## Volume 92: Venlo Greenhouse Rainwater Harvesting Basin Hydraulics, Closed-Loop Sodium Kinetics & Floating-Cover Algae Control
@@ -814,7 +814,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control.html](../articles/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control.html)
 - **DE Edition**: [../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html](../articles/de/article-92-regenwasserbecken-dimensionierung-venlo-dachabfluss-natriumbilanz-algenkontrolle.html)
 - **JA Edition**: [../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html](../articles/ja/article-92-venlo-rainwater-basin-sizing-roof-runoff-sodium-balance-algae-control-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse rainwater basin sizing, siphonic roof runoff hydraulics (DIN 1986-100), closed-loop sodium balance.
 
 ---
@@ -826,7 +826,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-57-california-cea-greenhouse-electrification-rebate-grant-stacking.html](../articles/article-57-california-cea-greenhouse-electrification-rebate-grant-stacking.html)
 - **DE Edition**: [../articles/de/article-57-gewaechshaus-energieeffizienz-foerderung-ble-kfw-din13031.html](../articles/de/article-57-gewaechshaus-energieeffizienz-foerderung-ble-kfw-din13031.html)
 - **JA Edition**: [../articles/ja/article-57-california-cea-greenhouse-electrification-grant-stacking-jp.html](../articles/ja/article-57-california-cea-greenhouse-electrification-grant-stacking-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering and grant stacking playbook for California commercial greenhouses, nurseries, and vertical farms to achieve up to 92% non-dilutive capital.
 
 ## Volume 62: 2026-2027 US 50-State Agricultural Grant & Subsidy Playbook: Non-Dilutive Capital for Smart Farms & CEA Growers
@@ -834,7 +834,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-62-us-50-state-agricultural-grant-playbook.html](../articles/article-62-us-50-state-agricultural-grant-playbook.html)
 - **DE Edition**: [../articles/de/article-62-us-50-bundesstaaten-agrarfoerderung-eqip-reap-cea-leitfaden.html](../articles/de/article-62-us-50-bundesstaaten-agrarfoerderung-eqip-reap-cea-leitfaden.html)
 - **JA Edition**: [../articles/ja/article-62-us-50-state-agricultural-grant-playbook-jp.html](../articles/ja/article-62-us-50-state-agricultural-grant-playbook-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Comprehensive 50-state US agricultural grant playbook: stack USDA REAP, NRCS EQIP, state funds, and utility rebates for up to 90% CEA CAPEX recovery.
 
 ## Volume 63: Precision Irrigation & Water Grants in Florida & Texas: FDACS BMP Cost-Share and TWDB Funding Guide
@@ -842,7 +842,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-63-florida-texas-agricultural-water-irrigation-grants.html](../articles/article-63-florida-texas-agricultural-water-irrigation-grants.html)
 - **DE Edition**: [../articles/de/article-63-praezisionsbewaesserung-wassermanagement-agrarsubventionen-florida-texas-vergleich.html](../articles/de/article-63-praezisionsbewaesserung-wassermanagement-agrarsubventionen-florida-texas-vergleich.html)
 - **JA Edition**: [../articles/ja/article-63-florida-texas-agricultural-water-irrigation-grants-jp.html](../articles/ja/article-63-florida-texas-agricultural-water-irrigation-grants-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Technical guide for Florida and Texas growers to secure up to 87.5% cost-share via FDACS BMP and TWDB grants for SDI, VFD pumps, and soil telemetry.
 
 ## Volume 64: Midwest & Corn Belt Soil Health Grants: Iowa WQI, Ohio H2Ohio, and Minnesota AGRI Programs
@@ -850,7 +850,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html](../articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html)
 - **DE Edition**: [../articles/de/article-64-wasserqualitaet-bodenfruchtbarkeit-denitrifikationsbioreaktor-agrarfoerderung-vergleich.html](../articles/de/article-64-wasserqualitaet-bodenfruchtbarkeit-denitrifikationsbioreaktor-agrarfoerderung-vergleich.html)
 - **JA Edition**: [../articles/ja/article-64-midwest-corn-belt-water-quality-soil-health-subsidies-jp.html](../articles/ja/article-64-midwest-corn-belt-water-quality-soil-health-subsidies-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Technical guide for Midwest growers to secure 75% to 100% grants for NRCS CPS 605 woodchip bioreactors, saturated buffers, and precision manure injection.
 
 ## Volume 65: Greenhouse Energy Efficiency & Thermal Screen Grants: Oregon ETO, Washington WSDA, and NYSERDA Guide
@@ -858,7 +858,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html](../articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html)
 - **DE Edition**: [../articles/de/article-65-gewaechshaus-energieeffizienz-energieschirme-agrarfoerderung-vergleich.html](../articles/de/article-65-gewaechshaus-energieeffizienz-energieschirme-agrarfoerderung-vergleich.html)
 - **JA Edition**: [../articles/ja/article-65-pnw-northeast-cea-greenhouse-energy-grants-jp.html](../articles/ja/article-65-pnw-northeast-cea-greenhouse-energy-grants-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Technical guide for commercial greenhouse and CEA nursery growers in Oregon, Washington, New York, and Massachusetts to capture up to 85% grant funding.
 
 ## Volume 66: California SWEEP vs. Texas TWDB Agricultural Water Grants: Precision Irrigation & Cost-Share Architecture
@@ -866,7 +866,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html](../articles/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants.html)
 - **DE Edition**: [../articles/de/article-66-kalifornien-sweep-vs-texas-twdb-bewaesserungsfoerderung-pumpeffizienz-vergleich.html](../articles/de/article-66-kalifornien-sweep-vs-texas-twdb-bewaesserungsfoerderung-pumpeffizienz-vergleich.html)
 - **JA Edition**: [../articles/ja/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants-jp.html](../articles/ja/article-66-california-sweep-vs-texas-twdb-agricultural-water-grants-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering comparison of California CDFA SWEEP ($200k cap) and Texas TWDB ($500k cap) irrigation grants: VFD pump affinity laws, SDI, and EQIP stacking.
 
 ## Volume 70: Nanobubble Oxy-Fertigation & Cavitation Physics in Closed-Loop Venlo Hydroponics: Dissolved Oxygen Supersaturation (DO > 30 mg/L), Pythium Suppression, and Rootzone Respiration Kinetics
@@ -874,7 +874,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html](../articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html)
 - **DE Edition**: [../articles/de/article-70-nanoblasen-geloestsauerstoff-pythium-unterdrueckung-steinwolle.html](../articles/de/article-70-nanoblasen-geloestsauerstoff-pythium-unterdrueckung-steinwolle.html)
 - **JA Edition**: [../articles/ja/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool-jp.html](../articles/ja/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering whitepaper on ISO 20480-1 nanobubble oxy-fertigation in Venlo hydroponics: Young-Laplace pressure, zeta potential, and Pythium suppression.
 
 ## Volume 78: EU Commercial Greenhouse Energy Auditing (DIN V 18599 / EN 13031-1), German Federal BLE 40% Decarbonization Grants, and 10-Year Hofnachfolge Equity Succession Engineering
@@ -882,7 +882,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge.html](../articles/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge.html)
 - **DE Edition**: [../articles/de/article-78-eu-gewaechshaus-energieaudit-din-18599-ble-foerderung-hofnachfolge.html](../articles/de/article-78-eu-gewaechshaus-energieaudit-din-18599-ble-foerderung-hofnachfolge.html)
 - **JA Edition**: [../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html](../articles/ja/article-78-eu-greenhouse-energy-audit-din-18599-ble-grant-hofnachfolge-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering and agri-finance monograph on EU greenhouse energy audits (DIN V 18599), German BLE 40% decarbonization grants, ETS-2 carbon tax, and Hofnachfolge.
 
 ## Volume 81: Mechanical Vapor Recompression & Heat-Pump Latent Dehumidification in Semi-Closed Venlo Greenhouses: Mollier h-x Enthalpy Recovery, COP-Lift Modeling, and Carbon-Subsidy Payback Optimization
@@ -890,7 +890,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **EN Monograph**: [../articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html](../articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html)
 - **DE Edition**: [../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html](../articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html)
 - **JA Edition**: [../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html](../articles/ja/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback-jp.html)
-- **Paired Live Simulator**: [`tools/index.html`](../tools/index.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery.
 
 ---

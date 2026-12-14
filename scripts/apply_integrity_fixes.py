@@ -21,11 +21,57 @@ WORDS_PER_MINUTE = 200
 SKIP_DIRS = {".git", "__pycache__", "node_modules"}
 
 BOT_GUARD_JS = (
-    "if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) "
-    "|| location.hostname === 'localhost' || location.hostname === '127.0.0.1' "
-    "|| (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) "
-    "{ window['ga-disable-G-V4RYJBMEDE'] = true; }"
+    "if ((function(){try{"
+    "if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)"
+    "||location.hostname==='localhost'||location.hostname==='127.0.0.1'"
+    "||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000"
+    "||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)"
+    "||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)"
+    "||(/Chrome\\//i.test(navigator.userAgent)&&!window.chrome)"
+    "||(!navigator.languages||navigator.languages.length===0))return true;"
+    "if(/X11;\\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){"
+    "var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');"
+    "if(g){var d=g.getExtension('WEBGL_debug_renderer_info');"
+    "if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}"
+    "}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }"
 )
+
+LEGACY_BOT_GUARD_RE = re.compile(
+    r"if\s*\([^\n]*?\)\s*\{\s*window\['ga-disable-G-V4RYJBMEDE'\]\s*=\s*true;\s*\}"
+)
+
+HUB_DIRS_GROUP = (
+    "articles/de|articles/ja|tools|grants|articles|crops|climate|wiki|"
+    "handbooks|smartfarm|suite|podcasts|benchmarks|parts|embed"
+)
+HUB_DIRS_SET = {
+    "articles/de", "articles/ja", "tools", "grants", "articles", "crops", "climate",
+    "wiki", "handbooks", "smartfarm", "suite", "podcasts", "benchmarks", "parts", "embed",
+}
+
+STD_TOP_NAV_BLOCK_RE = re.compile(
+    r"<!-- INW-STD-NAV-START -->[\s\S]*?<!-- INW-STD-NAV-END -->"
+)
+
+STD_TOP_NAV_HTML = """<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->"""
 
 CONSENT_DEFAULT_JS = (
     "gtag('consent', 'default', {"
@@ -266,7 +312,10 @@ def fix_ga4(html):
     if not re.search(r"<head[^>]*>", html, re.I):
         return html
     if GA4_ID in html:
-        if "ga-disable-G-V4RYJBMEDE" not in html and "window.dataLayer = window.dataLayer || [];" in html:
+        if "ga-disable-G-V4RYJBMEDE" in html:
+            if BOT_GUARD_JS not in html:
+                html = LEGACY_BOT_GUARD_RE.sub(lambda _m: BOT_GUARD_JS, html, count=1)
+        elif "window.dataLayer = window.dataLayer || [];" in html:
             html = html.replace(
                 "window.dataLayer = window.dataLayer || [];",
                 BOT_GUARD_JS + "\n       window.dataLayer = window.dataLayer || [];",
@@ -282,6 +331,71 @@ def fix_ga4(html):
             )
         return html
     return re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + GA4_SNIPPET, html, count=1, flags=re.I)
+
+
+def fix_std_nav(html):
+    """Ensure every INW-STD-NAV block across subpages uses canonical trailing-slash hub links and includes /grants/."""
+    if "<!-- INW-STD-NAV-START -->" not in html:
+        return html
+    return STD_TOP_NAV_BLOCK_RE.sub(lambda _m: STD_TOP_NAV_HTML, html, count=1)
+
+
+def fix_canonical_internal_links(html, rel_path):
+    """Normalize internal hub links from .../index.html to canonical trailing-slash URLs outside <script>/<style>."""
+    parts = re.split(r"(<(?:script|style)\b[^>]*>[\s\S]*?</(?:script|style)>)", html, flags=re.I)
+    parent_dir = os.path.dirname(rel_path).replace("\\", "/")
+    for i in range(0, len(parts), 2):
+        chunk = parts[i]
+        # 1. Absolute site origin index.html links
+        chunk = re.sub(
+            rf'(href=["\'])https://inwoovation\.com/({HUB_DIRS_GROUP})/index\.html((?:[#?][^"\']*)?)(["\'])',
+            r"\1https://inwoovation.com/\2/\3\4",
+            chunk,
+            flags=re.I,
+        )
+        chunk = re.sub(
+            r'(href=["\'])https://inwoovation\.com/index\.html((?:[#?][^"\']*)?)(["\'])',
+            r"\1https://inwoovation.com/\2\3",
+            chunk,
+            flags=re.I,
+        )
+        # 2. Root-relative or parent-relative hub index.html links -> /<hub>/
+        chunk = re.sub(
+            rf'(href=["\'])(?:/|(?:\.\./)+)({HUB_DIRS_GROUP})/index\.html((?:[#?][^"\']*)?)(["\'])',
+            r"\1/\2/\3\4",
+            chunk,
+            flags=re.I,
+        )
+        # 3. Root-relative or parent-relative root index.html links -> /
+        chunk = re.sub(
+            r'(href=["\'])(?:/|(?:\.\./)+)index\.html((?:[#?][^"\']*)?)(["\'])',
+            r"\1/\2\3",
+            chunk,
+            flags=re.I,
+        )
+        # 4. Bare relative hub/index.html on root-level pages -> /<hub>/
+        if not parent_dir:
+            chunk = re.sub(
+                rf'(href=["\'])(?:\./)?({HUB_DIRS_GROUP})/index\.html((?:[#?][^"\']*)?)(["\'])',
+                r"\1/\2/\3\4",
+                chunk,
+                flags=re.I,
+            )
+            chunk = re.sub(
+                r'(href=["\'])(?:\./)?index\.html((?:[#?][^"\']*)?)(["\'])',
+                r"\1/\2\3",
+                chunk,
+                flags=re.I,
+            )
+        elif parent_dir in HUB_DIRS_SET:
+            chunk = re.sub(
+                r'(href=["\'])(?:\./)?index\.html((?:[#?][^"\']*)?)(["\'])',
+                rf"\1/{parent_dir}/\2\3",
+                chunk,
+                flags=re.I,
+            )
+        parts[i] = chunk
+    return "".join(parts)
 
 
 def fix_defer_search_palette(html):
@@ -525,7 +639,7 @@ def fix_embed_widgets(html, rel_path):
 
 
 TRUST_FOOTER_BAR = """    <div class="inw-trust-links" style="margin-top:16px; padding-top:14px; border-top:1px solid rgba(148,163,184,0.16); display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:16px; font-size:0.84rem; color:#94a3b8;">
-      <a href="/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
+      <a href="/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
       <a href="/about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
       <a href="/contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
       <a href="/privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>
@@ -571,17 +685,29 @@ def _smart_truncate(text, max_len, is_title=False):
                     candidate = t[:idx].strip(" ,;:-–—(&")
                     if len(candidate) <= max_len:
                         return candidate
+        if not is_title:
+            comma_cut = t[: max_len + 1].rfind(", ")
+            if comma_cut >= 95:
+                cand_clause = t[:comma_cut].strip(" ,;:-–—&/|(")
+                if cand_clause.count("(") == cand_clause.count(")"):
+                    return cand_clause.rstrip(".。") + "."
         slice_txt = t[:max_len]
         if " " in slice_txt:
             sp = slice_txt.rfind(" ")
             if sp >= int(max_len * 0.5):
                 slice_txt = slice_txt[:sp]
-        # Clean unbalanced parens and dangling stopwords/punctuation
+        # Clean unbalanced parens and dangling stopwords/adjectives/punctuation
         if slice_txt.count("(") > slice_txt.count(")"):
             op = slice_txt.rfind("(")
             if op >= int(max_len * 0.45):
                 slice_txt = slice_txt[:op]
-        stop_tail = {"of", "in", "for", "and", "or", "the", "with", "via", "to", "a", "an", "on", "und", "für", "im", "bei", "mit", "des", "der", "die", "das"}
+        stop_tail = {
+            "of", "in", "for", "and", "or", "the", "with", "via", "to", "a", "an", "on",
+            "und", "für", "im", "bei", "mit", "des", "der", "die", "das",
+            "agricultural", "hermetic", "commercial", "horticultural", "precision",
+            "optimal", "thermal", "global", "solar", "dynamic", "closed", "open",
+            "including", "featuring", "covering", "across", "automated",
+        }
         parts = slice_txt.strip(" ,;:-–—&/|").split()
         while len(parts) > 2 and parts[-1].lower().strip(",;:-–—&") in stop_tail:
             parts.pop()
@@ -772,6 +898,8 @@ def transform(rel_path, html, used_titles=None, used_descs=None):
     html = fix_claims(html)
     html = fix_reading_time(html)
     html = fix_ga4(html)
+    html = fix_std_nav(html)
+    html = fix_canonical_internal_links(html, rel_path)
     html = fix_adsense(html, rel_path)
     html = fix_defer_search_palette(html)
     html = fix_favicon(html)

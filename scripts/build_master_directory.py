@@ -25,10 +25,19 @@ SITE_ORIGIN = "https://inwoovation.com/"
 SKIP_DIRS = {".git", "__pycache__", "node_modules", "scripts", "data", "digital_assets", "css", "js"}
 
 BOT_GUARD_JS = (
-    "if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) "
-    "|| location.hostname === 'localhost' || location.hostname === '127.0.0.1' "
-    "|| (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) "
-    "{ window['ga-disable-G-V4RYJBMEDE'] = true; }"
+    "if ((function(){try{"
+    "if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)"
+    "||location.hostname==='localhost'||location.hostname==='127.0.0.1'"
+    "||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000"
+    "||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)"
+    "||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)"
+    "||(/Chrome\\//i.test(navigator.userAgent)&&!window.chrome)"
+    "||(!navigator.languages||navigator.languages.length===0))return true;"
+    "if(/X11;\\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){"
+    "var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');"
+    "if(g){var d=g.getExtension('WEBGL_debug_renderer_info');"
+    "if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}"
+    "}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }"
 )
 
 
@@ -101,20 +110,29 @@ def collect_live_metadata() -> tuple[dict[str, Path], list[dict[str, str]]]:
     return live_paths, records
 
 
-def _live_grant_count() -> int:
+def _live_grant_stats() -> tuple[int, int, str]:
     grant_json = PORTAL_DIR / "data" / "global_agri_subsidies.json"
     if grant_json.exists():
         try:
             progs = json.loads(grant_json.read_text(encoding="utf-8")).get("programs", [])
             if progs:
-                return len(progs)
+                by_country: dict[str, int] = {}
+                for pr in progs:
+                    code = str(pr.get("country", "")).strip()
+                    if code:
+                        by_country[code] = by_country.get(code, 0) + 1
+                ranked = sorted(by_country.items(), key=lambda kv: (-kv[1], kv[0]))
+                top_str = ", ".join(f"{code} {cnt}" for code, cnt in ranked[:8])
+                if len(ranked) > 8:
+                    top_str += f", +{len(ranked) - 8} more"
+                return len(progs), len(by_country), top_str
         except Exception as exc:
             raise RuntimeError(f"Corrupt global_agri_subsidies.json ({grant_json}): {exc}") from exc
-    return 260
+    return 260, 20, "US 110, DE 34, NL 13, JP 12, KR 10, CA 9, FR 8, ES 7, +12 more"
 
 
 def render_directory_html(records: list[dict[str, str]], date_modified: str) -> str:
-    grant_count = _live_grant_count()
+    grant_count, grant_country_count, grant_breakdown = _live_grant_stats()
     buckets: dict[str, list[dict[str, str]]] = {
         "core": [],
         "grants": [],
@@ -237,7 +255,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
                         "name": "What engineering calculators and multilingual monographs are indexed in the Inwoovation Lab directory?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": f"The Inwoovation Lab master directory indexes {total_urls} open-access controlled environment agriculture (CEA) live pages, including {calc_count} browser-side biophysical calculators, VenloCAD 3D parametric glasshouse CAD, Global Agri-Subsidy Radar v7.0 ({grant_count} verified agricultural subsidy programs across 8 countries: US 104, DE 34, NL 13, JP 11, KR 10, FR 7, ES 7, CA 6), {total_monographs} multilingual monographs ({en_mono_count} English, {de_mono_count} German Gärtnermeister Fachartikel, {ja_mono_count} Japanese smart-agriculture guides), and {climate_guide_count} regional climate hubs.",
+                            "text": f"The Inwoovation Lab master directory indexes {total_urls} open-access controlled environment agriculture (CEA) live pages, including {calc_count} browser-side biophysical calculators, VenloCAD 3D parametric glasshouse CAD, Global Agri-Subsidy Radar v7.0 ({grant_count} verified agricultural subsidy programs across {grant_country_count} countries: {grant_breakdown}), {total_monographs} multilingual monographs ({en_mono_count} English, {de_mono_count} German Gärtnermeister Fachartikel, {ja_mono_count} Japanese smart-agriculture guides), and {climate_guide_count} regional climate hubs.",
                         },
                     },
                     {
@@ -261,7 +279,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Complete CEA Engineering Directory &amp; Index ({total_urls} Pages) | Inwoovation Lab</title>
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="description" content="Master HTML sitemap indexing all {total_urls} live pages, {calc_count} calculators, {grant_count} global agricultural grants (v7.0), {total_monographs} EN/DE/JA monographs, crop guides, and {climate_guide_count} climate hubs.">
+    <meta name="description" content="Master HTML sitemap indexing all {total_urls} live pages, {calc_count} calculators, {grant_count} global grants, {total_monographs} EN/DE/JA monographs, and {climate_guide_count} climate hubs.">
     <link rel="canonical" href="https://inwoovation.com/directory.html" />
 
     <!-- Google tag (gtag.js) -->
@@ -335,7 +353,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
 
     <header class="dir-hero">
         <h1>Complete CEA Engineering Directory &amp; Multilingual Index ({total_urls} Resources)</h1>
-        <p>Unified architectural index of every live biophysical calculator, 3D WebGL parametric greenhouse engine, verified 20-country agricultural grant radar ({grant_count} programs across Federal, State/Province, and Municipal tiers), regional climate benchmark, and multilingual horticultural monograph published by <strong>Inwoovation Lab</strong>.</p>
+        <p>Unified architectural index of every live biophysical calculator, 3D WebGL parametric greenhouse engine, verified {grant_country_count}-country agricultural grant radar ({grant_count} programs across Federal, State/Province, and Municipal tiers), regional climate benchmark, and multilingual horticultural monograph published by <strong>Inwoovation Lab</strong>.</p>
         <label for="dir-live-filter" style="position:absolute;left:-9999px;">Filter all portal pages</label>
         <input type="search" id="dir-live-filter" class="dir-filter" placeholder="Instant filter across all {total_urls} pages (e.g. VPD, BLE, Mollier, BESS, Nürnberg, Strawberry, 飽差, Dampfdruckdefizit)..." autocomplete="off">
         <nav class="dir-pills" aria-label="Directory Categories">
@@ -354,7 +372,7 @@ def render_directory_html(records: list[dict[str, str]], date_modified: str) -> 
         <p>To bridge agronomic research across major horticultural clusters—from Westland and Bleiswijk in the Netherlands to Knoblauchsland/Nürnberg and Freising in Germany, Tsukuba in Japan, Leamington in Canada, Salinas in California, and Gimje in South Korea—our research monographs are authored natively in English, German (<em>Fachdeutsch</em> aligned with KTBL and BLE guidelines), and Japanese. The Global Agri-Subsidy Navigator tracks {grant_count} verified federal, state/provincial, and municipal funding programs with direct agency URLs and 3-step statutory application playbooks.</p>
         <h3>3. Frequently Asked Questions (FAQ)</h3>
         <p><strong>What engineering calculators and multilingual monographs are indexed in the Inwoovation Lab directory?</strong><br>
-        The Inwoovation Lab master directory indexes {total_urls} open-access controlled environment agriculture (CEA) live pages, including {calc_count} browser-side biophysical calculators, VenloCAD 3D parametric glasshouse CAD, Global Agri-Subsidy Radar v7.0 ({grant_count} verified agricultural subsidy programs across 8 countries: US 104, DE 34, NL 13, JP 11, KR 10, FR 7, ES 7, CA 6), {total_monographs} multilingual monographs ({en_mono_count} English, {de_mono_count} German Gärtnermeister Fachartikel, {ja_mono_count} Japanese smart-agriculture guides), and {climate_guide_count} regional climate hubs.</p>
+        The Inwoovation Lab master directory indexes {total_urls} open-access controlled environment agriculture (CEA) live pages, including {calc_count} browser-side biophysical calculators, VenloCAD 3D parametric glasshouse CAD, Global Agri-Subsidy Radar v7.0 ({grant_count} verified agricultural subsidy programs across {grant_country_count} countries: {grant_breakdown}), {total_monographs} multilingual monographs ({en_mono_count} English, {de_mono_count} German Gärtnermeister Fachartikel, {ja_mono_count} Japanese smart-agriculture guides), and {climate_guide_count} regional climate hubs.</p>
         <p><strong>Which international greenhouse engineering standards govern the models on Inwoovation Lab?</strong><br>
         All thermal, structural, psychrometric, and fertigation models adhere to published engineering standards including DIN EN 13031-1 and NEN 3859 for Venlo glasshouse structures, DIN V 18599 and ASABE EP406 for greenhouse heating and energy screens, FAO-56 Penman-Monteith for canopy evapotranspiration, and KTBL / Wageningen UR benchmarks for horticultural economics.</p>
     </section>
@@ -565,14 +583,15 @@ def render_language_articles_hub(lang_code: str, items: list[dict[str, str]], da
 <!-- INW-STD-NAV-START -->
 <nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
   <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
-    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
     <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
-      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
-      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
-      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
-      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
-      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
-      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
       <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
       <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
       <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>

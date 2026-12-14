@@ -393,7 +393,7 @@ def _build_html(en_articles, de_count: int, ja_count: int, tools_list, grant_cou
   <!-- Google tag (gtag.js) with Bot Guard -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
   <script>
-    if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) {{ window['ga-disable-G-V4RYJBMEDE'] = true; }}
+    if ((function(){{try{{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){{var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){{var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}}}}catch(_e){{}}return false;}})()) {{ window['ga-disable-G-V4RYJBMEDE'] = true; }}
     window.dataLayer = window.dataLayer || [];
     function gtag(){{dataLayer.push(arguments);}}
     gtag('js', new Date());
@@ -479,14 +479,15 @@ def _build_html(en_articles, de_count: int, ja_count: int, tools_list, grant_cou
 <body>
   <div class="handbook-wrap">
     <nav class="handbook-nav" aria-label="Primary Handbook Navigation">
-      <a href="../index.html" style="color:#38bdf8; text-decoration:none; font-weight:700;">← Inwoovation Lab Home</a>
+      <a href="/" style="color:#38bdf8; text-decoration:none; font-weight:700;">← Inwoovation Lab Home</a>
       <div class="handbook-nav-links">
-        <a href="../tools/index.html">🛠️ {tool_count} Calculators</a>
-        <a href="../suite/index.html">🚀 OpenCEA Launcher</a>
-        <a href="../embed/index.html">🧩 Embed SDK</a>
-        <a href="../guides.html">📚 Guides Archive</a>
-        <a href="../wiki/index.html">🧬 AgTech Wiki</a>
-        <a href="../directory.html">🗂️ Master Index</a>
+        <a href="/tools/">🛠️ {tool_count} Calculators</a>
+        <a href="/grants/">🏛️ {grant_count} Grants</a>
+        <a href="/suite/">🚀 OpenCEA Launcher</a>
+        <a href="/embed/">🧩 Embed SDK</a>
+        <a href="/guides.html">📚 Guides Archive</a>
+        <a href="/wiki/">🧬 AgTech Wiki</a>
+        <a href="/directory.html">🗂️ Master Index</a>
         <button class="nav-search-trigger" onclick="window.InwooPalette.open()"><span>🔍 Spotlight Search</span> <kbd>Ctrl+K</kbd></button>
       </div>
     </nav>
@@ -522,10 +523,10 @@ def _build_html(en_articles, de_count: int, ja_count: int, tools_list, grant_cou
 
       <section class="tool-strip">
         <h2 style="font-family:'Outfit',sans-serif; color:#f8fafc; margin:0 0 8px;">🧮 Paired Interactive Calculators &amp; OpenCEA Suite</h2>
-        <p style="color:#94a3b8; font-size:0.9rem; margin:0;">Every handbook volume pairs with deterministic client-side calculators in <a href="../tools/index.html" style="color:#38bdf8;">/tools/</a> and the unified <a href="../suite/index.html" style="color:#34d399;">OpenCEA Command Launcher</a>:</p>
+        <p style="color:#94a3b8; font-size:0.9rem; margin:0;">Every handbook volume pairs with deterministic client-side calculators in <a href="/tools/" style="color:#38bdf8;">/tools/</a> and the unified <a href="/suite/" style="color:#34d399;">OpenCEA Command Launcher</a>:</p>
         <div class="tool-chip-grid">
 {tool_chips}
-          <a href="../tools/index.html" class="tool-chip" style="background:rgba(16,185,129,0.16); color:#34d399; border-color:#34d399;">View All {tool_count} Calculators →</a>
+          <a href="/tools/" class="tool-chip" style="background:rgba(16,185,129,0.16); color:#34d399; border-color:#34d399;">View All {tool_count} Calculators →</a>
         </div>
       </section>
 
@@ -550,15 +551,16 @@ def _build_html(en_articles, de_count: int, ja_count: int, tools_list, grant_cou
 
     <footer style="margin-top:48px; padding-top:24px; border-top:1px solid rgba(148,163,184,0.18); text-align:center; color:#64748b; font-size:0.85rem;">
       <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:18px; margin-bottom:10px;">
-        <a href="../index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
-        <a href="../tools/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">{tool_count} Calculators</a>
-        <a href="../guides.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">{total_editions} Monographs</a>
-        <a href="../benchmarks/index.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Benchmarks</a>
-        <a href="../directory.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Master Directory</a>
-        <a href="../about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
-        <a href="../contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
-        <a href="../privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>
-        <a href="../terms-of-service.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Terms of Service</a>
+        <a href="/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Home</a>
+        <a href="/tools/" style="color:#94a3b8; text-decoration:none; font-weight:600;">{tool_count} Calculators</a>
+        <a href="/grants/" style="color:#94a3b8; text-decoration:none; font-weight:600;">{grant_count} Grants</a>
+        <a href="/guides.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">{total_editions} Monographs</a>
+        <a href="/benchmarks/" style="color:#94a3b8; text-decoration:none; font-weight:600;">Benchmarks</a>
+        <a href="/directory.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Master Directory</a>
+        <a href="/about.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">About Lab</a>
+        <a href="/contact.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Contact</a>
+        <a href="/privacy-policy.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color:#94a3b8; text-decoration:none; font-weight:600;">Terms of Service</a>
       </div>
       <div>© 2026 Inwoovation Lab (OpenCEA Initiative). Compiled &amp; Verified by Inwoo Hwang.</div>
     </footer>

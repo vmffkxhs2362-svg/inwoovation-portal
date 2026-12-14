@@ -494,6 +494,23 @@ def _load_grant_count():
         return 260
 
 
+BOT_GUARD_JS = (
+    "if ((function(){try{"
+    "if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)"
+    "||location.hostname==='localhost'||location.hostname==='127.0.0.1'"
+    "||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000"
+    "||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)"
+    "||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)"
+    "||(/Chrome\\//i.test(navigator.userAgent)&&!window.chrome)"
+    "||(!navigator.languages||navigator.languages.length===0))return true;"
+    "if(/X11;\\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){"
+    "var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');"
+    "if(g){var d=g.getExtension('WEBGL_debug_renderer_info');"
+    "if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}"
+    "}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }"
+)
+
+
 def render_hub(guides):
     count = len(guides)
     grant_cnt = _load_grant_count()
@@ -507,7 +524,7 @@ def render_hub(guides):
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
     <script>
-       if (navigator.webdriver || /HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp/i.test(navigator.userAgent) || location.hostname === 'localhost' || location.hostname === '127.0.0.1' || (screen.width === 1366 && screen.height === 1366) || (screen.width === 800 && screen.height === 600) || screen.height >= 5000) {{ window['ga-disable-G-V4RYJBMEDE'] = true; }}
+       {BOT_GUARD_JS}
        window.dataLayer = window.dataLayer || [];
        function gtag(){{dataLayer.push(arguments);}}
        gtag('js', new Date());
@@ -567,14 +584,15 @@ def render_hub(guides):
 <!-- INW-STD-NAV-START -->
 <nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
   <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
-    <a href="/index.html" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
     <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
-      <a href="/index.html" style="color: #e2e8f0; text-decoration: none;">Home</a>
-      <a href="/tools/index.html" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
-      <a href="/articles/index.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
-      <a href="/wiki/index.html" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
-      <a href="/climate/index.html" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
-      <a href="/crops/index.html" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
       <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
       <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
       <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
@@ -587,8 +605,8 @@ def render_hub(guides):
         <a class="atlas-back" href="/guides.html">← Guides &amp; Articles</a>
         <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
             <a class="atlas-back" href="/tools/global-agri-subsidy-grant-navigator.html">🏛️ {grant_cnt} Grants Radar</a>
-            <a class="atlas-back" href="/crops/index.html">🌱 Crop Atlases</a>
-            <a class="atlas-back" href="/handbooks/index.html">📖 Handbook</a>
+            <a class="atlas-back" href="/crops/">🌱 Crop Atlases</a>
+            <a class="atlas-back" href="/handbooks/">📖 Handbook</a>
             <button class="nav-search-trigger" onclick="window.InwooPalette && window.InwooPalette.open()"><span>🔍 Spotlight Search</span> <kbd>Ctrl+K</kbd></button>
         </div>
     </div>
@@ -615,7 +633,7 @@ def render_hub(guides):
         <p style="margin-top:16px; font-size:0.9rem; color:#94a3b8;"><strong>Curated &amp; Verified by Inwoo Hwang</strong> — Horticultural &amp; CEA Systems Engineer, Inwoovation Lab. Grounded in NASA POWER satellite climatology, EN 13031-1 structural design standards, and DIN V 18599 thermal energy modeling.</p>
         <h3>3. Regional Subsidies, Crop Atlases &amp; FAQ</h3>
         <p><strong>How should commercial greenhouse designers use regional DLI and Köppen curves?</strong><br>Multiply outdoor solar Daily Light Integral (mol/m²/day) by structural transmittance (typically 0.65–0.78) to size supplemental LED PPFD in winter, and size heating or evaporative cooling capacity from local heating degree-hours and wet-bulb depression using our <a href="/tools/greenhouse-heating-load-thermal-screen-calculator.html" style="color:#38bdf8;">DIN V 18599 Heating Solver</a>.</p>
-        <p><strong>Do regional climate hubs connect to local agricultural grants and crop steering profiles?</strong><br>Yes. Pair any regional climate cluster directly with the <a href="/tools/global-agri-subsidy-grant-navigator.html" style="color:#34d399; font-weight:700;">{grant_cnt}-Program Global Agri-Subsidy Navigator</a>, the <a href="/crops/index.html" style="color:#a78bfa; font-weight:700;">10 Commercial Crop Steering Atlases</a>, <a href="/benchmarks/index.html" style="color:#38bdf8;">Hardware Benchmarks</a>, and <a href="/wiki/index.html" style="color:#38bdf8;">AgTech Reference Wiki</a>.</p>
+        <p><strong>Do regional climate hubs connect to local agricultural grants and crop steering profiles?</strong><br>Yes. Pair any regional climate cluster directly with the <a href="/tools/global-agri-subsidy-grant-navigator.html" style="color:#34d399; font-weight:700;">{grant_cnt}-Program Global Agri-Subsidy Navigator</a>, the <a href="/crops/" style="color:#a78bfa; font-weight:700;">10 Commercial Crop Steering Atlases</a>, <a href="/benchmarks/" style="color:#38bdf8;">Hardware Benchmarks</a>, and <a href="/wiki/" style="color:#38bdf8;">AgTech Reference Wiki</a>.</p>
     </section>
 </main>
 <footer>

@@ -1,7 +1,7 @@
 /**
  * Inwoovation Global Command Palette (Spotlight Search) & Reader Convenience Engine (v3.0)
  * Triggers on Ctrl+K / Cmd+K or clicking any search trigger button.
- * Dynamically indexes all 360 live pages across Tools, Simulators, Wiki, Crops, Climate Hubs, and Multilingual Articles (EN/DE/JA).
+ * Dynamically indexes all live pages across Tools, Grants, Simulators, Wiki, Crops, Climate Hubs, and Multilingual Articles (EN/DE/JA).
  * Also mounts:
  *  1) Top Reading Progress Bar (#inw-reading-progress-bar)
  *  2) Collapsible Quick-Jump Table of Contents (TOC) + 1-Click Citation Copy & PDF Print Toolbar
@@ -14,20 +14,20 @@
 
   const ECOSYSTEM_INDEX = [
   {
-    "title": "Complete CEA Engineering Directory &amp; Index",
+    "title": "Complete CEA Engineering Directory & Index",
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 502 live pages, 43 calculators, 260 global agricultural grants (v7.0), 279 EN/DE/JA monographs, crop guides, and 40 climate.",
-    "tags": "directory html complete cea engineering directory amp index master html sitemap indexing all 502 live pages 43 calculators 260 global agricultural grants v7 0 279 en de ja monographs crop gu"
+    "desc": "Master HTML sitemap indexing all 502 live pages, 43 calculators, 260 global grants, 279 EN/DE/JA monographs, and 40 climate hubs.",
+    "tags": "directory html complete cea engineering directory index master html sitemap indexing all 502 live pages 43 calculators 260 global grants 279 en de ja monographs and 40 climate hubs"
   },
   {
-    "title": "CEA &amp; Greenhouse Engineering Articles",
+    "title": "CEA & Greenhouse Engineering Articles",
     "cat": "article",
     "url": "guides.html",
     "icon": "📚",
-    "desc": "83-volume (249 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
-    "tags": "guides html cea amp greenhouse engineering articles 83 volume 249 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart g"
+    "desc": "93-volume (279 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
+    "tags": "guides html cea greenhouse engineering articles 93 volume 279 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart grant"
   },
   {
     "title": "Inwoovation Lab",
@@ -38,28 +38,28 @@
     "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 279 monographs"
   },
   {
-    "title": "Gärtnermeister &amp; KTBL Rechner",
+    "title": "Gärtnermeister & KTBL Rechner",
     "cat": "tool",
     "url": "meister.html",
     "icon": "🇩🇪",
-    "desc": "Gartenbau-Meister &amp; KTBL Rechner für Deutschland: DIN V 18599 Heizwärmebedarf, Deckungsbeitrag, ToBRFV-Desinfektion, 34 Förderprogramme &amp; Podcast.",
-    "tags": "meister html gärtnermeister amp ktbl rechner gartenbau meister amp ktbl rechner für deutschland din v 18599 heizwärmebedarf deckungsbeitrag tobrfv desinfektion 34 förderprogramme amp podcast"
+    "desc": "Gartenbau-Meister & KTBL Rechner für Deutschland: DIN V 18599 Heizwärmebedarf, Deckungsbeitrag, ToBRFV-Desinfektion, 34 Förderprogramme & Podcast.",
+    "tags": "meister html gärtnermeister ktbl rechner gartenbau meister ktbl rechner für deutschland din v 18599 heizwärmebedarf deckungsbeitrag tobrfv desinfektion 34 förderprogramme podcast"
   },
   {
-    "title": "OpenCEA Biophysics Quiz &amp; Certificate",
+    "title": "OpenCEA Biophysics Quiz & Certificate",
     "cat": "tool",
     "url": "quiz.html",
     "icon": "🛠️",
     "desc": "Test your greenhouse biophysics mastery across 30 engineering questions on VPD, DLI, DIN V 18599, and fertigation to earn a free digital certificate.",
-    "tags": "quiz html opencea biophysics quiz amp certificate test your greenhouse biophysics mastery across 30 engineering questions on vpd dli din v 18599 and fertigation to earn a free digital certif"
+    "tags": "quiz html opencea biophysics quiz certificate test your greenhouse biophysics mastery across 30 engineering questions on vpd dli din v 18599 and fertigation to earn a free digital certificat"
   },
   {
     "title": "Open-Access AgTech Engineering Repository",
     "cat": "tool",
     "url": "store.html",
     "icon": "🛠️",
-    "desc": "Free open-access AgTech vault: Python fertigation solvers, 260 global &amp; USDA grant playbooks across 20 countries, VenloCAD 3D tools, and 43 biophysical.",
-    "tags": "store html open access agtech engineering repository free open access agtech vault python fertigation solvers 260 global amp usda grant playbooks across 20 countries venlocad 3d tools and 43"
+    "desc": "Free open-access AgTech vault: Python fertigation solvers, 260 global & USDA grant playbooks across 20 countries, VenloCAD 3D tools, and 43 biophysical.",
+    "tags": "store html open access agtech engineering repository free open access agtech vault python fertigation solvers 260 global usda grant playbooks across 20 countries venlocad 3d tools and 43 bio"
   },
   {
     "title": "Greenhouse Climate Troubleshooting",
@@ -78,20 +78,20 @@
     "tags": "articles article 01 vpd master class html vapor pressure deficit vpd thermodynamics in cea mastering vpd kpa computation over relative humidity rh to eliminate crop stress balance stomatal c"
   },
   {
-    "title": "Daily Light Integral (DLI) &amp; Photonic Efficacy",
+    "title": "Daily Light Integral (DLI) & Photonic Efficacy",
     "cat": "article",
     "url": "articles/article-02-dli-vertical-farming.html",
     "icon": "📚",
     "desc": "Calculated PPFD (µmol/m²/s) and DLI (mol/m²/day) formulations for indoor LED vertical farming to maximize dry biomass yield per kWh of electricity.",
-    "tags": "articles article 02 dli vertical farming html daily light integral dli amp photonic efficacy calculated ppfd mol m s and dli mol m day formulations for indoor led vertical farming to maximiz"
+    "tags": "articles article 02 dli vertical farming html daily light integral dli photonic efficacy calculated ppfd mol m s and dli mol m day formulations for indoor led vertical farming to maximize dr"
   },
   {
-    "title": "Greenhouse Bumblebee Protection &amp; Restricted-Entry",
+    "title": "Greenhouse Bumblebee Protection & Restricted-Entry",
     "cat": "article",
     "url": "articles/article-03-pollinator-safety-rei.html",
     "icon": "📚",
     "desc": "Biological pollinator stewardship in commercial greenhouses: protecting Bombus terrestris from pesticide residue toxicity, REI mathematical models.",
-    "tags": "articles article 03 pollinator safety rei html greenhouse bumblebee protection amp restricted entry biological pollinator stewardship in commercial greenhouses protecting bombus terrestris f"
+    "tags": "articles article 03 pollinator safety rei html greenhouse bumblebee protection restricted entry biological pollinator stewardship in commercial greenhouses protecting bombus terrestris from "
   },
   {
     "title": "Greenhouse Envelope Peak Heat Loss Coefficients",
@@ -106,40 +106,40 @@
     "cat": "article",
     "url": "articles/article-05-penman-monteith-transpiration.html",
     "icon": "📚",
-    "desc": "Mathematical implementation of the FAO-56 Penman-Monteith equation for commercial greenhouse irrigation steering, canopy energy balance, and solar.",
+    "desc": "Mathematical implementation of the FAO-56 Penman-Monteith equation for commercial greenhouse irrigation steering, canopy energy balance, and solar radiation.",
     "tags": "articles article 05 penman monteith transpiration html hourly penman monteith evapotranspiration et0 mathematical implementation of the fao 56 penman monteith equation for commercial greenho"
   },
   {
-    "title": "Molar Stoichiometry &amp; Sonneveld/Steiner Ion",
+    "title": "Molar Stoichiometry & Sonneveld/Steiner Ion",
     "cat": "article",
     "url": "articles/article-06-hydroponic-nutrient-formulation.html",
     "icon": "📚",
     "desc": "Precision closed-loop hydroponic nutrient balancing: milliequivalent calculations, Steiner cation-anion stoichiometry, salt solubility products.",
-    "tags": "articles article 06 hydroponic nutrient formulation html molar stoichiometry amp sonneveld steiner ion precision closed loop hydroponic nutrient balancing milliequivalent calculations steine"
+    "tags": "articles article 06 hydroponic nutrient formulation html molar stoichiometry sonneveld steiner ion precision closed loop hydroponic nutrient balancing milliequivalent calculations steiner ca"
   },
   {
-    "title": "Photomorphogenesis &amp; PAR Spectral Quality",
+    "title": "Photomorphogenesis & PAR Spectral Quality",
     "cat": "article",
     "url": "articles/article-07-indoor-plant-lighting-spectrum.html",
     "icon": "📚",
     "desc": "Photobiological plant responses across McCree action spectra, phytochrome photoequilibria (Pfr/Pr), far-red Emerson enhancement, and spectral tailoring.",
-    "tags": "articles article 07 indoor plant lighting spectrum html photomorphogenesis amp par spectral quality photobiological plant responses across mccree action spectra phytochrome photoequilibria p"
+    "tags": "articles article 07 indoor plant lighting spectrum html photomorphogenesis par spectral quality photobiological plant responses across mccree action spectra phytochrome photoequilibria pfr p"
   },
   {
-    "title": "Horticultural Physics &amp; Environmental Physiology",
+    "title": "Horticultural Physics & Environmental Physiology",
     "cat": "article",
     "url": "articles/article-08-monstera-deliciosa-care-guide.html",
     "icon": "📚",
     "desc": "Commercial tropical foliage engineering: hydroponic cultivation of Monstera deliciosa, leaf marginal necrosis prevention via VPD steering, and automated.",
-    "tags": "articles article 08 monstera deliciosa care guide html horticultural physics amp environmental physiology commercial tropical foliage engineering hydroponic cultivation of monstera deliciosa"
+    "tags": "articles article 08 monstera deliciosa care guide html horticultural physics environmental physiology commercial tropical foliage engineering hydroponic cultivation of monstera deliciosa lea"
   },
   {
-    "title": "Stomatal Conductance Dynamics &amp; Farquhar-von",
+    "title": "Stomatal Conductance Dynamics & Farquhar-von",
     "cat": "article",
     "url": "articles/article-09-stomata-conductance-photosynthesis.html",
     "icon": "📚",
     "desc": "Coupled Farquhar-von Caemmerer-Berry photosynthesis and Ball-Berry stomatal conductance models under elevated CO2 enrichment and light-saturated.",
-    "tags": "articles article 09 stomata conductance photosynthesis html stomatal conductance dynamics amp farquhar von coupled farquhar von caemmerer berry photosynthesis and ball berry stomatal conduct"
+    "tags": "articles article 09 stomata conductance photosynthesis html stomatal conductance dynamics farquhar von coupled farquhar von caemmerer berry photosynthesis and ball berry stomatal conductance"
   },
   {
     "title": "Vertical Farming HVAC Sizing",
@@ -158,12 +158,12 @@
     "tags": "articles article 11 strawberry greenhouse climate html high wire strawberry greenhouse microclimate precision microclimate management for day neutral and short day greenhouse strawberries ch"
   },
   {
-    "title": "Xylem Calcium Partitioning &amp; Transpirational",
+    "title": "Xylem Calcium Partitioning & Transpirational",
     "cat": "article",
     "url": "articles/article-12-tomato-blossom-end-rot-calcium.html",
     "icon": "📚",
     "desc": "Apoplastic calcium transport mechanics, xylem-to-phloem immobility, root hydraulic pressure, and nighttime VPD steering to prevent Blossom-End Rot.",
-    "tags": "articles article 12 tomato blossom end rot calcium html xylem calcium partitioning amp transpirational apoplastic calcium transport mechanics xylem to phloem immobility root hydraulic pressu"
+    "tags": "articles article 12 tomato blossom end rot calcium html xylem calcium partitioning transpirational apoplastic calcium transport mechanics xylem to phloem immobility root hydraulic pressure a"
   },
   {
     "title": "Precision Agricultural Sensor Calibration",
@@ -174,20 +174,20 @@
     "tags": "articles article 13 smartfarm sensor calibration html precision agricultural sensor calibration engineering calibration protocols for cea instrumentation ndir dual beam optical drift two poi"
   },
   {
-    "title": "Dual Horticultural Education &amp; Vocational",
+    "title": "Dual Horticultural Education & Vocational",
     "cat": "article",
     "url": "articles/article-14-ausbildung-horticulture-germany.html",
     "icon": "📚",
-    "desc": "Comprehensive structural guide to Germany&#x27;s dual vocational education system (Duale Ausbildung) in commercial production horticulture (Gartenbau).",
-    "tags": "articles article 14 ausbildung horticulture germany html dual horticultural education amp vocational comprehensive structural guide to germany x27 s dual vocational education system duale au"
+    "desc": "Comprehensive structural guide to Germany's dual vocational education system (Duale Ausbildung) in commercial production horticulture (Gartenbau).",
+    "tags": "articles article 14 ausbildung horticulture germany html dual horticultural education vocational comprehensive structural guide to germany s dual vocational education system duale ausbildung"
   },
   {
-    "title": "Biophilic Architecture &amp; Indoor Environmental",
+    "title": "Biophilic Architecture & Indoor Environmental",
     "cat": "article",
     "url": "articles/article-15-plant-interior-biophilic-design.html",
     "icon": "📚",
     "desc": "Architectural integration of living vegetation in high-performance buildings: daylight factor modeling, sub-irrigation hydraulics, particulate matter.",
-    "tags": "articles article 15 plant interior biophilic design html biophilic architecture amp indoor environmental architectural integration of living vegetation in high performance buildings daylight"
+    "tags": "articles article 15 plant interior biophilic design html biophilic architecture indoor environmental architectural integration of living vegetation in high performance buildings daylight fac"
   },
   {
     "title": "German Master Grower (Gärtnermeister) Greenhouse",
@@ -210,32 +210,32 @@
     "cat": "article",
     "url": "articles/article-18-recirculating-nutrient-sterilization.html",
     "icon": "📚",
-    "desc": "Engineering recirculating hydroponic drain water disinfection: UV-C irradiance dosage (mJ/cm2), ozone oxidation redox potential (ORP), and automated climate.",
+    "desc": "Engineering recirculating hydroponic drain water disinfection: UV-C irradiance dosage (mJ/cm2), ozone oxidation redox potential (ORP), and biofilm control.",
     "tags": "articles article 18 recirculating nutrient sterilization html closed loop hydroponic drain water disinfection engineering recirculating hydroponic drain water disinfection uv c irradiance do"
   },
   {
-    "title": "Photon Use Efficiency (PUE) &amp; Electric Power",
+    "title": "Photon Use Efficiency (PUE) & Electric Power",
     "cat": "article",
     "url": "articles/article-19-vertical-farm-biomass-conversion-efficiency.html",
     "icon": "📚",
     "desc": "Quantifying photon use efficiency (g/mol) and energy yield (g/kWh) in indoor plant factories with artificial lighting (PFAL) across leafy greens.",
-    "tags": "articles article 19 vertical farm biomass conversion efficiency html photon use efficiency pue amp electric power quantifying photon use efficiency g mol and energy yield g kwh in indoor pla"
+    "tags": "articles article 19 vertical farm biomass conversion efficiency html photon use efficiency pue electric power quantifying photon use efficiency g mol and energy yield g kwh in indoor plant f"
   },
   {
-    "title": "Leaf Temperature Infrared Thermometry &amp; Crop Water",
+    "title": "Leaf Temperature Infrared Thermometry & Crop Water",
     "cat": "article",
     "url": "articles/article-20-leaf-temperature-infrared-thermometry.html",
     "icon": "📚",
-    "desc": "Physics of infrared canopy radiometry: Stefan-Boltzmann law, leaf-to-air temperature differential (ΔT), and Crop Water Stress Index (CWSI) for commercial.",
-    "tags": "articles article 20 leaf temperature infrared thermometry html leaf temperature infrared thermometry amp crop water physics of infrared canopy radiometry stefan boltzmann law leaf to air tem"
+    "desc": "Physics of infrared canopy radiometry: Stefan-Boltzmann law, leaf-to-air temperature differential (ΔT), and Crop Water Stress Index (CWSI) for greenhouses.",
+    "tags": "articles article 20 leaf temperature infrared thermometry html leaf temperature infrared thermometry crop water physics of infrared canopy radiometry stefan boltzmann law leaf to air tempera"
   },
   {
-    "title": "Chlorophyll a Fluorescence Kinetics (Fv/Fm &amp; OJIP)",
+    "title": "Chlorophyll a Fluorescence Kinetics (Fv/Fm & OJIP)",
     "cat": "article",
     "url": "articles/article-21-chlorophyll-a-fluorescence-fvfm-stress.html",
     "icon": "📚",
     "desc": "Photosystem II maximum quantum yield (Fv/Fm), OJIP induction curves, and non-photochemical quenching (NPQ) for real-time non-destructive plant stress.",
-    "tags": "articles article 21 chlorophyll a fluorescence fvfm stress html chlorophyll a fluorescence kinetics fv fm amp ojip photosystem ii maximum quantum yield fv fm ojip induction curves and non ph"
+    "tags": "articles article 21 chlorophyll a fluorescence fvfm stress html chlorophyll a fluorescence kinetics fv fm ojip photosystem ii maximum quantum yield fv fm ojip induction curves and non photoc"
   },
   {
     "title": "HPS vs. LED Supplemental Lighting Physics",
@@ -246,76 +246,76 @@
     "tags": "articles article 22 hps vs led supplemental lighting html hps vs led supplemental lighting physics comparative biophysics of high pressure sodium hps and led supplemental fixtures par photon"
   },
   {
-    "title": "Closed-Loop DWC &amp; Micro-Dosing Automation",
+    "title": "Closed-Loop DWC & Micro-Dosing Automation",
     "cat": "article",
     "url": "articles/article-23-closed-loop-dwc-automation.html",
     "icon": "📚",
-    "desc": "Engineering recirculating Deep Water Culture (DWC) systems: Henry&#x27;s Law dissolved oxygen (DO) dynamics, ion-selective electrode (ISE) feedback.",
-    "tags": "articles article 23 closed loop dwc automation html closed loop dwc amp micro dosing automation engineering recirculating deep water culture dwc systems henry x27 s law dissolved oxygen do d"
+    "desc": "Engineering recirculating Deep Water Culture (DWC) systems: Henry's Law dissolved oxygen (DO) dynamics, ion-selective electrode (ISE) feedback.",
+    "tags": "articles article 23 closed loop dwc automation html closed loop dwc micro dosing automation engineering recirculating deep water culture dwc systems henry s law dissolved oxygen do dynamics "
   },
   {
-    "title": "Optimizing Far-Red (730nm) &amp; Deep-Red (660nm) LED",
+    "title": "Optimizing Far-Red (730nm) & Deep-Red (660nm) LED",
     "cat": "article",
     "url": "articles/article-24-far-red-deep-red-led-spectrum-optimization.html",
     "icon": "📚",
     "desc": "A comprehensive engineering masterclass on the Emerson Enhancement Effect, Photosystem I/II excitation balance, and Far-Red (730nm) spectrum.",
-    "tags": "articles article 24 far red deep red led spectrum optimization html optimizing far red 730nm amp deep red 660nm led a comprehensive engineering masterclass on the emerson enhancement effect "
+    "tags": "articles article 24 far red deep red led spectrum optimization html optimizing far red 730nm deep red 660nm led a comprehensive engineering masterclass on the emerson enhancement effect phot"
   },
   {
-    "title": "Closed-Loop Nutrient Recirculation &amp; Nanobubble",
+    "title": "Closed-Loop Nutrient Recirculation & Nanobubble",
     "cat": "article",
     "url": "articles/article-25-closed-loop-hydroponic-nanobubble-oxygenation.html",
     "icon": "📚",
-    "desc": "Engineering analysis of closed-loop hydroponic recirculation, rhizosphere dissolved oxygen (DO &gt; 8.5 mg/L), and Pythium root-rot suppression in commercial.",
-    "tags": "articles article 25 closed loop hydroponic nanobubble oxygenation html closed loop nutrient recirculation amp nanobubble engineering analysis of closed loop hydroponic recirculation rhizosph"
+    "desc": "Engineering analysis of closed-loop hydroponic recirculation, rhizosphere dissolved oxygen (DO > 8.5 mg/L), and Pythium root-rot suppression in CEA systems.",
+    "tags": "articles article 25 closed loop hydroponic nanobubble oxygenation html closed loop nutrient recirculation nanobubble engineering analysis of closed loop hydroponic recirculation rhizosphere "
   },
   {
-    "title": "Greenhouse Heating Load Modeling &amp; Thermal Screen",
+    "title": "Greenhouse Heating Load Modeling & Thermal Screen",
     "cat": "article",
     "url": "articles/article-26-greenhouse-heating-load-din-v-18599.html",
     "icon": "📚",
     "desc": "Comprehensive engineering analysis of peak heat transmission, thermal screen radiative resistance, and pipe rail hydraulics in commercial Venlo.",
-    "tags": "articles article 26 greenhouse heating load din v 18599 html greenhouse heating load modeling amp thermal screen comprehensive engineering analysis of peak heat transmission thermal screen r"
+    "tags": "articles article 26 greenhouse heating load din v 18599 html greenhouse heating load modeling thermal screen comprehensive engineering analysis of peak heat transmission thermal screen radia"
   },
   {
-    "title": "Predictive Crop Biomass Accumulation &amp; Light Use",
+    "title": "Predictive Crop Biomass Accumulation & Light Use",
     "cat": "article",
     "url": "articles/article-27-crop-yield-biomass-light-use-efficiency.html",
     "icon": "📚",
     "desc": "Commercial greenhouse yield forecasting based on cumulative DLI, Light Use Efficiency (LUE = 2.8 - 3.4 g/mol), and Harvest Index (HI) modeling.",
-    "tags": "articles article 27 crop yield biomass light use efficiency html predictive crop biomass accumulation amp light use commercial greenhouse yield forecasting based on cumulative dli light use "
+    "tags": "articles article 27 crop yield biomass light use efficiency html predictive crop biomass accumulation light use commercial greenhouse yield forecasting based on cumulative dli light use effi"
   },
   {
-    "title": "Greenhouse CO2 Enrichment Kinetics &amp; Economic ROI",
+    "title": "Greenhouse CO2 Enrichment Kinetics & Economic ROI",
     "cat": "article",
     "url": "articles/article-28-greenhouse-co2-enrichment-economics.html",
     "icon": "📚",
     "desc": "Industrial analysis of pure liquid CO2 vs CHP flue gas dosing, ventilation exchange losses, and net economic ROI thresholds in commercial horticulture.",
-    "tags": "articles article 28 greenhouse co2 enrichment economics html greenhouse co2 enrichment kinetics amp economic roi industrial analysis of pure liquid co2 vs chp flue gas dosing ventilation exc"
+    "tags": "articles article 28 greenhouse co2 enrichment economics html greenhouse co2 enrichment kinetics economic roi industrial analysis of pure liquid co2 vs chp flue gas dosing ventilation exchang"
   },
   {
     "title": "Hourly Penman-Monteith Evapotranspiration Modeling",
     "cat": "article",
     "url": "articles/article-29-hourly-penman-monteith-evapotranspiration.html",
     "icon": "📚",
-    "desc": "Engineering analysis of hourly crop evapotranspiration (ETc), stomatal resistance (rs), aerodynamic boundary layer resistance (ra), and precision.",
+    "desc": "Engineering analysis of hourly crop evapotranspiration (ETc), stomatal resistance (rs), aerodynamic boundary layer resistance (ra), and irrigation control.",
     "tags": "articles article 29 hourly penman monteith evapotranspiration html hourly penman monteith evapotranspiration modeling engineering analysis of hourly crop evapotranspiration etc stomatal resi"
   },
   {
-    "title": "Rockwool Slab Hydrodynamics &amp; TDR Moisture Sensor",
+    "title": "Rockwool Slab Hydrodynamics & TDR Moisture Sensor",
     "cat": "article",
     "url": "articles/article-30-rockwool-slab-tdr-moisture-drain-ec.html",
     "icon": "📚",
     "desc": "Engineering analysis of volumetric water content (VWC %), overnight dry-down kinetics, and drainage EC balancing in commercial rockwool hydroponics.",
-    "tags": "articles article 30 rockwool slab tdr moisture drain ec html rockwool slab hydrodynamics amp tdr moisture sensor engineering analysis of volumetric water content vwc overnight dry down kinet"
+    "tags": "articles article 30 rockwool slab tdr moisture drain ec html rockwool slab hydrodynamics tdr moisture sensor engineering analysis of volumetric water content vwc overnight dry down kinetics "
   },
   {
-    "title": "High-Pressure (70 bar) Fogging Physics &amp; Sauter",
+    "title": "High-Pressure (70 bar) Fogging Physics & Sauter",
     "cat": "article",
     "url": "articles/article-31-high-pressure-fogging-droplet-physics.html",
     "icon": "📚",
-    "desc": "Industrial engineering analysis of 70 bar high-pressure fogging, Sauter Mean Diameter (D32 &lt; 10µm), flash evaporative cooling, and VPD.",
-    "tags": "articles article 31 high pressure fogging droplet physics html high pressure 70 bar fogging physics amp sauter industrial engineering analysis of 70 bar high pressure fogging sauter mean dia"
+    "desc": "Industrial engineering analysis of 70 bar high-pressure fogging, Sauter Mean Diameter (D32 < 10µm), flash evaporative cooling, and VPD.",
+    "tags": "articles article 31 high pressure fogging droplet physics html high pressure 70 bar fogging physics sauter industrial engineering analysis of 70 bar high pressure fogging sauter mean diamete"
   },
   {
     "title": "Horticultural LED Fixture Thermal Management",
@@ -334,12 +334,12 @@
     "tags": "articles article 33 precision crop steering dif vpd drydown html precision crop steering dynamics industrial crop steering masterclass balancing vegetative stem growth vs generative flowerin"
   },
   {
-    "title": "Closed-Loop UV-C Disinfection &amp; Pathogen",
+    "title": "Closed-Loop UV-C Disinfection & Pathogen",
     "cat": "article",
     "url": "articles/article-34-closed-loop-uvc-drain-disinfection.html",
     "icon": "📚",
-    "desc": "Engineering analysis of UV-C radiation dose (250 mJ/cm2), UVT% transmission correction, and viral/fungal log-reduction in recirculating greenhouse.",
-    "tags": "articles article 34 closed loop uvc drain disinfection html closed loop uv c disinfection amp pathogen engineering analysis of uv c radiation dose 250 mj cm2 uvt transmission correction and "
+    "desc": "Engineering analysis of UV-C radiation dose (250 mJ/cm2), UVT% transmission correction, and viral/fungal log-reduction in recirculating hydroponic drains.",
+    "tags": "articles article 34 closed loop uvc drain disinfection html closed loop uv c disinfection pathogen engineering analysis of uv c radiation dose 250 mj cm2 uvt transmission correction and vira"
   },
   {
     "title": "Computational Fluid Dynamics (CFD) of Greenhouse",
@@ -350,60 +350,60 @@
     "tags": "articles article 35 greenhouse haf fan cfd modeling html computational fluid dynamics cfd of greenhouse industrial cfd modeling of horizontal air flow haf fan spacing jet velocity decay bern"
   },
   {
-    "title": "Combined Heat &amp; Power (CHP) Flue Gas SCR",
+    "title": "Combined Heat & Power (CHP) Flue Gas SCR",
     "cat": "article",
     "url": "articles/article-36-chp-flue-gas-scr-denitrification.html",
     "icon": "📚",
-    "desc": "Industrial engineering analysis of gas engine Selective Catalytic Reduction (SCR), stoichiometric urea injection, NOx &lt; 5 ppm elimination, and automated.",
-    "tags": "articles article 36 chp flue gas scr denitrification html combined heat amp power chp flue gas scr industrial engineering analysis of gas engine selective catalytic reduction scr stoichiomet"
+    "desc": "Industrial engineering analysis of gas engine Selective Catalytic Reduction (SCR), stoichiometric urea injection, NOx < 5 ppm elimination, and automated.",
+    "tags": "articles article 36 chp flue gas scr denitrification html combined heat power chp flue gas scr industrial engineering analysis of gas engine selective catalytic reduction scr stoichiometric "
   },
   {
-    "title": "Hot Water Buffer Tank Stratification &amp; Thermal",
+    "title": "Hot Water Buffer Tank Stratification & Thermal",
     "cat": "article",
     "url": "articles/article-37-thermal-buffer-tank-stratification-sizing.html",
     "icon": "📚",
     "desc": "Industrial engineering analysis of greenhouse hot-water thermal buffer tanks, thermocline Richardson number stability, and night peak heating discharge.",
-    "tags": "articles article 37 thermal buffer tank stratification sizing html hot water buffer tank stratification amp thermal industrial engineering analysis of greenhouse hot water thermal buffer tan"
+    "tags": "articles article 37 thermal buffer tank stratification sizing html hot water buffer tank stratification thermal industrial engineering analysis of greenhouse hot water thermal buffer tanks t"
   },
   {
-    "title": "Xylem Calcium Transport &amp; Blossom-End Rot (BER)",
+    "title": "Xylem Calcium Transport & Blossom-End Rot (BER)",
     "cat": "article",
     "url": "articles/article-38-xylem-calcium-flux-blossom-end-rot.html",
     "icon": "📚",
     "desc": "Plant physiology analysis of xylem transpirational calcium flux, distal fruit cell membrane stability, and Blossom-End Rot (BER) prevention via VPD.",
-    "tags": "articles article 38 xylem calcium flux blossom end rot html xylem calcium transport amp blossom end rot ber plant physiology analysis of xylem transpirational calcium flux distal fruit cell "
+    "tags": "articles article 38 xylem calcium flux blossom end rot html xylem calcium transport blossom end rot ber plant physiology analysis of xylem transpirational calcium flux distal fruit cell memb"
   },
   {
-    "title": "Closed-Loop RO Desalination &amp; Sodium (Na+)",
+    "title": "Closed-Loop RO Desalination & Sodium (Na+)",
     "cat": "article",
     "url": "articles/article-39-closed-loop-ro-desalination-energy.html",
     "icon": "📚",
     "desc": "Industrial engineering analysis of greenhouse reverse osmosis (RO) membrane flux (LMH), sodium (Na+) rejection (99.2%), energy recovery devices (PX).",
-    "tags": "articles article 39 closed loop ro desalination energy html closed loop ro desalination amp sodium na industrial engineering analysis of greenhouse reverse osmosis ro membrane flux lmh sodiu"
+    "tags": "articles article 39 closed loop ro desalination energy html closed loop ro desalination sodium na industrial engineering analysis of greenhouse reverse osmosis ro membrane flux lmh sodium na"
   },
   {
-    "title": "Canopy Light Extinction (Beer-Lambert) &amp; Diffuse",
+    "title": "Canopy Light Extinction (Beer-Lambert) & Diffuse",
     "cat": "article",
     "url": "articles/article-40-beer-lambert-canopy-light-extinction.html",
     "icon": "📚",
     "desc": "Industrial plant physiology analysis of Beer-Lambert light extinction, canopy extinction coefficient (k), Leaf Area Index (LAI), and diffuse glass.",
-    "tags": "articles article 40 beer lambert canopy light extinction html canopy light extinction beer lambert amp diffuse industrial plant physiology analysis of beer lambert light extinction canopy ex"
+    "tags": "articles article 40 beer lambert canopy light extinction html canopy light extinction beer lambert diffuse industrial plant physiology analysis of beer lambert light extinction canopy extinc"
   },
   {
-    "title": "Biochemical Farquhar (FvCB) Photosynthesis &amp; CO2",
+    "title": "Biochemical Farquhar (FvCB) Photosynthesis & CO2",
     "cat": "article",
     "url": "articles/article-41-farquhar-photosynthesis-fvcb-co2.html",
     "icon": "📚",
     "desc": "Industrial plant physiology analysis of the Farquhar-von Caemmerer-Berry (FvCB) model, Rubisco kinetics (Vcmax), electron transport (Jmax), and CO2.",
-    "tags": "articles article 41 farquhar photosynthesis fvcb co2 html biochemical farquhar fvcb photosynthesis amp co2 industrial plant physiology analysis of the farquhar von caemmerer berry fvcb model"
+    "tags": "articles article 41 farquhar photosynthesis fvcb co2 html biochemical farquhar fvcb photosynthesis co2 industrial plant physiology analysis of the farquhar von caemmerer berry fvcb model rub"
   },
   {
-    "title": "Substrate Matric Potential (Ψm), pF Curves &amp; van",
+    "title": "Substrate Matric Potential (Ψm), pF Curves & van",
     "cat": "article",
     "url": "articles/article-42-substrate-matric-potential-pf-curves.html",
     "icon": "📚",
     "desc": "Industrial agricultural physics analysis of substrate matric suction potential (Psi_m), pF retention curves, van Genuchten hydraulic models, and plant.",
-    "tags": "articles article 42 substrate matric potential pf curves html substrate matric potential m pf curves amp van industrial agricultural physics analysis of substrate matric suction potential ps"
+    "tags": "articles article 42 substrate matric potential pf curves html substrate matric potential m pf curves van industrial agricultural physics analysis of substrate matric suction potential psi m "
   },
   {
     "title": "Greenhouse Structural Standards",
@@ -434,24 +434,24 @@
     "cat": "article",
     "url": "articles/article-46-opencea-python-micro-framework-release.html",
     "icon": "📚",
-    "desc": "Release of OpenCEA, an open-source Python micro-framework for commercial greenhouse physics, crop photobiology, substrate hydrodynamics, and climate.",
+    "desc": "Release of OpenCEA, an open-source Python micro-framework for commercial greenhouse physics, crop photobiology, substrate hydrodynamics, and climate control.",
     "tags": "articles article 46 opencea python micro framework release html opencea open source python micro framework release of opencea an open source python micro framework for commercial greenhouse "
   },
   {
-    "title": "Computer Vision &amp; Multispectral Disease",
+    "title": "Computer Vision & Multispectral Disease",
     "cat": "article",
     "url": "articles/article-47-computer-vision-crop-disease-diagnostics.html",
     "icon": "📚",
     "desc": "Computer vision edge algorithms for early detection of Botrytis cinerea, iron chlorosis, and foliar necrotic lesions in commercial high-wire greenhouses.",
-    "tags": "articles article 47 computer vision crop disease diagnostics html computer vision amp multispectral disease computer vision edge algorithms for early detection of botrytis cinerea iron chlor"
+    "tags": "articles article 47 computer vision crop disease diagnostics html computer vision multispectral disease computer vision edge algorithms for early detection of botrytis cinerea iron chlorosis"
   },
   {
-    "title": "10-Year CapEx, OpEx &amp; IRR Investment Modeling",
+    "title": "10-Year CapEx, OpEx & IRR Investment Modeling",
     "cat": "article",
     "url": "articles/article-48-greenhouse-capex-opex-irr-npv-financial-model.html",
     "icon": "📚",
     "desc": "Bankable financial feasibility analysis for high-tech commercial Venlo glasshouse projects: Turnkey CapEx (180-320/m²), Discounted Cash Flows.",
-    "tags": "articles article 48 greenhouse capex opex irr npv financial model html 10 year capex opex amp irr investment modeling bankable financial feasibility analysis for high tech commercial venlo g"
+    "tags": "articles article 48 greenhouse capex opex irr npv financial model html 10 year capex opex irr investment modeling bankable financial feasibility analysis for high tech commercial venlo glass"
   },
   {
     "title": "Hydroponic Chemical Speciation, Debye-Hückel",
@@ -462,12 +462,12 @@
     "tags": "articles article 49 hydroponic chemical speciation debye huckel html hydroponic chemical speciation debye hückel chemical thermodynamics of closed loop hydroponic nutrient solutions debye hü"
   },
   {
-    "title": "Smart Greenhouse Edge IoT &amp; MQTT Fleet Telemetry",
+    "title": "Smart Greenhouse Edge IoT & MQTT Fleet Telemetry",
     "cat": "article",
     "url": "articles/article-50-smart-greenhouse-mqtt-edge-iot-fleet.html",
     "icon": "📚",
     "desc": "Industrial IoT architecture for commercial protected cropping: LoRaWAN, MQTT broker topologies, JSON schema telemetry, and edge anomaly detection.",
-    "tags": "articles article 50 smart greenhouse mqtt edge iot fleet html smart greenhouse edge iot amp mqtt fleet telemetry industrial iot architecture for commercial protected cropping lorawan mqtt br"
+    "tags": "articles article 50 smart greenhouse mqtt edge iot fleet html smart greenhouse edge iot mqtt fleet telemetry industrial iot architecture for commercial protected cropping lorawan mqtt broker"
   },
   {
     "title": "Autonomous Greenhouse AI",
@@ -478,20 +478,20 @@
     "tags": "articles article 51 autonomous greenhouse ai mpc reinforcement learning html autonomous greenhouse ai autonomous climate computer optimization using reinforcement learning and model predicti"
   },
   {
-    "title": "Aquifer Thermal Energy Storage (ATES) &amp; Industrial",
+    "title": "Aquifer Thermal Energy Storage (ATES) & Industrial",
     "cat": "article",
     "url": "articles/article-52-aquifer-thermal-energy-storage-ates-heat-pump.html",
     "icon": "📚",
     "desc": "Thermodynamic modeling of Aquifer Thermal Energy Storage (ATES / WKO) doublet systems, seasonal heat recovery efficiency, and high-temperature.",
-    "tags": "articles article 52 aquifer thermal energy storage ates heat pump html aquifer thermal energy storage ates amp industrial thermodynamic modeling of aquifer thermal energy storage ates wko do"
+    "tags": "articles article 52 aquifer thermal energy storage ates heat pump html aquifer thermal energy storage ates industrial thermodynamic modeling of aquifer thermal energy storage ates wko double"
   },
   {
-    "title": "Biomass CHP Flue Gas SCR Cleaning &amp; Biogenic CO2",
+    "title": "Biomass CHP Flue Gas SCR Cleaning & Biogenic CO2",
     "cat": "article",
     "url": "articles/article-53-biomass-chp-scr-co2-recovery-horticulture.html",
     "icon": "📚",
     "desc": "Thermodynamic modeling of biomass CHP flue gas SCR DeNOx, Pt/Pd ethylene oxidation catalysis, and biogenic CO2 enrichment in commercial Venlo glasshouses.",
-    "tags": "articles article 53 biomass chp scr co2 recovery horticulture html biomass chp flue gas scr cleaning amp biogenic co2 thermodynamic modeling of biomass chp flue gas scr denox pt pd ethylene "
+    "tags": "articles article 53 biomass chp scr co2 recovery horticulture html biomass chp flue gas scr cleaning biogenic co2 thermodynamic modeling of biomass chp flue gas scr denox pt pd ethylene oxid"
   },
   {
     "title": "AI-Driven Model Predictive Control (MPC)",
@@ -506,7 +506,7 @@
     "cat": "article",
     "url": "articles/article-55-nutrient-uptake-concentration-factor-recirculating-hydroponics.html",
     "icon": "📚",
-    "desc": "Engineering mass balance formulation of nutrient uptake concentration factors (UCF), ion accumulation kinetics, sodium salinity limits, and optimal.",
+    "desc": "Engineering mass balance formulation of nutrient uptake concentration factors (UCF), ion accumulation kinetics, sodium salinity limits, and drain recycling.",
     "tags": "articles article 55 nutrient uptake concentration factor recirculating hydroponics html nutrient uptake concentration factor ucf engineering mass balance formulation of nutrient uptake conce"
   },
   {
@@ -526,20 +526,20 @@
     "tags": "articles article 57 california cea greenhouse electrification rebate grant stacking html the 8 out of pocket playbook engineering and grant stacking playbook for california commercial greenh"
   },
   {
-    "title": "Dynamic CO2 Enrichment Kinetics &amp; RuBisCO",
+    "title": "Dynamic CO2 Enrichment Kinetics & RuBisCO",
     "cat": "article",
     "url": "articles/article-58-dynamic-co2-enrichment-kinetics-rubisco-carboxylation-venlo.html",
     "icon": "📚",
     "desc": "Engineering biophysics and microeconomic modeling of dynamic CO2 enrichment, Farquhar-FvCB RuBisCO carboxylation kinetics, ventilation loss, and CHP dosing.",
-    "tags": "articles article 58 dynamic co2 enrichment kinetics rubisco carboxylation venlo html dynamic co2 enrichment kinetics amp rubisco engineering biophysics and microeconomic modeling of dynamic "
+    "tags": "articles article 58 dynamic co2 enrichment kinetics rubisco carboxylation venlo html dynamic co2 enrichment kinetics rubisco engineering biophysics and microeconomic modeling of dynamic co2 "
   },
   {
-    "title": "EPEX Spot Negative Pricing, P2H &amp; Hybrid BESS",
+    "title": "EPEX Spot Negative Pricing, P2H & Hybrid BESS",
     "cat": "article",
     "url": "articles/article-59-epex-spot-negative-pricing-bess-power-to-heat-greenhouse.html",
     "icon": "📚",
     "desc": "Engineering thermodynamics and quantitative energy arbitrage: electrode boilers, heat pump integration, atmospheric thermocline buffer tanks, and BESS.",
-    "tags": "articles article 59 epex spot negative pricing bess power to heat greenhouse html epex spot negative pricing p2h amp hybrid bess engineering thermodynamics and quantitative energy arbitrage "
+    "tags": "articles article 59 epex spot negative pricing bess power to heat greenhouse html epex spot negative pricing p2h hybrid bess engineering thermodynamics and quantitative energy arbitrage elec"
   },
   {
     "title": "Real-Time Ion-Selective Electrode (ISE) Arrays",
@@ -558,36 +558,36 @@
     "tags": "articles article 61 thermal screen gap transpiration latent heat greenhouse energy html dynamic thermal screen gap control evaporative thermodynamic modeling of thermal screen gaps rayleigh "
   },
   {
-    "title": "2026-2027 US 50-State Agricultural Grant &amp; Subsidy",
+    "title": "2026-2027 US 50-State Agricultural Grant & Subsidy",
     "cat": "article",
     "url": "articles/article-62-us-50-state-agricultural-grant-playbook.html",
     "icon": "📚",
     "desc": "Comprehensive 50-state US agricultural grant playbook: stack USDA REAP, NRCS EQIP, state funds, and utility rebates for up to 90% CEA CAPEX recovery.",
-    "tags": "articles article 62 us 50 state agricultural grant playbook html 2026 2027 us 50 state agricultural grant amp subsidy comprehensive 50 state us agricultural grant playbook stack usda reap nr"
+    "tags": "articles article 62 us 50 state agricultural grant playbook html 2026 2027 us 50 state agricultural grant subsidy comprehensive 50 state us agricultural grant playbook stack usda reap nrcs e"
   },
   {
-    "title": "Precision Irrigation &amp; Water Grants in Florida",
+    "title": "Precision Irrigation & Water Grants in Florida",
     "cat": "article",
     "url": "articles/article-63-florida-texas-agricultural-water-irrigation-grants.html",
     "icon": "📚",
     "desc": "Technical guide for Florida and Texas growers to secure up to 87.5% cost-share via FDACS BMP and TWDB grants for SDI, VFD pumps, and soil telemetry.",
-    "tags": "articles article 63 florida texas agricultural water irrigation grants html precision irrigation amp water grants in florida technical guide for florida and texas growers to secure up to 87 "
+    "tags": "articles article 63 florida texas agricultural water irrigation grants html precision irrigation water grants in florida technical guide for florida and texas growers to secure up to 87 5 co"
   },
   {
-    "title": "Midwest &amp; Corn Belt Soil Health Grants",
+    "title": "Midwest & Corn Belt Soil Health Grants",
     "cat": "article",
     "url": "articles/article-64-midwest-corn-belt-water-quality-soil-health-subsidies.html",
     "icon": "📚",
     "desc": "Technical guide for Midwest growers to secure 75% to 100% grants for NRCS CPS 605 woodchip bioreactors, saturated buffers, and precision manure injection.",
-    "tags": "articles article 64 midwest corn belt water quality soil health subsidies html midwest amp corn belt soil health grants technical guide for midwest growers to secure 75 to 100 grants for nrc"
+    "tags": "articles article 64 midwest corn belt water quality soil health subsidies html midwest corn belt soil health grants technical guide for midwest growers to secure 75 to 100 grants for nrcs cp"
   },
   {
-    "title": "Greenhouse Energy Efficiency &amp; Thermal Screen",
+    "title": "Greenhouse Energy Efficiency & Thermal Screen",
     "cat": "article",
     "url": "articles/article-65-pnw-northeast-cea-greenhouse-energy-grants.html",
     "icon": "📚",
     "desc": "Technical guide for commercial greenhouse and CEA nursery growers in Oregon, Washington, New York, and Massachusetts to capture up to 85% grant funding.",
-    "tags": "articles article 65 pnw northeast cea greenhouse energy grants html greenhouse energy efficiency amp thermal screen technical guide for commercial greenhouse and cea nursery growers in orego"
+    "tags": "articles article 65 pnw northeast cea greenhouse energy grants html greenhouse energy efficiency thermal screen technical guide for commercial greenhouse and cea nursery growers in oregon wa"
   },
   {
     "title": "California SWEEP vs. Texas TWDB Agricultural Water",
@@ -598,20 +598,20 @@
     "tags": "articles article 66 california sweep vs texas twdb agricultural water grants html california sweep vs texas twdb agricultural water engineering comparison of california cdfa sweep 200k cap a"
   },
   {
-    "title": "Deep Geothermal Heating &amp; Industrial Heat Pumps",
+    "title": "Deep Geothermal Heating & Industrial Heat Pumps",
     "cat": "article",
     "url": "articles/article-67-geothermal-district-heating-industrial-heat-pumps-greenhouse.html",
     "icon": "📚",
     "desc": "Engineering guide to deep geothermal doublets, R717/R1233zd(E) industrial heat pumps, VDI 4640 cascaded hydraulics, and USDA REAP / BEW subsidies.",
-    "tags": "articles article 67 geothermal district heating industrial heat pumps greenhouse html deep geothermal heating amp industrial heat pumps engineering guide to deep geothermal doublets r717 r12"
+    "tags": "articles article 67 geothermal district heating industrial heat pumps greenhouse html deep geothermal heating industrial heat pumps engineering guide to deep geothermal doublets r717 r1233zd"
   },
   {
-    "title": "Direct Air Capture (DAC) &amp; Solid-Amine CO₂",
+    "title": "Direct Air Capture (DAC) & Solid-Amine CO₂",
     "cat": "article",
     "url": "articles/article-68-direct-air-capture-solid-amine-co2-greenhouse-heat-pumps.html",
     "icon": "📚",
     "desc": "Engineering guide to solid-amine TVSA Direct Air Capture (DAC) coupled with 65–85°C heat pump waste heat for fossil-free Venlo greenhouse CO₂ dosing.",
-    "tags": "articles article 68 direct air capture solid amine co2 greenhouse heat pumps html direct air capture dac amp solid amine co engineering guide to solid amine tvsa direct air capture dac coupl"
+    "tags": "articles article 68 direct air capture solid amine co2 greenhouse heat pumps html direct air capture dac solid amine co engineering guide to solid amine tvsa direct air capture dac coupled w"
   },
   {
     "title": "Biomass-Fired CHP District Energy Integration",
@@ -622,20 +622,20 @@
     "tags": "articles article 69 biomass chp flue gas scr district heating greenhouse html biomass fired chp district energy integration engineering whitepaper on biomass fired chp in venlo greenhouses f"
   },
   {
-    "title": "Nanobubble Oxy-Fertigation &amp; Cavitation Physics",
+    "title": "Nanobubble Oxy-Fertigation & Cavitation Physics",
     "cat": "article",
     "url": "articles/article-70-nanobubble-dissolved-oxygen-pythium-suppression-rockwool.html",
     "icon": "📚",
     "desc": "Engineering whitepaper on ISO 20480-1 nanobubble oxy-fertigation in Venlo hydroponics: Young-Laplace pressure, zeta potential, and Pythium suppression.",
-    "tags": "articles article 70 nanobubble dissolved oxygen pythium suppression rockwool html nanobubble oxy fertigation amp cavitation physics engineering whitepaper on iso 20480 1 nanobubble oxy ferti"
+    "tags": "articles article 70 nanobubble dissolved oxygen pythium suppression rockwool html nanobubble oxy fertigation cavitation physics engineering whitepaper on iso 20480 1 nanobubble oxy fertigati"
   },
   {
-    "title": "Horizontal Air Flow (HAF) Dynamics &amp; Boundary",
+    "title": "Horizontal Air Flow (HAF) Dynamics & Boundary",
     "cat": "article",
     "url": "articles/article-71-haf-fan-microclimate-boundary-layer-dynamics.html",
     "icon": "📚",
     "desc": "Engineering monograph on Venlo greenhouse Horizontal Air Flow (HAF): leaf boundary-layer resistance, Sherwood mass transfer, and heat-pump dehumidifiers.",
-    "tags": "articles article 71 haf fan microclimate boundary layer dynamics html horizontal air flow haf dynamics amp boundary engineering monograph on venlo greenhouse horizontal air flow haf leaf bou"
+    "tags": "articles article 71 haf fan microclimate boundary layer dynamics html horizontal air flow haf dynamics boundary engineering monograph on venlo greenhouse horizontal air flow haf leaf boundar"
   },
   {
     "title": "Thermodynamic Optimization of Semi-Closed Venlo",
@@ -710,12 +710,12 @@
     "tags": "articles article 80 venlo gutter snow melt hydronics en13031 screen retraction control html venlo gutter snow melt en 13031 1 quantitative engineering guide to venlo greenhouse under gutter "
   },
   {
-    "title": "Venlo Heat-Pump Latent Dehumidification &amp; Mollier",
+    "title": "Venlo Heat-Pump Latent Dehumidification & Mollier",
     "cat": "article",
     "url": "articles/article-81-venlo-heat-pump-latent-dehumidification-enthalpy-recovery-subsidy-payback.html",
     "icon": "📚",
     "desc": "Engineering guide to mechanical vapor recompression and heat-pump latent dehumidification in semi-closed Venlo greenhouses: Mollier h-x enthalpy recovery.",
-    "tags": "articles article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback html venlo heat pump latent dehumidification amp mollier engineering guide to mechanical vapor r"
+    "tags": "articles article 81 venlo heat pump latent dehumidification enthalpy recovery subsidy payback html venlo heat pump latent dehumidification mollier engineering guide to mechanical vapor recom"
   },
   {
     "title": "Stratified Thermal Buffer Tank Physics in Venlo",
@@ -766,12 +766,12 @@
     "tags": "articles article 87 venlo roof condensation anti drip light transmission gutter recovery physics html venlo roof condensation physics engineering monograph on venlo greenhouse roof condensat"
   },
   {
-    "title": "Venlo Roof Vent Aerodynamics &amp; Insect-Screen",
+    "title": "Venlo Roof Vent Aerodynamics & Insect-Screen",
     "cat": "article",
     "url": "articles/article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics.html",
     "icon": "📚",
     "desc": "Engineering monograph on commercial Venlo greenhouse natural ventilation: buoyancy-wind superposition, windward vs.",
-    "tags": "articles article 88 venlo roof vent aerodynamics insect screen forchheimer discharge physics html venlo roof vent aerodynamics amp insect screen engineering monograph on commercial venlo gre"
+    "tags": "articles article 88 venlo roof vent aerodynamics insect screen forchheimer discharge physics html venlo roof vent aerodynamics insect screen engineering monograph on commercial venlo greenho"
   },
   {
     "title": "Venlo Rail-Pipe vs. Growth-Pipe Heat Split",
@@ -790,12 +790,12 @@
     "tags": "articles article 90 venlo hanging gutter rockwool water content dryback matric potential steering html venlo hanging gutter rockwool dry back steering engineering monograph on venlo greenhou"
   },
   {
-    "title": "Venlo Active Dehumidification &amp; Latent Heat",
+    "title": "Venlo Active Dehumidification & Latent Heat",
     "cat": "article",
     "url": "articles/article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland.html",
     "icon": "📚",
     "desc": "Engineering monograph on Venlo greenhouse active dehumidification, latent heat recovery (0.683 kWh/kg), R290 heat-pump SMER, spark-spread ROI, and VPD control.",
-    "tags": "articles article 91 venlo active dehumidification latent heat recovery cop mollier knoblauchsland html venlo active dehumidification amp latent heat engineering monograph on venlo greenhouse"
+    "tags": "articles article 91 venlo active dehumidification latent heat recovery cop mollier knoblauchsland html venlo active dehumidification latent heat engineering monograph on venlo greenhouse act"
   },
   {
     "title": "Venlo Rainwater Basin Sizing, Sodium Kinetics",
@@ -814,12 +814,12 @@
     "tags": "articles article 93 venlo drainwater uvc disinfection beer lambert iron chelate photolysis html venlo drainwater uv c disinfection fe chelate photolysis engineering guide to venlo closed loo"
   },
   {
-    "title": "CEA &amp; Greenhouse Engineering Articles Library",
+    "title": "CEA & Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
     "desc": "Multilingual library of 279 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea amp greenhouse engineering articles library multilingual library of 279 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 ki"
+    "tags": "articles index html cea greenhouse engineering articles library multilingual library of 279 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 kineti"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -830,12 +830,12 @@
     "tags": "articles de article 01 vpd meisterklasse html vpd meisterklasse im gewächshaus physikalische berechnung des dampfdruckdefizits vpd blatt zu luft transpirationsdynamik und vermeidung von blüt"
   },
   {
-    "title": "Tägliches Lichtintegral (DLI) &amp; LED-Belichtung",
+    "title": "Tägliches Lichtintegral (DLI) & LED-Belichtung",
     "cat": "article",
     "url": "articles/de/article-02-dli-tageslichtintegral-vertikale-landwirtschaft-led-roi.html",
     "icon": "🇩🇪",
     "desc": "Praxisleitfaden und Berechnung für das tägliche Lichtintegral (DLI in mol/m²/d) aus PPFD (µmol/m²/s), McCree-Aktionsspektrum, Far-Red-Steuerung.",
-    "tags": "articles de article 02 dli tageslichtintegral vertikale landwirtschaft led roi html tägliches lichtintegral dli amp led belichtung praxisleitfaden und berechnung für das tägliche lichtintegr"
+    "tags": "articles de article 02 dli tageslichtintegral vertikale landwirtschaft led roi html tägliches lichtintegral dli led belichtung praxisleitfaden und berechnung für das tägliche lichtintegral d"
   },
   {
     "title": "Hummelbestäubung (Bombus terrestris)",
@@ -850,8 +850,8 @@
     "cat": "article",
     "url": "articles/de/article-04-gewaechshaus-waermeverlust-u-wert-energieschirme.html",
     "icon": "🇩🇪",
-    "desc": "Bauphysikalische Berechnung von Spitzenheizlasten (Q = U&#x27;·A·ΔT), kittloser Verglasung, Kamineffekt, Mehrlagenschirmen (Luxous 1147 FR).",
-    "tags": "articles de article 04 gewaechshaus waermeverlust u wert energieschirme html wärmedurchgangskoeffizienten u werte kittlose bauphysikalische berechnung von spitzenheizlasten q u x27 a t kittl"
+    "desc": "Bauphysikalische Berechnung von Spitzenheizlasten (Q = U'·A·ΔT), kittloser Verglasung, Kamineffekt, Mehrlagenschirmen (Luxous 1147 FR).",
+    "tags": "articles de article 04 gewaechshaus waermeverlust u wert energieschirme html wärmedurchgangskoeffizienten u werte kittlose bauphysikalische berechnung von spitzenheizlasten q u a t kittloser"
   },
   {
     "title": "Stündliche Penman-Monteith-Evapotranspiration",
@@ -866,8 +866,8 @@
     "cat": "article",
     "url": "articles/de/article-06-naehrloesungsberechnung-stammbehaelter-ab-ec-duengung.html",
     "icon": "🇩🇪",
-    "desc": "Molare Nährlösungsberechnung (mmol/L &amp; meq/L) nach Sonneveld und Steiner, Kationen-Anionen-Äquivalenz, A/B-Stammlösungsbehälter (Gipsfällungsschutz).",
-    "tags": "articles de article 06 naehrloesungsberechnung stammbehaelter ab ec duengung html molare stöchiometrie sonneveld steiner ionenbilanz molare nährlösungsberechnung mmol l amp meq l nach sonnev"
+    "desc": "Molare Nährlösungsberechnung (mmol/L & meq/L) nach Sonneveld und Steiner, Kationen-Anionen-Äquivalenz, A/B-Stammlösungsbehälter (Gipsfällungsschutz).",
+    "tags": "articles de article 06 naehrloesungsberechnung stammbehaelter ab ec duengung html molare stöchiometrie sonneveld steiner ionenbilanz molare nährlösungsberechnung mmol l meq l nach sonneveld "
   },
   {
     "title": "Photomorphogenese, PAR/ePAR-Spektralqualität",
@@ -934,12 +934,12 @@
     "tags": "articles de article 14 duale ausbildung gaertnermeister karriere gehalt deutschland html vol 14 duale gartenbau ausbildung systemanalyse der dualen gartenbau ausbildung nach bbig 70 betrieb "
   },
   {
-    "title": "Vol. 15: Innenraumbegrünung &amp; Biophiles Design",
+    "title": "Vol. 15: Innenraumbegrünung & Biophiles Design",
     "cat": "article",
     "url": "articles/de/article-15-innenraumbegruenung-biophiles-design-lichtkompensationspunkt-voc.html",
     "icon": "🇩🇪",
     "desc": "Ingenieur-Monographie zur professionellen Innenraumbegrünung nach FLL-Richtlinien: Lichtkompensationspunkt (LCP), spektrale Lux-zu-PPFD-Umrechnung.",
-    "tags": "articles de article 15 innenraumbegruenung biophiles design lichtkompensationspunkt voc html vol 15 innenraumbegrünung amp biophiles design ingenieur monographie zur professionellen innenrau"
+    "tags": "articles de article 15 innenraumbegruenung biophiles design lichtkompensationspunkt voc html vol 15 innenraumbegrünung biophiles design ingenieur monographie zur professionellen innenraumbeg"
   },
   {
     "title": "Vol. 16: Gärtnermeister-Klimasteuerung",
@@ -1006,44 +1006,44 @@
     "tags": "articles de article 23 geschlossene tiefwasserkultur dwc sauerstoffsaettigung venturi automatisierung html vol 23 geschlossene tiefwasserkultur dwc ingenieur monographie für rezirkulierende "
   },
   {
-    "title": "Optimierung des Dunkelrot (730nm) &amp; Hellrot",
+    "title": "Optimierung des Dunkelrot (730nm) & Hellrot",
     "cat": "article",
     "url": "articles/de/article-24-far-red-deep-red-spektrum-optimierung.html",
     "icon": "🇩🇪",
     "desc": "Wissenschaftliche Analyse des Emerson-Effekts, des Photosystem-Gleichgewichts und der Dunkelrot-Zusatzbelichtung im erwerbsmäßigen Gewächshausanbau.",
-    "tags": "articles de article 24 far red deep red spektrum optimierung html optimierung des dunkelrot 730nm amp hellrot wissenschaftliche analyse des emerson effekts des photosystem gleichgewichts und"
+    "tags": "articles de article 24 far red deep red spektrum optimierung html optimierung des dunkelrot 730nm hellrot wissenschaftliche analyse des emerson effekts des photosystem gleichgewichts und der"
   },
   {
     "title": "Geschlossene Nährlösungs-Kreisläufe",
     "cat": "article",
     "url": "articles/de/article-25-geschlossene-hydrokultur-nanoblasen-sauerstoff.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurwissenschaftliche Analyse geschlossener Hydrokultursysteme, Rhizosphären-Sauerstoffgehalt (DO &gt; 8,5 mg/L) und Pythium-Prävention im geschlossenen.",
+    "desc": "Ingenieurwissenschaftliche Analyse geschlossener Hydrokultursysteme, Rhizosphären-Sauerstoffgehalt (DO > 8,5 mg/L) und Pythium-Prävention im geschlossenen.",
     "tags": "articles de article 25 geschlossene hydrokultur nanoblasen sauerstoff html geschlossene nährlösungs kreisläufe ingenieurwissenschaftliche analyse geschlossener hydrokultursysteme rhizosphäre"
   },
   {
-    "title": "Gewächshaus-Heizlastberechnung &amp; Energieschirme",
+    "title": "Gewächshaus-Heizlastberechnung & Energieschirme",
     "cat": "article",
     "url": "articles/de/article-26-gewaechshaus-heizlast-din-v-18599.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Berechnung von Spitzenheizlasten, Rohrheizungs-Hydraulik und Energieschirmeinsparungen nach DIN V 18599.",
-    "tags": "articles de article 26 gewaechshaus heizlast din v 18599 html gewächshaus heizlastberechnung amp energieschirme ingenieurwissenschaftliche berechnung von spitzenheizlasten rohrheizungs hydra"
+    "tags": "articles de article 26 gewaechshaus heizlast din v 18599 html gewächshaus heizlastberechnung energieschirme ingenieurwissenschaftliche berechnung von spitzenheizlasten rohrheizungs hydraulik"
   },
   {
-    "title": "Biomasseakkumulation &amp; Lichtnutzungseffizienz",
+    "title": "Biomasseakkumulation & Lichtnutzungseffizienz",
     "cat": "article",
     "url": "articles/de/article-27-pflanzenertrag-biomasse-lichtnutzungseffizienz.html",
     "icon": "🇩🇪",
     "desc": "Ertragsprognosen im erwerbsmäßigen Gewächshausanbau basierend auf dem kumulierten DLI und der Lichtnutzungseffizienz (LUE = 2,8 - 3,4 g/mol).",
-    "tags": "articles de article 27 pflanzenertrag biomasse lichtnutzungseffizienz html biomasseakkumulation amp lichtnutzungseffizienz ertragsprognosen im erwerbsmäßigen gewächshausanbau basierend auf d"
+    "tags": "articles de article 27 pflanzenertrag biomasse lichtnutzungseffizienz html biomasseakkumulation lichtnutzungseffizienz ertragsprognosen im erwerbsmäßigen gewächshausanbau basierend auf dem k"
   },
   {
-    "title": "CO2-Begasungskinetik &amp; Wirtschaftlichkeitsgrenzen",
+    "title": "CO2-Begasungskinetik & Wirtschaftlichkeitsgrenzen",
     "cat": "article",
     "url": "articles/de/article-28-gewaechshaus-co2-duengung-oekonomie.html",
     "icon": "🇩🇪",
     "desc": "Analyse der CO2-Düngung, Lüftungsverlust-Dynamik und ökonomischen ROI-Schwellenwerte im geschützten Erwerbsanbau.",
-    "tags": "articles de article 28 gewaechshaus co2 duengung oekonomie html co2 begasungskinetik amp wirtschaftlichkeitsgrenzen analyse der co2 düngung lüftungsverlust dynamik und ökonomischen roi schwe"
+    "tags": "articles de article 28 gewaechshaus co2 duengung oekonomie html co2 begasungskinetik wirtschaftlichkeitsgrenzen analyse der co2 düngung lüftungsverlust dynamik und ökonomischen roi schwellen"
   },
   {
     "title": "Stundengenaue Penman-Monteith Evapotranspiration",
@@ -1054,28 +1054,28 @@
     "tags": "articles de article 29 stundengenaue penman monteith evapotranspiration html stundengenaue penman monteith evapotranspiration ingenieurwissenschaftliche modellierung der stündlichen evapotra"
   },
   {
-    "title": "Steinwolle-Hydrodynamik &amp; TDR-Feuchtesensoren",
+    "title": "Steinwolle-Hydrodynamik & TDR-Feuchtesensoren",
     "cat": "article",
     "url": "articles/de/article-30-steinwolle-tdr-feuchte-drain-ec.html",
     "icon": "🇩🇪",
     "desc": "Ingenieuranalyse von volumetrischem Wassergehalt (VWC %), Nachtabtrocknung und Drainage-EC-Steuerung im Steinwolleanbau.",
-    "tags": "articles de article 30 steinwolle tdr feuchte drain ec html steinwolle hydrodynamik amp tdr feuchtesensoren ingenieuranalyse von volumetrischem wassergehalt vwc nachtabtrocknung und drainage"
+    "tags": "articles de article 30 steinwolle tdr feuchte drain ec html steinwolle hydrodynamik tdr feuchtesensoren ingenieuranalyse von volumetrischem wassergehalt vwc nachtabtrocknung und drainage ec "
   },
   {
-    "title": "Hochdruck-Nebeltechnik (70 bar) &amp; Tropfenphysik",
+    "title": "Hochdruck-Nebeltechnik (70 bar) & Tropfenphysik",
     "cat": "article",
     "url": "articles/de/article-31-hochdruck-nebel-tropfenphysik.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieuranalyse der 70-bar-Hochdruckvernebelung, Sauter-Durchmesser (D32 &lt; 10µm), adiabaten Verdunstungskühlung und VPD-Stabilisierung im Gewächshaus.",
-    "tags": "articles de article 31 hochdruck nebel tropfenphysik html hochdruck nebeltechnik 70 bar amp tropfenphysik ingenieuranalyse der 70 bar hochdruckvernebelung sauter durchmesser d32 lt 10 m adia"
+    "desc": "Ingenieuranalyse der 70-bar-Hochdruckvernebelung, Sauter-Durchmesser (D32 < 10µm), adiabaten Verdunstungskühlung und VPD-Stabilisierung im Gewächshaus.",
+    "tags": "articles de article 31 hochdruck nebel tropfenphysik html hochdruck nebeltechnik 70 bar tropfenphysik ingenieuranalyse der 70 bar hochdruckvernebelung sauter durchmesser d32 10 m adiabaten v"
   },
   {
-    "title": "LED-Wärmemanagement &amp; Sperrschichttemperatur (Tj)",
+    "title": "LED-Wärmemanagement & Sperrschichttemperatur (Tj)",
     "cat": "article",
     "url": "articles/de/article-32-led-waermemanagement-sperrschichttemperatur.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Berechnung von LED-Kühlkörpern, Sperrschichttemperaturen (Tj), thermischer Effizienzdegradation und Konvektionswärme im Gewächshaus.",
-    "tags": "articles de article 32 led waermemanagement sperrschichttemperatur html led wärmemanagement amp sperrschichttemperatur tj ingenieurwissenschaftliche berechnung von led kühlkörpern sperrschic"
+    "tags": "articles de article 32 led waermemanagement sperrschichttemperatur html led wärmemanagement sperrschichttemperatur tj ingenieurwissenschaftliche berechnung von led kühlkörpern sperrschichtte"
   },
   {
     "title": "Präzisions-Pflanzensteuerung",
@@ -1102,28 +1102,28 @@
     "tags": "articles de article 35 gewaechshaus haf ventilatoren cfd html cfd strömungssimulation von haf umluftventilatoren numerische strömungsmechanik cfd von horizontalen umluftventilatoren haf wurf"
   },
   {
-    "title": "BHKW-Rauchgasreinigung &amp; SCR-Katalysator",
+    "title": "BHKW-Rauchgasreinigung & SCR-Katalysator",
     "cat": "article",
     "url": "articles/de/article-36-bhkw-rauchgas-scr-entstickung.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Auslegung von SCR-Entstickungsanlagen, Harnstoffdosierung (AdBlue) und Reingas-CO2-Düngung im Gewächshaus.",
-    "tags": "articles de article 36 bhkw rauchgas scr entstickung html bhkw rauchgasreinigung amp scr katalysator ingenieurwissenschaftliche auslegung von scr entstickungsanlagen harnstoffdosierung adblu"
+    "tags": "articles de article 36 bhkw rauchgas scr entstickung html bhkw rauchgasreinigung scr katalysator ingenieurwissenschaftliche auslegung von scr entstickungsanlagen harnstoffdosierung adblue un"
   },
   {
-    "title": "Wärmepufferspeicher-Schichtung &amp; MWh-Auslegung",
+    "title": "Wärmepufferspeicher-Schichtung & MWh-Auslegung",
     "cat": "article",
     "url": "articles/de/article-37-waermepufferspeicher-schichtung-auslegung.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Berechnung von Heißwasser-Wärmepufferspeichern, Thermokline-Richardson-Zahl und nächtlicher Entladedauer im Erwerbsgartenbau.",
-    "tags": "articles de article 37 waermepufferspeicher schichtung auslegung html wärmepufferspeicher schichtung amp mwh auslegung ingenieurwissenschaftliche berechnung von heißwasser wärmepufferspeiche"
+    "tags": "articles de article 37 waermepufferspeicher schichtung auslegung html wärmepufferspeicher schichtung mwh auslegung ingenieurwissenschaftliche berechnung von heißwasser wärmepufferspeichern t"
   },
   {
-    "title": "Xylem-Kalziumtransport &amp; Blütenendfäule",
+    "title": "Xylem-Kalziumtransport & Blütenendfäule",
     "cat": "article",
     "url": "articles/de/article-38-xylem-kalzium-bluetenendfaeule.html",
     "icon": "🇩🇪",
     "desc": "Pflanzenphysiologische Analyse des Xylem-Transpirationsstroms, Kalziumverteilung in der Frucht und Vorbeugung von Blütenendfäule (BER) im Unterglasanbau.",
-    "tags": "articles de article 38 xylem kalzium bluetenendfaeule html xylem kalziumtransport amp blütenendfäule pflanzenphysiologische analyse des xylem transpirationsstroms kalziumverteilung in der fr"
+    "tags": "articles de article 38 xylem kalzium bluetenendfaeule html xylem kalziumtransport blütenendfäule pflanzenphysiologische analyse des xylem transpirationsstroms kalziumverteilung in der frucht"
   },
   {
     "title": "Umkehrosmose-Entsalzung im geschlossenen Anbau",
@@ -1134,20 +1134,20 @@
     "tags": "articles de article 39 umkehrosmose entsalzung energieeffizienz html umkehrosmose entsalzung im geschlossenen anbau ingenieurwissenschaftliche berechnung von niederdruck umkehrosmose ro natr"
   },
   {
-    "title": "Lichtextinktion (Beer-Lambert) &amp; Diffusglas",
+    "title": "Lichtextinktion (Beer-Lambert) & Diffusglas",
     "cat": "article",
     "url": "articles/de/article-40-beer-lambert-lichtextinktion-diffusglas.html",
     "icon": "🇩🇪",
     "desc": "Pflanzenphysiologische Berechnung der Lichtextinktion im Pflanzenbestand (Beer-Lambertsches Gesetz), Blattflächenindex (LAI) und Ertragssteigerung.",
-    "tags": "articles de article 40 beer lambert lichtextinktion diffusglas html lichtextinktion beer lambert amp diffusglas pflanzenphysiologische berechnung der lichtextinktion im pflanzenbestand beer "
+    "tags": "articles de article 40 beer lambert lichtextinktion diffusglas html lichtextinktion beer lambert diffusglas pflanzenphysiologische berechnung der lichtextinktion im pflanzenbestand beer lamb"
   },
   {
-    "title": "Farquhar (FvCB) Photosynthesemodell &amp; CO2-Begasung",
+    "title": "Farquhar (FvCB) Photosynthesemodell & CO2-Begasung",
     "cat": "article",
     "url": "articles/de/article-41-farquhar-fvcb-photosynthese-co2.html",
     "icon": "🇩🇪",
     "desc": "Biochemische Modellierung der C3-Photosynthese nach Farquhar, von Caemmerer und Berry (FvCB), Rubisco-Carboxylierungsrate (Vcmax) und Elektronentransport.",
-    "tags": "articles de article 41 farquhar fvcb photosynthese co2 html farquhar fvcb photosynthesemodell amp co2 begasung biochemische modellierung der c3 photosynthese nach farquhar von caemmerer und "
+    "tags": "articles de article 41 farquhar fvcb photosynthese co2 html farquhar fvcb photosynthesemodell co2 begasung biochemische modellierung der c3 photosynthese nach farquhar von caemmerer und berr"
   },
   {
     "title": "Substrat-Matrixpotential & pF-Kurven",
@@ -1174,12 +1174,12 @@
     "tags": "articles de article 44 meister deutsch open source srs lernsystem html meister deutsch open source srs lernsystem open source spaced repetition system srs für die deutsche gärtnermeisterprüf"
   },
   {
-    "title": "AgriQuant: Energie- &amp; Rohstoff-Quant-Terminal",
+    "title": "AgriQuant: Energie- & Rohstoff-Quant-Terminal",
     "cat": "article",
     "url": "articles/de/article-45-agriquant-energie-rohstoff-quant-terminal.html",
     "icon": "🇩🇪",
     "desc": "Open-Source Finanz- und Energie-Quant-Terminal für den Erwerbsgartenbau. Berechnung von TTF-Erdgas-Spark-Spreads, Strombörsen-Arbitrage.",
-    "tags": "articles de article 45 agriquant energie rohstoff quant terminal html agriquant energie amp rohstoff quant terminal open source finanz und energie quant terminal für den erwerbsgartenbau ber"
+    "tags": "articles de article 45 agriquant energie rohstoff quant terminal html agriquant energie rohstoff quant terminal open source finanz und energie quant terminal für den erwerbsgartenbau berechn"
   },
   {
     "title": "OpenCEA: Open-Source Python-Framework",
@@ -1190,12 +1190,12 @@
     "tags": "articles de article 46 opencea python framework veroeffentlichung html opencea open source python framework veröffentlichung von opencea quelloffenes python microframework für gewächshausthe"
   },
   {
-    "title": "Computer Vision &amp; Schadbilddiagnose im Gartenbau",
+    "title": "Computer Vision & Schadbilddiagnose im Gartenbau",
     "cat": "article",
     "url": "articles/de/article-47-computer-vision-pflanzenkrankheiten-diagnostik.html",
     "icon": "🇩🇪",
     "desc": "Einsatz von Computer Vision und HSV-Farbraumsegmentierung zur Früherkennung von Botrytis cinerea und Nährstoffmangel im modernen Erwerbsgartenbau.",
-    "tags": "articles de article 47 computer vision pflanzenkrankheiten diagnostik html computer vision amp schadbilddiagnose im gartenbau einsatz von computer vision und hsv farbraumsegmentierung zur fr"
+    "tags": "articles de article 47 computer vision pflanzenkrankheiten diagnostik html computer vision schadbilddiagnose im gartenbau einsatz von computer vision und hsv farbraumsegmentierung zur früher"
   },
   {
     "title": "Gewächshaus-Investitionsrechnung (CapEx/OpEx/IRR)",
@@ -1206,20 +1206,20 @@
     "tags": "articles de article 48 gewaechshaus capex opex irr investitionsrechnung html gewächshaus investitionsrechnung capex opex irr finanzmathematische investitions und wirtschaftlichkeitsrechnung "
   },
   {
-    "title": "Hydrokultur: Chemische Speziation &amp; Debye-Hückel",
+    "title": "Hydrokultur: Chemische Speziation & Debye-Hückel",
     "cat": "article",
     "url": "articles/de/article-49-hydrokultur-chemische-speziation-debye-hueckel.html",
     "icon": "🇩🇪",
     "desc": "Chemische Thermodynamik geschlossener Nährlösungs-Kreisläufe: Debye-Hückel-Aktivitätskoeffizienten und Sättigungsindex (SI) zur Verhinderung von.",
-    "tags": "articles de article 49 hydrokultur chemische speziation debye hueckel html hydrokultur chemische speziation amp debye hückel chemische thermodynamik geschlossener nährlösungs kreisläufe deby"
+    "tags": "articles de article 49 hydrokultur chemische speziation debye hueckel html hydrokultur chemische speziation debye hückel chemische thermodynamik geschlossener nährlösungs kreisläufe debye hü"
   },
   {
-    "title": "Smart Greenhouse: MQTT &amp; Edge-IoT-Sensornetzwerke",
+    "title": "Smart Greenhouse: MQTT & Edge-IoT-Sensornetzwerke",
     "cat": "article",
     "url": "articles/de/article-50-smart-gewaechshaus-mqtt-edge-iot-flotte.html",
     "icon": "🇩🇪",
     "desc": "Industrielle IoT-Architektur für den modernen Erwerbsgartenbau: MQTT-Broker-Topologien, JSON-Telemetrie und echtzeitfähige Edge-Anomalieerkennung über 100.",
-    "tags": "articles de article 50 smart gewaechshaus mqtt edge iot flotte html smart greenhouse mqtt amp edge iot sensornetzwerke industrielle iot architektur für den modernen erwerbsgartenbau mqtt bro"
+    "tags": "articles de article 50 smart gewaechshaus mqtt edge iot flotte html smart greenhouse mqtt edge iot sensornetzwerke industrielle iot architektur für den modernen erwerbsgartenbau mqtt broker "
   },
   {
     "title": "Autonome Gewächshäuser",
@@ -1230,20 +1230,20 @@
     "tags": "articles de article 51 autonome gewaechshaeuser ki mpc reinforcement learning html autonome gewächshäuser moderne klimacomputer regelung im unterglasanbau modellprädiktive regelung mpc und r"
   },
   {
-    "title": "Aquifer-Wärmespeicher (ATES) &amp; Industrielle",
+    "title": "Aquifer-Wärmespeicher (ATES) & Industrielle",
     "cat": "article",
     "url": "articles/de/article-52-aquifer-waermespeicher-ates-waermepumpen.html",
     "icon": "🇩🇪",
     "desc": "Thermodynamische Modellierung von Aquifer-Wärmespeichern (ATES / WKO), saisonaler Wärmerückgewinnung und industrieller Wärmepumpen-COP für fossilfreie.",
-    "tags": "articles de article 52 aquifer waermespeicher ates waermepumpen html aquifer wärmespeicher ates amp industrielle thermodynamische modellierung von aquifer wärmespeichern ates wko saisonaler "
+    "tags": "articles de article 52 aquifer waermespeicher ates waermepumpen html aquifer wärmespeicher ates industrielle thermodynamische modellierung von aquifer wärmespeichern ates wko saisonaler wärm"
   },
   {
-    "title": "Biomasse-BHKW Rauchgas-SCR-Reinigung &amp; Biogene",
+    "title": "Biomasse-BHKW Rauchgas-SCR-Reinigung & Biogene",
     "cat": "article",
     "url": "articles/de/article-53-biomasse-bhkw-scr-co2-rueckgewinnung-gartenbau.html",
     "icon": "🇩🇪",
     "desc": "Thermodynamische Modellierung von Biomasse-Heizkraftwerken, selektiver katalytischer Reduktion (SCR), Ethylen-Katalysatoren und phytotoxizitätsfreier.",
-    "tags": "articles de article 53 biomasse bhkw scr co2 rueckgewinnung gartenbau html biomasse bhkw rauchgas scr reinigung amp biogene thermodynamische modellierung von biomasse heizkraftwerken selekti"
+    "tags": "articles de article 53 biomasse bhkw scr co2 rueckgewinnung gartenbau html biomasse bhkw rauchgas scr reinigung biogene thermodynamische modellierung von biomasse heizkraftwerken selektiver "
   },
   {
     "title": "KI-basierte Modellprädiktive Regelung (MPC)",
@@ -1290,7 +1290,7 @@
     "cat": "article",
     "url": "articles/de/article-59-epex-spot-negativstrompreise-bess-power-to-heat-elektrokessel-venlo.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurwissenschaftliche Analyse zu EPEX SPOT Negativstrompreisen (§ 51 EEG), 20-kV-Elektrokesseln, Richardson-Schichtenspeichern (Ri &gt; 5,0) und LFP-BESS.",
+    "desc": "Ingenieurwissenschaftliche Analyse zu EPEX SPOT Negativstrompreisen (§ 51 EEG), 20-kV-Elektrokesseln, Richardson-Schichtenspeichern (Ri > 5,0) und LFP-BESS.",
     "tags": "articles de article 59 epex spot negativstrompreise bess power to heat elektrokessel venlo html epex spot negativstrompreis arbitrage ingenieurwissenschaftliche analyse zu epex spot negativs"
   },
   {
@@ -1310,12 +1310,12 @@
     "tags": "articles de article 61 energieschirm spaltoeffnung transpiration latente waerme kaltluftabfall html thermodynamik der energieschirm spaltöffnung ingenieurwissenschaftliche analyse zu schirms"
   },
   {
-    "title": "Agrar- &amp; Gewächshausförderung in allen 50",
+    "title": "Agrar- & Gewächshausförderung in allen 50",
     "cat": "article",
     "url": "articles/de/article-62-us-50-bundesstaaten-agrarfoerderung-eqip-reap-cea-leitfaden.html",
     "icon": "🇩🇪",
     "desc": "Ingenieur- und finanzwirtschaftlicher Leitfaden zur nicht-verwässernden Agrar- und CEA-Investitionsförderung in allen 50 US-Bundesstaaten.",
-    "tags": "articles de article 62 us 50 bundesstaaten agrarfoerderung eqip reap cea leitfaden html agrar amp gewächshausförderung in allen 50 ingenieur und finanzwirtschaftlicher leitfaden zur nicht ve"
+    "tags": "articles de article 62 us 50 bundesstaaten agrarfoerderung eqip reap cea leitfaden html agrar gewächshausförderung in allen 50 ingenieur und finanzwirtschaftlicher leitfaden zur nicht verwäs"
   },
   {
     "title": "Präzisionsbewässerung, Wassermanagement",
@@ -1350,20 +1350,20 @@
     "tags": "articles de article 66 kalifornien sweep vs texas twdb bewaesserungsfoerderung pumpeffizienz vergleich html präzisionsbewässerung frequenzumrichter pumpenphys ingenieurhandbuch zur pumpen af"
   },
   {
-    "title": "Tiefengeothermie, Fernwärme &amp; industrielle",
+    "title": "Tiefengeothermie, Fernwärme & industrielle",
     "cat": "article",
     "url": "articles/de/article-67-tiefengeothermie-fernwaerme-grosswaermepumpen-gewaechshaus-dekarbonisierung.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurhandbuch zur Integration hydrothermaler Tiefengeothermie, BEW-Wärmenetze und industrieller NH3/R290-Großwärmepumpen nach DIN V 18599 und VDI 4640.",
-    "tags": "articles de article 67 tiefengeothermie fernwaerme grosswaermepumpen gewaechshaus dekarbonisierung html tiefengeothermie fernwärme amp industrielle ingenieurhandbuch zur integration hydrothe"
+    "tags": "articles de article 67 tiefengeothermie fernwaerme grosswaermepumpen gewaechshaus dekarbonisierung html tiefengeothermie fernwärme industrielle ingenieurhandbuch zur integration hydrothermal"
   },
   {
-    "title": "Direct Air Capture (DAC) &amp; Festamin-CO₂-Desorption",
+    "title": "Direct Air Capture (DAC) & Festamin-CO₂-Desorption",
     "cat": "article",
     "url": "articles/de/article-68-direct-air-capture-festamin-co2-desorption-waermepumpen-gewaechshaus.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurhandbuch zur Festamin-TVSA-CO₂-Abscheidung (DAC) gekoppelt mit Großwärmepumpen (65–85 °C) im Venlo-Gewächshaus nach DIN EN 13031, KTBL und IRA 45Q.",
-    "tags": "articles de article 68 direct air capture festamin co2 desorption waermepumpen gewaechshaus html direct air capture dac amp festamin co desorption ingenieurhandbuch zur festamin tvsa co absc"
+    "tags": "articles de article 68 direct air capture festamin co2 desorption waermepumpen gewaechshaus html direct air capture dac festamin co desorption ingenieurhandbuch zur festamin tvsa co abscheid"
   },
   {
     "title": "Biomasse-BHKW, SCR-Rauchgasreinigung",
@@ -1406,36 +1406,36 @@
     "tags": "articles de article 73 geschlossene naehrloesungsrezirkulation davies ionenbilanz steinwolle html geschlossene nährlösungsrezirkulation auf ingenieurwissenschaftliche meister monographie zur"
   },
   {
-    "title": "Halbgeschlossenes Gewächshaus &amp; ATU-Klimakorridore",
+    "title": "Halbgeschlossenes Gewächshaus & ATU-Klimakorridore",
     "cat": "article",
     "url": "articles/de/article-74-halbgeschlossenes-gewaechshaus-atu-mollier-venlocad-integration.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Meister-Monographie zu ATU-Klimakorridoren im halbgeschlossenen Venlo-Gewächshaus: Überdruck-Insektenbarriere (+15 bis +35 Pa).",
-    "tags": "articles de article 74 halbgeschlossenes gewaechshaus atu mollier venlocad integration html halbgeschlossenes gewächshaus amp atu klimakorridore ingenieurwissenschaftliche meister monographi"
+    "tags": "articles de article 74 halbgeschlossenes gewaechshaus atu mollier venlocad integration html halbgeschlossenes gewächshaus atu klimakorridore ingenieurwissenschaftliche meister monographie zu"
   },
   {
-    "title": "Aquifer-Wärmespeicher (ATES) &amp; Großwärmepumpen",
+    "title": "Aquifer-Wärmespeicher (ATES) & Großwärmepumpen",
     "cat": "article",
     "url": "articles/de/article-75-ates-aquifer-waermespeicher-grosswaermepumpen-gewaechshaus.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Meister-Monographie zu saisonalen Aquifer-Wärmespeichern (ATES) und Großwärmepumpen im Unterglasgartenbau.",
-    "tags": "articles de article 75 ates aquifer waermespeicher grosswaermepumpen gewaechshaus html aquifer wärmespeicher ates amp großwärmepumpen ingenieurwissenschaftliche meister monographie zu saison"
+    "tags": "articles de article 75 ates aquifer waermespeicher grosswaermepumpen gewaechshaus html aquifer wärmespeicher ates großwärmepumpen ingenieurwissenschaftliche meister monographie zu saisonalen"
   },
   {
-    "title": "Klimatechnik &amp; Biokontroll-Kybernetik",
+    "title": "Klimatechnik & Biokontroll-Kybernetik",
     "cat": "article",
     "url": "articles/de/article-76-knoblauchsland-gewaechshausklima-vpd-nuetzlingseinsatz-oecd.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Fachmonographie zum Unterglasgemüsebau im Nürnberger Knoblauchsland: Doppel-AR-Diffusglas (96,2 % Transmission, 25 % Haze).",
-    "tags": "articles de article 76 knoblauchsland gewaechshausklima vpd nuetzlingseinsatz oecd html klimatechnik amp biokontroll kybernetik ingenieurwissenschaftliche fachmonographie zum unterglasgemüse"
+    "tags": "articles de article 76 knoblauchsland gewaechshausklima vpd nuetzlingseinsatz oecd html klimatechnik biokontroll kybernetik ingenieurwissenschaftliche fachmonographie zum unterglasgemüsebau "
   },
   {
-    "title": "Nacherntelogistik &amp; Kühlkettentechnik",
+    "title": "Nacherntelogistik & Kühlkettentechnik",
     "cat": "article",
     "url": "articles/de/article-77-gewaechshaus-nacherntelogistik-kuehlkette-qualitaetserhalt.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurwissenschaftliche Monographie zur Nacherntelogistik im Unterglasgemüsebau: Induktionsgeführte FTS-Erntewagen, Biot- und Newton-Halbkühlzeit t1/2.",
-    "tags": "articles de article 77 gewaechshaus nacherntelogistik kuehlkette qualitaetserhalt html nacherntelogistik amp kühlkettentechnik ingenieurwissenschaftliche monographie zur nacherntelogistik im"
+    "tags": "articles de article 77 gewaechshaus nacherntelogistik kuehlkette qualitaetserhalt html nacherntelogistik kühlkettentechnik ingenieurwissenschaftliche monographie zur nacherntelogistik im unt"
   },
   {
     "title": "Energieaudit im Erwerbsgartenbau nach DIN V 18599",
@@ -1462,12 +1462,12 @@
     "tags": "articles de article 80 rinnenheizung schneelastabtauung din en 13031 energieschirm notoeffnung html rinnenheizung din en 13031 1 schneelast ingenieurleitfaden zur hydronischen rinnenheizung "
   },
   {
-    "title": "Wärmepumpen-Entfeuchtung &amp; Mollier-h-x-Bilanz",
+    "title": "Wärmepumpen-Entfeuchtung & Mollier-h-x-Bilanz",
     "cat": "article",
     "url": "articles/de/article-81-waermepumpen-entfeuchtung-latente-enthalpierueckgewinnung-foerdermittel-amortisation.html",
     "icon": "🇩🇪",
     "desc": "Ingenieurleitfaden zur wärmepumpengestützten Entfeuchtung und latenten Enthalpierückgewinnung im halbgeschlossenen Venlo-Gewächshaus: Mollier-h-x-Bilanz.",
-    "tags": "articles de article 81 waermepumpen entfeuchtung latente enthalpierueckgewinnung foerdermittel amortisation html wärmepumpen entfeuchtung amp mollier h x bilanz ingenieurleitfaden zur wärmep"
+    "tags": "articles de article 81 waermepumpen entfeuchtung latente enthalpierueckgewinnung foerdermittel amortisation html wärmepumpen entfeuchtung mollier h x bilanz ingenieurleitfaden zur wärmepumpe"
   },
   {
     "title": "Thermische Schichtenspeicher (Pufferspeicher)",
@@ -1498,7 +1498,7 @@
     "cat": "article",
     "url": "articles/de/article-85-heizungsmischer-ventilautoritaet-kvs-kennlinie-kaskadenregelung-totzeit-venlo.html",
     "icon": "🇩🇪",
-    "desc": "Hydraulische Auslegung von Dreiwege-Mischventilen nach DIN EN 60534 &amp; VDI 2073: Ventilautorität ≥ 0,5, gleichprozentige kvs-Linearisierung.",
+    "desc": "Hydraulische Auslegung von Dreiwege-Mischventilen nach DIN EN 60534 & VDI 2073: Ventilautorität ≥ 0,5, gleichprozentige kvs-Linearisierung.",
     "tags": "articles de article 85 heizungsmischer ventilautoritaet kvs kennlinie kaskadenregelung totzeit venlo html heizungsmischer ventilautorität av 0 5 hydraulische auslegung von dreiwege mischvent"
   },
   {
@@ -1518,12 +1518,12 @@
     "tags": "articles de article 87 venlo dachkondensation antitropf lichttransmission kondensatrueckgewinnung html venlo dachkondensation technische fachmonografie zur dachkondensation im venlo gewächsh"
   },
   {
-    "title": "Venlo-Dachlüftung &amp; Insektenschutznetz",
+    "title": "Venlo-Dachlüftung & Insektenschutznetz",
     "cat": "article",
     "url": "articles/de/article-88-venlo-dachlueftung-aerodynamik-insektenschutznetz-forchheimer-stroemung.html",
     "icon": "🇩🇪",
     "desc": "Technische Fachmonografie zur Dachlüftung im Venlo-Gewächshaus: Auftriebs- und Windüberlagerung (Boulard-Modell), Luv/Lee-Staffelung.",
-    "tags": "articles de article 88 venlo dachlueftung aerodynamik insektenschutznetz forchheimer stroemung html venlo dachlüftung amp insektenschutznetz technische fachmonografie zur dachlüftung im venl"
+    "tags": "articles de article 88 venlo dachlueftung aerodynamik insektenschutznetz forchheimer stroemung html venlo dachlüftung insektenschutznetz technische fachmonografie zur dachlüftung im venlo ge"
   },
   {
     "title": "Venlo Schienenheizung vs. Wachstumsrohr",
@@ -1534,20 +1534,20 @@
     "tags": "articles de article 89 venlo schienenheizung wachstumsrohr strahlungs konvektions taupunkt physik html venlo schienenheizung vs wachstumsrohr fachmonografie zur venlo gewächshausheizung 51 m"
   },
   {
-    "title": "Venlo Hängerinne &amp; Steinwolle-Rücktrocknung",
+    "title": "Venlo Hängerinne & Steinwolle-Rücktrocknung",
     "cat": "article",
     "url": "articles/de/article-90-venlo-haengerinne-steinwolle-wassergehalt-ruecktrocknung-vegetativ-generativ-physik.html",
     "icon": "🇩🇪",
     "desc": "Fachmonografie zur Venlo-Hängerinne und Steinwolle-Steuerung: 70-MHz-FDR-Wassergehalt, Hilhorst-Porenwasser-EC, Matrixpotential und 4-Phasen-Rücktrocknung.",
-    "tags": "articles de article 90 venlo haengerinne steinwolle wassergehalt ruecktrocknung vegetativ generativ physik html venlo hängerinne amp steinwolle rücktrocknung fachmonografie zur venlo hängeri"
+    "tags": "articles de article 90 venlo haengerinne steinwolle wassergehalt ruecktrocknung vegetativ generativ physik html venlo hängerinne steinwolle rücktrocknung fachmonografie zur venlo hängerinne "
   },
   {
-    "title": "Venlo Entfeuchtung &amp; Wärmerückgewinnung",
+    "title": "Venlo Entfeuchtung & Wärmerückgewinnung",
     "cat": "article",
     "url": "articles/de/article-91-entfeuchtung-waermerueckgewinnung-venlo-gewaechshaus-enthalpie-waermepumpe-knoblauchsland.html",
     "icon": "🇩🇪",
     "desc": "Fachmonografie zu Aktiv-Entfeuchtung, latenter Wärmerückgewinnung (0,683 kWh/kg), R290-Wärmepumpen-SMER, Spark-Spread-Amortisation und FNR-Förderung 2027.",
-    "tags": "articles de article 91 entfeuchtung waermerueckgewinnung venlo gewaechshaus enthalpie waermepumpe knoblauchsland html venlo entfeuchtung amp wärmerückgewinnung fachmonografie zu aktiv entfeu"
+    "tags": "articles de article 91 entfeuchtung waermerueckgewinnung venlo gewaechshaus enthalpie waermepumpe knoblauchsland html venlo entfeuchtung wärmerückgewinnung fachmonografie zu aktiv entfeuchtu"
   },
   {
     "title": "Regenwasserbecken im Venlo-Gewächshaus",
@@ -1770,8 +1770,8 @@
     "cat": "article",
     "url": "articles/ja/article-25-closed-loop-hydroponic-nanobubble-oxygenation-jp.html",
     "icon": "🇯🇵",
-    "desc": "商業用施設園芸における完全循環式養液管理、根圏溶存酸素（DO &gt; 8.5mg/L）制御、およびピシウム根腐れ病抑制のバイオエンジニアリング解説。",
-    "tags": "articles ja article 25 closed loop hydroponic nanobubble oxygenation jp html 完全閉鎖型循環式水耕栽培とナノバブル溶存酸素 do 動態 商業用施設園芸における完全循環式養液管理 根圏溶存酸素 do gt 8 5mg l 制御 およびピシウム根腐れ病抑制のバイオエンジニアリング解説"
+    "desc": "商業用施設園芸における完全循環式養液管理、根圏溶存酸素（DO > 8.5mg/L）制御、およびピシウム根腐れ病抑制のバイオエンジニアリング解説。",
+    "tags": "articles ja article 25 closed loop hydroponic nanobubble oxygenation jp html 完全閉鎖型循環式水耕栽培とナノバブル溶存酸素 do 動態 商業用施設園芸における完全循環式養液管理 根圏溶存酸素 do 8 5mg l 制御 およびピシウム根腐れ病抑制のバイオエンジニアリング解説"
   },
   {
     "title": "温室暖房負荷モデリングと保温カーテン熱力学（DIN V 18599）",
@@ -1818,8 +1818,8 @@
     "cat": "article",
     "url": "articles/ja/article-31-high-pressure-fogging-droplet-physics-jp.html",
     "icon": "🇯🇵",
-    "desc": "商業用温室における70 bar高圧フォグ、ザウター平均粒径（D32 &lt; 10µm）、断熱蒸発冷却、およびVPD安定化の工学的解析 施設園芸・植物工場の定量工学解説と無料計算シミュレーターを公開 (Inwoovation Lab)。",
-    "tags": "articles ja article 31 high pressure fogging droplet physics jp html 高圧細霧冷房 70 bar の液滴物理学とザウタ 平均粒径 商業用温室における70 bar高圧フォグ ザウタ 平均粒径 d32 lt 10 m 断熱蒸発冷却 およびvpd安定化の工学的解析 施設園芸 植物工場の定量工学解説と無料計算シミュレ "
+    "desc": "商業用温室における70 bar高圧フォグ、ザウター平均粒径（D32 < 10µm）、断熱蒸発冷却、およびVPD安定化の工学的解析 施設園芸・植物工場の定量工学解説と無料計算シミュレーターを公開 (Inwoovation Lab)。",
+    "tags": "articles ja article 31 high pressure fogging droplet physics jp html 高圧細霧冷房 70 bar の液滴物理学とザウタ 平均粒径 商業用温室における70 bar高圧フォグ ザウタ 平均粒径 d32 10 m 断熱蒸発冷却 およびvpd安定化の工学的解析 施設園芸 植物工場の定量工学解説と無料計算シミュレ タ を"
   },
   {
     "title": "園芸用LEDの熱管理とジャンクション温度（Tj）解析",
@@ -1858,16 +1858,16 @@
     "cat": "article",
     "url": "articles/ja/article-36-chp-flue-gas-scr-denitrification-jp.html",
     "icon": "🇯🇵",
-    "desc": "商業用施設園芸におけるガスエンジンCHP排ガスの選択的触媒還元（SCR）、尿素水添加化学量論、NOx &lt; 5mg/Nm3除去、および高純度CO2施用技術。",
-    "tags": "articles ja article 36 chp flue gas scr denitrification jp html コ ジェネ排ガスscr脱硝と安全なco2施用技術 商業用施設園芸におけるガスエンジンchp排ガスの選択的触媒還元 scr 尿素水添加化学量論 nox lt 5mg nm3除去 および高純度co2施用技術"
+    "desc": "商業用施設園芸におけるガスエンジンCHP排ガスの選択的触媒還元（SCR）、尿素水添加化学量論、NOx < 5mg/Nm3除去、および高純度CO2施用技術。",
+    "tags": "articles ja article 36 chp flue gas scr denitrification jp html コ ジェネ排ガスscr脱硝と安全なco2施用技術 商業用施設園芸におけるガスエンジンchp排ガスの選択的触媒還元 scr 尿素水添加化学量論 nox 5mg nm3除去 および高純度co2施用技術"
   },
   {
     "title": "温水蓄熱バッファタンクの温度成層と蓄熱容量（MWh）設計",
     "cat": "article",
     "url": "articles/ja/article-37-thermal-buffer-tank-stratification-sizing-jp.html",
     "icon": "🇯🇵",
-    "desc": "商業用温室における温水蓄熱タンクの温度成層（リチャードソン数 Ri &gt; 10）、蓄熱容量（MWh）、および夜間ピーク暖房放熱時間の工学計算。",
-    "tags": "articles ja article 37 thermal buffer tank stratification sizing jp html 温水蓄熱バッファタンクの温度成層と蓄熱容量 mwh 設計 商業用温室における温水蓄熱タンクの温度成層 リチャ ドソン数 ri gt 10 蓄熱容量 mwh および夜間ピ ク暖房放熱時間の工学計算"
+    "desc": "商業用温室における温水蓄熱タンクの温度成層（リチャードソン数 Ri > 10）、蓄熱容量（MWh）、および夜間ピーク暖房放熱時間の工学計算。",
+    "tags": "articles ja article 37 thermal buffer tank stratification sizing jp html 温水蓄熱バッファタンクの温度成層と蓄熱容量 mwh 設計 商業用温室における温水蓄熱タンクの温度成層 リチャ ドソン数 ri 10 蓄熱容量 mwh および夜間ピ ク暖房放熱時間の工学計算"
   },
   {
     "title": "木部導管カルシウム輸送動態と尻腐れ病（BER）予防",
@@ -2338,8 +2338,8 @@
     "cat": "part",
     "url": "benchmarks/greenhouse-heat-pump-vs-gas-boiler-heating-cost.html",
     "icon": "⚙️",
-    "desc": "Economic &amp; carbon lifecycle comparison between Industrial Air/Water Heat Pumps (COP 3.8) and Condensing Natural Gas Boilers (95% efficiency).",
-    "tags": "benchmarks greenhouse heat pump vs gas boiler heating cost html greenhouse heat pump vs natural gas boiler heating economic amp carbon lifecycle comparison between industrial air water heat "
+    "desc": "Economic & carbon lifecycle comparison between Industrial Air/Water Heat Pumps (COP 3.8) and Condensing Natural Gas Boilers (95% efficiency).",
+    "tags": "benchmarks greenhouse heat pump vs gas boiler heating cost html greenhouse heat pump vs natural gas boiler heating economic carbon lifecycle comparison between industrial air water heat pump"
   },
   {
     "title": "Greenhouse LED Toplighting vs HPS 5-Year Energy",
@@ -2390,12 +2390,12 @@
     "tags": "climate almeria spain parral greenhouse climate guide html almer a spain climate guide comprehensive cea microclimate engineering guide for commercial parral greenhouses in almer a spain 36 "
   },
   {
-    "title": "Antalya (Aksu &amp; Kumluca), Turkey Climate Guide",
+    "title": "Antalya (Aksu & Kumluca), Turkey Climate Guide",
     "cat": "climate",
     "url": "climate/antalya-turkey-mediterranean-greenhouse-guide.html",
     "icon": "🌍",
-    "desc": "Precision CEA engineering and climate guide for commercial greenhouses in Antalya (Aksu &amp; Kumluca), Turkey (36.9°N).",
-    "tags": "climate antalya turkey mediterranean greenhouse guide html antalya aksu amp kumluca turkey climate guide precision cea engineering and climate guide for commercial greenhouses in antalya aks"
+    "desc": "Precision CEA engineering and climate guide for commercial greenhouses in Antalya (Aksu & Kumluca), Turkey (36.9°N).",
+    "tags": "climate antalya turkey mediterranean greenhouse guide html antalya aksu kumluca turkey climate guide precision cea engineering and climate guide for commercial greenhouses in antalya aksu ku"
   },
   {
     "title": "Morehead (Appalachian Basin), Kentucky, USA",
@@ -2550,12 +2550,12 @@
     "tags": "climate leamington ontario canada greenhouse guide html leamington kingsville ontario canada climate precision cea engineering and climate guide for commercial greenhouses in leamington king"
   },
   {
-    "title": "Marana &amp; Tucson, Arizona, USA Climate Guide",
+    "title": "Marana & Tucson, Arizona, USA Climate Guide",
     "cat": "climate",
     "url": "climate/marana-tucson-arizona-hyper-solar-cea-guide.html",
     "icon": "🌍",
     "desc": "Precision CEA engineering and desert microclimate guide for commercial greenhouses in Marana and Tucson, Arizona, USA (32.4°N).",
-    "tags": "climate marana tucson arizona hyper solar cea guide html marana amp tucson arizona usa climate guide precision cea engineering and desert microclimate guide for commercial greenhouses in mar"
+    "tags": "climate marana tucson arizona hyper solar cea guide html marana tucson arizona usa climate guide precision cea engineering and desert microclimate guide for commercial greenhouses in marana "
   },
   {
     "title": "Miryang, Gyeongnam, South Korea Climate Guide",
@@ -2698,8 +2698,8 @@
     "cat": "crop",
     "url": "crops/commercial-cannabis-microclimate-vpd-photobiology-guide.html",
     "icon": "🌱",
-    "desc": "Precision CEA engineering guide for Commercial Greenhouse &amp; Indoor Cannabis (Cannabis sativa).",
-    "tags": "crops commercial cannabis microclimate vpd photobiology guide html indoor cannabis cannabis sativa cea steering precision cea engineering guide for commercial greenhouse amp indoor cannabis "
+    "desc": "Precision CEA engineering guide for Commercial Greenhouse & Indoor Cannabis (Cannabis sativa).",
+    "tags": "crops commercial cannabis microclimate vpd photobiology guide html indoor cannabis cannabis sativa cea steering precision cea engineering guide for commercial greenhouse indoor cannabis cann"
   },
   {
     "title": "Strawberry (Fragaria × ananassa) CEA Steering Guide",
@@ -2738,8 +2738,8 @@
     "cat": "crop",
     "url": "crops/greenhouse-phalaenopsis-orchid-climate-spike-induction-guide.html",
     "icon": "🌱",
-    "desc": "Precision CEA engineering guide for Phalaenopsis Orchid Microclimate &amp; Spike Induction Guide.",
-    "tags": "crops greenhouse phalaenopsis orchid climate spike induction guide html phalaenopsis orchid cam microclimate vpd precision cea engineering guide for phalaenopsis orchid microclimate amp spik"
+    "desc": "Precision CEA engineering guide for Phalaenopsis Orchid Microclimate & Spike Induction Guide.",
+    "tags": "crops greenhouse phalaenopsis orchid climate spike induction guide html phalaenopsis orchid cam microclimate vpd precision cea engineering guide for phalaenopsis orchid microclimate spike in"
   },
   {
     "title": "Sweet Pepper (Capsicum annuum) CEA Steering Guide",
@@ -2758,12 +2758,12 @@
     "tags": "crops greenhouse tomato microclimate vpd steering guide html tomato solanum lycopersicum cea steering guide precision cea engineering guide for commercial greenhouse tomato solanum lycopersi"
   },
   {
-    "title": "Hydroponic Greenhouse Sweet Basil &amp; Culinary Herbs",
+    "title": "Hydroponic Greenhouse Sweet Basil & Culinary Herbs",
     "cat": "crop",
     "url": "crops/hydroponic-basil-culinary-herbs-climate-guide.html",
     "icon": "🌱",
-    "desc": "Precision CEA engineering guide for Hydroponic Greenhouse Sweet Basil &amp; Culinary Herbs (Ocimum basilicum).",
-    "tags": "crops hydroponic basil culinary herbs climate guide html hydroponic greenhouse sweet basil amp culinary herbs precision cea engineering guide for hydroponic greenhouse sweet basil amp culina"
+    "desc": "Precision CEA engineering guide for Hydroponic Greenhouse Sweet Basil & Culinary Herbs (Ocimum basilicum).",
+    "tags": "crops hydroponic basil culinary herbs climate guide html hydroponic greenhouse sweet basil culinary herbs precision cea engineering guide for hydroponic greenhouse sweet basil culinary herbs"
   },
   {
     "title": "Crop Precision Steering Atlas: 10 Greenhouse Crops",
@@ -2774,332 +2774,332 @@
     "tags": "crops index html crop precision steering atlas 10 greenhouse crops biophysical crop steering blueprints for 10 major commercial greenhouse and vertical farm crops tomato strawberry cucumber "
   },
   {
-    "title": "Controlled Environment Leafy Greens &amp; Lettuce",
+    "title": "Controlled Environment Leafy Greens & Lettuce",
     "cat": "crop",
     "url": "crops/vertical-farm-lettuce-leafy-greens-tipburn-prevention-guide.html",
     "icon": "🌱",
-    "desc": "Precision CEA engineering guide for Controlled Environment Leafy Greens &amp; Lettuce (Lactuca sativa).",
-    "tags": "crops vertical farm lettuce leafy greens tipburn prevention guide html controlled environment leafy greens amp lettuce precision cea engineering guide for controlled environment leafy greens"
+    "desc": "Precision CEA engineering guide for Controlled Environment Leafy Greens & Lettuce (Lactuca sativa).",
+    "tags": "crops vertical farm lettuce leafy greens tipburn prevention guide html controlled environment leafy greens lettuce precision cea engineering guide for controlled environment leafy greens let"
   },
   {
-    "title": "Australia Victoria AgTech &amp; VEU Greenhouse Grant",
-    "cat": "part",
+    "title": "Australia Victoria AgTech & VEU Greenhouse Grant",
+    "cat": "grant",
     "url": "grants/australia-victoria-agtech-energy-efficiency-greenhouse-grant-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of Victorian &amp; Australian greenhouse energy incentives: Agriculture Victoria AgTech/energy grants, VEU heat-pump certificates &amp; CEFC agribus",
-    "tags": "grants australia victoria agtech energy efficiency greenhouse grant guide html australia victoria agtech amp veu greenhouse grant walkthrough of victorian amp australian greenhouse energy in"
+    "icon": "🏛️",
+    "desc": "Walkthrough of Victorian & Australian greenhouse energy incentives: Agriculture Victoria AgTech/energy grants.",
+    "tags": "grants australia victoria agtech energy efficiency greenhouse grant guide html australia victoria agtech veu greenhouse grant walkthrough of victorian australian greenhouse energy incentives"
   },
   {
-    "title": "Australia Protected Cropping &amp; Greenhouse Grants",
-    "cat": "part",
+    "title": "Australia Protected Cropping & Greenhouse Grants",
+    "cat": "grant",
     "url": "grants/australia-victoria-cea-greenhouse-energy-water-grants.html",
-    "icon": "⚙️",
-    "desc": "4 verified Australian protected-cropping incentives across Victoria, South Australia (Virginia/Adelaide Plains), NSW &amp; Queensland: CEFC green finance, VEU.",
-    "tags": "grants australia victoria cea greenhouse energy water grants html australia protected cropping amp greenhouse grants 4 verified australian protected cropping incentives across victoria south"
+    "icon": "🏛️",
+    "desc": "4 verified Australian protected-cropping incentives across Victoria, South Australia (Virginia/Adelaide Plains), NSW & Queensland: CEFC green finance.",
+    "tags": "grants australia victoria cea greenhouse energy water grants html australia protected cropping greenhouse grants 4 verified australian protected cropping incentives across victoria south aus"
   },
   {
     "title": "Austria Commercial Glasshouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/austria-ama-aws-glashaus-waermepumpe-grants.html",
-    "icon": "⚙️",
-    "desc": "4 verified Austrian horticultural grants for Wien-Simmering, Marchfeld &amp; Styria: AMA GAP 73-01 glasshouse modernization, KPC fossil boiler replacement &amp;",
-    "tags": "grants austria ama aws glashaus waermepumpe grants html austria commercial glasshouse grants 4 verified austrian horticultural grants for wien simmering marchfeld amp styria ama gap 73 01 gl"
+    "icon": "🏛️",
+    "desc": "4 verified Austrian horticultural grants for Wien-Simmering, Marchfeld & Styria: AMA GAP 73-01 glasshouse modernization.",
+    "tags": "grants austria ama aws glashaus waermepumpe grants html austria commercial glasshouse grants 4 verified austrian horticultural grants for wien simmering marchfeld styria ama gap 73 01 glassh"
   },
   {
-    "title": "Bayern BaySL Gartenbau &amp; Gewächshaus Förderung",
-    "cat": "part",
+    "title": "Bayern BaySL Gartenbau & Gewächshaus Förderung",
+    "cat": "grant",
     "url": "grants/bayern-baysl-gartenbau-gewaechshaus-investitionsfoerderung-leitfaden.html",
-    "icon": "⚙️",
-    "desc": "Leitfaden zur bayerischen Gartenbau-Förderung (BaySL, StMELF, AELF): Zuschüsse für geschlossene Bewässerung, Gewächshaustechnik, Junglandwirte &amp; BLE-Abgrenz",
-    "tags": "grants bayern baysl gartenbau gewaechshaus investitionsfoerderung leitfaden html bayern baysl gartenbau amp gewächshaus förderung leitfaden zur bayerischen gartenbau förderung baysl stmelf a"
+    "icon": "🏛️",
+    "desc": "Leitfaden zur bayerischen Gartenbau-Förderung (BaySL, StMELF, AELF): Zuschüsse für geschlossene Bewässerung, Gewächshaustechnik, Junglandwirte & BLE-Abgrenzung.",
+    "tags": "grants bayern baysl gartenbau gewaechshaus investitionsfoerderung leitfaden html bayern baysl gartenbau gewächshaus förderung leitfaden zur bayerischen gartenbau förderung baysl stmelf aelf "
   },
   {
     "title": "Belgium Flanders Greenhouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/belgium-flanders-vlif-glastuinbouw-chp-heat-pump-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified Belgian protected-horticulture capital grants for Mechelen, Hoogstraten &amp; Roeselare: Flanders VLIF up to 40% (50% young growers), VLAIO &amp; Wallo",
-    "tags": "grants belgium flanders vlif glastuinbouw chp heat pump grants html belgium flanders greenhouse grants verified belgian protected horticulture capital grants for mechelen hoogstraten amp roe"
+    "icon": "🏛️",
+    "desc": "Verified Belgian protected-horticulture capital grants for Mechelen, Hoogstraten & Roeselare: Flanders VLIF up to 40% (50% young growers).",
+    "tags": "grants belgium flanders vlif glastuinbouw chp heat pump grants html belgium flanders greenhouse grants verified belgian protected horticulture capital grants for mechelen hoogstraten roesela"
   },
   {
     "title": "BLE Bundesprogramm Energieeffizienz Gewächshaus",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/ble-bundesprogramm-energieeffizienz-gewaechshaus-40-prozent-leitfaden.html",
-    "icon": "⚙️",
-    "desc": "Praxisleitfaden zum BLE-Bundesprogramm Energieeffizienz im Unterglasgartenbau: bis 40–55 % Zuschuss für Wärmepumpen, Energieschirme, LED &amp; CO2-Einsparkonzep",
+    "icon": "🏛️",
+    "desc": "Praxisleitfaden zum BLE-Bundesprogramm Energieeffizienz im Unterglasgartenbau: bis 40–55 % Zuschuss für Wärmepumpen, Energieschirme, LED & CO2-Einsparkonzept.",
     "tags": "grants ble bundesprogramm energieeffizienz gewaechshaus 40 prozent leitfaden html ble bundesprogramm energieeffizienz gewächshaus praxisleitfaden zum ble bundesprogramm energieeffizienz im u"
   },
   {
     "title": "California CDFA SWEEP Greenhouse Fertigation",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/california-cdfa-sweep-greenhouse-fertigation-pump-grant-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of California CDFA SWEEP grants (up to USD 200,000) for commercial greenhouses &amp; nurseries: soil moisture telemetry, VFDs, SGMA bonus &amp; REAP",
+    "icon": "🏛️",
+    "desc": "Walkthrough of California CDFA SWEEP grants (up to USD 200,000) for commercial greenhouses & nurseries: soil moisture telemetry, VFDs.",
     "tags": "grants california cdfa sweep greenhouse fertigation pump grant guide html california cdfa sweep greenhouse fertigation walkthrough of california cdfa sweep grants up to usd 200 000 for comme"
   },
   {
-    "title": "California Greenhouse &amp; Ag Grants",
-    "cat": "part",
+    "title": "California Greenhouse & Ag Grants",
+    "cat": "grant",
     "url": "grants/california-greenhouse-grants-cdfa-sweep-reap-pge-sce.html",
-    "icon": "⚙️",
-    "desc": "Stackable California agricultural grants for commercial greenhouses &amp; nurseries: CDFA SWEEP water-energy grants, PG&amp;E/SCE/SDG&amp;E horticultural LED re",
-    "tags": "grants california greenhouse grants cdfa sweep reap pge sce html california greenhouse amp ag grants stackable california agricultural grants for commercial greenhouses amp nurseries cdfa sw"
+    "icon": "🏛️",
+    "desc": "Stackable California agricultural grants for commercial greenhouses & nurseries: CDFA SWEEP water-energy grants.",
+    "tags": "grants california greenhouse grants cdfa sweep reap pge sce html california greenhouse ag grants stackable california agricultural grants for commercial greenhouses nurseries cdfa sweep wate"
   },
   {
     "title": "Canada Commercial Greenhouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/canada-ontario-bc-greenhouse-energy-led-grants.html",
-    "icon": "⚙️",
-    "desc": "10 verified Canadian greenhouse grants across Leamington/Kingsville (ON), Fraser Valley (BC) &amp; Quebec: AAFC Clean Tech, IESO Save on Energy LED/curtains.",
-    "tags": "grants canada ontario bc greenhouse energy led grants html canada commercial greenhouse grants 10 verified canadian greenhouse grants across leamington kingsville on fraser valley bc amp que"
+    "icon": "🏛️",
+    "desc": "10 verified Canadian greenhouse grants across Leamington/Kingsville (ON), Fraser Valley (BC) & Quebec: AAFC Clean Tech, IESO Save on Energy LED/curtains.",
+    "tags": "grants canada ontario bc greenhouse energy led grants html canada commercial greenhouse grants 10 verified canadian greenhouse grants across leamington kingsville on fraser valley bc quebec "
   },
   {
-    "title": "Ontario Save on Energy &amp; SCAP Greenhouse LED",
-    "cat": "part",
+    "title": "Ontario Save on Energy & SCAP Greenhouse LED",
+    "cat": "grant",
     "url": "grants/canada-ontario-scarp-saveonenergy-greenhouse-led-screen-rebate-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of Ontario Leamington/Kingsville greenhouse grants: IESO Save on Energy horticultural LED incentives, Enbridge thermal curtain rebates &amp; AAFC AC",
-    "tags": "grants canada ontario scarp saveonenergy greenhouse led screen rebate guide html ontario save on energy amp scap greenhouse led walkthrough of ontario leamington kingsville greenhouse grants"
+    "icon": "🏛️",
+    "desc": "Walkthrough of Ontario Leamington/Kingsville greenhouse grants: IESO Save on Energy horticultural LED incentives, Enbridge thermal curtain rebates & AAFC ACT.",
+    "tags": "grants canada ontario scarp saveonenergy greenhouse led screen rebate guide html ontario save on energy scap greenhouse led walkthrough of ontario leamington kingsville greenhouse grants ies"
   },
   {
     "title": "Denmark Commercial Greenhouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/denmark-groen-omstilling-vaeksthus-heat-pump-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified Danish protected-horticulture subsidies for Odense/Funen &amp; Jutland: Landbrugsstyrelsen Miljø- og klimateknologi and Energistyrelsen Erhvervspuljen.",
-    "tags": "grants denmark groen omstilling vaeksthus heat pump grants html denmark commercial greenhouse grants verified danish protected horticulture subsidies for odense funen amp jutland landbrugsst"
+    "icon": "🏛️",
+    "desc": "Verified Danish protected-horticulture subsidies for Odense/Funen & Jutland: Landbrugsstyrelsen Miljø- og klimateknologi and Energistyrelsen Erhvervspuljen.",
+    "tags": "grants denmark groen omstilling vaeksthus heat pump grants html denmark commercial greenhouse grants verified danish protected horticulture subsidies for odense funen jutland landbrugsstyrel"
   },
   {
     "title": "Finland Commercial Greenhouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/finland-ruokavirasto-kasvihuone-led-energy-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified Finnish glasshouse capital grants for Ostrobothnia (Närpes) &amp; southern Finland: Ruokavirasto agricultural investment grants (up to 40%) &amp; Energ",
-    "tags": "grants finland ruokavirasto kasvihuone led energy grants html finland commercial greenhouse grants verified finnish glasshouse capital grants for ostrobothnia närpes amp southern finland ruo"
+    "icon": "🏛️",
+    "desc": "Verified Finnish glasshouse capital grants for Ostrobothnia (Närpes) & southern Finland: Ruokavirasto agricultural investment grants (up to 40%) & Energy Aid.",
+    "tags": "grants finland ruokavirasto kasvihuone led energy grants html finland commercial greenhouse grants verified finnish glasshouse capital grants for ostrobothnia närpes southern finland ruokavi"
   },
   {
-    "title": "Förderung Gewächshaus, Wärmepumpe &amp; Energieschirm",
-    "cat": "part",
+    "title": "Förderung Gewächshaus, Wärmepumpe & Energieschirm",
+    "cat": "grant",
     "url": "grants/foerderung-gewaechshaus-waermepumpe-deutschland-ble-bayern.html",
-    "icon": "⚙️",
-    "desc": "Alle 39 geprüften Förderprogramme im deutschen Erwerbsgartenbau: BLE Bundesprogramm Energieeffizienz (bis 40 %), BaySL Bayern, LWK NRW, Rentenbank.",
-    "tags": "grants foerderung gewaechshaus waermepumpe deutschland ble bayern html förderung gewächshaus wärmepumpe amp energieschirm alle 39 geprüften förderprogramme im deutschen erwerbsgartenbau ble "
+    "icon": "🏛️",
+    "desc": "Alle 39 geprüften Förderprogramme im deutschen Erwerbsgartenbau: BLE Bundesprogramm Energieeffizienz (bis 40 %), BaySL Bayern, LWK NRW.",
+    "tags": "grants foerderung gewaechshaus waermepumpe deutschland ble bayern html förderung gewächshaus wärmepumpe energieschirm alle 39 geprüften förderprogramme im deutschen erwerbsgartenbau ble bund"
   },
   {
-    "title": "France FranceAgriMer &amp; CEE Greenhouse Heat-Pump",
-    "cat": "part",
+    "title": "France FranceAgriMer & CEE Greenhouse Heat-Pump",
+    "cat": "grant",
     "url": "grants/france-franceagrimer-serre-cee-pompe-a-chaleur-ecran-thermique-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of French greenhouse subsidies (Brittany, Loire, PACA): FranceAgriMer decarbonization grants (40%), CEE AGRI-TH thermal screen primes &amp; ADEME.",
-    "tags": "grants france franceagrimer serre cee pompe a chaleur ecran thermique guide html france franceagrimer amp cee greenhouse heat pump walkthrough of french greenhouse subsidies brittany loire p"
+    "icon": "🏛️",
+    "desc": "Walkthrough of French greenhouse subsidies (Brittany, Loire, PACA): FranceAgriMer decarbonization grants (40%).",
+    "tags": "grants france franceagrimer serre cee pompe a chaleur ecran thermique guide html france franceagrimer cee greenhouse heat pump walkthrough of french greenhouse subsidies brittany loire paca "
   },
   {
     "title": "France Commercial Greenhouse Subsidies",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/france-franceagrimer-serre-heat-pump-cee-grants.html",
-    "icon": "⚙️",
-    "desc": "8 verified French greenhouse &amp; maraîchage sous serre grants: FranceAgriMer Plan de Souveraineté, ADEME Fonds Chaleur biomass/geothermal &amp; CEE thermal sc",
-    "tags": "grants france franceagrimer serre heat pump cee grants html france commercial greenhouse subsidies 8 verified french greenhouse amp mara chage sous serre grants franceagrimer plan de souvera"
+    "icon": "🏛️",
+    "desc": "8 verified French greenhouse & maraîchage sous serre grants: FranceAgriMer Plan de Souveraineté.",
+    "tags": "grants france franceagrimer serre heat pump cee grants html france commercial greenhouse subsidies 8 verified french greenhouse mara chage sous serre grants franceagrimer plan de souverainet"
   },
   {
     "title": "Germany Commercial Greenhouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/germany-greenhouse-heat-pump-grants-ble-bavaria-nrw.html",
-    "icon": "⚙️",
-    "desc": "39 verified German horticultural &amp; Venlo glasshouse grants: Federal BLE Energy Efficiency (up to 40–55%), Rentenbank, Bavarian BaySL/KULAP, LWK NRW &amp; Me",
-    "tags": "grants germany greenhouse heat pump grants ble bavaria nrw html germany commercial greenhouse grants 39 verified german horticultural amp venlo glasshouse grants federal ble energy efficienc"
+    "icon": "🏛️",
+    "desc": "39 verified German horticultural & Venlo glasshouse grants: Federal BLE Energy Efficiency (up to 40–55%), Rentenbank, Bavarian BaySL/KULAP.",
+    "tags": "grants germany greenhouse heat pump grants ble bavaria nrw html germany commercial greenhouse grants 39 verified german horticultural venlo glasshouse grants federal ble energy efficiency up"
   },
   {
-    "title": "Global Commercial Greenhouse &amp; CEA Grants",
-    "cat": "part",
+    "title": "Global Commercial Greenhouse & CEA Grants",
+    "cat": "grant",
     "url": "grants/index.html",
-    "icon": "⚙️",
-    "desc": "Static indexable directory of 260 verified commercial greenhouse, heat-pump, LED &amp; irrigation subsidies across 20 countries.",
-    "tags": "grants index html global commercial greenhouse amp cea grants static indexable directory of 260 verified commercial greenhouse heat pump led amp irrigation subsidies across 20 countries"
+    "icon": "🏛️",
+    "desc": "Static indexable directory of 260 verified commercial greenhouse, heat-pump, LED & irrigation subsidies across 20 countries.",
+    "tags": "grants index html global commercial greenhouse cea grants static indexable directory of 260 verified commercial greenhouse heat pump led irrigation subsidies across 20 countries"
   },
   {
-    "title": "Italy Greenhouse &amp; Agrisolar Subsidies",
-    "cat": "part",
+    "title": "Italy Greenhouse & Agrisolar Subsidies",
+    "cat": "grant",
     "url": "grants/italy-pnrr-parco-agrisolare-isismea-serre-grants.html",
-    "icon": "⚙️",
-    "desc": "5 verified Italian serre &amp; CEA capital incentives: MASAF PNRR Parco Agrisolare (up to 80% rooftop PV + storage), PNRR Precision Ag mechanization, ISMEA.",
-    "tags": "grants italy pnrr parco agrisolare isismea serre grants html italy greenhouse amp agrisolar subsidies 5 verified italian serre amp cea capital incentives masaf pnrr parco agrisolare up to 80"
+    "icon": "🏛️",
+    "desc": "5 verified Italian serre & CEA capital incentives: MASAF PNRR Parco Agrisolare (up to 80% rooftop PV + storage), PNRR Precision Ag mechanization.",
+    "tags": "grants italy pnrr parco agrisolare isismea serre grants html italy greenhouse agrisolar subsidies 5 verified italian serre cea capital incentives masaf pnrr parco agrisolare up to 80 rooftop"
   },
   {
     "title": "Japan MAFF Greenhouse Heat-Pump Subsidy ROI",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/japan-maff-shisetsu-engei-heatpump-subsidy-roi-walkthrough.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of Japan MAFF 50% greenhouse heat-pump &amp; Midori GX subsidies, fuel safety net rules, prefectural top-ups (Aichi, Kochi, Ibaraki) &amp; JPY payba",
-    "tags": "grants japan maff shisetsu engei heatpump subsidy roi walkthrough html japan maff greenhouse heat pump subsidy roi walkthrough of japan maff 50 greenhouse heat pump amp midori gx subsidies f"
+    "icon": "🏛️",
+    "desc": "Walkthrough of Japan MAFF 50% greenhouse heat-pump & Midori GX subsidies, fuel safety net rules, prefectural top-ups (Aichi, Kochi, Ibaraki) & JPY payback.",
+    "tags": "grants japan maff shisetsu engei heatpump subsidy roi walkthrough html japan maff greenhouse heat pump subsidy roi walkthrough of japan maff 50 greenhouse heat pump midori gx subsidies fuel "
   },
   {
-    "title": "Japan Smart Greenhouse &amp; Heat-Pump Subsidies",
-    "cat": "part",
+    "title": "Japan Smart Greenhouse & Heat-Pump Subsidies",
+    "cat": "grant",
     "url": "grants/japan-maff-smart-greenhouse-heat-pump-subsidies.html",
-    "icon": "⚙️",
-    "desc": "16 verified Japanese facility-horticulture grants from MAFF &amp; prefectures (Ibaraki, Aichi, Kochi, Kumamoto, Shizuoka, Hokkaido): up to 50% CAPEX for heat.",
-    "tags": "grants japan maff smart greenhouse heat pump subsidies html japan smart greenhouse amp heat pump subsidies 16 verified japanese facility horticulture grants from maff amp prefectures ibaraki"
+    "icon": "🏛️",
+    "desc": "16 verified Japanese facility-horticulture grants from MAFF & prefectures (Ibaraki, Aichi, Kochi, Kumamoto, Shizuoka, Hokkaido): up to 50% CAPEX for heat.",
+    "tags": "grants japan maff smart greenhouse heat pump subsidies html japan smart greenhouse heat pump subsidies 16 verified japanese facility horticulture grants from maff prefectures ibaraki aichi k"
   },
   {
     "title": "스마트팜·시설원예 보조금 총람: 농업용 히트펌프·에너지절감·ICT 융복합 지원사업",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/korea-smartfarm-greenhouse-heat-pump-subsidies-ko.html",
-    "icon": "⚙️",
+    "icon": "🏛️",
     "desc": "농림축산식품부 스마트팜 ICT 융복합, 농업에너지이용효율화(지열·공기열 히트펌프·다겹보온커튼 최대 50~80%), 원예시설현대화 및 김제·상주·밀양·고흥 혁신밸리 보조사업 총정리 및 투자회수 계산기.",
     "tags": "grants korea smartfarm greenhouse heat pump subsidies ko html ict ict 50 80"
   },
   {
-    "title": "Midwest Commercial Greenhouse Grants &amp; Utility",
-    "cat": "part",
+    "title": "Midwest Commercial Greenhouse Grants & Utility",
+    "cat": "grant",
     "url": "grants/midwest-great-lakes-greenhouse-utility-rebates-ohio-michigan.html",
-    "icon": "⚙️",
-    "desc": "High-heating-load Midwest &amp; Great Lakes greenhouse grants across Ohio, Michigan, Illinois, Wisconsin, Minnesota &amp; Iowa: Consumers Energy, DTE, ComEd, Fo",
-    "tags": "grants midwest great lakes greenhouse utility rebates ohio michigan html midwest commercial greenhouse grants amp utility high heating load midwest amp great lakes greenhouse grants across o"
+    "icon": "🏛️",
+    "desc": "High-heating-load Midwest & Great Lakes greenhouse grants across Ohio, Michigan, Illinois, Wisconsin, Minnesota & Iowa: Consumers Energy, DTE, ComEd.",
+    "tags": "grants midwest great lakes greenhouse utility rebates ohio michigan html midwest commercial greenhouse grants utility high heating load midwest great lakes greenhouse grants across ohio mich"
   },
   {
     "title": "Netherlands Greenhouse Subsidies",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/netherlands-glastuinbouw-sde-plus-plus-mei-grants.html",
-    "icon": "⚙️",
-    "desc": "14 verified Dutch Venlo glasshouse &amp; Glastuinbouw grants via RVO: SDE++ geothermal/heat-pump feed-in, MEI screen/LED capital grants, EG &amp; EIA 40% tax de",
-    "tags": "grants netherlands glastuinbouw sde plus plus mei grants html netherlands greenhouse subsidies 14 verified dutch venlo glasshouse amp glastuinbouw grants via rvo sde geothermal heat pump fee"
+    "icon": "🏛️",
+    "desc": "14 verified Dutch Venlo glasshouse & Glastuinbouw grants via RVO: SDE++ geothermal/heat-pump feed-in, MEI screen/LED capital grants, EG & EIA 40% tax deduction.",
+    "tags": "grants netherlands glastuinbouw sde plus plus mei grants html netherlands greenhouse subsidies 14 verified dutch venlo glasshouse glastuinbouw grants via rvo sde geothermal heat pump feed in"
   },
   {
-    "title": "Netherlands SDE++ &amp; MEI Greenhouse Geothermal",
-    "cat": "part",
+    "title": "Netherlands SDE++ & MEI Greenhouse Geothermal",
+    "cat": "grant",
     "url": "grants/netherlands-sde-plus-plus-mei-glastuinbouw-geothermal-heat-pump-guide.html",
-    "icon": "⚙️",
-    "desc": "Technical walkthrough of Dutch RVO Glastuinbouw subsidies: SDE++ 12–15yr heat feed-in, MEI/EG capital grants (up to 40%), and EIA 40% tax relief for Venlo.",
-    "tags": "grants netherlands sde plus plus mei glastuinbouw geothermal heat pump guide html netherlands sde amp mei greenhouse geothermal technical walkthrough of dutch rvo glastuinbouw subsidies sde "
+    "icon": "🏛️",
+    "desc": "Technical walkthrough of Dutch RVO Glastuinbouw subsidies: SDE++ 12–15yr heat feed-in, MEI/EG capital grants (up to 40%).",
+    "tags": "grants netherlands sde plus plus mei glastuinbouw geothermal heat pump guide html netherlands sde mei greenhouse geothermal technical walkthrough of dutch rvo glastuinbouw subsidies sde 12 1"
   },
   {
-    "title": "New York &amp; Northeast CEA Greenhouse Grants",
-    "cat": "part",
+    "title": "New York & Northeast CEA Greenhouse Grants",
+    "cat": "grant",
     "url": "grants/new-york-northeast-nyserda-masssave-cea-led-rebates.html",
-    "icon": "⚙️",
-    "desc": "Verified Northeast US CEA &amp; commercial greenhouse incentives across NY, MA, PA, NJ, VT &amp; VA: NYSERDA agriculture rebates, Mass Save DLC LED incentives &",
-    "tags": "grants new york northeast nyserda masssave cea led rebates html new york amp northeast cea greenhouse grants verified northeast us cea amp commercial greenhouse incentives across ny ma pa nj"
+    "icon": "🏛️",
+    "desc": "Verified Northeast US CEA & commercial greenhouse incentives across NY, MA, PA, NJ, VT & VA: NYSERDA agriculture rebates.",
+    "tags": "grants new york northeast nyserda masssave cea led rebates html new york northeast cea greenhouse grants verified northeast us cea commercial greenhouse incentives across ny ma pa nj vt va n"
   },
   {
     "title": "New Zealand Commercial Glasshouse Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/new-zealand-eeca-gidif-greenhouse-boiler-conversion-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified New Zealand protected-cropping subsidies in NZD for Pukekohe (Auckland) &amp; Canterbury: EECA coal/gas boiler conversion to biomass or electric heat.",
+    "icon": "🏛️",
+    "desc": "Verified New Zealand protected-cropping subsidies in NZD for Pukekohe (Auckland) & Canterbury: EECA coal/gas boiler conversion to biomass or electric heat.",
     "tags": "grants new zealand eeca gidif greenhouse boiler conversion grants html new zealand commercial glasshouse grants verified new zealand protected cropping subsidies in nzd for pukekohe auckland"
   },
   {
-    "title": "NYSERDA CEA Greenhouse LED &amp; Dehumidification",
-    "cat": "part",
+    "title": "NYSERDA CEA Greenhouse LED & Dehumidification",
+    "cat": "grant",
     "url": "grants/nyserda-cea-greenhouse-led-dehumidification-rebate-guide.html",
-    "icon": "⚙️",
-    "desc": "Technical walkthrough of NYSERDA Agriculture &amp; CEA incentives, NY/MA utility DLC LED rebates, heat-pump dehumidification M&amp;V, and USDA REAP stacking.",
-    "tags": "grants nyserda cea greenhouse led dehumidification rebate guide html nyserda cea greenhouse led amp dehumidification technical walkthrough of nyserda agriculture amp cea incentives ny ma uti"
+    "icon": "🏛️",
+    "desc": "Technical walkthrough of NYSERDA Agriculture & CEA incentives, NY/MA utility DLC LED rebates, heat-pump dehumidification M&V, and USDA REAP stacking.",
+    "tags": "grants nyserda cea greenhouse led dehumidification rebate guide html nyserda cea greenhouse led dehumidification technical walkthrough of nyserda agriculture cea incentives ny ma utility dlc"
   },
   {
     "title": "施設園芸・スマート温室の補助金総覧：ヒートポンプ・省エネ設備（農林水産省・都道府県）",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/shisetsu-engei-hojyokin-heatpump-shoene-maff-ja.html",
-    "icon": "⚙️",
+    "icon": "🏛️",
     "desc": "農林水産省および主要園芸県（愛知・茨城・高知・熊本・静岡・北海道など）の検証済み16制度を網羅。ヒートポンプ・多層保温カーテン・統合環境制御の補助率（最大1/2）と投資回収年数を試算。",
     "tags": "grants shisetsu engei hojyokin heatpump shoene maff ja html 施設園芸 スマ ト温室の補助金総覧 ヒ トポンプ 省エネ設備 農林水産省 都道府県 農林水産省および主要園芸県 愛知 茨城 高知 熊本 静岡 北海道など の検証済み16制度を網羅 ヒ トポンプ 多層保温カ テン 統合環境制御の補助率 最大1 2 と投資回収年数"
   },
   {
-    "title": "Singapore CEA &amp; Vertical Farm Grants",
-    "cat": "part",
+    "title": "Singapore CEA & Vertical Farm Grants",
+    "cat": "grant",
     "url": "grants/singapore-sfa-agri-cluster-transformation-act-fund.html",
-    "icon": "⚙️",
-    "desc": "Verified Singapore Food Agency (SFA) Agri-Cluster Transformation (ACT) Fund co-funding up to 70% for high-efficacy LEDs, HVAC dehumidification &amp; automated.",
-    "tags": "grants singapore sfa agri cluster transformation act fund html singapore cea amp vertical farm grants verified singapore food agency sfa agri cluster transformation act fund co funding up to"
+    "icon": "🏛️",
+    "desc": "Verified Singapore Food Agency (SFA) Agri-Cluster Transformation (ACT) Fund co-funding up to 70% for high-efficacy LEDs.",
+    "tags": "grants singapore sfa agri cluster transformation act fund html singapore cea vertical farm grants verified singapore food agency sfa agri cluster transformation act fund co funding up to 70 "
   },
   {
-    "title": "South Korea Smart Farm &amp; Greenhouse Energy Grants",
-    "cat": "part",
+    "title": "South Korea Smart Farm & Greenhouse Energy Grants",
+    "cat": "grant",
     "url": "grants/south-korea-mafra-smartfarm-greenhouse-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified South Korean protected-horticulture grants from MAFRA &amp; 4 Smart Farm Innovation Valleys (Gimje, Sangju, Miryang, Goheung): up to 50–80% heat-pump.",
-    "tags": "grants south korea mafra smartfarm greenhouse grants html south korea smart farm amp greenhouse energy grants verified south korean protected horticulture grants from mafra amp 4 smart farm "
+    "icon": "🏛️",
+    "desc": "Verified South Korean protected-horticulture grants from MAFRA & 4 Smart Farm Innovation Valleys (Gimje, Sangju, Miryang, Goheung): up to 50–80% heat-pump.",
+    "tags": "grants south korea mafra smartfarm greenhouse grants html south korea smart farm greenhouse energy grants verified south korean protected horticulture grants from mafra 4 smart farm innovati"
   },
   {
     "title": "Spain Greenhouse Modernization Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/spain-almeria-andalucia-modernizacion-invernaderos-grants.html",
-    "icon": "⚙️",
-    "desc": "8 verified Spanish greenhouse modernization, desalination drip recirculation &amp; agrivoltaic grants across Andalucía (Almería), Región de Murcia &amp; nationa",
-    "tags": "grants spain almeria andalucia modernizacion invernaderos grants html spain greenhouse modernization grants 8 verified spanish greenhouse modernization desalination drip recirculation amp ag"
+    "icon": "🏛️",
+    "desc": "8 verified Spanish greenhouse modernization, desalination drip recirculation & agrivoltaic grants across Andalucía (Almería).",
+    "tags": "grants spain almeria andalucia modernizacion invernaderos grants html spain greenhouse modernization grants 8 verified spanish greenhouse modernization desalination drip recirculation agrivo"
   },
   {
     "title": "Sweden Commercial Greenhouse Subsidies",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/sweden-jordbruksverket-klimatklivet-vaxthus-grants.html",
-    "icon": "⚙️",
+    "icon": "🏛️",
     "desc": "Verified Swedish commercial greenhouse grants in SEK: Naturvårdsverket Klimatklivet fossil-free heating conversion (up to 50–70%) and Jordbruksverket.",
     "tags": "grants sweden jordbruksverket klimatklivet vaxthus grants html sweden commercial greenhouse subsidies verified swedish commercial greenhouse grants in sek naturv rdsverket klimatklivet fossi"
   },
   {
     "title": "Switzerland Stiftung KliK Greenhouse Heat-Pump CO2",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/switzerland-klik-co2-compensation-gewaechshaus-waermepumpe-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of Swiss Stiftung KliK fossil-free greenhouse heating compensation (CHF/tCO2), AgroCleanTech audits, BLW SVV credits &amp; cantonal heat-pump grants",
+    "icon": "🏛️",
+    "desc": "Walkthrough of Swiss Stiftung KliK fossil-free greenhouse heating compensation (CHF/tCO2), AgroCleanTech audits, BLW SVV credits & cantonal heat-pump grants.",
     "tags": "grants switzerland klik co2 compensation gewaechshaus waermepumpe guide html switzerland stiftung klik greenhouse heat pump co2 walkthrough of swiss stiftung klik fossil free greenhouse heat"
   },
   {
     "title": "Switzerland Greenhouse Fossil-Free Grants",
-    "cat": "part",
+    "cat": "grant",
     "url": "grants/switzerland-klik-gewaechshaus-decarbonization-grants.html",
-    "icon": "⚙️",
-    "desc": "5 verified Swiss protected-horticulture grants in CHF: Stiftung KliK carbon-offset heat-pump funding, BLW Strukturverbesserungen, AgroCleanTech &amp; cantonal.",
+    "icon": "🏛️",
+    "desc": "5 verified Swiss protected-horticulture grants in CHF: Stiftung KliK carbon-offset heat-pump funding, BLW Strukturverbesserungen.",
     "tags": "grants switzerland klik gewaechshaus decarbonization grants html switzerland greenhouse fossil free grants 5 verified swiss protected horticulture grants in chf stiftung klik carbon offset h"
   },
   {
-    "title": "UAE AgTech &amp; Desert CEA Greenhouse Incentives",
-    "cat": "part",
+    "title": "UAE AgTech & Desert CEA Greenhouse Incentives",
+    "cat": "grant",
     "url": "grants/uae-abu-dhabi-adio-agtech-desert-cea-incentives.html",
-    "icon": "⚙️",
-    "desc": "Verified UAE controlled-environment agriculture incentives across Abu Dhabi &amp; Dubai: ADIO AgTech R&amp;D/CAPEX rebates, Emirates Development Bank AgriTech.",
-    "tags": "grants uae abu dhabi adio agtech desert cea incentives html uae agtech amp desert cea greenhouse incentives verified uae controlled environment agriculture incentives across abu dhabi amp du"
+    "icon": "🏛️",
+    "desc": "Verified UAE controlled-environment agriculture incentives across Abu Dhabi & Dubai: ADIO AgTech R&D/CAPEX rebates.",
+    "tags": "grants uae abu dhabi adio agtech desert cea incentives html uae agtech desert cea greenhouse incentives verified uae controlled environment agriculture incentives across abu dhabi dubai adio"
   },
   {
-    "title": "UK Commercial Greenhouse &amp; Horticulture Grants",
-    "cat": "part",
+    "title": "UK Commercial Greenhouse & Horticulture Grants",
+    "cat": "grant",
     "url": "grants/uk-defra-fetf-greenhouse-horticulture-automation-grants.html",
-    "icon": "⚙️",
-    "desc": "Verified UK DEFRA &amp; Scottish/Welsh horticultural capital grants: Farming Equipment and Technology Fund (FETF), Improving Farm Productivity solar/robotics.",
-    "tags": "grants uk defra fetf greenhouse horticulture automation grants html uk commercial greenhouse amp horticulture grants verified uk defra amp scottish welsh horticultural capital grants farming"
+    "icon": "🏛️",
+    "desc": "Verified UK DEFRA & Scottish/Welsh horticultural capital grants: Farming Equipment and Technology Fund (FETF).",
+    "tags": "grants uk defra fetf greenhouse horticulture automation grants html uk commercial greenhouse horticulture grants verified uk defra scottish welsh horticultural capital grants farming equipme"
   },
   {
-    "title": "UK DEFRA FETF &amp; Farm Productivity Greenhouse",
-    "cat": "part",
+    "title": "UK DEFRA FETF & Farm Productivity Greenhouse",
+    "cat": "grant",
     "url": "grants/uk-defra-fetf-improving-farm-productivity-greenhouse-robotics-led-guide.html",
-    "icon": "⚙️",
-    "desc": "Walkthrough of UK DEFRA Farming Equipment &amp; Technology Fund (FETF) and Improving Farm Productivity grants (up to GBP 500k) for glasshouse robotics, LEDs.",
-    "tags": "grants uk defra fetf improving farm productivity greenhouse robotics led guide html uk defra fetf amp farm productivity greenhouse walkthrough of uk defra farming equipment amp technology fu"
+    "icon": "🏛️",
+    "desc": "Walkthrough of UK DEFRA Farming Equipment & Technology Fund (FETF) and Improving Farm Productivity grants (up to GBP 500k) for glasshouse robotics.",
+    "tags": "grants uk defra fetf improving farm productivity greenhouse robotics led guide html uk defra fetf farm productivity greenhouse walkthrough of uk defra farming equipment technology fund fetf "
   },
   {
-    "title": "US Commercial Greenhouse &amp; CEA Grants",
-    "cat": "part",
+    "title": "US Commercial Greenhouse & CEA Grants",
+    "cat": "grant",
     "url": "grants/united-states-greenhouse-cea-grants-usda-reap-eqip.html",
-    "icon": "⚙️",
-    "desc": "Complete statutory guide to 110 verified US greenhouse, CEA, solar, heat-pump &amp; irrigation grants: USDA REAP (up to 50%), NRCS EQIP, CDFA SWEEP &amp; utilit",
-    "tags": "grants united states greenhouse cea grants usda reap eqip html us commercial greenhouse amp cea grants complete statutory guide to 110 verified us greenhouse cea solar heat pump amp irrigati"
+    "icon": "🏛️",
+    "desc": "Complete statutory guide to 110 verified US greenhouse, CEA, solar, heat-pump & irrigation grants: USDA REAP (up to 50%), NRCS EQIP.",
+    "tags": "grants united states greenhouse cea grants usda reap eqip html us commercial greenhouse cea grants complete statutory guide to 110 verified us greenhouse cea solar heat pump irrigation grant"
   },
   {
-    "title": "USDA REAP Greenhouse Solar &amp; Heat-Pump 50% Grant",
-    "cat": "part",
+    "title": "USDA REAP Greenhouse Solar & Heat-Pump 50% Grant",
+    "cat": "grant",
     "url": "grants/usda-reap-greenhouse-solar-heat-pump-50-percent-grant-guide.html",
-    "icon": "⚙️",
-    "desc": "Step-by-step USDA REAP grant walkthrough for commercial greenhouses: 50% renewable energy &amp; EEI caps (USD 1M / USD 500k), SAM.gov UEI filing, audits &amp; R",
-    "tags": "grants usda reap greenhouse solar heat pump 50 percent grant guide html usda reap greenhouse solar amp heat pump 50 grant step by step usda reap grant walkthrough for commercial greenhouses "
+    "icon": "🏛️",
+    "desc": "Step-by-step USDA REAP grant walkthrough for commercial greenhouses: 50% renewable energy & EEI caps (USD 1M / USD 500k), SAM.gov UEI filing, audits & ROI.",
+    "tags": "grants usda reap greenhouse solar heat pump 50 percent grant guide html usda reap greenhouse solar heat pump 50 grant step by step usda reap grant walkthrough for commercial greenhouses 50 r"
   },
   {
-    "title": "CEA Biophysics &amp; Engineering Handbook (214 Ed.)",
+    "title": "CEA Biophysics & Engineering Handbook (214 Ed.)",
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
     "desc": "Open-access 6-part CEA engineering compendium indexing 93 volumes (279 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics amp engineering handbook 214 ed open access 6 part cea engineering compendium indexing 93 volumes 279 en de ja editions 43 live biophysical calculators an"
+    "tags": "handbooks index html cea biophysics engineering handbook 214 ed open access 6 part cea engineering compendium indexing 93 volumes 279 en de ja editions 43 live biophysical calculators and 26"
   },
   {
     "title": "AgriMaster",
@@ -3110,12 +3110,12 @@
     "tags": "parts index html agrimaster industrial parametric search engine for commercial greenhouse components fertigation valves led toplights climate sensors and dutch bucket supplies"
   },
   {
-    "title": "Vacuum Systems Engineering &amp; Semiconductor",
+    "title": "Vacuum Systems Engineering & Semiconductor",
     "cat": "part",
     "url": "parts/vacuum-systems.html",
     "icon": "⚙️",
-    "desc": "Industrial vacuum engineering catalog &amp; mechatronics specification suite. Featuring thermal evaporators (DEV), magnetron sputtering systems (DSP), hermetic.",
-    "tags": "parts vacuum systems html vacuum systems engineering amp semiconductor industrial vacuum engineering catalog amp mechatronics specification suite featuring thermal evaporators dev magnetron "
+    "desc": "Industrial vacuum engineering catalog & mechatronics specification suite: thermal evaporators (DEV), magnetron sputtering (DSP), glove boxes & KF/CF parts.",
+    "tags": "parts vacuum systems html vacuum systems engineering semiconductor industrial vacuum engineering catalog mechatronics specification suite thermal evaporators dev magnetron sputtering dsp glo"
   },
   {
     "title": "Deutscher Meisterfunk: Agrartechnik-Podcast",
@@ -3130,16 +3130,16 @@
     "cat": "sim",
     "url": "smartfarm/about.html",
     "icon": "🧪",
-    "desc": "Learn about Smart Farm Engineering Lab&#x27;s mission to provide free, science-backed precision calculators for greenhouse growers, designers, and agricultural.",
-    "tags": "smartfarm about html about smart farm engineering lab learn about smart farm engineering lab x27 s mission to provide free science backed precision calculators for greenhouse growers designe"
+    "desc": "Learn about Smart Farm Engineering Lab's mission to provide free, literature-grounded precision calculators for greenhouse growers and agricultural engineers.",
+    "tags": "smartfarm about html about smart farm engineering lab learn about smart farm engineering lab s mission to provide free literature grounded precision calculators for greenhouse growers and ag"
   },
   {
-    "title": "Greenhouse CO2 Enrichment &amp; Cylinder Sizing",
+    "title": "Greenhouse CO2 Enrichment & Cylinder Sizing",
     "cat": "sim",
     "url": "smartfarm/co2_calculator.html",
     "icon": "🧪",
     "desc": "Calculate greenhouse CO2 injection rates, target ppm enrichment, cylinder/tank consumption rates, and hourly enrichment costs for commercial growers.",
-    "tags": "smartfarm co2 calculator html greenhouse co2 enrichment amp cylinder sizing calculate greenhouse co2 injection rates target ppm enrichment cylinder tank consumption rates and hourly enrichme"
+    "tags": "smartfarm co2 calculator html greenhouse co2 enrichment cylinder sizing calculate greenhouse co2 injection rates target ppm enrichment cylinder tank consumption rates and hourly enrichment c"
   },
   {
     "title": "Contact & Inquiry",
@@ -3150,20 +3150,20 @@
     "tags": "smartfarm contact html contact inquiry submit inquiries feature requests or partnership proposals for smart farm engineering lab s free greenhouse calculators and agtech precision tools"
   },
   {
-    "title": "Crop Disease &amp; Pest Diagnosis Tool",
+    "title": "Crop Disease & Pest Diagnosis Tool",
     "cat": "sim",
     "url": "smartfarm/diagnosis.html",
     "icon": "🧪",
     "desc": "Free AI-powered crop disease and pest diagnosis for tomato, strawberry, blueberry, melon, and pepper.",
-    "tags": "smartfarm diagnosis html crop disease amp pest diagnosis tool free ai powered crop disease and pest diagnosis for tomato strawberry blueberry melon and pepper"
+    "tags": "smartfarm diagnosis html crop disease pest diagnosis tool free ai powered crop disease and pest diagnosis for tomato strawberry blueberry melon and pepper"
   },
   {
-    "title": "Daily Light Integral (DLI) &amp; LED Electricity ROI",
+    "title": "Daily Light Integral (DLI) & LED Electricity ROI",
     "cat": "sim",
     "url": "smartfarm/dli_calculator.html",
     "icon": "🧪",
-    "desc": "Calculate Daily Light Integral (DLI) targets, supplemental LED PPFD requirements, photoperiod hours, and daily/monthly electricity ROI costs for commercial.",
-    "tags": "smartfarm dli calculator html daily light integral dli amp led electricity roi calculate daily light integral dli targets supplemental led ppfd requirements photoperiod hours and daily month"
+    "desc": "Calculate Daily Light Integral (DLI) targets, supplemental LED PPFD requirements, photoperiod hours, and electricity ROI costs for commercial greenhouses.",
+    "tags": "smartfarm dli calculator html daily light integral dli led electricity roi calculate daily light integral dli targets supplemental led ppfd requirements photoperiod hours and electricity roi"
   },
   {
     "title": "Fertigation Stock Tank Calculator",
@@ -3174,20 +3174,20 @@
     "tags": "smartfarm fertigation html fertigation stock tank calculator calculate precise raw fertilizer compounding weights and acid neutralization dosages for greenhouse stock tank fertigation"
   },
   {
-    "title": "GreenPocket: Home Gardening &amp; Smart Hydroponics",
+    "title": "GreenPocket: Home Gardening & Smart Hydroponics",
     "cat": "sim",
     "url": "smartfarm/greenpocket.html",
     "icon": "🧪",
     "desc": "Curated selection of home indoor farming kits, grow LEDs, and nutrient sensors for urban gardeners.",
-    "tags": "smartfarm greenpocket html greenpocket home gardening amp smart hydroponics curated selection of home indoor farming kits grow leds and nutrient sensors for urban gardeners"
+    "tags": "smartfarm greenpocket html greenpocket home gardening smart hydroponics curated selection of home indoor farming kits grow leds and nutrient sensors for urban gardeners"
   },
   {
     "title": "Greenhouse Heat Loss Calculator",
     "cat": "sim",
     "url": "smartfarm/heat_loss.html",
     "icon": "🧪",
-    "desc": "Calculate maximum greenhouse heating load in kW and BTU/h using ASABE EP406 Q=UAΔT heat transfer formulas, wind infiltration modifiers, regional climate.",
-    "tags": "smartfarm heat loss html greenhouse heat loss calculator calculate maximum greenhouse heating load in kw and btu h using asabe ep406 q ua t heat transfer formulas wind infiltration modifiers"
+    "desc": "Calculate peak greenhouse heating load in kW and BTU/h using ASABE EP406 Q=UAΔT heat transfer formulas, wind infiltration modifiers, and thermal screens.",
+    "tags": "smartfarm heat loss html greenhouse heat loss calculator calculate peak greenhouse heating load in kw and btu h using asabe ep406 q ua t heat transfer formulas wind infiltration modifiers an"
   },
   {
     "title": "Smart Farm Engineering Lab",
@@ -3198,12 +3198,12 @@
     "tags": "smartfarm index html smart farm engineering lab free online precision engineering tools for greenhouse growers vpd calculator fertigation solver heat loss estimator mixing valve sizer crop d"
   },
   {
-    "title": "3D Commercial Greenhouse Digital Twin &amp; Physics",
+    "title": "3D Commercial Greenhouse Digital Twin & Physics",
     "cat": "sim",
     "url": "smartfarm/korean_greenhouse_3d.html",
     "icon": "🧪",
     "desc": "Interactive 3D digital twin for multi-span arch poly and Venlo glass greenhouses.",
-    "tags": "smartfarm korean greenhouse 3d html 3d commercial greenhouse digital twin amp physics interactive 3d digital twin for multi span arch poly and venlo glass greenhouses"
+    "tags": "smartfarm korean greenhouse 3d html 3d commercial greenhouse digital twin physics interactive 3d digital twin for multi span arch poly and venlo glass greenhouses"
   },
   {
     "title": "Optimization of Vapor Pressure Deficit (VPD)",
@@ -3246,12 +3246,12 @@
     "tags": "smartfarm roi simulator html boiler vs heat pump roi simulator compare annual heating costs between conventional boilers gas oil lpg and heat pumps"
   },
   {
-    "title": "Smartfarm WFC Bed &amp; Hydronic Layout Planner",
+    "title": "Smartfarm WFC Bed & Hydronic Layout Planner",
     "cat": "sim",
     "url": "smartfarm/smartfarm_layout_wfc.html",
     "icon": "🧪",
     "desc": "Autonomous Wave Function Collapse (WFC) and A* pathfinding algorithm for smart farm greenhouse design.",
-    "tags": "smartfarm smartfarm layout wfc html smartfarm wfc bed amp hydronic layout planner autonomous wave function collapse wfc and a pathfinding algorithm for smart farm greenhouse design"
+    "tags": "smartfarm smartfarm layout wfc html smartfarm wfc bed hydronic layout planner autonomous wave function collapse wfc and a pathfinding algorithm for smart farm greenhouse design"
   },
   {
     "title": "Plant Transpiration Calculator",
@@ -3286,12 +3286,12 @@
     "tags": "suite index html opencea pro commercial controlled environment agriculture suite 100 free open access opencea engineering suite with 42 commercial cea greenhouse physics calculators python c"
   },
   {
-    "title": "AgriQuant Commercial CEA Energy &amp; Commodity",
+    "title": "AgriQuant Commercial CEA Energy & Commodity",
     "cat": "tool",
     "url": "tools/agriquant-greenhouse-energy-commodity-terminal.html",
     "icon": "🛠️",
     "desc": "Open-source financial and energy quant terminal for commercial high-tech greenhouses.",
-    "tags": "tools agriquant greenhouse energy commodity terminal html agriquant commercial cea energy amp commodity open source financial and energy quant terminal for commercial high tech greenhouses"
+    "tags": "tools agriquant greenhouse energy commodity terminal html agriquant commercial cea energy commodity open source financial and energy quant terminal for commercial high tech greenhouses"
   },
   {
     "title": "AgriVision: In-Browser AI Computer Vision Crop",
@@ -3302,20 +3302,20 @@
     "tags": "tools agrivision ai crop disease analyzer html agrivision in browser ai computer vision crop client side ai computer vision analyzer for greenhouse leaf pathology real time webcam or image u"
   },
   {
-    "title": "Aquifer Thermal Energy Storage (ATES) &amp; Heat Pump",
+    "title": "Aquifer Thermal Energy Storage (ATES) & Heat Pump",
     "cat": "tool",
     "url": "tools/ates-aquifer-thermal-energy-storage-heat-pump-simulator.html",
     "icon": "🛠️",
     "desc": "Industrial CEA Aquifer Thermal Energy Storage (ATES) doublet well and heat pump simulator.",
-    "tags": "tools ates aquifer thermal energy storage heat pump simulator html aquifer thermal energy storage ates amp heat pump industrial cea aquifer thermal energy storage ates doublet well and heat "
+    "tags": "tools ates aquifer thermal energy storage heat pump simulator html aquifer thermal energy storage ates heat pump industrial cea aquifer thermal energy storage ates doublet well and heat pump"
   },
   {
-    "title": "CHP Flue Gas SCR Denitrification &amp; Urea Dosing",
+    "title": "CHP Flue Gas SCR Denitrification & Urea Dosing",
     "cat": "tool",
     "url": "tools/chp-flue-gas-scr-urea-dosing-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial Selective Catalytic Reduction (SCR) calculator for natural gas CHP engines.",
-    "tags": "tools chp flue gas scr urea dosing calculator html chp flue gas scr denitrification amp urea dosing industrial selective catalytic reduction scr calculator for natural gas chp engines"
+    "tags": "tools chp flue gas scr urea dosing calculator html chp flue gas scr denitrification urea dosing industrial selective catalytic reduction scr calculator for natural gas chp engines"
   },
   {
     "title": "Closed-Loop Hydroponic Drainage [Tool]",
@@ -3326,12 +3326,12 @@
     "tags": "tools closed loop nutrient recirculation ion balance simulator html closed loop hydroponic drainage tool commercial greenhouse closed loop hydroponics drainage reuse simulator models multi c"
   },
   {
-    "title": "Closed-Loop RO Desalination &amp; Energy Recovery",
+    "title": "Closed-Loop RO Desalination & Energy Recovery",
     "cat": "tool",
     "url": "tools/closed-loop-reverse-osmosis-desalination-energy-optimizer.html",
     "icon": "🛠️",
     "desc": "Industrial engineering calculator for greenhouse reverse osmosis (RO) membrane flux (LMH), specific energy consumption (kWh/m3), sodium Na+ rejection.",
-    "tags": "tools closed loop reverse osmosis desalination energy optimizer html closed loop ro desalination amp energy recovery industrial engineering calculator for greenhouse reverse osmosis ro membr"
+    "tags": "tools closed loop reverse osmosis desalination energy optimizer html closed loop ro desalination energy recovery industrial engineering calculator for greenhouse reverse osmosis ro membrane "
   },
   {
     "title": "Biochemical Farquhar (FvCB) Leaf Photosynthesis",
@@ -3342,12 +3342,12 @@
     "tags": "tools co2 enrichment leaf photosynthesis farquhar calculator html biochemical farquhar fvcb leaf photosynthesis industrial plant physiology calculator for farquhar von caemmerer berry fvcb c"
   },
   {
-    "title": "CEA Feasibility &amp; Grant Dossier Generator",
+    "title": "CEA Feasibility & Grant Dossier Generator",
     "cat": "tool",
     "url": "tools/commercial-feasibility-grant-dossier-generator.html",
     "icon": "🛠️",
     "desc": "Institutional agricultural feasibility modeler and non-dilutive grant dossier generator across 50 US states.",
-    "tags": "tools commercial feasibility grant dossier generator html cea feasibility amp grant dossier generator institutional agricultural feasibility modeler and non dilutive grant dossier generator "
+    "tags": "tools commercial feasibility grant dossier generator html cea feasibility grant dossier generator institutional agricultural feasibility modeler and non dilutive grant dossier generator acro"
   },
   {
     "title": "Crop Steering Matrix (Generative vs Vegetative)",
@@ -3358,20 +3358,20 @@
     "tags": "tools crop steering generative vegetative matrix html crop steering matrix generative vs vegetative industrial crop steering optimizer for high wire greenhouse tomatoes peppers and cannabis"
   },
   {
-    "title": "Xylem Calcium Flux &amp; Blossom-End Rot (BER) Risk",
+    "title": "Xylem Calcium Flux & Blossom-End Rot (BER) Risk",
     "cat": "tool",
     "url": "tools/crop-transpiration-calcium-blossom-end-rot-risk-model.html",
     "icon": "🛠️",
-    "desc": "Industrial plant physiology calculator for xylem calcium transport kinetics, transpiration pull, and Blossom-End Rot (BER) risk forecasting in commercial.",
-    "tags": "tools crop transpiration calcium blossom end rot risk model html xylem calcium flux amp blossom end rot ber risk industrial plant physiology calculator for xylem calcium transport kinetics t"
+    "desc": "Plant physiology calculator for xylem calcium transport kinetics, transpiration pull, and Blossom-End Rot (BER) risk forecasting in commercial greenhouses.",
+    "tags": "tools crop transpiration calcium blossom end rot risk model html xylem calcium flux blossom end rot ber risk plant physiology calculator for xylem calcium transport kinetics transpiration pu"
   },
   {
-    "title": "Crop Yield &amp; Biomass Accumulation DLI Forecaster",
+    "title": "Crop Yield & Biomass Accumulation DLI Forecaster",
     "cat": "tool",
     "url": "tools/crop-yield-biomass-dli-forecaster.html",
     "icon": "🛠️",
     "desc": "Predictive photosynthetic dry matter accumulation, Light Use Efficiency (LUE), and weekly commercial crop harvest yields based on cumulative Daily Light.",
-    "tags": "tools crop yield biomass dli forecaster html crop yield amp biomass accumulation dli forecaster predictive photosynthetic dry matter accumulation light use efficiency lue and weekly commerci"
+    "tags": "tools crop yield biomass dli forecaster html crop yield biomass accumulation dli forecaster predictive photosynthetic dry matter accumulation light use efficiency lue and weekly commercial c"
   },
   {
     "title": "Greenhouse Digital Twin Microclimate Simulator",
@@ -3382,12 +3382,12 @@
     "tags": "tools digital twin greenhouse simulator html greenhouse digital twin microclimate simulator industrial grade interactive venlo greenhouse digital twin simulator model real time solar radiati"
   },
   {
-    "title": "DLI &amp; LED Spectrum Photomorphogenesis Calculator",
+    "title": "DLI & LED Spectrum Photomorphogenesis Calculator",
     "cat": "tool",
     "url": "tools/dli-spectrum-photomorphogenesis-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial-grade Daily Light Integral (DLI) & Far-Red (730nm) Emerson Enhancement Effect spectral calculator for commercial greenhouse horticulture.",
-    "tags": "tools dli spectrum photomorphogenesis calculator html dli amp led spectrum photomorphogenesis calculator industrial grade daily light integral dli far red 730nm emerson enhancement effect sp"
+    "tags": "tools dli spectrum photomorphogenesis calculator html dli led spectrum photomorphogenesis calculator industrial grade daily light integral dli far red 730nm emerson enhancement effect spectr"
   },
   {
     "title": "EU Greenhouse Energy Audit",
@@ -3402,40 +3402,40 @@
     "cat": "tool",
     "url": "tools/evapotranspiration-penman-monteith-calculator.html",
     "icon": "🛠️",
-    "desc": "Industrial FAO-56 Penman-Monteith hourly crop evapotranspiration (ETc), canopy resistance (rc), and aerodynamic resistance (ra) calculator for commercial.",
-    "tags": "tools evapotranspiration penman monteith calculator html greenhouse hourly penman monteith industrial fao 56 penman monteith hourly crop evapotranspiration etc canopy resistance rc and aerod"
+    "desc": "FAO-56 Penman-Monteith hourly crop evapotranspiration (ETc), canopy resistance (rc), and aerodynamic resistance (ra) calculator for commercial greenhouses.",
+    "tags": "tools evapotranspiration penman monteith calculator html greenhouse hourly penman monteith fao 56 penman monteith hourly crop evapotranspiration etc canopy resistance rc and aerodynamic resi"
   },
   {
-    "title": "High-Pressure Fogging &amp; Evaporative Cooling",
+    "title": "High-Pressure Fogging & Evaporative Cooling",
     "cat": "tool",
     "url": "tools/fogging-nozzle-droplet-evaporative-cooling-engine.html",
     "icon": "🛠️",
-    "desc": "Industrial 70 bar high-pressure fogging calculator. Compute Sauter Mean Diameter (D32 &lt; 10µm), flash evaporation rates, adiabatic temperature drop, and leaf.",
-    "tags": "tools fogging nozzle droplet evaporative cooling engine html high pressure fogging amp evaporative cooling industrial 70 bar high pressure fogging calculator compute sauter mean diameter d32"
+    "desc": "Industrial 70 bar high-pressure fogging calculator. Compute Sauter Mean Diameter (D32 < 10µm), flash evaporation rates, adiabatic temperature drop, and leaf.",
+    "tags": "tools fogging nozzle droplet evaporative cooling engine html high pressure fogging evaporative cooling industrial 70 bar high pressure fogging calculator compute sauter mean diameter d32 10 "
   },
   {
     "title": "Global Agri-Subsidy Navigator (20 Countries)",
     "cat": "tool",
     "url": "tools/global-agri-subsidy-grant-navigator.html",
     "icon": "🛠️",
-    "desc": "Explore 260 verified greenhouse, CEA &amp; farm grants across 20 countries (US, UK, EU, CH, CA, AU, NZ, JP, KR, AE, SG) with 7-point dossiers &amp; ROI calculat",
-    "tags": "tools global agri subsidy grant navigator html global agri subsidy navigator 20 countries explore 260 verified greenhouse cea amp farm grants across 20 countries us uk eu ch ca au nz jp kr a"
+    "desc": "Explore 260 verified greenhouse, CEA & farm grants across 20 countries (US, UK, EU, CH, CA, AU, NZ, JP, KR, AE, SG) with 7-point dossiers & ROI calculators.",
+    "tags": "tools global agri subsidy grant navigator html global agri subsidy navigator 20 countries explore 260 verified greenhouse cea farm grants across 20 countries us uk eu ch ca au nz jp kr ae sg"
   },
   {
-    "title": "3D WebGL Venlo Greenhouse Digital Twin &amp; Real-Time",
+    "title": "3D WebGL Venlo Greenhouse Digital Twin & Real-Time",
     "cat": "tool",
     "url": "tools/greenhouse-3d-digital-twin-simulator.html",
     "icon": "🛠️",
     "desc": "Interactive 3D WebGL Venlo glasshouse digital twin. Real-time solar trajectory shadow mapping, dynamic thermal screen deployment, roof vent airflow dynamics.",
-    "tags": "tools greenhouse 3d digital twin simulator html 3d webgl venlo greenhouse digital twin amp real time interactive 3d webgl venlo glasshouse digital twin real time solar trajectory shadow mapp"
+    "tags": "tools greenhouse 3d digital twin simulator html 3d webgl venlo greenhouse digital twin real time interactive 3d webgl venlo glasshouse digital twin real time solar trajectory shadow mapping "
   },
   {
-    "title": "Autonomous Climate Computer AI &amp; Model Predictive",
+    "title": "Autonomous Climate Computer AI & Model Predictive",
     "cat": "tool",
     "url": "tools/greenhouse-autonomous-ai-climate-controller.html",
     "icon": "🛠️",
     "desc": "Reinforcement learning and Model Predictive Control (MPC) simulator for autonomous greenhouse climate computers, optimizing 24h temperature trajectories.",
-    "tags": "tools greenhouse autonomous ai climate controller html autonomous climate computer ai amp model predictive reinforcement learning and model predictive control mpc simulator for autonomous gr"
+    "tags": "tools greenhouse autonomous ai climate controller html autonomous climate computer ai model predictive reinforcement learning and model predictive control mpc simulator for autonomous greenh"
   },
   {
     "title": "Greenhouse Biological Pest Control (IPM)",
@@ -3446,108 +3446,108 @@
     "tags": "tools greenhouse biological pest control ipm calculator html greenhouse biological pest control ipm industrial integrated pest management ipm bio control calculator for commercial greenhouse"
   },
   {
-    "title": "Greenhouse Biomass CHP &amp; Waste Heat ROI Simulator",
+    "title": "Greenhouse Biomass CHP & Waste Heat ROI Simulator",
     "cat": "tool",
     "url": "tools/greenhouse-biomass-chp-energy-roi-calculator.html",
     "icon": "🛠️",
     "desc": "Interactive precision engineering calculator for greenhouse biomass-fired CHP systems: model wood-chip fuel costs, fossil natural gas replacement, SCR CO2.",
-    "tags": "tools greenhouse biomass chp energy roi calculator html greenhouse biomass chp amp waste heat roi simulator interactive precision engineering calculator for greenhouse biomass fired chp syst"
+    "tags": "tools greenhouse biomass chp energy roi calculator html greenhouse biomass chp waste heat roi simulator interactive precision engineering calculator for greenhouse biomass fired chp systems "
   },
   {
-    "title": "10-Year CapEx, OpEx, IRR &amp; NPV Investment Engine",
+    "title": "10-Year CapEx, OpEx, IRR & NPV Investment Engine",
     "cat": "tool",
     "url": "tools/greenhouse-capex-opex-10year-roi-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial financial engineering calculator for high-tech commercial glasshouse investments: CapEx breakdown, 10-year OpEx cash flows, Internal Rate.",
-    "tags": "tools greenhouse capex opex 10year roi calculator html 10 year capex opex irr amp npv investment engine industrial financial engineering calculator for high tech commercial glasshouse invest"
+    "tags": "tools greenhouse capex opex 10year roi calculator html 10 year capex opex irr npv investment engine industrial financial engineering calculator for high tech commercial glasshouse investment"
   },
   {
-    "title": "Greenhouse CO2 Enrichment &amp; Economics Optimizer",
+    "title": "Greenhouse CO2 Enrichment & Economics Optimizer",
     "cat": "tool",
     "url": "tools/greenhouse-co2-enrichment-optimizer.html",
     "icon": "🛠️",
     "desc": "Industrial CO2 dosing kinetics and economics optimizer. Calculate pure liquid vs flue gas dosing costs, ventilation purge losses, and net crop yield gains.",
-    "tags": "tools greenhouse co2 enrichment optimizer html greenhouse co2 enrichment amp economics optimizer industrial co2 dosing kinetics and economics optimizer calculate pure liquid vs flue gas dosi"
+    "tags": "tools greenhouse co2 enrichment optimizer html greenhouse co2 enrichment economics optimizer industrial co2 dosing kinetics and economics optimizer calculate pure liquid vs flue gas dosing c"
   },
   {
     "title": "EPEX SPOT Dynamic Tariff, Power-to-Heat",
     "cat": "tool",
     "url": "tools/greenhouse-energy-tariff-bess-p2h-arbitrage-calculator.html",
     "icon": "🛠️",
-    "desc": "Commercial greenhouse EPEX SPOT negative electricity price, 20 kV Power-to-Heat electrode boiler, industrial heat pump, LFP-BESS, and stratified thermal.",
+    "desc": "Commercial greenhouse EPEX SPOT negative electricity price, 20 kV Power-to-Heat electrode boiler, industrial heat pump, LFP-BESS & buffer tank optimizer.",
     "tags": "tools greenhouse energy tariff bess p2h arbitrage calculator html epex spot dynamic tariff power to heat commercial greenhouse epex spot negative electricity price 20 kv power to heat electr"
   },
   {
-    "title": "Greenhouse Heating Load, Thermal Screen &amp; Green",
+    "title": "Greenhouse Heating Load, Thermal Screen & Green",
     "cat": "tool",
     "url": "tools/greenhouse-heating-load-thermal-screen-calculator.html",
     "icon": "🛠️",
     "desc": "Commercial engineering calculator for greenhouse peak heating demand, DIN V 18599 thermal screen savings, hydronic pipe rail sizing, and geothermal/biomass.",
-    "tags": "tools greenhouse heating load thermal screen calculator html greenhouse heating load thermal screen amp green commercial engineering calculator for greenhouse peak heating demand din v 18599"
+    "tags": "tools greenhouse heating load thermal screen calculator html greenhouse heating load thermal screen green commercial engineering calculator for greenhouse peak heating demand din v 18599 the"
   },
   {
-    "title": "Horticultural LED Thermal Heat-Sink &amp; Junction",
+    "title": "Horticultural LED Thermal Heat-Sink & Junction",
     "cat": "tool",
     "url": "tools/greenhouse-lighting-led-thermal-cfd-optimizer.html",
     "icon": "🛠️",
     "desc": "Industrial engineering calculator for horticultural LED fixture thermal dissipation, junction temperature (Tj), photon efficacy derating, and canopy.",
-    "tags": "tools greenhouse lighting led thermal cfd optimizer html horticultural led thermal heat sink amp junction industrial engineering calculator for horticultural led fixture thermal dissipation "
+    "tags": "tools greenhouse lighting led thermal cfd optimizer html horticultural led thermal heat sink junction industrial engineering calculator for horticultural led fixture thermal dissipation junc"
   },
   {
-    "title": "Greenhouse HAF Air Circulation &amp; CFD Air Velocity",
+    "title": "Greenhouse HAF Air Circulation & CFD Air Velocity",
     "cat": "tool",
     "url": "tools/greenhouse-microclimate-cfd-air-velocity-optimizer.html",
     "icon": "🛠️",
     "desc": "Industrial CFD calculator for horizontal air flow (HAF) fan spacing, jet throw distance, Bernoulli air entrainment, and microclimate boundary layer.",
-    "tags": "tools greenhouse microclimate cfd air velocity optimizer html greenhouse haf air circulation amp cfd air velocity industrial cfd calculator for horizontal air flow haf fan spacing jet throw "
+    "tags": "tools greenhouse microclimate cfd air velocity optimizer html greenhouse haf air circulation cfd air velocity industrial cfd calculator for horizontal air flow haf fan spacing jet throw dist"
   },
   {
-    "title": "Smart Greenhouse Edge IoT &amp; MQTT Telemetry Fleet",
+    "title": "Smart Greenhouse Edge IoT & MQTT Telemetry Fleet",
     "cat": "tool",
     "url": "tools/greenhouse-mqtt-edge-iot-fleet-simulator.html",
     "icon": "🛠️",
     "desc": "Industrial IoT simulator streaming real-time MQTT telemetry across 100 virtual greenhouse microclimate, slab TDR, and PAR sensor nodes with edge anomaly.",
-    "tags": "tools greenhouse mqtt edge iot fleet simulator html smart greenhouse edge iot amp mqtt telemetry fleet industrial iot simulator streaming real time mqtt telemetry across 100 virtual greenhou"
+    "tags": "tools greenhouse mqtt edge iot fleet simulator html smart greenhouse edge iot mqtt telemetry fleet industrial iot simulator streaming real time mqtt telemetry across 100 virtual greenhouse m"
   },
   {
-    "title": "Greenhouse Natural Ventilation &amp; Buoyancy-Driven",
+    "title": "Greenhouse Natural Ventilation & Buoyancy-Driven",
     "cat": "tool",
     "url": "tools/greenhouse-natural-ventilation-buoyancy-airflow-calculator.html",
     "icon": "🛠️",
-    "desc": "Calculate natural ventilation rates, buoyancy-driven (stack effect) and wind-driven airflow through greenhouse vents using ASABE EP406.4 and De Jong &amp; Bot.",
-    "tags": "tools greenhouse natural ventilation buoyancy airflow calculator html greenhouse natural ventilation amp buoyancy driven calculate natural ventilation rates buoyancy driven stack effect and "
+    "desc": "Calculate natural ventilation rates, buoyancy-driven (stack effect) and wind-driven airflow through greenhouse vents using ASABE EP406.4 and De Jong & Bot.",
+    "tags": "tools greenhouse natural ventilation buoyancy airflow calculator html greenhouse natural ventilation buoyancy driven calculate natural ventilation rates buoyancy driven stack effect and wind"
   },
   {
-    "title": "Greenhouse Structural Wind, Snow &amp; Crop Load",
+    "title": "Greenhouse Structural Wind, Snow & Crop Load",
     "cat": "tool",
     "url": "tools/greenhouse-structural-wind-snow-load-nen3859-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial structural engineering calculator for Venlo greenhouse wind pressure (qw), snow load (qs), trellised crop wire weight, and column moment according.",
-    "tags": "tools greenhouse structural wind snow load nen3859 calculator html greenhouse structural wind snow amp crop load industrial structural engineering calculator for venlo greenhouse wind pressu"
+    "tags": "tools greenhouse structural wind snow load nen3859 calculator html greenhouse structural wind snow crop load industrial structural engineering calculator for venlo greenhouse wind pressure q"
   },
   {
-    "title": "Hydroponic Chemical Speciation &amp; Mineral",
+    "title": "Hydroponic Chemical Speciation & Mineral",
     "cat": "tool",
     "url": "tools/hydroponic-chemical-speciation-precipitation-index.html",
     "icon": "🛠️",
     "desc": "Industrial chemical speciation calculator for hydroponic nutrient solutions: Debye-Hückel ionic strength, ion activity coefficients, and Saturation Index.",
-    "tags": "tools hydroponic chemical speciation precipitation index html hydroponic chemical speciation amp mineral industrial chemical speciation calculator for hydroponic nutrient solutions debye hüc"
+    "tags": "tools hydroponic chemical speciation precipitation index html hydroponic chemical speciation mineral industrial chemical speciation calculator for hydroponic nutrient solutions debye hückel "
   },
   {
-    "title": "Hydroponic Nutrient Formulation &amp; Ion Balance",
+    "title": "Hydroponic Nutrient Formulation & Ion Balance",
     "cat": "tool",
     "url": "tools/hydroponic-nutrient-solution-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial-grade commercial hydroponic nutrient solution calculator. Optimize Hoagland, Sonneveld, and Steiner ionic ratios (NO3, K, Ca, Mg, P).",
-    "tags": "tools hydroponic nutrient solution calculator html hydroponic nutrient formulation amp ion balance industrial grade commercial hydroponic nutrient solution calculator optimize hoagland sonne"
+    "tags": "tools hydroponic nutrient solution calculator html hydroponic nutrient formulation ion balance industrial grade commercial hydroponic nutrient solution calculator optimize hoagland sonneveld"
   },
   {
-    "title": "Greenhouse &amp; Controlled Environment Engineering",
+    "title": "Greenhouse & Controlled Environment Engineering",
     "cat": "tool",
     "url": "tools/index.html",
     "icon": "🛠️",
-    "desc": "Suite of 43 commercial greenhouse engineering calculators, 3D WebGL digital twins, 8,760h ERA5 climate solvers, and the 20-country / 260-grant global.",
-    "tags": "tools index html greenhouse amp controlled environment engineering suite of 43 commercial greenhouse engineering calculators 3d webgl digital twins 8 760h era5 climate solvers and the 20 cou"
+    "desc": "Suite of 43 commercial greenhouse engineering calculators, 3D WebGL digital twins, 8,760h ERA5 climate solvers, and the 20-country / 260-grant subsidy hub.",
+    "tags": "tools index html greenhouse controlled environment engineering suite of 43 commercial greenhouse engineering calculators 3d webgl digital twins 8 760h era5 climate solvers and the 20 country"
   },
   {
     "title": "Greenhouse Nutrient Uptake Concentration Factor",
@@ -3558,52 +3558,52 @@
     "tags": "tools nutrient uptake concentration factor analyzer html greenhouse nutrient uptake concentration factor model nutrient uptake concentration factors in recirculating and drain to waste hydro"
   },
   {
-    "title": "OpenCEA Developer Hub &amp; Interactive REST API / MCP",
+    "title": "OpenCEA Developer Hub & Interactive REST API / MCP",
     "cat": "tool",
     "url": "tools/opencea-python-micro-framework-playground.html",
     "icon": "🛠️",
     "desc": "Open-access developer documentation, interactive REST API playground, and open-source MCP server for greenhouse physics, VPD, DLI, evapotranspiration.",
-    "tags": "tools opencea python micro framework playground html opencea developer hub amp interactive rest api mcp open access developer documentation interactive rest api playground and open source mc"
+    "tags": "tools opencea python micro framework playground html opencea developer hub interactive rest api mcp open access developer documentation interactive rest api playground and open source mcp se"
   },
   {
-    "title": "Canopy Light Extinction (Beer-Lambert &amp; LAI)",
+    "title": "Canopy Light Extinction (Beer-Lambert & LAI)",
     "cat": "tool",
     "url": "tools/par-far-red-canopy-extinction-beer-lambert-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial plant physiology calculator for multi-layer canopy light extinction (Beer-Lambert Law), Leaf Area Index (LAI), and diffuse vs direct photon.",
-    "tags": "tools par far red canopy extinction beer lambert calculator html canopy light extinction beer lambert amp lai industrial plant physiology calculator for multi layer canopy light extinction b"
+    "tags": "tools par far red canopy extinction beer lambert calculator html canopy light extinction beer lambert lai industrial plant physiology calculator for multi layer canopy light extinction beer "
   },
   {
-    "title": "Psychrometric Mollier Diagram &amp; Greenhouse",
+    "title": "Psychrometric Mollier Diagram & Greenhouse",
     "cat": "tool",
     "url": "tools/psychrometric-mollier-greenhouse-dehumidifier.html",
     "icon": "🛠️",
     "desc": "Industrial psychrometric air state and greenhouse dehumidification energy optimizer. Compare mechanical heat pumps vs ridge vent purging.",
-    "tags": "tools psychrometric mollier greenhouse dehumidifier html psychrometric mollier diagram amp greenhouse industrial psychrometric air state and greenhouse dehumidification energy optimizer comp"
+    "tags": "tools psychrometric mollier greenhouse dehumidifier html psychrometric mollier diagram greenhouse industrial psychrometric air state and greenhouse dehumidification energy optimizer compare "
   },
   {
-    "title": "Greenhouse Climate &amp; Subsidy ROI Payback Simulator",
+    "title": "Greenhouse Climate & Subsidy ROI Payback Simulator",
     "cat": "tool",
     "url": "tools/regional-climate-subsidy-capex-payback-simulator.html",
     "icon": "🛠️",
-    "desc": "Simulate commercial Venlo greenhouse heat-pump dehumidification CAPEX, 8,760-hour ERA5 heating &amp; latent enthalpy savings, and 20-country agricultural grant.",
-    "tags": "tools regional climate subsidy capex payback simulator html greenhouse climate amp subsidy roi payback simulator simulate commercial venlo greenhouse heat pump dehumidification capex 8 760 h"
+    "desc": "Simulate commercial Venlo greenhouse heat-pump dehumidification CAPEX, 8,760-hour ERA5 heating & latent enthalpy savings, and 20-country agricultural grant.",
+    "tags": "tools regional climate subsidy capex payback simulator html greenhouse climate subsidy roi payback simulator simulate commercial venlo greenhouse heat pump dehumidification capex 8 760 hour "
   },
   {
-    "title": "Rockwool Slab TDR Moisture &amp; Drain EC Balancing",
+    "title": "Rockwool Slab TDR Moisture & Drain EC Balancing",
     "cat": "tool",
     "url": "tools/rockwool-substrate-tdr-moisture-drain-optimizer.html",
     "icon": "🛠️",
     "desc": "Industrial substrate water content (VWC %), dry-down kinetics, and drainage EC balancing calculator for commercial rockwool slab hydroponics.",
-    "tags": "tools rockwool substrate tdr moisture drain optimizer html rockwool slab tdr moisture amp drain ec balancing industrial substrate water content vwc dry down kinetics and drainage ec balancin"
+    "tags": "tools rockwool substrate tdr moisture drain optimizer html rockwool slab tdr moisture drain ec balancing industrial substrate water content vwc dry down kinetics and drainage ec balancing ca"
   },
   {
-    "title": "Semi-Closed Greenhouse ATU &amp; Mollier h-x",
+    "title": "Semi-Closed Greenhouse ATU & Mollier h-x",
     "cat": "tool",
     "url": "tools/semi-closed-greenhouse-atu-mollier-simulator.html",
     "icon": "🛠️",
-    "desc": "Interactive 3D Semi-Closed Greenhouse Air Treatment Unit (ATU) &amp; Mollier h-x psychrometric simulator.",
-    "tags": "tools semi closed greenhouse atu mollier simulator html semi closed greenhouse atu amp mollier h x interactive 3d semi closed greenhouse air treatment unit atu amp mollier h x psychrometric "
+    "desc": "Interactive 3D Semi-Closed Greenhouse Air Treatment Unit (ATU) & Mollier h-x psychrometric simulator.",
+    "tags": "tools semi closed greenhouse atu mollier simulator html semi closed greenhouse atu mollier h x interactive 3d semi closed greenhouse air treatment unit atu mollier h x psychrometric simulato"
   },
   {
     "title": "Substrate Matric Potential",
@@ -3622,12 +3622,12 @@
     "tags": "tools solar thermal buffer tank stratification calculator html hot water buffer tank thermal storage industrial engineering calculator for greenhouse hot water buffer tank thermal storage mw"
   },
   {
-    "title": "Closed-Loop UV-C Disinfection &amp; Pathogen [Tool]",
+    "title": "Closed-Loop UV-C Disinfection & Pathogen [Tool]",
     "cat": "tool",
     "url": "tools/uvc-drainage-pathogen-disinfection-calculator.html",
     "icon": "🛠️",
     "desc": "Industrial UV-C radiation dose (mJ/cm2), UVT% water transmissivity, and Chick-Watson log-reduction kinetics for ToBRFV, Pythium, and Fusarium in hydroponic.",
-    "tags": "tools uvc drainage pathogen disinfection calculator html closed loop uv c disinfection amp pathogen tool industrial uv c radiation dose mj cm2 uvt water transmissivity and chick watson log r"
+    "tags": "tools uvc drainage pathogen disinfection calculator html closed loop uv c disinfection pathogen tool industrial uv c radiation dose mj cm2 uvt water transmissivity and chick watson log reduc"
   },
   {
     "title": "VenloCAD 3D - Industrial Parametric Greenhouse CAD",
@@ -3674,8 +3674,8 @@
     "cat": "wiki",
     "url": "wiki/care_farming.html",
     "icon": "🧬",
-    "desc": "Therapeutic Care Farming &amp; Barrier-Free CEA Engineering: clinical horticultural therapy, ergonomic glasshouse design, and sensory steering.",
-    "tags": "wiki care farming html care farming therapeutic care farming amp barrier free cea engineering clinical horticultural therapy ergonomic glasshouse design and sensory steering"
+    "desc": "Therapeutic Care Farming & Barrier-Free CEA Engineering: clinical horticultural therapy, ergonomic glasshouse design, and sensory steering.",
+    "tags": "wiki care farming html care farming therapeutic care farming barrier free cea engineering clinical horticultural therapy ergonomic glasshouse design and sensory steering"
   },
   {
     "title": "Pulse-Amplitude-Modulation (PAM) Fluorometry",
@@ -3766,12 +3766,12 @@
     "tags": "wiki kale glucosinolate cold stress html glucosinolate accumulation kinetics cold night dif 8 c and sulfate fertigation kinetics driving myrosinase ec 3 2 1 147 glucoraphanin and anthocyanin"
   },
   {
-    "title": "Stoichiometric &amp; Kinetic Modeling of Rubisco",
+    "title": "Stoichiometric & Kinetic Modeling of Rubisco",
     "cat": "wiki",
     "url": "wiki/kegg_carbon_rubisco_kinetics.html",
     "icon": "🧬",
     "desc": "Farquhar-von Caemmerer-Berry (FVCB) modeling of Rubisco carboxylation (Vcmax, Jmax) and KEGG carbon fixation under 1000 ppm CO2 enrichment.",
-    "tags": "wiki kegg carbon rubisco kinetics html stoichiometric amp kinetic modeling of rubisco farquhar von caemmerer berry fvcb modeling of rubisco carboxylation vcmax jmax and kegg carbon fixation "
+    "tags": "wiki kegg carbon rubisco kinetics html stoichiometric kinetic modeling of rubisco farquhar von caemmerer berry fvcb modeling of rubisco carboxylation vcmax jmax and kegg carbon fixation unde"
   },
   {
     "title": "KEGG Carotenoid Biosynthetic Pathway Flux",
@@ -3838,12 +3838,12 @@
     "tags": "wiki nitrate reductase circadian rhythm html circadian clock gating of plastidic nitrate circadian clock cca1 lhy gating of plastidic nitrate reductase ec 1 7 1 1 phosphorylation and vacuola"
   },
   {
-    "title": "Osmotic Steering &amp; Translocational Sucrose",
+    "title": "Osmotic Steering & Translocational Sucrose",
     "cat": "wiki",
     "url": "wiki/osmotic_brix_salt_stress_kinetics.html",
     "icon": "🧬",
     "desc": "Osmotic root-zone EC steering, Sucrose Synthase (EC 2.4.1.13) activation, and phloem sugar unloading kinetics for high-Brix CEA fruit crops.",
-    "tags": "wiki osmotic brix salt stress kinetics html osmotic steering amp translocational sucrose osmotic root zone ec steering sucrose synthase ec 2 4 1 13 activation and phloem sugar unloading kine"
+    "tags": "wiki osmotic brix salt stress kinetics html osmotic steering translocational sucrose osmotic root zone ec steering sucrose synthase ec 2 4 1 13 activation and phloem sugar unloading kinetics"
   },
   {
     "title": "Oxalate Biosynthesis and Ascorbate Recycling",
@@ -3910,12 +3910,12 @@
     "tags": "wiki root zone hypoxia aeroponic droplet physics html droplet size distribution 30 80 m ultrasonic aeroponic droplet size distribution 40 60 um optimization for 5 10 um root liquid film thic"
   },
   {
-    "title": "Plastidic Mitochondrial Coupling &amp; Root-Zone",
+    "title": "Plastidic Mitochondrial Coupling & Root-Zone",
     "cat": "wiki",
     "url": "wiki/rootzone_dissolved_oxygen_respiration.html",
     "icon": "🧬",
-    "desc": "Hydroponic root-zone dissolved oxygen (DO &gt; 9 mg/L) nanobubble dynamics, mitochondrial ATP synthase coupling, and active nitrate symport.",
-    "tags": "wiki rootzone dissolved oxygen respiration html plastidic mitochondrial coupling amp root zone hydroponic root zone dissolved oxygen do gt 9 mg l nanobubble dynamics mitochondrial atp syntha"
+    "desc": "Hydroponic root-zone dissolved oxygen (DO > 9 mg/L) nanobubble dynamics, mitochondrial ATP synthase coupling, and active nitrate symport.",
+    "tags": "wiki rootzone dissolved oxygen respiration html plastidic mitochondrial coupling root zone hydroponic root zone dissolved oxygen do 9 mg l nanobubble dynamics mitochondrial atp synthase coup"
   },
   {
     "title": "Elicitation Kinetics of Phenolic Antioxidants",
@@ -3992,14 +3992,26 @@
 ];
 
   function getRootPrefix() {
+    if (window.location.protocol !== 'file:') {
+      return '/';
+    }
     const p = window.location.pathname;
     if (p.includes('/articles/de/') || p.includes('/articles/ja/')) {
       return '../../';
     }
-    if (p.includes('/tools/') || p.includes('/crops/') || p.includes('/climate/') || p.includes('/articles/') || p.includes('/smartfarm/') || p.includes('/wiki/') || p.includes('/parts/') || p.includes('/podcasts/') || p.includes('/benchmarks/')) {
+    if (p.includes('/tools/') || p.includes('/grants/') || p.includes('/handbooks/') || p.includes('/suite/') || p.includes('/embed/') || p.includes('/crops/') || p.includes('/climate/') || p.includes('/articles/') || p.includes('/smartfarm/') || p.includes('/wiki/') || p.includes('/parts/') || p.includes('/podcasts/') || p.includes('/benchmarks/')) {
       return '../';
     }
     return '';
+  }
+
+  function escHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
   function initPaletteModal() {
@@ -4018,12 +4030,13 @@
         <div class="inwoo-palette-tabs">
           <button class="inwoo-pal-tab active" data-cat="all">✨ All (497)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
+          <button class="inwoo-pal-tab" data-cat="grant">🏛️ Grants (39)</button>
           <button class="inwoo-pal-tab" data-cat="article">📚 Articles (285)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
           <button class="inwoo-pal-tab" data-cat="crop">🌱 Crops (11)</button>
-          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (47)</button>
+          <button class="inwoo-pal-tab" data-cat="part">⚙️ Benchmarks & Parts (8)</button>
         </div>
         <div class="inwoo-palette-results" id="inwoo-palette-results"></div>
         <div class="inwoo-palette-footer">
@@ -4093,19 +4106,20 @@
     let html = '';
     currentFilteredList.forEach((item, idx) => {
       const isSelected = idx === selectedIndex ? 'selected' : '';
-      const catBadgeColor = item.cat === 'tool' ? '#38bdf8' : (item.cat === 'crop' ? '#10b981' : (item.cat === 'climate' ? '#f59e0b' : '#a855f7'));
-      const catLabel = item.cat.toUpperCase();
-      const targetUrl = rootPrefix + item.url;
+      const catBadgeColor = item.cat === 'tool' ? '#38bdf8' : (item.cat === 'grant' ? '#34d399' : (item.cat === 'crop' ? '#10b981' : (item.cat === 'climate' ? '#f59e0b' : '#a855f7')));
+      const catLabel = escHtml((item.cat || '').toUpperCase());
+      const cleanRel = String(item.url || '').replace(/^\/+/, '').replace(/(^|\/)index\.html$/, '$1');
+      const targetUrl = rootPrefix === '/' ? ('/' + cleanRel) : (rootPrefix + item.url);
 
       html += `
-        <a href="${targetUrl}" class="inwoo-palette-item ${isSelected}" data-index="${idx}">
+        <a href="${escHtml(targetUrl)}" class="inwoo-palette-item ${isSelected}" data-index="${idx}">
           <div class="inwoo-pal-icon">${item.icon}</div>
           <div class="inwoo-pal-content">
             <div class="inwoo-pal-title-row">
-              <span class="inwoo-pal-title">${item.title}</span>
+              <span class="inwoo-pal-title">${escHtml(item.title)}</span>
               <span class="inwoo-pal-cat" style="color: ${catBadgeColor}; border-color: ${catBadgeColor}40;">${catLabel}</span>
             </div>
-            <div class="inwoo-pal-desc">${item.desc}</div>
+            <div class="inwoo-pal-desc">${escHtml(item.desc)}</div>
           </div>
           <div class="inwoo-pal-arrow">→</div>
         </a>
@@ -4226,7 +4240,7 @@
     // 2. Auto Quick-Jump TOC & Reader Utility Toolbar on Long-Form Content Pages
     const path = window.location.pathname;
     const isLongForm = (
-      (path.includes('/articles/') || path.includes('/wiki/') || path.includes('/crops/') || path.includes('/climate/') || path.includes('/benchmarks/')) &&
+      (path.includes('/articles/') || path.includes('/grants/') || path.includes('/handbooks/') || path.includes('/wiki/') || path.includes('/crops/') || path.includes('/climate/') || path.includes('/benchmarks/')) &&
       !path.endsWith('/index.html') && !path.endsWith('/')
     );
     if (!isLongForm || document.querySelector('.inw-reader-utility-wrap')) return;
