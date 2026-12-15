@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 93 Volumes (279 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 94 Volumes (282 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-14`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-15`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **93 English engineering monographs** (**279 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **94 English engineering monographs** (**282 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -37,6 +37,7 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **Volume 88**: [Venlo Roof Vent Aerodynamics & Insect-Screen Discharge Physics: Buoyancy-Wind Superposition, Forchheimer Porosity Loss, and Anti-Shock Rack-and-Pinion Control](#chapter-88-article-88-venlo-roof-vent-aerodynamics-insect-screen-forchheimer-discharge-physics)
 - **Volume 89**: [Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics](#chapter-89-article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics)
 - **Volume 91**: [Venlo Greenhouse Active Dehumidification & Latent Heat Recovery Physics: Mollier Enthalpy Loops, R290 Heat-Pump SMER, Spark-Spread Economics, and 2027 Policy Gates](#chapter-91-article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland)
+- **Volume 94**: [Biological IPM Engineering in Venlo Greenhouses: Predator–Prey Degree-Days, VPD Envelopes, Banker Plants & Insect Screen Aerodynamics](#chapter-94-article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -296,6 +297,14 @@ This open-access technical compendium organizes all **93 English engineering mon
 - **JA Edition**: [../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html](../articles/ja/article-91-venlo-active-dehumidification-latent-heat-recovery-heat-pump-mollier-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo greenhouse active dehumidification, latent heat recovery (0.683 kWh/kg), R290 heat-pump SMER, spark-spread ROI, and VPD control.
+
+## Volume 94: Biological IPM Engineering in Venlo Greenhouses: Predator–Prey Degree-Days, VPD Envelopes, Banker Plants & Insect Screen Aerodynamics
+<a id="chapter-94-article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics"></a>
+- **EN Monograph**: [../articles/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics.html](../articles/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics.html)
+- **DE Edition**: [../articles/de/article-94-biologischer-pflanzenschutz-nuetzlinge-gradtage-vpd-insektenschutznetz-aerodynamik-venlo.html](../articles/de/article-94-biologischer-pflanzenschutz-nuetzlinge-gradtage-vpd-insektenschutznetz-aerodynamik-venlo.html)
+- **JA Edition**: [../articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html](../articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering guide to Venlo biological IPM: Encarsia, Phytoseiulus & Macrolophus degree-days, VPD egg-hatch envelopes, banker plants, and 50-mesh screen airflow.
 
 ---
 

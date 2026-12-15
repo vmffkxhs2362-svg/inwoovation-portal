@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー型温室の生物的IPM工学：有効積算温度・VPD・防虫ネット空力設計</title>
+  <meta name="description" content="フェンロー型温室の天敵IPMを定量設計。Encarsia・Phytoseiulus・Macrolophusの有効積算温度、VPD孵化閾値、バンカープラント、50メッシュ防虫ネットの圧力損失とROIを解説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-94-biologischer-pflanzenschutz-nuetzlinge-gradtage-vpd-insektenschutznetz-aerodynamik-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー型温室の生物的IPM工学：有効積算温度・VPD・防虫ネット空力設計">
+  <meta property="og:description" content="フェンロー型温室の天敵IPMを定量設計。Encarsia・Phytoseiulus・Macrolophusの有効積算温度、VPD孵化閾値、バンカープラント、50メッシュ防虫ネットの圧力損失とROIを解説。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー型温室の生物的IPM工学：有効積算温度・VPD・防虫ネット空力設計",
+      "description": "フェンロー型温室の天敵IPMを定量設計。Encarsia・Phytoseiulus・Macrolophusの有効積算温度、VPD孵化閾値、バンカープラント、50メッシュ防虫ネットの圧力損失とROIを解説。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 94: フェンロー型温室 生物的IPM工学",
+          "item": "https://inwoovation.com/articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "なぜチリカブリダニ (Phytoseiulus persimilis) は大量放飼しても真夏の乾燥期に失敗しやすいのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "チリカブリダニの卵は卵殻が薄くワックス層が少ないため、局所 VPD が約 1.2〜1.5 kPa を超える (目安として 28〜30 °C 以上・相対湿度 60 % 未満) と急速に乾燥して孵化率が低下します。逆にナミハダニは乾燥下で吸汁・増殖が加速するため、高圧細霧冷房、遮光、および耐乾性のミヤコカブリダニ (Neoseiulus californicus) の併用が不可欠です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "50 メッシュの防虫ネットをフェンロー型温室に張ると自然換気量はどの程度減り、どう補償できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "標準的な天窓 (Cd,0 = 0.65、圧力損失係数約 3.0) に清浄な 50 メッシュネットを平張りすると、浮力換気量は約 30〜35 % 減少します。同じネットを面積比 2:1 のプリーツ (アコーディオン) カセットに加工すると通過風速が半減し、慣性損失係数が 4 分の 1 になるため、換気損失を約 13 % まで抑制できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "バンカープラント上のムギクビレアブラムシがトマトやキュウリ、パプリカに飛び移って加害しませんか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "加害しません。標準的なバンカー法で用いるムギクビレアブラムシ (Rhopalosiphum padi) はシコクビエやオオムギなど単子葉のイネ科植物に厳密に宿主特異的であるため、双子葉の果菜類には定着できず、安全なままコレマンアブラバチの常備軍を維持できます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">📘 Vol. 94 · 生物物理学 &amp; 総合的病害虫管理 (IPM)</span>
+    <h1>フェンロー型温室における生物的 IPM 工学：捕食者・被食者の有効積算温度、VPD 孵化エンベロープ、バンカープラントと 50 メッシュ防虫ネット空力設計</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 94 Editions:</span>
+  <a href="/articles/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-94-biologischer-pflanzenschutz-nuetzlinge-gradtage-vpd-insektenschutznetz-aerodynamik-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 15, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 読了目安 17 分</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. なぜフェンロー型温室の生物的 IPM は微気象と気流の工学問題なのか</h2>
+        <p>連棟フェンロー (Venlo) 型ガラス温室でハイワイヤー栽培のトマト (<em>Solanum lycopersicum</em>)、パプリカ (<em>Capsicum annuum</em>)、キュウリ (<em>Cucumis sativus</em>) を周年生産する際、天敵による生物的防除が失敗する主因は「納品された天敵ボトルの品質不良」ではありません。実務上の破綻の大半は、次の 3 つの物理ドメインのミスマッチから生じます。すなわち、(1) 害虫と天敵の発育速度を決める <strong>有効積算温度 (GDD / Degree-Day)</strong>、(2) 葉面境界層内の <strong>飽差 (VPD: Vapor Pressure Deficit)</strong>、そして (3) 天窓に装着する微細 <strong>防虫ネット (Insect Screen)</strong> の圧力損失による換気量低下です。<strong>総合的病害虫管理 (IPM: Integrated Pest Management)</strong> を単なる「週 1 回のカレンダー放飼」として扱うと、天敵が害虫に追いつくか、真夏の乾燥熱波で一晩にして崩壊するかを支配する物理学を見落とすことになります。</p>
+<p>ドイツ・ニュルンベルク近郊のクノブラウフスラント (Knoblauchsland)、オランダのウェストラント (Westland)、そして日本の高度な環境制御施設園芸のいずれにおいても、量販店や小売バイヤーは法定の残留農薬基準値 (MRL) よりもはるかに厳しい自主基準を課しています。欧州の大手スーパーマーケットでは、1 検体あたりの検出有効成分数を 3〜5 剤以下、個別残留量を法定上限の 33〜50 % 以下に制限する契約が一般的です。同時に、広スペクトル合成殺虫剤の反復散布はマルハナバチ (<em>Bombus terrestris</em>) の訪花受粉を阻害し、再立入禁止期間 (REI) による収穫停滞を招き、オンシツコナジラミ (<em>Trialeurodes vaporariorum</em>)、タバココナジラミ (<em>Bemisia tabaci</em>)、ナミハダニ (<em>Tetranychus urticae</em>)、ミカンキイロアザミウマ (<em>Frankliniella occidentalis</em>) の薬剤抵抗性を急速に発達させます。ドイツの植物保護法 (<strong>PflSchG § 3</strong>、EU 指令 2009/128/EC 附属書 III 準拠) でも、予防的・非化学的および生物的防除は「適正農業規範」の法的基盤と位置づけられています。</p>
+<p>本技術モノグラフでは、1.0〜5.0 ha 規模のフェンロー型温室において再現性の高い IPM アーキテクチャを構築するための 4 本の定量的な柱を体系化します。(1) オンシツツヤコバチ (<em>Encarsia formosa</em>)、チリカブリダニ (<em>Phytoseiulus persimilis</em>)、タバコカスミカメ近縁種の <em>Macrolophus pygmaeus</em> など主要天敵と害虫の有効積算温度モデル、(2) 卵の孵化率と乾燥致死を支配する VPD 湿り空気線図エンベロープ (0.6〜1.2 kPa)、(3) バンカープラント (<em>Eleusine coracana</em> / ムギクビレアブラムシ <em>Rhopalosiphum padi</em> / コレマンアブラバチ <em>Aphidius colemani</em>) による常備軍平衡モデル (修正 Holling II 型方程式)、(4) 40 メッシュ・50 メッシュ・防アザミウマネットの Darcy–Forchheimer 圧力損失計算、プリーツ (アコーディオン) 加工による浮力換気補償、および 1.0 ha あたりの <strong>GartMstrV § 3</strong> 準拠 ROI 比較です。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 捕食者・被食者の有効積算温度 (GDD) と優位逆転温度</h2>
+        <p>節足動物は変温動物であり、酵素反応速度、脱皮間隔、産卵頻度、および成虫の探索移動速度は、制御盤に表示される 24 時間平均暖房設定温度ではなく、実際に生息する <strong>葉面境界層温度 (<em>T</em><sub>leaf</sub>)</strong> に支配されます。発育零点 (<em>T</em><sub>base</sub>) と高温最適点 (<em>T</em><sub>opt</sub>) の間の線形領域において、卵から産卵可能な成虫になるまでの発育日数 <em>D</em>(<em>T</em>) は、種固有の有効積算温度定数 <em>K</em> (°C·d) を用いて次式で表されます。</p>
+<div class="formula-box">GDD<sub>daily</sub> = max(0, T<sub>leaf,avg</sub> − T<sub>base</sub>) &nbsp;&nbsp;[°C·d]<br>D(T) = K / (T<sub>leaf,avg</sub> − T<sub>base</sub>) &nbsp;&nbsp;[日] &nbsp;&nbsp;(T<sub>base</sub> &lt; T<sub>leaf,avg</sub> ≤ T<sub>opt</sub>)</div>
+<p>天敵が害虫の増殖を数値的に抑制できるかどうかは、実微気象温度下での内的自然増加率の比 (<em>r</em><sub>m,pred</sub> / <em>r</em><sub>m,prey</sub>) と世代時間比 <em>D</em><sub>pred</sub> / <em>D</em><sub>prey</sub> によって決まります。捕食者と被食者で <em>T</em><sub>base</sub> が異なるため、温度帯が変化すると優位性が入れ替わる <strong>クロスオーバー温度 (逆転温度)</strong> が明確に現れます。</p>
+<h3>2.1. 古典的な温度逆転：<em>Encarsia formosa</em> vs. <em>Trialeurodes vaporariorum</em></h3>
+<p>生殖成長の促進と暖房ガス代削減のために 24 時間平均温度を 16.5〜17.5 °C に低く保つ晩冬期のトマト栽培では、オンシツコナジラミ (<em>T. vaporariorum</em>、<em>T</em><sub>base</sub> ≈ 8.3 °C、<em>K</em> ≈ 385 dd) は約 44 日で 1 世代を完了し、安定して産卵を続けます。一方、寄生蜂 <em>Encarsia formosa</em> (<em>T</em><sub>base</sub> ≈ 10.0 °C、ただし実用的な飛翔活動は 18.0 °C 未満で急激に低下、<em>K</em> ≈ 300 dd) は 17.0 °C で約 43 日を要し、さらに低温の午前中は株間を飛翔せず歩行移動に留まります。ところが日中の群落温度を日射熱の保持とパイプ暖房で 20〜22 °C 以上へ引き上げると動態が逆転します。22.0 °C では <em>E. formosa</em> が約 25.0 日で成虫化するのに対し、<em>T. vaporariorum</em> は 28.1 日を要し、寄生行動とホストフィーディング (体液吸汁) も急増します。したがって省エネ型の低温管理 (24 時間平均 16 °C) では、初期放飼密度を増やすか、<em>Eretmocerus eremicus</em> または <em>E. mundus</em> (タバココナジラミ <em>B. tabaci</em> 侵入時にも必須) を併用する必要があります。</p>
+<h3>2.2. 高速スペシャリスト vs. 緩速定着ジェネラリスト：<em>P. persimilis</em> と <em>M. pygmaeus</em></h3>
+<p>ナミハダニ (<em>Tetranychus urticae</em>) は高温下で爆発的に増殖します (<em>T</em><sub>base</sub> ≈ 10.5 °C、<em>K</em> ≈ 155 dd、25.0 °C で 10.7 日、30 °C 付近では約 8 日)。その特化型捕食性ダニであるチリカブリダニ (<em>Phytoseiulus persimilis</em>、<em>T</em><sub>base</sub> ≈ 11.0 °C、<em>K</em> ≈ 72 dd) は商業園芸で最も回転の速い天敵の一つであり、25.0 °C ではわずか <strong>5.1 日</strong> — 害虫の半分以下の世代時間 — で成虫となり、<em>r</em><sub>m</sub> は 0.35〜0.40 d<sup>−1</sup> に達します (<em>T. urticae</em> は 0.25〜0.30 d<sup>−1</sup>)。しかしこの圧倒的優位は湿潤な温度エンベロープ内でのみ成立し、28〜30 °C 以上の乾燥空気では卵の乾燥致死により急激に崩壊します。</p>
+<p>対照的に、欧州フェンロー型トマトでコナジラミ、トマトキバガ (<em>Tuta absoluta</em>) の卵、ハダニ、アブラムシを幅広く抑える雑食性カスミカメ <em>Macrolophus pygmaeus</em> は発育が遅く (<em>T</em><sub>base</sub> ≈ 8.5 °C、<em>K</em> ≈ 500 dd)、22.0 °C で <strong>37.0 日</strong>、18.5 °C では 50 日以上かかります。黄色粘着板にコナジラミ成虫が捕獲されてから放飼していては、確実に 2 世代分出遅れます。そのため育苗段階または定植後 1〜3 週間以内の予防的定着が不可欠であり、滅菌したスジコナマダラメイガ (<em>Ephestia kuehniella</em>) 卵やアルテミア (<em>Artemia franciscana</em>) 耐久卵を指定列へ給餌しつつ、餌不足によるミニトマト果房・萼片への植物吸汁被害 (Zoophytophagy) を防ぐための週次観察を組み合わせます。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>種名 (役割)</th>
+      <th>主な対象 / 作物</th>
+      <th><em>T</em><sub>base</sub> (°C)</th>
+      <th><em>K</em> (°C·d)</th>
+      <th>18 °C (日)</th>
+      <th>22 °C (日)</th>
+      <th>25 °C (日)</th>
+      <th>好適 VPD / RH 範囲</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><em>Trialeurodes vaporariorum</em> (害虫)</td>
+      <td>トマト、キュウリ、パプリカ</td>
+      <td>8.3</td>
+      <td>385</td>
+      <td>39.7</td>
+      <td>28.1</td>
+      <td>23.1</td>
+      <td>広範 (0.4–2.4 kPa)</td>
+    </tr>
+    <tr>
+      <td><em>Encarsia formosa</em> (寄生蜂)</td>
+      <td><em>T. vaporariorum</em> (3–4 齢)</td>
+      <td>10.0*</td>
+      <td>300</td>
+      <td>37.5</td>
+      <td>25.0</td>
+      <td>20.0</td>
+      <td>0.5–1.3 kPa (RH 55–80 %)</td>
+    </tr>
+    <tr>
+      <td><em>Eretmocerus eremicus</em> (寄生蜂)</td>
+      <td><em>T. vaporariorum</em> &amp; <em>B. tabaci</em></td>
+      <td>10.5</td>
+      <td>320</td>
+      <td>42.7</td>
+      <td>27.8</td>
+      <td>22.1</td>
+      <td>0.6–1.8 kPa (耐暑性高)</td>
+    </tr>
+    <tr>
+      <td><em>Tetranychus urticae</em> (害虫)</td>
+      <td>キュウリ、トマト、パプリカ</td>
+      <td>10.5</td>
+      <td>155</td>
+      <td>20.7</td>
+      <td>13.5</td>
+      <td>10.7</td>
+      <td>乾燥を好む (&gt; 1.5 kPa)</td>
+    </tr>
+    <tr>
+      <td><em>Phytoseiulus persimilis</em> (カブリダニ)</td>
+      <td><em>T. urticae</em> (全ステージ)</td>
+      <td>11.0</td>
+      <td>72</td>
+      <td>10.3</td>
+      <td>6.5</td>
+      <td>5.1</td>
+      <td>0.4–1.05 kPa (RH ≥ 65–70 %)</td>
+    </tr>
+    <tr>
+      <td><em>Neoseiulus californicus</em> (カブリダニ)</td>
+      <td>ハダニ類全般</td>
+      <td>10.0</td>
+      <td>92</td>
+      <td>11.5</td>
+      <td>7.7</td>
+      <td>6.1</td>
+      <td>0.5–1.6 kPa (RH ≥ 50–60 %)</td>
+    </tr>
+    <tr>
+      <td><em>Amblyseius swirskii</em> (カブリダニ)</td>
+      <td>アザミウマ 1 齢・コナジラミ卵</td>
+      <td>11.3</td>
+      <td>85</td>
+      <td>12.7</td>
+      <td>7.9</td>
+      <td>6.2</td>
+      <td>0.5–1.3 kPa (RH ≥ 60–70 %)</td>
+    </tr>
+    <tr>
+      <td><em>Macrolophus pygmaeus</em> (カスミカメ)</td>
+      <td>コナジラミ、<em>T. absoluta</em></td>
+      <td>8.5</td>
+      <td>500</td>
+      <td>52.6</td>
+      <td>37.0</td>
+      <td>30.3</td>
+      <td>0.5–1.5 kPa (広範)</td>
+    </tr>
+  </tbody>
+</table>
+<p style="font-size: 0.88rem; color: #94a3b8;">*注：果菜類宿主上での代表的な線形有効積算温度近似値。<em>E. formosa</em> は幼虫発育自体は 10 °C 付近から進みますが、実用的な飛翔開始閾値は約 18 °C です。常に通風乾湿計の気温だけでなく葉面温度基準で校正してください。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 湿り空気線図 VPD エンベロープと卵の孵化失敗メカニズム</h2>
+        <p>節足動物の生存管理において、相対湿度 (RH) 単独での制御は誤解を招きます。昆虫の卵殻 (コリオン) やダニのクチクラからの水分蒸散は、飽和水蒸気状態にある卵内部 (水分活性 <em>a</em><sub>w</sub> ≈ 0.99) と周囲の葉面境界層空気との間の <strong>実際の水蒸気圧勾配 (VPD)</strong> によって駆動されるためです。Tetens の式による飽和水蒸気圧 <em>e</em><sub>s</sub>(<em>T</em>) から次式で算定されます。</p>
+<div class="formula-box">e<sub>s</sub>(T) = 0.61078 × exp[ 17.27 × T / (T + 237.3) ] &nbsp;&nbsp;[kPa]<br>VPD<sub>air</sub> = e<sub>s</sub>(T<sub>air</sub>) × (1 − RH / 100) &nbsp;&nbsp;[kPa]<br>VPD<sub>bl</sub> ≈ e<sub>s</sub>(T<sub>leaf</sub>) × (1 − RH<sub>bl</sub> / 100) &nbsp;&nbsp;[kPa]</div>
+<p>具体的な数値で乾燥ストレスの急変を確認しましょう。22.0 °C ・ RH 75 % では <em>e</em><sub>s</sub> = 2.64 kPa 、VPD<sub>air</sub> = <strong>0.66 kPa</strong> となり、作物の蒸散にも天敵卵の孵化にも理想的です。25.0 °C ・ RH 70 % では <em>e</em><sub>s</sub> = 3.17 kPa 、VPD<sub>air</sub> = <strong>0.95 kPa</strong> で、目標帯である <strong>0.60〜1.20 kPa</strong> に収まります。ところが非冷房のフェンロー型温室上部で 7 月の乾いた午後に 30.0 °C ・ RH 40 % に達すると、<em>e</em><sub>s</sub> = 4.24 kPa 、VPD<sub>air</sub> は <strong>2.55 kPa</strong> へと跳ね上がります — 22 °C / 75 % の約 4 倍もの乾燥駆動力です。30.0 °C ・ RH 65 % でも VPD<sub>air</sub> は <strong>1.49 kPa</strong> に達し、感受性の高いカブリダニ卵の快適域をすでに超えています。</p>
+<h3>3.1. <em>P. persimilis</em> の卵が崩壊し、<em>T. urticae</em> が急増する理由</h3>
+<p>チリカブリダニ (<em>P. persimilis</em>) の卵は比較的大型でワックス層の薄い卵殻を持ち、葉裏 (背軸面) に産み付けられます。局所 VPD が <strong>1.0〜1.2 kPa 以下</strong> (20〜25 °C で RH ≥ 65–70 %) なら孵化率は 90 % 以上を維持しますが、1.4〜1.7 kPa 付近で半数致死湿度点 (LH<sub>50</sub>) へと急落し、2.0〜2.3 kPa 超では 20 倍ルーペで視認できるほど卵が萎縮してほぼ死滅します。逆にナミハダニ (<em>T. urticae</em>) は低湿度下で余剰な植物汁液水分の蒸発排泄が促進されるため、高 VPD ほど吸汁量と産卵速度が増加します。ハダニのホットスポットが南側妻面、高温の温水立管の直上、無遮光のコンクリート通路脇、そして日射の強い群落上部 1/3 に最初に発生する理由はここにあります。</p>
+<h3>3.2. 微気象・境界層の能動的バッファリング</h3>
+<p>十分に灌水され活発に蒸散している葉の裏側には、温室中央の通風センサーより RH が 5〜15 ポイント高く (VPD が 0.3〜0.6 kPa 低い) 保護的な境界層クッションが形成されます。ただし水ストレスや過大 VPD で気孔が閉じたり、過剰な循環扇 (HAF) が境界層を剥ぎ取ったりするとこの保護層は即座に消失します。夕方の灰色かび病 (<em>Botrytis cinerea</em>) 結露を招かずに夏季の天敵を守るため、実務では 3 つの工学的レバーを組み合わせます。</p>
+<ul>
+  <li><strong>高圧細霧冷房 (70 bar、平均粒径 SMD &lt; 10–15 µm):</strong> 断熱気化冷却により葉面を濡らさずに正午のピーク温度を 33–35 °C から 26–28 °C へ抑え、VPD<sub>air</sub> を ≤ 1.15–1.30 kPa に制御します。</li>
+  <li><strong>外部遮光塗布剤 (ホワイトウォッシュ) または内部拡散・遮光カーテン:</strong> 過剰な近赤外線 (NIR)・全天日射の 30–45 % を遮断し、上位葉温のスパイクを 3–5 °C 低減します。</li>
+  <li><strong>二層カブリダニ・ブレンド放飼:</strong> 高 VPD の夏季は、細霧ゾーンのスポット制圧に <em>P. persimilis</em> を用い、妻面・換気窓近くの乾燥域には耐乾性の高いミヤコカブリダニ (<em>Neoseiulus californicus</em>、LH<sub>50</sub> ≈ 25 °C で RH 55–60 %) を併用して防御の穴を塞ぎます。</li>
+</ul>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. バンカープラント常備軍と Lotka–Volterra / Holling II 型動態</h2>
+        <p>従来型の定期放飼には、古典的な Lotka–Volterra の時間遅れという構造的弱点があります。アブラムシがゼロの時期にコレマンアブラバチ (<em>Aphidius colemani</em>) を毎週放飼しても、短命な成虫 (甘露や蜜なしで寿命 5–10 日) は餓死します。その 3 週間後、天窓から飛来した 1 頭の有翅モモアカアブラムシ (<em>Myzus persicae</em>) やワタアブラムシ (<em>Aphis gossypii</em>) が単為生殖で急速にコロニーを形成し、次の天敵便が届いて 14 日間のマミー化サイクルを終える前に多発へ至ります。</p>
+<p><strong>バンカープラント法 (開放型天敵増殖システム)</strong> は、天敵の増殖を作物上の害虫密度から切り離すことでこの振動を数学的に解消します。鉢植えの単子葉イネ科植物 — 主にオオムギ (<em>Hordeum vulgare</em>) または夏季の耐暑性・耐倒伏性に優れるシコクビエ (<em>Eleusine coracana</em>) — に、イネ科専用の代替寄主であるムギクビレアブラムシ (<em>Rhopalosiphum padi</em>) をあらかじめ接種します。<em>R. padi</em> は双子葉作物 (キュウリ・パプリカ・トマト・ナス) には一切定着できないため安全です。1 鉢あたり 50〜100 頭程度に増えた段階で <em>A. colemani</em> を放飼すれば、各鉢が自律的な小型天敵工場となり、羽化直後の元気な寄生蜂を週末や輸送遅延の間も途切れなく供給し続けます。</p>
+<div class="formula-box">dN / dt = r · N · (1 − N / K<sub>crop</sub>) − [ a · N · P / (1 + a · T<sub>h</sub> · N) ] &nbsp;&nbsp;(害虫密度)<br>dP / dt = e · [ a · N · P / (1 + a · T<sub>h</sub> · N) ] − m · P + S<sub>banker</sub> &nbsp;&nbsp;(天敵密度)</div>
+<p>この修正 Rosenzweig–MacArthur (Holling II 型) モデルにおいて、<em>N</em> は害虫密度、<em>P</em> は天敵密度、<em>r</em> は害虫の内的自然増加率、<em>K</em><sub>crop</sub> は環境収容力、<em>a</em> は探索効率 (攻撃率)、<em>T</em><sub>h</sub> は処理時間、<em>e</em> は変換効率、<em>m</em> は天敵の死亡率です。決定的な工学項はバンカープラントからの連続羽化フラックス <strong><em>S</em><sub>banker</sub></strong> (頭 / m<sup>2</sup>·日) です。作物全体で <em>N</em> = 0 であっても天敵密度はゼロに落ちず、常備軍平衡密度 <strong><em>P</em>*<sub>min</sub> = <em>S</em><sub>banker</sub> / <em>m</em></strong> を維持します。初期侵入 (<em>N</em> → 0<sup>+</sup>) を即座に封じ込める条件 (<em>dN/dt</em> &lt; 0) は次式で与えられます。</p>
+<div class="formula-box">侵入初期の完全抑制条件: &nbsp; a · (S<sub>banker</sub> / m) &gt; r &nbsp;&nbsp;⇒&nbsp;&nbsp; S<sub>banker,min</sub> &gt; (r · m) / a</div>
+<p>ただし現場での最大の盲点は、5〜9 月に外部から侵入する <strong>二次寄生蜂 (高次寄生蜂: <em>Asaphes</em> 属、<em>Dendrocerus</em> 属など)</strong> です。二次寄生蜂は <em>Aphidius</em> のマミーに産卵し、バンカー鉢を「天敵の敵」の供給源に変えてしまいます。そのため以下の運用プロトコルが必須です。</p>
+<ul>
+  <li><strong>設置密度と配置:</strong> <strong>1,000 m<sup>2</sup> あたり 15〜30 鉢</strong> (150〜300 鉢 / ha) を標準とし、有翅虫の侵入が多い風下側天窓スパン、出入口、作業通路沿いを密にします。直射日光で乾いたマルチシート上ではなく、群落中〜下層の遮光された受皿または低 EC 専用ドリッパー付きの位置に配置します。</li>
+  <li><strong>4〜6 週間の段階的更新:</strong> 2 週間ごとに全体の 25〜33 % を順番に交換します。更新前にマミーの脱出孔を確認し、滑らかな真円なら一次寄生蜂 <em>Aphidius</em>、ギザギザで不整形なら二次寄生蜂のため、その鉢は即座に袋詰めして温室外へ搬出します。</li>
+  <li><strong>対象種との適合確認:</strong> <em>A. colemani</em> は小型アブラムシ (<em>M. persicae</em>、<em>A. gossypii</em>) に有効ですが、大型のチューリップヒゲナガアブラムシ (<em>Macrosiphum euphorbiae</em>) やジャガイモヒゲナガアブラムシ (<em>Aulacorthum solani</em>) には効きにくいため、<em>Aphidius ervi</em> やショクガタマバエ (<em>Aphidoletes aphidimyza</em>) を組み合わせます。</li>
+</ul>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 防虫ネット空力設計：50 メッシュ開口率・圧力損失と浮力換気補償</h2>
+        <p>飛翔性害虫を温室の外皮で物理的に遮断することは、IPM で最も費用対効果の高い予防策です。しかしフェンロー型温室の天窓に張られた HDPE モノフィラメント製防虫ネットは、流体力学的には多孔質抵抗体として振る舞います。換気面積を補償せず既存の天窓へ微細ネットを平張りすると、夏季の換気量は 25〜50 % も低下し、室温が 2〜4 K 上昇して VPD が 1.8 kPa を超え、トマト花粉の稔性低下と <em>P. persimilis</em> 卵の乾燥死滅を同時に引き起こします。</p>
+<h3>5.1. 幾何学的開口率 (空隙率) と Darcy–Forchheimer 圧力損失</h3>
+<p>経糸径 <em>d</em><sub>1</sub>、緯糸径 <em>d</em><sub>2</sub>、ピッチ <em>s</em><sub>1</sub>、<em>s</em><sub>2</sub> の織ネットの幾何学的開口率 <em>ε</em> と圧力損失 Δ<em>P</em><sub>screen</sub> は次式で記述されます。</p>
+<div class="formula-box">ε = [ (s<sub>1</sub> − d<sub>1</sub>) / s<sub>1</sub> ] × [ (s<sub>2</sub> − d<sub>2</sub>) / s<sub>2</sub> ]<br>ΔP<sub>screen</sub> = (μ / K<sub>p</sub>) · v<sub>s</sub> + ρ · (Y / K<sub>p</sub><sup>0.5</sup>) · v<sub>s</sub><sup>2</sup> &nbsp;≈&nbsp; 0.5 · ρ · ζ<sub>s</sub> · v<sub>s</sub><sup>2</sup> &nbsp;&nbsp;[Pa]</div>
+<p>ここで <em>μ</em> は空気の粘性係数 (25 °C で約 1.85 × 10<sup>−5</sup> Pa·s)、<em>ρ</em> は空気密度 (約 1.18 kg/m<sup>3</sup>)、<em>K</em><sub>p</sub> は透過率 (m<sup>2</sup>)、<em>Y</em> は慣性係数、<em>v</em><sub>s</sub> = <em>Q</em> / <em>A</em><sub>screen</sub> はネット面に対する見かけ通過風速 (m/s)、<em>ζ</em><sub>s</sub> は等価圧力損失係数です。微風域 (<em>v</em><sub>s</sub> &lt; 0.2 m/s) では線形の粘性項 (Darcy 項) が支配的ですが、夏季の換気風速域 (0.4〜1.5 m/s) では速度の 2 乗に比例する慣性項が支配的となります。</p>
+<h3>5.2. 有効流量係数とプリーツ (アコーディオン) 加工による回復効果</h3>
+<p>ネットなしの標準フェンロー天窓の流量係数を <em>C</em><sub>d,0</sub> ≈ 0.65 とすると、天窓とネットの局所損失は直列に加算されます。ネットを平張り (<em>β</em> = 1.0) にせず、面積拡大比 <strong><em>β</em> = <em>A</em><sub>screen</sub> / <em>A</em><sub>vent</sub></strong> (通常 1.8〜2.5) の <strong>プリーツ (アコーディオン / コンサーティーナ) カセット</strong> に折り畳むと、ネット通過風速が <em>v</em><sub>s</sub> = <em>v</em><sub>vent</sub> / <em>β</em> に低下するため、開口面積基準の慣性損失係数は <strong>1 / <em>β</em><sup>2</sup></strong> へと劇的に減少します。</p>
+<div class="formula-box">1 / C<sub>d,eff</sub><sup>2</sup> = 1 / C<sub>d,0</sub><sup>2</sup> + ζ<sub>s</sub> / β<sup>2</sup> &nbsp;&nbsp;⇒&nbsp;&nbsp; C<sub>d,eff</sub> = C<sub>d,0</sub> / [ 1 + C<sub>d,0</sub><sup>2</sup> · (ζ<sub>s</sub> / β<sup>2</sup>) ]<sup>0.5</sup><br>Q<sub>stack</sub> = C<sub>d,eff</sub> · A<sub>vent</sub> · [ 2 · g · (ΔT / T<sub>out,K</sub>) · (H<sub>eff</sub> / 4) ]<sup>0.5</sup> &nbsp;&nbsp;[m<sup>3</sup>/s]</div>
+<p>清浄な <strong>50 メッシュ</strong> ネット (目合い約 0.24 × 0.78 mm、<em>ε</em> ≈ 0.34、タバココナジラミ・オンシツコナジラミ対策、代表値 <em>ζ</em><sub>s</sub> = 3.0) を <em>C</em><sub>d,0</sub> = 0.65 (<em>C</em><sub>d,0</sub><sup>2</sup> = 0.4225) の天窓に装着した例で比較します。<strong>平張り</strong> (<em>β</em> = 1.0) では <em>C</em><sub>d,eff</sub> = 0.65 / (1 + 0.4225 × 3.0)<sup>0.5</sup> = <strong>0.432</strong> となり、換気量は <strong>−33.6 %</strong> 減少します。一方、同じネットを <strong><em>β</em> = 2.0 のプリーツ加工</strong> にすると <em>ζ</em><sub>s</sub> / <em>β</em><sup>2</sup> = 0.75 に下がり、<em>C</em><sub>d,eff</sub> = <strong>0.566</strong> まで回復 — 換気損失は −33.6 % からわずか <strong>−12.9 %</strong> へ圧縮されます。さらに 12 ヶ月間の砂塵・花粉・バイオフィルム付着により <em>ζ</em><sub>s</sub> は 20〜35 % 追加上昇するため、年 1 回の低圧水洗浄と、有効煙突高さ <em>H</em><sub>eff</sub> を確保する高軒高設計 (軒高 6.0〜7.0 m) が不可欠です。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>ネット規格 / メッシュ</th>
+      <th>代表目合い (mm)</th>
+      <th>主な遮断対象害虫</th>
+      <th>開口率 <em>ε</em></th>
+      <th><em>ζ</em><sub>s</sub> (清浄時)</th>
+      <th>平張り <em>β</em>=1.0 <em>C</em><sub>d,eff</sub> (Δ<em>Q</em>)</th>
+      <th>プリーツ <em>β</em>=2.0 <em>C</em><sub>d,eff</sub> (Δ<em>Q</em>)</th>
+      <th>夏季 Δ<em>T</em> 上昇目安 (平張 / プリーツ)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ネットなし</td>
+      <td>開放</td>
+      <td>なし</td>
+      <td>1.00</td>
+      <td>0.0</td>
+      <td>0.650 (0.0 %)</td>
+      <td>0.650 (0.0 %)</td>
+      <td>基準 / 基準</td>
+    </tr>
+    <tr>
+      <td>32–40 メッシュ (対アブラムシ)</td>
+      <td>0.40 × 0.80</td>
+      <td><em>T. absoluta</em>、アブラムシ</td>
+      <td>0.44–0.50</td>
+      <td>1.5</td>
+      <td>0.509 (−21.7 %)</td>
+      <td>0.605 (−6.9 %)</td>
+      <td>+1.0–1.5 K / +0.3–0.5 K</td>
+    </tr>
+    <tr>
+      <td>50 メッシュ (対コナジラミ)</td>
+      <td>0.24 × 0.78</td>
+      <td><em>T. vaporariorum</em>、<em>B. tabaci</em></td>
+      <td>0.30–0.38</td>
+      <td>3.0</td>
+      <td>0.432 (−33.6 %)</td>
+      <td>0.566 (−12.9 %)</td>
+      <td>+1.8–2.8 K / +0.6–1.0 K</td>
+    </tr>
+    <tr>
+      <td>防アザミウマ (BioNet 級)</td>
+      <td>0.15 × 0.15</td>
+      <td><em>F. occidentalis</em> (成虫)</td>
+      <td>0.20–0.26</td>
+      <td>6.5</td>
+      <td>0.336 (−48.3 %)</td>
+      <td>0.491 (−24.5 %)</td>
+      <td>+3.0–4.5 K / +1.2–1.8 K</td>
+    </tr>
+  </tbody>
+</table>
+<p>改修時に見落とされがちな 3 つの実務点も重要です。第一に、カセット枠とネット自体で年間 PAR 透過率が約 2〜4 % 低下するため、細身のアルミ押出枠を選定します。第二に、<strong>半閉鎖型正圧温室</strong> (+15〜+35 Pa) では空調室と気化冷却・ヒートポンプを経由して外気を導入するため、より少ない天窓面積で高い防虫性を実現できます。第三に、天窓に 50 メッシュを張っても午後の出荷時に選果場のシャッターが開けっ放しでは投資が台無しになります。必ず二重扉の前室 (エアロック) を併設してください。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 法規制 (PflSchG) と 1.0 ha フェンロー型温室の ROI 比較</h2>
+        <p>ドイツの <strong>園芸マイスター試験令 (GartMstrV §§ 3–4)</strong> および <strong>植物保護法 (PflSchG §§ 3, 9, 11)</strong> の下では、化学農薬散布は有効な専門資格 (<em>Sachkundenachweis</em>、3 年ごとの 4 時間更新研修が義務) の保有者に限定され、登録適用・ミツバチ保護区分 (B1–B4)・収穫前日数・電子散布履歴の最低 3 年保管が求められます。万が一スポット的な化学散布が必要な場合も、事前に IOBC 影響評価データベース (クラス 1〜4) で <em>E. formosa</em>・<em>M. pygmaeus</em>・<em>B. terrestris</em> への残効を確認し、選択性薬剤を選んだ上で必要に応じて夜間にマルハナバチの巣箱を閉鎖します。</p>
+<p>年収量約 58 kg/m<sup>2</sup> の <strong>1.0 ha (10,000 m<sup>2</sup>) ハイワイヤー・トマト温室</strong> において、従来の事後化学散布中心プログラムと、予防的生物 IPM ＋ バンカープラント 200 鉢/ha ＋ プリーツ 50 メッシュ防虫ネット (初期投資 38,000 EUR/ha、7 年定額償却) の年間総コストを比較したのが下表です。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>年間コスト / リスク項目 (1.0 ha トマト)</th>
+      <th>事後・化学散布中心</th>
+      <th>予防的 IPM + 50 メッシュ</th>
+      <th>工学・経営上の備考</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>天敵製剤 &amp; 代替餌 (給餌)</td>
+      <td>4,500 EUR (0.45 EUR/m<sup>2</sup>)</td>
+      <td>16,500 EUR (1.65 EUR/m<sup>2</sup>)</td>
+      <td><em>M. pygmaeus</em>、<em>E. formosa</em>、<em>P. persimilis</em>、<em>Ephestia/Artemia</em></td>
+    </tr>
+    <tr>
+      <td>バンカープラント (200 鉢/ha、更新)</td>
+      <td>0 EUR</td>
+      <td>2,200 EUR (0.22 EUR/m<sup>2</sup>)</td>
+      <td>シコクビエ/オオムギ + <em>R. padi</em> / <em>A. colemani</em></td>
+    </tr>
+    <tr>
+      <td>化学農薬・選択性薬剤</td>
+      <td>14,000 EUR (1.40 EUR/m<sup>2</sup>)</td>
+      <td>2,800 EUR (0.28 EUR/m<sup>2</sup>)</td>
+      <td>局所スポット散布のみ (IOBC クラス 1–2)</td>
+    </tr>
+    <tr>
+      <td>散布・モニタリング・防護具労務 (28 EUR/h)</td>
+      <td>12,600 EUR (450 h/年)</td>
+      <td>9,800 EUR (350 h/年)</td>
+      <td>夕方の重装備散布を放飼・観察へ置換</td>
+    </tr>
+    <tr>
+      <td>マルハナバチ追加補充費</td>
+      <td>4,200 EUR</td>
+      <td>0 EUR (基本巣箱維持)</td>
+      <td>巣箱閉鎖ストレス・薬害ロスを回避</td>
+    </tr>
+    <tr>
+      <td>プリーツ 50 メッシュ減価償却 (7 年)</td>
+      <td>0 EUR</td>
+      <td>5,430 EUR (0.54 EUR/m<sup>2</sup>)</td>
+      <td>38,000 EUR/ha ÷ 7 年</td>
+    </tr>
+    <tr>
+      <td>ネット洗浄・保守費</td>
+      <td>0 EUR</td>
+      <td>600 EUR</td>
+      <td>年 1 回の低圧水洗浄による目詰まり防止</td>
+    </tr>
+    <tr>
+      <td>期待収量・品質・出荷停止ロス*</td>
+      <td>18,500 EUR</td>
+      <td>4,200 EUR</td>
+      <td>薬害、抵抗性多発、残留基準超過による返品</td>
+    </tr>
+    <tr>
+      <td><strong>年間総植物保護コスト合計</strong></td>
+      <td><strong>53,800 EUR (5.38 EUR/m<sup>2</sup>)</strong></td>
+      <td><strong>41,530 EUR (4.15 EUR/m<sup>2</sup>)</strong></td>
+      <td><strong>純節減効果: 約 12,270 EUR/ha·年 (1.23 EUR/m<sup>2</sup>·年)</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p style="font-size: 0.88rem; color: #94a3b8;">*リスク調整済み参考ベンチマーク：580 t/ha・単価 1.45 EUR/kg の場合、わずか 2 % の減収または 12 t ロット 1 回の返品だけで約 16,800 EUR の損失となり、天敵直接費を上回ります。EU 生産者組織 (EO) の運営プログラム等で 50 % 補助対象となる場合、回収期間はさらに短縮されます。</p>
+<p>年間約 <strong>12,270 EUR/ha</strong> の純節減効果により、38,000 EUR/ha のプリーツ 50 メッシュ投資は補助なしでも約 <strong>3.1 年</strong> (50 % 補助適用時は約 1.6 年) で回収可能です。これに量販店との契約維持価値、REI ゼロによる収穫の柔軟性、作業者の安全向上を含めると、経営的優位性は圧倒的です。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">7. 週次モニタリング &amp; 環境制御連動コミッショニング手順</h2>
+        <p>生物物理の数式を現場のルーチンへ落とし込むため、環境制御コンピュータとスカウティング端末を次の 5 つのチェックポイントで接続します。</p>
+<ol>
+  <li><strong>定植前の育苗ブロック検査 (第 −2〜0 週):</strong> 搬入苗を 10〜20 倍ルーペで検査し、コナジラミ卵・アザミウマ幼虫・ハダニを確認します。<em>M. pygmaeus</em> を早期接種し、黄・青色粘着板を 200〜250 m<sup>2</sup> あたり 1 枚 (出入口・妻面付近は倍増) 設置して週次計数します。</li>
+  <li><strong>GDD と 24 時間平均温度の確認:</strong> 棟上部ではなく群落内の通風センサーと赤外線放射温度計の葉温から累積 GDD を算出します。晩冬期に 24 時間平均が 18.5 °C 未満なら <em>E. formosa</em> を増量または <em>E. eremicus</em> を併用し、日中に 20 °C 以上が 4–6 時間確保されているか検証します。</li>
+  <li><strong>ホットスポット VPD と孵化検査 (5〜9 月):</strong> 午後に VPD<sub>air</sub> &gt; 1.30 kPa となった日は高圧細霧の稼働時間と日射あたり蒸散量を確認し、南側妻面で <em>P. persimilis</em> 卵の萎縮がないか点検します。試算には当サイトの <a href="/tools/greenhouse-biological-pest-control-ipm-calculator.html" style="color:#38bdf8;">生物的 IPM 計算機</a> および <a href="/tools/greenhouse-natural-ventilation-buoyancy-airflow-calculator.html" style="color:#38bdf8;">自然換気・浮力気流計算機</a> をご活用ください。</li>
+  <li><strong>バンカープラント衛生監査 (隔週):</strong> 最低 10 % の鉢でドリッパー水分、代替寄主の活力、マミー脱出孔の形状を点検し、5〜6 週経過または二次寄生確認前に段階更新します。</li>
+  <li><strong>防虫ネット差圧・破損点検 (四半期ごと):</strong> プリーツ縫製部の裂け、鳥害、マジックテープ剥がれを確認します (ラック付近のわずか 5 cm の隙間から数千頭の有翅アブラムシが侵入します)。天窓 100 % 開放時の Δ<em>T</em> (<em>T</em><sub>in</sub> − <em>T</em><sub>out</sub>) が清浄基準値より +0.8〜+1.0 K 以上上昇していれば、洗浄を実施します。</li>
+</ol>
+<p>有効積算温度、VPD 湿り空気線図、バンカープラント常備軍、そしてプリーツ防虫ネット空力設計を単一の結合制御ループとして統合することで、生物的 IPM は不確実な経験則から再現性の高い次世代スマート温室の標準工学へと進化します。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: なぜチリカブリダニ (Phytoseiulus persimilis) は大量放飼しても真夏の乾燥期に失敗しやすいのですか？</strong><br>チリカブリダニの卵は卵殻が薄くワックス層が少ないため、局所 VPD が約 1.2〜1.5 kPa を超える (目安として 28〜30 °C 以上・相対湿度 60 % 未満) と急速に乾燥して孵化率が低下します。逆にナミハダニは乾燥下で吸汁・増殖が加速するため、高圧細霧冷房、遮光、および耐乾性のミヤコカブリダニ (Neoseiulus californicus) の併用が不可欠です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 50 メッシュの防虫ネットをフェンロー型温室に張ると自然換気量はどの程度減り、どう補償できますか？</strong><br>標準的な天窓 (Cd,0 = 0.65、圧力損失係数約 3.0) に清浄な 50 メッシュネットを平張りすると、浮力換気量は約 30〜35 % 減少します。同じネットを面積比 2:1 のプリーツ (アコーディオン) カセットに加工すると通過風速が半減し、慣性損失係数が 4 分の 1 になるため、換気損失を約 13 % まで抑制できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: バンカープラント上のムギクビレアブラムシがトマトやキュウリ、パプリカに飛び移って加害しませんか？</strong><br>加害しません。標準的なバンカー法で用いるムギクビレアブラムシ (Rhopalosiphum padi) はシコクビエやオオムギなど単子葉のイネ科植物に厳密に宿主特異的であるため、双子葉の果菜類には定着できず、安全なままコレマンアブラバチの常備軍を維持できます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Bailey, B. J., Montero, J. I., Pérez Parra, J., Robertson, A. P., Baeza, E., & Kamaruddin, R. (2003). Airflow resistance of greenhouse ventilators with and without insect screens. <em>Biosystems Engineering</em>, 86(2), 217–224.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Castellano, S., Scarascia Mugnozza, G., Russo, G., Briassoulis, D., Mistriotis, A., Hemming, S., & Waaijenberg, D. (2008). Plastic nets in agriculture: A general review of types and applications. <em>Applied Engineering in Agriculture</em>, 24(6), 799–808.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Kittas, C., Boulard, T., Bartzanas, T., Katsoulas, N., & Mermier, M. (2002). Influence of an insect screen on greenhouse ventilation. <em>Transactions of the ASAE</em>, 45(4), 1083–1090.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">van Lenteren, J. C., & Woets, J. (1988). Biological and integrated pest control in greenhouses. <em>Annual Review of Entomology</em>, 33, 239–269.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Shipp, J. L., & van Houten, Y. M. (1997). Influence of temperature and vapor pressure deficit on the survival of predatory mites (<em>Phytoseiulus persimilis</em> and <em>Amblyseius cucumeris</em>). <em>Environmental Entomology</em>.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Frank, S. D. (2010). Biological control of arthropod pests using banker plant systems: Past and future. <em>Biological Control</em>, 52(1), 8–16.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">ドイツ植物保護法 (PflSchG §§ 3, 9, 11)・EU 指令 2009/128/EC 附属書 III・園芸マイスター試験令 (GartMstrV §§ 3–4).</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">気温・相対湿度・葉温オフセットを調整し、群落の飽差 (kPa) と蒸散ストレスをリアルタイムに検証できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-01-vpd-masterclass-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 01: 施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス →</a>
+    <a href="/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 72: 半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar →</a>
+    <a href="/articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 20: 非接触赤外線葉温計測と葉面エネルギー収支 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
