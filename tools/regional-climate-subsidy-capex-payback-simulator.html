@@ -38,86 +38,111 @@
 
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Global Greenhouse Climate & Subsidy ROI Payback Simulator (8,760h ERA5)",
+      "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
+      "description": "Client-side thermodynamic and capital-budgeting solver coupling 8,760-hour ERA5 meteorology across 13 horticultural clusters with verified agricultural energy grants across 20 countries.",
+      "applicationCategory": "EngineeringApplication, FinanceApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang"
+      },
+      "dateModified": "2026-12-16",
+      "isAccessibleForFree": true,
+      "license": "https://opensource.org/licenses/MIT",
+      "codeRepository": "https://github.com/vmffkxhs2362-svg/opencea-biophysics"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Global Horticultural Cluster 8,760-Hour ERA5 Climate & Agricultural Subsidy Payback Matrix (113,880 Hourly Records)",
+      "description": "Hourly-integrated 2025 ERA5 meteorological benchmark dataset across 13 commercial greenhouse clusters (113,880 hourly observations) paired with 260 verified agricultural energy and heat-pump grants across 20 countries.",
+      "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
+      "version": "1.0",
+      "dateModified": "2026-12-16",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "temporalCoverage": "2025-01-01/2025-12-31",
+      "creator": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com/"
+      },
+      "distribution": [
         {
-          "@type": "WebApplication",
-          "name": "Global Greenhouse Climate & Subsidy ROI Payback Simulator (8,760h ERA5)",
-          "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
-          "description": "Client-side thermodynamic and capital-budgeting solver coupling 8,760-hour ERA5 meteorology across 13 horticultural clusters with verified agricultural energy grants across 20 countries.",
-          "applicationCategory": "EngineeringApplication, FinanceApplication",
-          "operatingSystem": "All",
-          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-          "author": { "@type": "Person", "name": "Inwoo Hwang" },
-          "dateModified": "2026-12-14"
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://inwoovation.com/data/cluster_climate_subsidy_matrix.json"
         },
         {
-          "@type": "Dataset",
-          "name": "Global Horticultural Cluster 8,760-Hour ERA5 Climate & Agricultural Subsidy Payback Matrix (113,880 Hourly Records)",
-          "description": "Hourly-integrated 2025 ERA5 meteorological benchmark dataset across 13 commercial greenhouse clusters (113,880 hourly observations) paired with 260 verified agricultural energy and heat-pump grants across 20 countries.",
-          "url": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html",
-          "version": "1.0",
-          "dateModified": "2026-12-14",
-          "isAccessibleForFree": true,
-          "license": "https://creativecommons.org/licenses/by/4.0/",
-          "temporalCoverage": "2025-01-01/2025-12-31",
-          "creator": {
-            "@type": "Organization",
-            "name": "Inwoovation Lab",
-            "url": "https://inwoovation.com/"
-          },
-          "distribution": [
-            {
-              "@type": "DataDownload",
-              "encodingFormat": "application/json",
-              "contentUrl": "https://inwoovation.com/data/cluster_climate_subsidy_matrix.json"
-            },
-            {
-              "@type": "DataDownload",
-              "encodingFormat": "application/json",
-              "contentUrl": "https://inwoovation.com/data/global_agri_subsidies.json"
-            }
-          ]
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://inwoovation.com/data/global_agri_subsidies.json"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Inwoovation Lab", "item": "https://inwoovation.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Enterprise Engineering Tools", "item": "https://inwoovation.com/tools/" },
-            { "@type": "ListItem", "position": 3, "name": "🌍 Climate × Subsidy ROI Simulator", "item": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html" }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Enterprise Engineering Tools",
+          "item": "https://inwoovation.com/tools/"
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "How are regional heating degree-hours and latent dehumidification loads calculated in this simulator?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Each cluster integrates 8,760 hourly ERA5 meteorological observations against a screened 19.5 °C Venlo setpoint, while counting cold-humid hours (outdoor RH ≥ 78% and T < 18 °C) where conventional ridge-vent purging wastes 2,450 kJ/kg of latent transpiration enthalpy."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do agricultural energy grants alter the discounted payback period of greenhouse heat pumps?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Direct non-repayable capital grants (typically 35% to 70% under EU, DACH, UK, North American, and East Asian decarbonization programs) reduce upfront equity outflow at Year 0 without reducing annual fuel and CO2-tax savings, compressing discounted payback from 5.5–7.5 years down to 2.1–3.6 years."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why does lower hydronic buffer supply temperature improve heat-pump seasonal COP?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "By Carnot-Lorentz thermodynamics, reducing condenser sink temperature from 60 °C rail pipes to 38–45 °C low-temperature finned air-treatment coils shrinks compressor temperature lift, raising real seasonal COP from ~3.3 to 4.5–5.3 and lowering electricity cost per MWh recovered."
-              }
-            }
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "🌍 Climate × Subsidy ROI Simulator",
+          "item": "https://inwoovation.com/tools/regional-climate-subsidy-capex-payback-simulator.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How are regional heating degree-hours and latent dehumidification loads calculated in this simulator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each cluster integrates 8,760 hourly ERA5 meteorological observations against a screened 19.5 °C Venlo setpoint, while counting cold-humid hours (outdoor RH ≥ 78% and T < 18 °C) where conventional ridge-vent purging wastes 2,450 kJ/kg of latent transpiration enthalpy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do agricultural energy grants alter the discounted payback period of greenhouse heat pumps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Direct non-repayable capital grants (typically 35% to 70% under EU, DACH, UK, North American, and East Asian decarbonization programs) reduce upfront equity outflow at Year 0 without reducing annual fuel and CO2-tax savings, compressing discounted payback from 5.5–7.5 years down to 2.1–3.6 years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does lower hydronic buffer supply temperature improve heat-pump seasonal COP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By Carnot-Lorentz thermodynamics, reducing condenser sink temperature from 60 °C rail pipes to 38–45 °C low-temperature finned air-treatment coils shrinks compressor temperature lift, raising real seasonal COP from ~3.3 to 4.5–5.3 and lowering electricity cost per MWh recovered."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <style>

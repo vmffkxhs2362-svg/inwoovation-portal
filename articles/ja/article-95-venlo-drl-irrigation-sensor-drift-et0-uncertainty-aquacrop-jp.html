@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー温室のロバストDRL灌水制御 | Inwoovation</title>
+  <meta name="description" content="センサードリフトと ET0 誤差下でのフェンロー温室 AI 灌水制御。WUR 2026年12月研究 HS-LSTM-PPO + AquaCrop により収量 184.82 t/ha を維持し 14.95% 節水 (67.79 L/m2)。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー温室のロバストDRL灌水制御 | Inwoovation">
+  <meta property="og:description" content="センサードリフトと ET0 誤差下でのフェンロー温室 AI 灌水制御。WUR 2026年12月研究 HS-LSTM-PPO + AquaCrop により収量 184.82 t/ha を維持し 14.95% 節水 (67.79 L/m2)。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー温室のロバストDRL灌水制御 | Inwoovation",
+      "description": "センサードリフトと ET0 誤差下でのフェンロー温室 AI 灌水制御。WUR 2026年12月研究 HS-LSTM-PPO + AquaCrop により収量 184.82 t/ha を維持し 14.95% 節水 (67.79 L/m2)。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 95: ロバストDRL灌水",
+          "item": "https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "WUR 2026年12月 の HS-LSTM-PPO 研究 では どの 程度 の 節水 が 確認 されましたか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "シナリオ 1 では シーズン 平均 灌水量 が 453.58 mm から 385.79 mm へ 減少し、収量 184.82 t/ha を 維持 した まま 67.79 L/m² (14.95%) の 節水 を 達成 しました。 シナリオ 2 では 62.13 mm (15.81%) の 節水 です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "なぜ センサー ドリフト 下 で LSTM が ルールベース 制御 より 優れて いる のですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ノイズ や ドリフト 下 の 灌水 制御 は POMDP です。 履歴スタック 付き LSTM は 複数日 の 気象・灌水量・センサー 履歴 を 統合 する ため、単発 の 異常値 と 真 の 蒸散 消費 を 識別 できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 灌水 制御 を 導入 すれば 排液 (Drain) は 不要 に なりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。 Na⁺ や Cl⁻ の 蓄積イオン 排出 と ドリッパー ばらつき 補償 の ため、最低限 の 排液率 は 必須 です。 AI が 削減 する のは 測定 不確実性 に よる 過剰 な 安全 マージン です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EC や 温度 の 交差感度 が 低い 培地 センサー は どれですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1 GHz 帯 の TDR センサー は 70 MHz 帯 の FD センサー に 比べ、高 EC 領域 (> 4.5 mS/cm) で の 誘電 干渉 が 大幅 に 小さい です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ドイツ の Rentenbank 制度 で センサー や ソフトウェア も 対象 に なりますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。 環境・資源保護 枠 の 灌水 技術 融資 では、設備 本体 に 加え デジタル化・知能化 向け の 計測技術 および ソフトウェア も 対象 と 明記 されて います。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">Vol. 95 · 精密灌水・強化学習制御</span>
+    <h1>センサードリフトと ET₀ 不確実性下のロバスト AI 灌水制御：HS-LSTM-PPO と AquaCrop の連成設計</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 95 Editions:</span>
+  <a href="/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 17, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. 商用フェンロー温室が設計上「過剰灌水」になる構造的理由</h2>
+        <p>オランダ や ドイツ・ニュルンベルク の Knoblauchsland 地域、あるいは 大規模 施設園芸 における 商用 Venlo (フェンロー) 連棟温室 では、夏季 の 高蒸散期 に 25% 〜 40% の 排液率 (Drain Fraction) を 維持する のが 一般的 です。 もちろん、ロックウール や ヤシガラ (Coir) スラブ内 に 蓄積する ナトリウム (Na⁺) や 塩化物イオン (Cl⁻) などの 1価 蓄積イオン を 洗い流し、ドリッパー間 の 吐出量 ばらつき を 補償する ために、一定 の リーチング率 は 物理的 に 不可欠 です。</p>
+            <p>しかし 実際 の 過剰灌水量 の かなりの 割合 は、塩類集積 対策 ではなく 状態推定 の 不確実性 に 対する 暗黙 の <em>安全マージン (Insurance Buffer)</em> に 起因 して います。 長期 の トマト 栽培サイクル (40 〜 45 週間) の 間 に、誘電式 培地センサー は 徐々に ドリフト し、基準蒸発散量 (ET₀) の 予測値 は 実際の 群落 微気象 から 乖離 し、圧力補正型 (PC-CNL) ドリッパー や 電磁弁 にも 油圧的 な 実行誤差 (Jitter) が 発生 します。</p>
+            <p>従来 の ルールベース 環境制御装置 は、積算日射量 (通常 100 〜 150 J/cm² ごと に 1回 灌水) または 体積含水率 (VWC) の 固定 閾値 と 重量ガター (Weigh Gutter) に 基づき 灌水 を 開始 します。 これら の 方式 は ノイズ や バイアス を 含む 測定値 を「真値」として 扱います。 もし 静電容量式 (FD) センサー が −3% 〜 −5% VWC だけ 低め に ドリフト すれば、制御器 は 常に 早すぎる 灌水 パルス を 出し、排液 増大・UV-C 殺菌 電力 の 増加・肥料 損失 を 招きます。 逆 に +4% VWC 高め に ドリフト すれば、気孔 コンダクタンス 低下 や 尻腐れ果 (BER) に よる 甚大な 減収 リスク が 生じます。 この 非対称 な 経済リスク の ため、栽培管理者 は 合理的に 安全率 を 高く 設定 せざる を 得ません。</p>
+            <p>2026年 12月 に Wageningen University &amp; Research (WUR) の Y. Xu ら が <em>Smart Agricultural Technology</em> (Vol. 15) に 発表 した 最新 研究 は、物理 ベース の 作物・土壌・水 モデル <strong>AquaCrop</strong> と 外乱 適応型 深層強化学習 <strong>History-Stacked LSTM-PPO (HS-LSTM-PPO)</strong> を 連成 させる こと で、この 課題 を 解決 しました。 シーズン 平均 灌水量 を 453.58 mm から 385.79 mm へ 削減 し、トマト 収量 184.82 t/ha を 維持 した まま <strong>67.79 L/m² (14.95%) の 節水</strong> を 実証 して います。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. センサー外乱の物理モデル：誘電ドリフト・EC 交差感度・ET₀ 誤差</h2>
+        <p>耐故障性 (Fault-Tolerant) 灌水制御 を 設計 する ため に は、真 の 根圏 含水率 θ<sub>true</sub>(t) と 制御盤 に 届く 生 の 測定値 θ<sub>meas</sub>(t) を 結ぶ 観測モデル を 明示 する 必要 が あります。</p>
+            <div class="formula-box">
+            θ<sub>meas</sub>(t) = θ<sub>true</sub>(t) + b<sub>0</sub> + β<sub>drift</sub>·t + α<sub>T</sub>·(T<sub>sub</sub>(t) − T<sub>ref</sub>) + α<sub>EC</sub>·(EC<sub>p</sub>(t) − EC<sub>ref</sub>) + ε<sub>θ</sub>(t)<br>
+            ET<sub>0,est</sub>(t) = (1 + δ<sub>rel</sub>)·ET<sub>0,true</sub>(t) + ε<sub>ET</sub>(t)<br>
+            I<sub>actual</sub>(t) = clip(I<sub>cmd</sub>(t)·(1 + η<sub>hyd</sub>(t)) + ζ<sub>valve</sub>, 0, I<sub>max</sub>)
+            </div>
+            <p>ここ で <strong>b<sub>0</sub></strong> は 設置時 の オフセット (スラブ 挿入時 の 微小 空気層)、<strong>β<sub>drift</sub></strong> は 根マット や バイオフィルム に よる 緩慢 な ドリフト、<strong>α<sub>T</sub></strong> と <strong>α<sub>EC</sub></strong> は 培地温度 と 間隙水 EC へ の 交差感度 です。 70 MHz 帯 の FD センサー は 4.5 mS/cm 以上 の 高 EC 領域 で 誘電損失 の 影響 を 受けやすく、1 GHz 帯 の TDR (時間領域反射法) センサー と 比較 して 見かけ の VWC が 高く ずれやすい 物理特性 を 持ちます。</p>
+            <p>また 基準蒸発散量 ET₀ は FAO-56 Penman-Monteith 式 を 通じて、日射計 の 汚れ、スクリーン 透過率 の 誤差、VPD センサー の 校正 ずれ に よる 分散 σ<sub>ET0</sub>² を 直接 的 に 伝播 させます。</p>
+            <div class="formula-box">
+            ET<sub>0</sub> = [ 0.408·Δ·(R<sub>n</sub> − G) + γ·(900 / (T + 273))·u<sub>2</sub>·(e<sub>s</sub> − e<sub>a</sub>) ] / [ Δ + γ·(1 + 0.34·u<sub>2</sub>) ]<br>
+            σ<sub>ET0</sub><sup>2</sup> ≈ (∂ET<sub>0</sub>/∂R<sub>n</sub>)<sup>2</sup>·σ<sub>Rn</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂VPD)<sup>2</sup>·σ<sub>VPD</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂T)<sup>2</sup>·σ<sub>T</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂u<sub>2</sub>)<sup>2</sup>·σ<sub>u2</sub><sup>2</sup>
+            </div>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>外乱 ソース</th>
+                  <th>Venlo 温室 における 物理 メカニズム</th>
+                  <th>代表的な 現場 誤差</th>
+                  <th>ルールベース 制御 の 失敗 モード</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>設置 オフセット (b₀)</strong></td>
+                  <td>プローブ 周辺 の 微小 空気層 や ロックウール 繊維 密度差</td>
+                  <td>±1.5% 〜 ±4.0% VWC</td>
+                  <td>バルブ 系統 全体 の 慢性的な 過灌水 または 乾燥</td>
+                </tr>
+                <tr>
+                  <td><strong>温度 交差感度 (α<sub>T</sub>)</strong></td>
+                  <td>自由水 の 誘電率 変化 (~−0.36 K⁻¹) と 結合水 の 解放</td>
+                  <td>±0.10% 〜 ±0.25% VWC/°C</td>
+                  <td>偽 の 日中 ドライバック に よる 夕方 の 過剰 灌水</td>
+                </tr>
+                <tr>
+                  <td><strong>間隙水 EC ドリフト (α<sub>EC</sub>)</strong></td>
+                  <td>150 MHz 未満 で の イオン 導電率 に よる 誘電率 過大評価</td>
+                  <td>+1% 〜 +5% VWC (EC &gt; 5 dS/m)</td>
+                  <td>水分 を 過大評価 し 浸透圧 + マトリック ストレス を 隠蔽</td>
+                </tr>
+                <tr>
+                  <td><strong>ET₀ 推定 誤差 (δ<sub>rel</sub>)</strong></td>
+                  <td>日射計 ドーム 汚染、カーテン 透過率 ずれ、VPD 誤差</td>
+                  <td>±8% 〜 ±20% / 日</td>
+                  <td>積算日射 トリガー が 実 蒸散量 から 乖離</td>
+                </tr>
+                <tr>
+                  <td><strong>油圧 実行誤差 (η<sub>hyd</sub>)</strong></td>
+                  <td>管内 圧力損失、2.0 L/h PC-CNL ドリッパー の 部分 閉塞</td>
+                  <td>±3% 〜 ±8% / パルス</td>
+                  <td>複数日 に わたる 開ループ 質量収支 の 累積 ずれ</td>
+                </tr>
+              </tbody>
+            </table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. AquaCrop 水収支モデルとの連成と POMDP 定式化</h2>
+        <p>商用 温室 で AI を 直接 試行錯誤 させる こと は 経済的 に 不可能 です。 そこ で WUR の フレームワーク (Xu et al., 2026) は、FAO 開発 の 物理 作物モデル <strong>AquaCrop</strong> を デジタルツイン と して 強化学習 環境 に 組み込み、観測 と 実行 の インターフェース に のみ ランダム 外乱 を 注入 しました。</p>
+            <div class="formula-box">
+            D<sub>r,t</sub> = D<sub>r,t−1</sub> − I<sub>actual,t</sub> + ET<sub>c,t</sub> + DP<sub>t</sub> &nbsp;&nbsp;(温室 屋根下: P<sub>eff</sub> = 0, RO = 0)<br>
+            ET<sub>c,t</sub> = (K<sub>s,t</sub>·K<sub>cTr,x</sub>·CC<sup>*</sup><sub>t</sub> + K<sub>r,t</sub>·(1 − CC<sup>*</sup><sub>t</sub>)·K<sub>ex</sub>)·ET<sub>0,t</sub><br>
+            B<sub>t</sub> = WP<sup>*</sup> · Σ (T<sub>r,t</sub> / ET<sub>0,t</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; Y = f<sub>HI</sub> · HI<sub>0</sub> · B<sub>final</sub>
+            </div>
+            <p>ここ で <strong>D<sub>r,t</sub></strong> は 根圏 水分不足量 (mm)、<strong>K<sub>s,t</sub> ∈ [0, 1]</strong> は 非線形 水ストレス 係数、<strong>WP<sup>*</sup></strong> は 正規化 水生産性、<strong>DP<sub>t</sub></strong> は 排液 損失 です。 エージェント は 真 の 状態 <strong>(D<sub>r,t</sub>, K<sub>s,t</sub>, B<sub>t</sub>)</strong> を 直接 観測 できず、ノイズ を 含んだ 値 のみ を 受け取る ため、本 問題 は <strong>部分観測 マルコフ 決定過程 (POMDP)</strong> と して 定式化 されます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. HS-LSTM-PPO アーキテクチャと検証ベンチマーク (2026年12月)</h2>
+        <p><strong>HS-LSTM-PPO</strong> は、直近 の 気象・灌水 指令・センサー 値 を 並べた 履歴スタック <strong>H<sub>t</sub></strong> と、長期的な ドリフト や 生育 ステージ を 内部 状態 <strong>h<sub>t</sub></strong> と して 保持 する 再帰型 LSTM 層 を 組み合わせ、クリッピング 付き <strong>Proximal Policy Optimization (PPO)</strong> で 方策 を 安定 学習 します。</p>
+            <div class="formula-box">
+            r<sub>t</sub>(θ) = π<sub>θ</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>) / π<sub>θ_old</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>)<br>
+            L<sup>CLIP</sup>(θ) = E<sub>t</sub>[ min( r<sub>t</sub>(θ)·Â<sub>t</sub>, clip(r<sub>t</sub>(θ), 1 − ε, 1 + ε)·Â<sub>t</sub> ) ]<br>
+            R<sub>t</sub> = w<sub>Y</sub>·ΔY<sub>t</sub> − w<sub>I</sub>·I<sub>actual,t</sub> − w<sub>DP</sub>·DP<sub>t</sub> − w<sub>S</sub>·max(0, 1 − K<sub>s,t</sub>)
+            </div>
+            <p>曇天 と 十分 な 灌水 の 直後 に 突然 センサー 値 が 急落 して も、LSTM は 時系列 的 な 物理 整合性 から それ を「ノイズ」と 判定 できる ため、非線形 カルマン フィルタ (状態 観測器) と 最適 制御器 の 両方 の 役割 を 同時 に 果たします。</p>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>評価 指標</th>
+                  <th>ルールベース AquaCrop 基準</th>
+                  <th>HS-LSTM-PPO (WUR 2026)</th>
+                  <th>検証 された 改善幅</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>シーズン 平均 灌水量 (シナリオ 1)</strong></td>
+                  <td>453.58 mm (453.58 L/m²)</td>
+                  <td><strong>385.79 mm (385.79 L/m²)</strong></td>
+                  <td><strong>−67.79 mm (−14.95%)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>シミュレーション トマト 収量 (シナリオ 1)</strong></td>
+                  <td>基準 収量 と 同等</td>
+                  <td><strong>184.82 t/ha</strong></td>
+                  <td>乾燥 減収 なし で 収量 維持</td>
+                </tr>
+                <tr>
+                  <td><strong>シーズン 節水量 (シナリオ 2)</strong></td>
+                  <td>外乱下 ルール 基準</td>
+                  <td>外乱 適応型 DRL 方策</td>
+                  <td><strong>−62.13 mm (−15.81%)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>水ストレス 安定性 (K<sub>s</sub>)</strong></td>
+                  <td>正 ドリフト 時 に 脆弱</td>
+                  <td><strong>安定 した 低ストレス 維持</strong></td>
+                  <td>センサー・ET₀ 誤差 下 で 堅牢</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>この <strong>67.79 L/m²</strong> の 節水 効果 を 商用 <strong>10 ha (100,000 m²)</strong> の Venlo トマト 温室 に 換算 する と、1 シーズン あたり <strong>6,779 m³</strong> (シナリオ 2 では 6,213 m³) の 水量 削減 と なります。 RO 処理水・ポンプ 電力・UV-C 殺菌 を 含めた 単価 を €1.20 〜 €2.80/m³ と する と、年間 約 <strong>€7,500 〜 €19,000</strong> の 直接 コスト 削減 に 相当 し、雨水 貯留槽 の 必要 容量 圧縮 にも 寄与 します。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 商用導入の安全シールド設計とドイツ Rentenbank 支援制度</h2>
+        <p>実務 の 温室 で ブラックボックス AI に 直接 バルブ 権限 を 渡す べき では ありません。 Priva・Hoogendoorn・Ridder など の 既存 環境制御盤 と 並列 に、決定論的 な <strong>PLC 安全シールド (Safety Shield)</strong> を 備えた 監視 制御 と して 段階 導入 します。</p>
+            <ol>
+              <li><strong>シャドー 運用 (4 〜 8 週間):</strong> 既存 の 積算日射 ルール と 並行 して 読み取り 専用 で 稼働 させ、FD/TDR 値・重量ガター・排液 メーター の 残差 から 早期 に ドリフト を 検出 します。</li>
+              <li><strong>ハード 安全 クランプ:</strong> Na⁺ 濃度 上昇時 (≥ 6.0 〜 8.0 mmol/L) の 最低 排液率 確保、夜間 最大 ドライバック 上限 (8% 〜 12% VWC)、日没前 の 灌水 停止 ルール、通信断 時 の 自動 フォールバック を PLC 側 で 強制 します。</li>
+              <li><strong>ハイブリッド 校正:</strong> 複数 の 低コスト FD センサー と、区画 ごと の 1 基 の 高精度 TDR または 重量ガター、さらに 月次 の 重量 測定 チェック を 組み合わせ、45 週間 サイクル 全体 の バイアス を 抑え込みます。</li>
+              <li><strong>ドイツ 補助金・融資 (Rentenbank):</strong> ドイツ の 園芸 経営体 向け に、<strong>Landwirtschaftliche Rentenbank</strong> の <em>Förderkredite Land- und Forstwirtschaft – Umwelt- und Ressourcenschutz</em> は、点滴・リニア・ピボット 灌水 設備 に 加え、<strong>灌水 システム の 知能化・デジタル化 を 高める 計測技術 (Messtechnik) および ソフトウェア</strong> も 明示的 に 支援 対象 と して います。</li>
+            </ol>
+            <p>関連 ツール と して <a href="/tools/rockwool-substrate-tdr-moisture-drain-optimizer.html">養液 EC/pH 計算機</a>、<a href="/tools/evapotranspiration-penman-monteith-calculator.html">VPD・蒸散量 計算機</a>、および 260 制度 を 網羅 する <a href="/grants/">Global Agri-Subsidy Navigator</a> も ご活用 ください。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: WUR 2026年12月 の HS-LSTM-PPO 研究 では どの 程度 の 節水 が 確認 されましたか？</strong><br>シナリオ 1 では シーズン 平均 灌水量 が 453.58 mm から 385.79 mm へ 減少し、収量 184.82 t/ha を 維持 した まま 67.79 L/m² (14.95%) の 節水 を 達成 しました。 シナリオ 2 では 62.13 mm (15.81%) の 節水 です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: なぜ センサー ドリフト 下 で LSTM が ルールベース 制御 より 優れて いる のですか？</strong><br>ノイズ や ドリフト 下 の 灌水 制御 は POMDP です。 履歴スタック 付き LSTM は 複数日 の 気象・灌水量・センサー 履歴 を 統合 する ため、単発 の 異常値 と 真 の 蒸散 消費 を 識別 できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: AI 灌水 制御 を 導入 すれば 排液 (Drain) は 不要 に なりますか？</strong><br>いいえ。 Na⁺ や Cl⁻ の 蓄積イオン 排出 と ドリッパー ばらつき 補償 の ため、最低限 の 排液率 は 必須 です。 AI が 削減 する のは 測定 不確実性 に よる 過剰 な 安全 マージン です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: EC や 温度 の 交差感度 が 低い 培地 センサー は どれですか？</strong><br>1 GHz 帯 の TDR センサー は 70 MHz 帯 の FD センサー に 比べ、高 EC 領域 (> 4.5 mS/cm) で の 誘電 干渉 が 大幅 に 小さい です。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q5: ドイツ の Rentenbank 制度 で センサー や ソフトウェア も 対象 に なりますか？</strong><br>はい。 環境・資源保護 枠 の 灌水 技術 融資 では、設備 本体 に 加え デジタル化・知能化 向け の 計測技術 および ソフトウェア も 対象 と 明記 されて います。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Xu, Y. et al. (2026). Greenhouse irrigation scheduling under sensing disturbances via deep reinforcement learning and AquaCrop. <em>Smart Agricultural Technology</em>, Vol. 15, December 2026 (Wageningen University &amp; Research).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Allen, R. G., Pereira, L. S., Raes, D., &amp; Smith, M. (1998). <em>FAO Irrigation and Drainage Paper 56</em>, Rome.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steduto, P., Hsiao, T. C., Raes, D., &amp; Fereres, E. (2009). AquaCrop—The FAO crop model to simulate yield response to water. <em>Agronomy Journal</em>, 101(3), 426–437.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Schulman, J. et al. (2017). Proximal Policy Optimization Algorithms. <em>arXiv:1707.06347</em>.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Landwirtschaftliche Rentenbank (2026). <em>Förderkredite Land- und Forstwirtschaft – Umwelt- und Ressourcenschutz</em>.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🧪 リアルタイム養液栽培 A/B 原液タンク & EC 希釈シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">原水EC・目標EC・希釈倍率から、A/B原液タンク注入量と必要肥料塩類質量をリアルタイムに計算します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/fertigation-ec-widget.html" width="380" height="460" loading="lazy" title="🧪 リアルタイム養液栽培 A/B 原液タンク & EC 希釈シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-06-hydroponic-nutrient-formulation-ab-stock-tank-ec-ph-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 06: 閉鎖型養液栽培におけるモル化学量論・Sonneveld/Steiner →</a>
+    <a href="/articles/ja/article-73-closed-loop-nutrient-recirculation-davies-ion-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 73: 閉鎖型養液循環とデービス活量・Na+/Cl-蓄積動力学 →</a>
+    <a href="/articles/ja/article-18-recirculating-nutrient-sterilization-uvc-ozone-uf-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 18: 閉鎖型循環養液栽培の無放流排液殺菌工学（WHG / DüV）— UV-C 254 →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Calcium Transport & Blossom-End Rot Prevention Guide →</a>
+    <a href="/crops/greenhouse-cut-flower-rose-microclimate-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌹 Cut-Flower Rose Substrate EC & Recirculation Steering Guide →</a>
+    <a href="/tools/hydroponic-nutrient-solution-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🧪 A/B Tank Hydroponic Nutrient & Ion Balance Calculator →</a>
+    <a href="/tools/soil-matrix-water-potential-matric-suction-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌱 Van Genuchten Substrate Water Potential & Dryback Calculator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

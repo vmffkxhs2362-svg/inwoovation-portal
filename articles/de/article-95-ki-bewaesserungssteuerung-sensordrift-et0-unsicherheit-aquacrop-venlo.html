@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Robuste KI-Bewässerung im Venlo-Gewächshaus | Inwoovation</title>
+  <meta name="description" content="KI-Bewässerungssteuerung bei Sensordrift und ET0-Unsicherheit: HS-LSTM-PPO + AquaCrop (WUR 2026) spart 14,95 % Wasser (67,79 l/m²) bei 184,82 t/ha Ertrag.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Robuste KI-Bewässerung im Venlo-Gewächshaus | Inwoovation">
+  <meta property="og:description" content="KI-Bewässerungssteuerung bei Sensordrift und ET0-Unsicherheit: HS-LSTM-PPO + AquaCrop (WUR 2026) spart 14,95 % Wasser (67,79 l/m²) bei 184,82 t/ha Ertrag.">
+  <meta property="og:url" content="https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Robuste KI-Bewässerung im Venlo-Gewächshaus | Inwoovation",
+      "description": "KI-Bewässerungssteuerung bei Sensordrift und ET0-Unsicherheit: HS-LSTM-PPO + AquaCrop (WUR 2026) spart 14,95 % Wasser (67,79 l/m²) bei 184,82 t/ha Ertrag.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bd. 95: Robuste KI-Bewässerung",
+          "item": "https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Wie viel Wasser spart HS-LSTM-PPO laut der WUR-Studie vom Dezember 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im ersten Szenario sank die mittlere saisonale Bewässerungshöhe unter Sensor- und ET₀-Störungen von 453,58 mm auf 385,79 mm — eine Einsparung von 67,79 l/m² bzw. 14,95 % bei vergleichbarem Tomatenertrag von 184,82 t/ha. Im zweiten Verifikationsszenario wurden 62,13 mm (15,81 %) eingespart."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Warum ist ein LSTM bei Sensordrift einem klassischen Schwellenwertregler überlegen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bei verrauschten Sensoren liegt ein teilweise beobachtbarer Entscheidungsprozess (POMDP) vor. Ein einfacher Regler reagiert sofort auf jeden Ausreißer, während ein History-Stacked LSTM den mehrtägigen Verlauf von Wetter, Wassergaben und Messwerten auswertet und Drift von echtem Wasserbedarf unterscheidet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Macht KI-Bewässerung den Drainanteil im geschlossenen Venlo-Gewächshaus überflüssig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein. Ein gezielter Mindest-Drain bleibt erforderlich, um Na⁺/Cl⁻-Ballastionen auszuspülen und Tropferstreuungen auszugleichen. KI reduziert ausschließlich die unnötige Sicherheits-Überbewässerung durch Messunsicherheit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welche Substratsensoren sind am wenigsten EC-anfällig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hochfrequente TDR-Sonden (~1 GHz) zeigen bei hoher Porenwasser-EC (> 4,5 mS/cm) deutlich geringere Querempfindlichkeit als kapazitive FD-Sonden (~70 MHz). In der Praxis bewährt sich die Kombination mit einer Wiegerinne."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Werden Bewässerungs-Sensoren und KI-Software in Deutschland gefördert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Über die Rentenbank-Förderkredite Land- und Forstwirtschaft (Umwelt- und Ressourcenschutz) sind neben Bewässerungsanlagen ausdrücklich auch Messtechnik und Software zur Digitalisierung und Intelligenzsteigerung von Bewässerungssystemen förderfähig."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Zurück zum Engineering-Archiv (Alle Fachartikel)</a>
+    </div>
+    <span class="badge-pill">Band 95 · Präzisionsbewässerung & KI-Regelung</span>
+    <h1>Robuste KI-Bewässerungssteuerung unter Sensor- und ET₀-Unsicherheiten: HS-LSTM-PPO gekoppelt mit AquaCrop</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 95 Editions:</span>
+  <a href="/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇩🇪 Deutsche Ausgabe (Active)</span>
+  <a href="/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 17, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 Min. Lesezeit</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Warum reale Venlo-Bewässerungssteuerungen systematisch überbewässern</h2>
+        <p>In modernen Venlo-Gewächshäusern in den Niederlanden, im Nürnberger Knoblauchsland und am Niederrhein fahren Kulturleiter im Hochsommer routinemäßig Drainraten von 25 % bis 40 %. Ein gewisser Grund-Drainanteil ist physikalisch unverzichtbar, um unverbrauchte Ballastionen wie Natrium (Na⁺) und Chlorid (Cl⁻) aus Steinwolle- oder Kokosmatten auszuspülen und hydraulische Streuungen zwischen einzelnen Tropfern auszugleichen. Dennoch entsteht ein erheblicher Teil der überschüssigen Bewässerungsmenge gar nicht aus Salzmanagement-Gründen, sondern als stillschweigender <em>Sicherheitspuffer</em> gegen Mess- und Prognoseunsicherheiten: Dielektrische Substratsensoren driften über mehrmonatige Tomatenkulturen, Schätzwerte der Referenz-Evapotranspiration (ET₀) weichen vom realen Bestandsmikroklima ab, und druckkompensierende Tropfer zeigen Ausführungsfehler.</p>
+            <p>Klassische regelbasierte Klimacomputer starten Tropfgänge über aufsummierte Globalstrahlung (typisch 100 bis 150 J/cm² pro Gabe bei Hochdrahttomaten) oder über feste Schwellenwerte des volumetrischen Wassergehalts (VWC) in Kombination mit Wiegerinnen. Beide Verfahren behandeln verrauschte und verzerrte Messwerte als exakte Wahrheit. Driftet eine kapazitive FD-Sonde durch Wurzeleinwachsung, steigende elektrische Leitfähigkeit (EC) oder tageszeitliche Temperaturschwankungen unbemerkt um −3 % bis −5 % VWC nach unten, löst der Schwellenwertregler dauerhaft verfrühte Bewässerungsimpulse aus. Die Folgen sind chronischer Über-Drain, höherer Strombedarf in der UV-C-Desinfektion, vermeidbarer Düngemittel- und Säureverbrauch sowie unnötige Entnahme aus Regenwasserbecken.</p>
+            <p>Driftet der Sensor hingegen um +4 % VWC nach oben, verzögert der Regler den Morgenstart oder unterdrückt die Mittagsergänzung, bis die stomatäre Leitfähigkeit einbricht und das Matrixpotenzial in Steinwolle unter −10 kPa fällt. Weil der wirtschaftliche Schaden durch Trockenstress und Blütenendfäule (BEF) die Grenzkosten eines zusätzlichen Pumpzyklus bei Weitem übersteigt, setzen erfahrene Gärtnermeister die Sicherheitszuschläge rational hoch an. Eine im Dezember 2026 veröffentlichte Studie der Wageningen University &amp; Research (WUR) von Y. Xu et al. (<em>Smart Agricultural Technology</em>, Vol. 15) löst genau diese Asymmetrie: Durch Kopplung des physikalischen Kultur-Boden-Wasser-Modells <strong>AquaCrop</strong> mit einem störungsresistenten Deep-Reinforcement-Learning-Verfahren (<strong>History-Stacked LSTM-PPO, HS-LSTM-PPO</strong>) sinkt die mittlere saisonale Bewässerungshöhe von 453,58 mm auf 385,79 mm — eine Einsparung von 67,79 l/m² (14,95 %) bei konstantem simuliertem Ertrag von 184,82 t/ha.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Physik der Störgrößen: Sensordrift, EC-Querempfindlichkeit und ET₀-Fehler</h2>
+        <p>Jede fehlertolerante Regelung beginnt mit einem präzisen Beobachtungsmodell, das den wahren Wurzelraumzustand mit dem im Klimacomputer ankommenden Rohsignal verknüpft. Im geschützten Anbau überlagern sich drei unterschiedliche Fehlermechanismen: niederfrequente Drift, hochfrequentes Messrauschen und Aktor-Ausführungsfehler.</p>
+            <div class="formula-box">
+            θ<sub>meas</sub>(t) = θ<sub>true</sub>(t) + b<sub>0</sub> + β<sub>drift</sub>·t + α<sub>T</sub>·(T<sub>sub</sub>(t) − T<sub>ref</sub>) + α<sub>EC</sub>·(EC<sub>p</sub>(t) − EC<sub>ref</sub>) + ε<sub>θ</sub>(t)<br>
+            ET<sub>0,est</sub>(t) = (1 + δ<sub>rel</sub>)·ET<sub>0,true</sub>(t) + ε<sub>ET</sub>(t)<br>
+            I<sub>actual</sub>(t) = clip(I<sub>cmd</sub>(t)·(1 + η<sub>hyd</sub>(t)) + ζ<sub>valve</sub>, 0, I<sub>max</sub>)
+            </div>
+            <p>Dabei beschreibt <strong>b<sub>0</sub></strong> den Einbau-Offset (etwa feine Luftspalte an den Edelstahlstäben beim Einstechen in die Steinwollematte), <strong>β<sub>drift</sub></strong> die langsame Veränderung der dielektrischen Umgebung durch Biofilm und dichte Wurzelfilze sowie <strong>α<sub>T</sub></strong> und <strong>α<sub>EC</sub></strong> die Querempfindlichkeiten gegenüber Substrattemperatur und Porenwasser-EC. Gängige 70-MHz-FD-Sonden reagieren oberhalb von 4,5 mS/cm — genau dem generativen Zielbereich für Tomaten im Winter und Frühjahr — merklich empfindlicher als hochfrequente TDR-Sonden (~1 GHz), da der imaginäre Anteil der komplexen Permittivität umgekehrt proportional zur Messfrequenz wächst.</p>
+            <p>Parallel dazu pflanzen sich Messfehler bei Globalstrahlung, Luftfeuchte (VPD), Temperatur und Windgeschwindigkeit über die FAO-56-Penman-Monteith-Gleichung direkt in die geschätzte Referenz-Evapotranspiration (ET₀) fort — insbesondere wenn Außensensoren verschmutzen oder sich die reale Transmission geschlossener Energieschirme vom hinterlegten Kennwert unterscheidet:</p>
+            <div class="formula-box">
+            ET<sub>0</sub> = [ 0.408·Δ·(R<sub>n</sub> − G) + γ·(900 / (T + 273))·u<sub>2</sub>·(e<sub>s</sub> − e<sub>a</sub>) ] / [ Δ + γ·(1 + 0.34·u<sub>2</sub>) ]<br>
+            σ<sub>ET0</sub><sup>2</sup> ≈ (∂ET<sub>0</sub>/∂R<sub>n</sub>)<sup>2</sup>·σ<sub>Rn</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂VPD)<sup>2</sup>·σ<sub>VPD</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂T)<sup>2</sup>·σ<sub>T</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂u<sub>2</sub>)<sup>2</sup>·σ<sub>u2</sub><sup>2</sup>
+            </div>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>Störquelle</th>
+                  <th>Physikalische Ursache im Venlo-Gewächshaus</th>
+                  <th>Typische Feldgröße</th>
+                  <th>Fehlverhalten im Regelbetrieb</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Einbau-Offset (b₀)</strong></td>
+                  <td>Mikro-Luftspalte an Sondenstäben, lokale Dichteunterschiede der Matte</td>
+                  <td>±1,5 % bis ±4,0 % VWC</td>
+                  <td>Dauerhafte Über- oder Unterversorgung der gesamten Ventilgruppe</td>
+                </tr>
+                <tr>
+                  <td><strong>Temperaturdrift (α<sub>T</sub>)</strong></td>
+                  <td>Permittivität freien Wassers sinkt ~−0,36 K⁻¹; Freisetzung gebundenen Wassers</td>
+                  <td>±0,10 % bis ±0,25 % VWC/°C</td>
+                  <td>Scheinbarer Tages-Dryback löst späte Nachmittagsgaben aus</td>
+                </tr>
+                <tr>
+                  <td><strong>EC-Querempfindlichkeit (α<sub>EC</sub>)</strong></td>
+                  <td>Ionenleitfähigkeit erhöht scheinbare Permittivität unter 150 MHz</td>
+                  <td>+1 % bis +5 % VWC (EC &gt; 5 dS/m)</td>
+                  <td>Regler überschätzt Feuchte; maskiert osmotischen + Matrixstress</td>
+                </tr>
+                <tr>
+                  <td><strong>ET₀-Schätzfehler (δ<sub>rel</sub>)</strong></td>
+                  <td>Verschmutztes Pyranometer, Schirmfaktor-Abweichung, VPD-Drift</td>
+                  <td>±8 % bis ±20 % täglich</td>
+                  <td>Strahlungssummen-Start eilt realer Transpiration voraus oder hinterher</td>
+                </tr>
+                <tr>
+                  <td><strong>Hydraulik-Jitter (η<sub>hyd</sub>)</strong></td>
+                  <td>Druckverlust, Teilverstopfung in 2,0-l/h-PC-CNL-Tropfern, Ventiltotzeit</td>
+                  <td>±3 % bis ±8 % pro Gabe</td>
+                  <td>Kumulativer Massenbilanzfehler über mehrtägige Steuerung</td>
+                </tr>
+              </tbody>
+            </table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Mechanistische Kopplung: AquaCrop-Wasserhaushalt als digitaler Zwilling</h2>
+        <p>Ein rein datengetriebener KI-Agent lässt sich nicht direkt in einem produktiven Erwerbsgewächshaus durch Versuch und Irrtum trainieren: Tausende explorative Episoden würden den Bestand zerstören. Deshalb nutzt die WUR-Studie (Xu et al., 2026) das etablierte, prozessbasierte Simulationsmodell <strong>AquaCrop</strong> als physikalisch konsistenten digitalen Zwilling. Sämtliche randomisierten Sensor-, ET₀- und Aktorstörungen werden gezielt an den Schnittstellen zwischen Modellzustand und Agentenbeobachtung aufgeprägt.</p>
+            <p>In jedem Zeitschritt <em>t</em> bilanziert AquaCrop das wahre Wurzelraumdefizit <strong>D<sub>r,t</sub></strong> (mm) nach strenger Massenerhaltung — sauber getrennt in produktive Bestandstranspiration (T<sub>r</sub>), unproduktive Oberflächenevaporation (E), effektiv ausgebrachte Bewässerung (I<sub>actual</sub>) und Tiefenversickerung bzw. Drainverlust (DP):</p>
+            <div class="formula-box">
+            D<sub>r,t</sub> = D<sub>r,t−1</sub> − I<sub>actual,t</sub> + ET<sub>c,t</sub> + DP<sub>t</sub> &nbsp;&nbsp;(Gewächshaus: P<sub>eff</sub> = 0, RO = 0)<br>
+            ET<sub>c,t</sub> = (K<sub>s,t</sub>·K<sub>cTr,x</sub>·CC<sup>*</sup><sub>t</sub> + K<sub>r,t</sub>·(1 − CC<sup>*</sup><sub>t</sub>)·K<sub>ex</sub>)·ET<sub>0,t</sub><br>
+            B<sub>t</sub> = WP<sup>*</sup> · Σ (T<sub>r,t</sub> / ET<sub>0,t</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; Y = f<sub>HI</sub> · HI<sub>0</sub> · B<sub>final</sub>
+            </div>
+            <p>Hierbei steht <strong>CC<sup>*</sup></strong> für den mikroklimatisch angepassten Bedeckungsgrad, <strong>K<sub>s,t</sub> ∈ [0, 1]</strong> für den nichtlinearen Wasserstressfaktor (Blattausdehnung, Stomataschluss, vorzeitige Seneszenz) und <strong>WP<sup>*</sup></strong> für die normierte Wasserproduktivität. Da der Agent den wahren Zustand <strong>(D<sub>r,t</sub>, K<sub>s,t</sub>, B<sub>t</sub>)</strong> niemals direkt sieht, sondern lediglich verrauschte Messungen, entsteht ein <strong>Partially Observable Markov Decision Process (POMDP)</strong>. Ein einzelner Messwert kann nicht unterscheiden, ob ein VWC-Einbruch auf echtem Transpirationsspitzenbedarf oder auf einem Ausreißer des Sensors beruht. Erst die zeitliche Verknüpfung von Wetterverlauf, vorherigen Wassergaben und Messkurve trennt physikalisches Signal von Rauschen.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. History-Stacked LSTM-PPO (HS-LSTM-PPO): Architektur und robustes Training</h2>
+        <p>Um dieses POMDP zuverlässig zu lösen, koppelt <strong>HS-LSTM-PPO</strong> zwei komplementäre Gedächtnisebenen: Erstens einen expliziten Verlaufspuffer (<em>History Stack</em>) <strong>H<sub>t</sub> = [o<sub>t−L+1</sub>, a<sub>t−L+1</sub>, …, o<sub>t</sub>]</strong> aus jüngsten Klimadaten, Steuerbefehlen und Feuchtemessungen; zweitens rekurrente LSTM-Zellen, deren interner Zustand <strong>h<sub>t</sub></strong> langsamere Prozesse wie mehrwöchige Sensordrift, Entwicklungsstadium und wachsende Blattfläche komprimiert abbildet.</p>
+            <p>Der Optimierungsalgorithmus <em>Proximal Policy Optimization (PPO)</em> begrenzt Politiksprünge über eine geklippte Zielfunktion, sodass auch unter starkem künstlichem Störrauschen ein stabiles Trainingsverhalten gewährleistet bleibt:</p>
+            <div class="formula-box">
+            r<sub>t</sub>(θ) = π<sub>θ</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>) / π<sub>θ_old</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>)<br>
+            L<sup>CLIP</sup>(θ) = E<sub>t</sub>[ min( r<sub>t</sub>(θ)·Â<sub>t</sub>, clip(r<sub>t</sub>(θ), 1 − ε, 1 + ε)·Â<sub>t</sub> ) ]<br>
+            R<sub>t</sub> = w<sub>Y</sub>·ΔY<sub>t</sub> − w<sub>I</sub>·I<sub>actual,t</sub> − w<sub>DP</sub>·DP<sub>t</sub> − w<sub>S</sub>·max(0, 1 − K<sub>s,t</sub>)
+            </div>
+            <p>Durch gezielte Domain-Randomization lernt das neuronale Netz implizit, dass ein isoliert niedriger Feuchtewert unmittelbar nach einem dunklen Tag und einer kräftigen Gabe physikalisch unplausibel ist. Das LSTM fungiert somit gleichzeitig als nichtlinearer Zustandsbeobachter (vergleichbar einem erweiterten Kalman-Filter) und als risikoaverser Optimalregler: Steigt die Messstreuung, dehnt es den Puffer leicht aus; bleibt die Historie konsistent, streicht es konsequent unnötige Millimeter Überbewässerung.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Verifizierte WUR-Kennzahlen (Dezember 2026) und Effekt auf 10 ha Venlo-Fläche</h2>
+        <p>In der WUR-Studie vom Dezember 2026 wurde HS-LSTM-PPO direkt mit einer kalibrierten, regelbasierten AquaCrop-Referenzsteuerung unter überlagerten Mess- und Prognosestörungen verglichen. Die Ergebnisse belegen signifikante Wassereinsparungen ohne Ertragsverlust:</p>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>Kennzahl</th>
+                  <th>Regelbasierte AquaCrop-Referenz</th>
+                  <th>HS-LSTM-PPO (WUR Dez. 2026)</th>
+                  <th>Verifizierte Differenz</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Mittlere saisonale Bewässerungshöhe (Szenario 1)</strong></td>
+                  <td>453,58 mm (453,58 l/m²)</td>
+                  <td><strong>385,79 mm (385,79 l/m²)</strong></td>
+                  <td><strong>−67,79 mm (−14,95 %)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Simulierter Tomatenertrag (Szenario 1)</strong></td>
+                  <td>Vergleichbarer Referenzertrag</td>
+                  <td><strong>184,82 t/ha</strong></td>
+                  <td>Voller Ertragserhalt ohne Trockenstress</td>
+                </tr>
+                <tr>
+                  <td><strong>Saisonale Wassereinsparung (Szenario 2)</strong></td>
+                  <td>Gestörte Regel-Referenz</td>
+                  <td>Störungsresistenter DRL-Regler</td>
+                  <td><strong>−62,13 mm (−15,81 %)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Wasserstressniveau (K<sub>s</sub>)</strong></td>
+                  <td>Anfällig bei Aufwärtsdrift</td>
+                  <td><strong>Stabil im Zielkorridor</strong></td>
+                  <td>Robust gegen Sensor- und ET₀-Fehler</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>Übertragen auf einen kommerziellen <strong>10-Hektar-Venlo-Betrieb (100.000 m²)</strong> entspricht eine Einsparung von <strong>67,79 l/m²</strong> genau <strong>6.779 m³ Wasser pro Saison</strong> (im zweiten Verifikationsszenario 6.213 m³). In der Praxis bedeutet das eine erhebliche Entlastung während trockener mitteleuropäischer Sommermonate, in denen die betriebseigenen Regenwasser-Rückhaltebecken — typischerweise mit 1.500 bis 3.000 m³ Speichervolumen pro Hektar Gewächshausfläche ausgelegt — an ihre Kapazitätsgrenzen stoßen.</p>
+            <div class="formula-box">
+            ΔV<sub>10 ha</sub> = 67,79 l/m² × 100.000 m² = 6.779.000 l = 6.779 m³ / Saison<br>
+            (Szenario 2: 62,13 l/m² × 100.000 m² = 6.213 m³ / Saison)
+            </div>
+            <p>Bei Vollkosten von 1,20 bis 2,80 €/m³ für Umkehrosmose-Aufbereitung (RO), Permeat-Rückgewinnung, Pumpstrom, UV-C-Entkeimung oder Stadtwasser-Zukauf ergibt sich ein direktes Einsparpotenzial von rund <strong>7.500 bis 19.000 € pro Jahr</strong> — zusätzlich zu reduziertem Düngemittelverlust in Phasen erzwungener Teilentsorgung (Spülung bei zu hohem Natriumgehalt), geringerer Laufzeit der Rezirkulationspumpen (kWh) und kleinerem erforderlichem Regenwasser-Speichervolumen pro Hektar bei Neubauprojekten.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. Praxiseinführung, Sicherheits-Schild und Rentenbank-Förderung in Deutschland</h2>
+        <p>In der gärtnerischen Praxis erhält ein neuronales Netz niemals unbegrenzte Alleinherrschaft über Magnetventile. Die sichere Inbetriebnahme erfolgt als <strong>überlagerte Sollwertführung mit deterministischem PLC-Sicherheitsschild</strong> parallel zum vorhandenen Klimacomputer (Priva, Hoogendoorn, Ridder):</p>
+            <ol>
+              <li><strong>Schattenbetrieb (4–8 Wochen):</strong> HS-LSTM-PPO läuft zunächst rein lesend mit und protokolliert Abweichungen gegenüber der bestehenden Strahlungssummen-Steuerung. Parallel vergleicht eine Residuenprüfung FD/TDR-Werte mit Wiegerinne und Drainzähler.</li>
+              <li><strong>Deterministisches Sicherheitsschild:</strong> Feste SPS-Grenzen sichern den Bestand ab: Mindest-Drainanteil bei steigender Na⁺-Konzentration (typisch ≥ 6,0–8,0 mmol/l im Drain), maximal zulässiger Nacht-Dryback (8 %–12 % VWC je nach vegetativ/generativer Balance), Bewässerungssperre vor Sonnenuntergang sowie sofortiger Rückfall auf die klassische Strahlungssumme bei Sensorausfall.</li>
+              <li><strong>Hybride Kalibrierung:</strong> Günstige FD-Sonden werden über repräsentative Reihen verteilt und durch mindestens eine hochpräzise TDR-Referenzsonde oder eine elektronische Wiegerinne pro Klimaabteilung abgesichert. Ergänzende monatliche gravimetrische Kontrollwägungen (Vergleich einer vollständig gesättigten Steinwollematte mit dem aktuellen Gewicht abzüglich geschätzter Sprossmasse) verankern den internen Zustand des LSTM und verhindern ein langsames Wegdriften über eine lange Kulturperiode von 45 Wochen.</li>
+              <li><strong>Hydraulische Wartung als Voraussetzung:</strong> Auch der beste KI-Algorithmus kann ungleichmäßig verstopfte Tropfer oder defekte Rückschlagventile nicht einzeln korrigieren. Vor der Aktivierung einer präzisen DRL-Führung sollten daher der Variationskoeffizient der Tropferausbringung nach ISO 9261 sowie die Sauberkeit der 20-mm-Stichleitungen (etwa durch gezielte Spülung mit Wasserstoffperoxid H₂O₂ oder verdünnter Salpetersäure HNO₃ gegen Biofilm) geprüft und dokumentiert werden.</li>
+              <li><strong>Förderung über die Landwirtschaftliche Rentenbank:</strong> Deutsche Gartenbaubetriebe können entsprechende Investitionen über die <strong>Förderkredite Land- und Forstwirtschaft – Bereich Umwelt- und Ressourcenschutz (Gebäude, Anlagen und Bewässerungstechnik)</strong> finanzieren. Förderfähig sind ausdrücklich nicht nur Tropf-, Linear- und Kreisbewässerungsanlagen, sondern auch <strong>Messtechnik und Software zur Erhöhung der Intelligenz und Digitalisierung von Bewässerungssystemen</strong> (Antragstellung über das Hausbankprinzip).</li>
+            </ol>
+            <p>Zur eigenen Berechnung Ihrer Nährlösungs- und Transpirationsbilanzen nutzen Sie unseren <a href="/tools/rockwool-substrate-tdr-moisture-drain-optimizer.html">Fertigations-EC/pH-Rechner</a>, den <a href="/tools/evapotranspiration-penman-monteith-calculator.html">VPD- &amp; Transpirationsrechner</a> sowie den <a href="/grants/">Global Agri-Subsidy Navigator</a> mit 260 Förderprogrammen inklusive Rentenbank, BAFA EEW und GAK.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Häufig gestellte Ingenieurfragen (Praxis-FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F1: Wie viel Wasser spart HS-LSTM-PPO laut der WUR-Studie vom Dezember 2026?</strong><br>Im ersten Szenario sank die mittlere saisonale Bewässerungshöhe unter Sensor- und ET₀-Störungen von 453,58 mm auf 385,79 mm — eine Einsparung von 67,79 l/m² bzw. 14,95 % bei vergleichbarem Tomatenertrag von 184,82 t/ha. Im zweiten Verifikationsszenario wurden 62,13 mm (15,81 %) eingespart.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F2: Warum ist ein LSTM bei Sensordrift einem klassischen Schwellenwertregler überlegen?</strong><br>Bei verrauschten Sensoren liegt ein teilweise beobachtbarer Entscheidungsprozess (POMDP) vor. Ein einfacher Regler reagiert sofort auf jeden Ausreißer, während ein History-Stacked LSTM den mehrtägigen Verlauf von Wetter, Wassergaben und Messwerten auswertet und Drift von echtem Wasserbedarf unterscheidet.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F3: Macht KI-Bewässerung den Drainanteil im geschlossenen Venlo-Gewächshaus überflüssig?</strong><br>Nein. Ein gezielter Mindest-Drain bleibt erforderlich, um Na⁺/Cl⁻-Ballastionen auszuspülen und Tropferstreuungen auszugleichen. KI reduziert ausschließlich die unnötige Sicherheits-Überbewässerung durch Messunsicherheit.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F4: Welche Substratsensoren sind am wenigsten EC-anfällig?</strong><br>Hochfrequente TDR-Sonden (~1 GHz) zeigen bei hoher Porenwasser-EC (> 4,5 mS/cm) deutlich geringere Querempfindlichkeit als kapazitive FD-Sonden (~70 MHz). In der Praxis bewährt sich die Kombination mit einer Wiegerinne.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F5: Werden Bewässerungs-Sensoren und KI-Software in Deutschland gefördert?</strong><br>Ja. Über die Rentenbank-Förderkredite Land- und Forstwirtschaft (Umwelt- und Ressourcenschutz) sind neben Bewässerungsanlagen ausdrücklich auch Messtechnik und Software zur Digitalisierung und Intelligenzsteigerung von Bewässerungssystemen förderfähig.</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Wissenschaftliche Literatur & Normen</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Xu, Y. et al. (2026). Greenhouse irrigation scheduling under sensing disturbances via deep reinforcement learning and AquaCrop. <em>Smart Agricultural Technology</em>, Vol. 15, Dezember 2026 (Wageningen University &amp; Research).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Allen, R. G., Pereira, L. S., Raes, D., &amp; Smith, M. (1998). Crop evapotranspiration – Guidelines for computing crop water requirements. <em>FAO Irrigation and Drainage Paper 56</em>, Rom.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steduto, P., Hsiao, T. C., Raes, D., &amp; Fereres, E. (2009). AquaCrop—The FAO crop model to simulate yield response to water. <em>Agronomy Journal</em>, 101(3), 426–437.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Schulman, J. et al. (2017). Proximal Policy Optimization Algorithms. <em>arXiv:1707.06347</em>.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Landwirtschaftliche Rentenbank (2026). <em>Förderkredite Land- und Forstwirtschaft – Umwelt- und Ressourcenschutz</em>. Frankfurt am Main.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🧪 Interaktiver A/B-Stammlösungs- & EC-Düngemischer-Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Berechnen Sie das A/B-Stammlösungsvolumen und die benötigte Düngesalzmasse für Ihren Ziel-EC-Wert unter Berücksichtigung des Rohwassers.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/fertigation-ec-widget.html" width="380" height="460" loading="lazy" title="🧪 Interaktiver A/B-Stammlösungs- & EC-Düngemischer-Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Weiterführende Fachartikel, Kulturleitfäden & Simulatoren (Tsukuba-Funnel)</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Vertiefen Sie die physikalischen Gleichungen dieser Seite mit unseren validierten Ingenieur-Monographien und interaktiven Echtzeit-Rechnern:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/de/article-06-naehrloesungsberechnung-stammbehaelter-ab-ec-duengung.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 06: Molare Stöchiometrie, Sonneveld/Steiner-Ionenbilanz →</a>
+    <a href="/articles/de/article-73-geschlossene-naehrloesungsrezirkulation-davies-ionenbilanz-steinwolle.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 73: Geschlossene Nährlösungsrezirkulation auf →</a>
+    <a href="/articles/de/article-18-rezirkulierende-naehrloesungsentkeimung-uv-c-ozon-ultrafiltration-chelat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 18: Rezirkulierende Nährlösungsentkeimung →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Calcium Transport & Blossom-End Rot Prevention Guide →</a>
+    <a href="/crops/greenhouse-cut-flower-rose-microclimate-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌹 Cut-Flower Rose Substrate EC & Recirculation Steering Guide →</a>
+    <a href="/tools/hydroponic-nutrient-solution-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🧪 A/B Tank Hydroponic Nutrient & Ion Balance Calculator →</a>
+    <a href="/tools/soil-matrix-water-potential-matric-suction-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌱 Van Genuchten Substrate Water Potential & Dryback Calculator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Gärtnermeister-Kandidat & CEA-Systemingenieur — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Spezialisiert auf Venlo-Gewächshausthermodynamik (DIN V 18599), Photobiologie (DLI/PPFD), geschlossene Hydroponik-Kreisläufe und präzise Kultursteuerung.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

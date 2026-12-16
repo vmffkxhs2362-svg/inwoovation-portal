@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 94 Volumes (282 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 95 Volumes (285 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-15`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-17`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **94 English engineering monographs** (**282 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **95 English engineering monographs** (**285 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -54,6 +54,7 @@ This open-access technical compendium organizes all **94 English engineering mon
 - **Volume 79**: [Canopy Grow-Pipe Radiative Heat Transfer, Root-Zone Hydraulics, and Pre-Dawn DROP Thermomorphogenesis in High-Wire Venlo Greenhouses](#chapter-79-article-79-canopy-grow-pipe-radiative-heat-transfer-dif-drop-thermomorphogenesis)
 - **Volume 82**: [Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch](#chapter-82-article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch)
 - **Volume 84**: [Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback](#chapter-84-article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue)
+- **Volume 95**: [Robust DRL Greenhouse Irrigation Under Sensor Drift and ET₀ Uncertainty: HS-LSTM-PPO Coupled with AquaCrop](#chapter-95-article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -413,6 +414,14 @@ This open-access technical compendium organizes all **94 English engineering mon
 - **JA Edition**: [../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html](../articles/ja/article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering monograph on Venlo low-iron diffuse AR glazing: NEN 2675 hemispherical PAR transmission, Fresnel etching, Beer-Lambert extinction, and ROI.
+
+## Volume 95: Robust DRL Greenhouse Irrigation Under Sensor Drift and ET₀ Uncertainty: HS-LSTM-PPO Coupled with AquaCrop
+<a id="chapter-95-article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop"></a>
+- **EN Monograph**: [../articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html](../articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html)
+- **DE Edition**: [../articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html](../articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html)
+- **JA Edition**: [../articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html](../articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.
 
 ---
 

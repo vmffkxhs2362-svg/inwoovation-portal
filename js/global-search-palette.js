@@ -18,24 +18,24 @@
     "cat": "part",
     "url": "directory.html",
     "icon": "⚙️",
-    "desc": "Master HTML sitemap indexing all 505 live pages, 43 calculators, 260 global grants, 282 EN/DE/JA monographs, and 40 climate hubs.",
-    "tags": "directory html complete cea engineering directory index master html sitemap indexing all 505 live pages 43 calculators 260 global grants 282 en de ja monographs and 40 climate hubs"
+    "desc": "Master HTML sitemap indexing all 508 live pages, 43 calculators, 260 global grants, 285 EN/DE/JA monographs, and 40 climate hubs.",
+    "tags": "directory html complete cea engineering directory index master html sitemap indexing all 508 live pages 43 calculators 260 global grants 285 en de ja monographs and 40 climate hubs"
   },
   {
     "title": "CEA & Greenhouse Engineering Articles",
     "cat": "article",
     "url": "guides.html",
     "icon": "📚",
-    "desc": "94-volume (282 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
-    "tags": "guides html cea greenhouse engineering articles 94 volume 282 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart grant"
+    "desc": "95-volume (285 EN/DE/JA editions) open-access CEA engineering library covering VPD physics, DLI photobiology, fertigation, CHP heat, and smart grants.",
+    "tags": "guides html cea greenhouse engineering articles 95 volume 285 en de ja editions open access cea engineering library covering vpd physics dli photobiology fertigation chp heat and smart grant"
   },
   {
     "title": "Inwoovation Lab",
     "cat": "tool",
     "url": "index.html",
     "icon": "🛠️",
-    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 282 monographs.",
-    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 282 monographs"
+    "desc": "Inwoovation Lab: 43 free CEA biophysics calculators, VenloCAD 3D glasshouse CAD, 260 global agricultural grants across 20 countries, and 285 monographs.",
+    "tags": "index html inwoovation lab inwoovation lab 43 free cea biophysics calculators venlocad 3d glasshouse cad 260 global agricultural grants across 20 countries and 285 monographs"
   },
   {
     "title": "Gärtnermeister & KTBL Rechner",
@@ -822,12 +822,20 @@
     "tags": "articles article 94 venlo biological ipm predator prey degree day vpd insect screen aerodynamics html venlo greenhouse biological ipm engineering guide to venlo biological ipm encarsia phyto"
   },
   {
+    "title": "Robust DRL Greenhouse Irrigation",
+    "cat": "article",
+    "url": "articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html",
+    "icon": "📚",
+    "desc": "Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.",
+    "tags": "articles article 95 venlo drl irrigation sensor drift et0 uncertainty aquacrop html robust drl greenhouse irrigation venlo greenhouse drl irrigation under sensor drift and et0 uncertainty hs"
+  },
+  {
     "title": "CEA & Greenhouse Engineering Articles Library",
     "cat": "article",
     "url": "articles/index.html",
     "icon": "📚",
-    "desc": "Multilingual library of 282 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
-    "tags": "articles index html cea greenhouse engineering articles library multilingual library of 282 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 kineti"
+    "desc": "Multilingual library of 285 horticultural engineering articles on VPD psychrometrics, DIN V 18599 heating loads, FvCB CO2 kinetics, and MPC control.",
+    "tags": "articles index html cea greenhouse engineering articles library multilingual library of 285 horticultural engineering articles on vpd psychrometrics din v 18599 heating loads fvcb co2 kineti"
   },
   {
     "title": "VPD-Meisterklasse im Gewächshaus",
@@ -1582,12 +1590,20 @@
     "tags": "articles de article 94 biologischer pflanzenschutz nuetzlinge gradtage vpd insektenschutznetz aerodynamik venlo html biologischer pflanzenschutz im venlo gewächshaus ingenieurleitfaden für i"
   },
   {
+    "title": "Robuste KI-Bewässerung im Venlo-Gewächshaus",
+    "cat": "article",
+    "url": "articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html",
+    "icon": "🇩🇪",
+    "desc": "KI-Bewässerungssteuerung bei Sensordrift und ET0-Unsicherheit: HS-LSTM-PPO + AquaCrop (WUR 2026) spart 14,95 % Wasser (67,79 l/m²) bei 184,82 t/ha Ertrag.",
+    "tags": "articles de article 95 ki bewaesserungssteuerung sensordrift et0 unsicherheit aquacrop venlo html robuste ki bewässerung im venlo gewächshaus ki bewässerungssteuerung bei sensordrift und et0"
+  },
+  {
     "title": "Deutsche Gartenbau-Meister Fachartikel",
     "cat": "article",
     "url": "articles/de/index.html",
     "icon": "🇩🇪",
-    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 94 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
-    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 94 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
+    "desc": "Vollständige deutschsprachige Wissensdatenbank mit 95 technischen Fachartikeln zu VPD-Psychrometrie, DIN V 18599 Heizlast, EN 13031-1 Venlo-Statik.",
+    "tags": "articles de index html deutsche gartenbau meister fachartikel vollständige deutschsprachige wissensdatenbank mit 95 technischen fachartikeln zu vpd psychrometrie din v 18599 heizlast en 1303"
   },
   {
     "title": "施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス",
@@ -2342,12 +2358,20 @@
     "tags": "articles ja article 94 venlo biological ipm predator prey degree day vpd insect screen aerodynamics jp html フェンロ 型温室の生物的ipm工学 有効積算温度 vpd 防虫ネット空力設計 フェンロ 型温室の天敵ipmを定量設計 encarsia phytoseiulus m"
   },
   {
-    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (94 論文)",
+    "title": "フェンロー温室のロバストDRL灌水制御",
+    "cat": "article",
+    "url": "articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html",
+    "icon": "🇯🇵",
+    "desc": "センサードリフトと ET0 誤差下でのフェンロー温室 AI 灌水制御。WUR 2026年12月研究 HS-LSTM-PPO + AquaCrop により収量 184.82 t/ha を維持し 14.95% 節水 (67.79 L/m2)。",
+    "tags": "articles ja article 95 venlo drl irrigation sensor drift et0 uncertainty aquacrop jp html フェンロ 温室のロバストdrl灌水制御 センサ ドリフトと et0 誤差下でのフェンロ 温室 ai 灌水制御 wur 2026年12月研究 hs lstm ppo aquacrop により収量 184"
+  },
+  {
+    "title": "日本語 施設園芸・スマート農業工学モノグラフ一覧 (95 論文)",
     "cat": "article",
     "url": "articles/ja/index.html",
     "icon": "🇯🇵",
-    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 94 編の日本語技術論文アーカイブ。",
-    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 94 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 94 編の日本語技術論文ア カイブ"
+    "desc": "商業用 Venlo 型ガラス温室の VPD 飽差熱力学・DIN V 18599 暖房負荷・EN 13031-1 構造設計・FvCB CO2 施用・養液化学平衡を解説する 95 編の日本語技術論文アーカイブ。",
+    "tags": "articles ja index html 日本語 施設園芸 スマ ト農業工学モノグラフ一覧 95 論文 商業用 venlo 型ガラス温室の vpd 飽差熱力学 din v 18599 暖房負荷 en 13031 1 構造設計 fvcb co2 施用 養液化学平衡を解説する 95 編の日本語技術論文ア カイブ"
   },
   {
     "title": "Diffuse AR Glass vs. Multi-Layer PO Film",
@@ -3122,8 +3146,8 @@
     "cat": "article",
     "url": "handbooks/index.html",
     "icon": "📖",
-    "desc": "Open-access 6-part CEA engineering compendium indexing 94 volumes (282 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
-    "tags": "handbooks index html cea biophysics engineering handbook 214 ed open access 6 part cea engineering compendium indexing 94 volumes 282 en de ja editions 43 live biophysical calculators and 26"
+    "desc": "Open-access 6-part CEA engineering compendium indexing 95 volumes (285 EN/DE/JA editions), 43 live biophysical calculators, and 260 global grants.",
+    "tags": "handbooks index html cea biophysics engineering handbook 214 ed open access 6 part cea engineering compendium indexing 95 volumes 285 en de ja editions 43 live biophysical calculators and 26"
   },
   {
     "title": "AgriMaster",
@@ -4048,14 +4072,14 @@
       <div class="inwoo-palette-box" role="dialog" aria-modal="true" aria-label="Inwoovation Spotlight Search">
         <div class="inwoo-palette-header">
           <span class="inwoo-palette-search-icon">🔍</span>
-          <input type="text" id="inwoo-palette-input" placeholder="Search all 500 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
+          <input type="text" id="inwoo-palette-input" placeholder="Search all 503 tools, simulators, wiki, crops, climate hubs & EN/DE/JA articles..." autocomplete="off" />
           <span class="inwoo-palette-esc-badge" onclick="window.InwooPalette.close()">ESC</span>
         </div>
         <div class="inwoo-palette-tabs">
-          <button class="inwoo-pal-tab active" data-cat="all">✨ All (500)</button>
+          <button class="inwoo-pal-tab active" data-cat="all">✨ All (503)</button>
           <button class="inwoo-pal-tab" data-cat="tool">🛠️ Tools (50)</button>
           <button class="inwoo-pal-tab" data-cat="grant">🏛️ Grants (39)</button>
-          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (288)</button>
+          <button class="inwoo-pal-tab" data-cat="article">📚 Articles (291)</button>
           <button class="inwoo-pal-tab" data-cat="wiki">🧬 Wiki (44)</button>
           <button class="inwoo-pal-tab" data-cat="climate">🌍 Climate (41)</button>
           <button class="inwoo-pal-tab" data-cat="sim">🧪 Simulators (19)</button>
@@ -4069,7 +4093,7 @@
             <span><kbd>↵</kbd> Open</span>
             <span><kbd>Esc</kbd> Close</span>
           </div>
-          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (500 Indexed Pages)</div>
+          <div style="color: #64748b; font-size: 0.75rem;">Inwoovation Universal Spotlight (503 Indexed Pages)</div>
         </div>
       </div>
     `;

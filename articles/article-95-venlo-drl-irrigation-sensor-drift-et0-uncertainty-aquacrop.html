@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Robust DRL Greenhouse Irrigation | Inwoovation</title>
+  <meta name="description" content="Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Robust DRL Greenhouse Irrigation | Inwoovation">
+  <meta property="og:description" content="Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.">
+  <meta property="og:url" content="https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Robust DRL Greenhouse Irrigation | Inwoovation",
+      "description": "Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 95: Robust DRL Irrigation",
+          "item": "https://inwoovation.com/articles/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much water did the WUR December 2026 HS-LSTM-PPO study save compared with rule-based irrigation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Scenario 1 under superimposed sensor and ET₀ disturbances, HS-LSTM-PPO reduced mean seasonal irrigation depth from 453.58 mm to 385.79 mm—saving 67.79 mm (67.79 L/m², or 14.95%) while maintaining comparable simulated tomato yield of 184.82 t/ha. In the second verification scenario, savings reached 62.13 mm (15.81%) at a stable water-stress level."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does an LSTM outperform a standard rule-based or memoryless MLP controller under sensor drift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because greenhouse irrigation under corrupted observations is a Partially Observable Markov Decision Process (POMDP). A memoryless rule reacts immediately to a single noisy or drifted VWC spike, whereas a history-stacked LSTM integrates multi-day sequences of weather, past irrigation volumes, and sensor outputs to distinguish genuine transpiration depletion from drift or transient noise."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AI-controlled irrigation eliminate the need for a leaching (drain) fraction in closed-loop Venlo greenhouses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A targeted drain fraction remains essential to prevent uneven EC pockets across emitters and flush accumulating ballast ions such as sodium (Na⁺) and chloride (Cl⁻). Robust DRL trims the unnecessary safety over-irrigation added solely to hedge against sensor uncertainty, while a deterministic PLC safety shield must still enforce minimum salinity leaching targets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which substrate sensors suffer least from EC and temperature cross-sensitivity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Higher-frequency time-domain reflectometry (TDR, ~1 GHz) sensors exhibit significantly lower imaginary-permittivity interference from elevated pore-water EC (> 4.5 mS/cm) than lower-frequency capacitance (FD, ~70 MHz) probes. Pairing FD probes with a weigh gutter or periodic gravimetric slab checks delivers high accuracy at practical commercial cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can German greenhouse growers finance smart irrigation sensors and control software through Rentenbank?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Landwirtschaftliche Rentenbank's Förderkredite Land- und Forstwirtschaft (Umwelt- und Ressourcenschutz – Bewässerungstechnik) explicitly covers both efficient irrigation hardware and measurement technology/software that enhances the digitalization and intelligence of irrigation systems, subject to application through the grower's house bank (Hausbankprinzip)."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Back to Engineering Guides Archive</a>
+    </div>
+    <span class="badge-pill">Vol. 95 · Precision Irrigation & AI Control</span>
+    <h1>Robust DRL Greenhouse Irrigation Under Sensor Drift and ET₀ Uncertainty: HS-LSTM-PPO Coupled with AquaCrop</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 95 Editions:</span>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇬🇧 English Edition (Active)</span>
+  <a href="/articles/de/article-95-ki-bewaesserungssteuerung-sensordrift-et0-unsicherheit-aquacrop-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <a href="/articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 17, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Why Real-World Venlo Irrigation Controllers Over-Irrigate by Design</h2>
+        <p>In commercial Venlo glasshouses across the Netherlands, Germany's Knoblauchsland, and North America, growers routinely apply a 25% to 40% excess drain fraction during peak summer transpiration. While a baseline leaching fraction is strictly necessary to flush accumulating monovalent ballast ions such as sodium (Na⁺) and chloride (Cl⁻) from stonewool or coir slabs, a substantial share of that excess irrigation volume is not driven by salinity control at all. Instead, it is an implicit <em>insurance buffer</em> against state-estimation uncertainty: dielectric substrate sensors drift over multi-month tomato cycles, reference evapotranspiration (ET₀) forecasts diverge from actual canopy microclimate, and pressure-compensating drip emitters exhibit hydraulic execution jitter.</p>
+            <p>Conventional rule-based climate computers schedule fertigation using either accumulated global solar radiation sums (typically 100 to 150 J/cm² per irrigation turn in high-wire tomatoes) or fixed volumetric water content (VWC) depletion thresholds paired with weigh-gutter load cells. Both architectures treat noisy, biased sensor readings as deterministic truth. When a frequency-domain (FD) capacitance probe silently drifts downward by −3% to −5% VWC due to root ingrowth, bulk electrical conductivity (EC) elevation, or diurnal slab temperature swings, a naive threshold controller fires premature irrigation pulses. The consequence is chronic over-drainage, inflated UV-C disinfection energy demand, heightened nutrient dosing cost, and avoidable groundwater or municipal water consumption—even when total yield remains flat.</p>
+            <p>Conversely, when a sensor drifts upward by +4% VWC, a deterministic threshold controller delays the morning start or suppresses midday replenishment until stomatal conductance drops and matric potential falls below −10 kPa in stonewool. Because the economic penalty of yield-limiting drought stress and blossom-end rot (BER) far outweighs the marginal cost of pumping extra recirculated nutrient solution, human head growers rationally inflate safety margins on every radiation sum and start-time rule. A December 2026 study from Wageningen University &amp; Research (WUR), published by Y. Xu et al. in <em>Smart Agricultural Technology</em> (Vol. 15, December 2026), directly addresses this structural asymmetry by coupling the mechanistic crop-water model <strong>AquaCrop</strong> with a disturbance-aware deep reinforcement learning (DRL) policy—<strong>History-Stacked LSTM-PPO (HS-LSTM-PPO)</strong>—cutting seasonal irrigation depth from 453.58 mm to 385.79 mm (a 14.95% reduction of 67.79 L/m²) without sacrificing tomato yield (184.82 t/ha).</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Physics of Sensing Disturbances: Dielectric Drift, EC Cross-Sensitivity, and ET₀ Error</h2>
+        <p>Designing a fault-tolerant irrigation controller begins with writing the explicit observation model linking true biophysical root-zone state to raw telemetry arriving at the process computer. In commercial soilless and high-tech greenhouse installations, three distinct error mechanisms corrupt the feedback loop simultaneously: low-frequency bias drift, high-frequency measurement noise, and multiplicative/additive actuator execution error.</p>
+            <div class="formula-box">
+            θ<sub>meas</sub>(t) = θ<sub>true</sub>(t) + b<sub>0</sub> + β<sub>drift</sub>·t + α<sub>T</sub>·(T<sub>sub</sub>(t) − T<sub>ref</sub>) + α<sub>EC</sub>·(EC<sub>p</sub>(t) − EC<sub>ref</sub>) + ε<sub>θ</sub>(t)<br>
+            ET<sub>0,est</sub>(t) = (1 + δ<sub>rel</sub>)·ET<sub>0,true</sub>(t) + ε<sub>ET</sub>(t)<br>
+            I<sub>actual</sub>(t) = clip(I<sub>cmd</sub>(t)·(1 + η<sub>hyd</sub>(t)) + ζ<sub>valve</sub>, 0, I<sub>max</sub>)
+            </div>
+            <p>Here <strong>θ<sub>meas</sub>(t)</strong> denotes reported volumetric water content (m³/m³), <strong>b<sub>0</sub></strong> is installation-day offset (air gaps around probe prongs during slab insertion), <strong>β<sub>drift</sub></strong> captures slow biofouling and organic root-mat dielectric shift, and <strong>α<sub>T</sub></strong> and <strong>α<sub>EC</sub></strong> parameterize cross-sensitivity to slab temperature and pore-water electrical conductivity. Standard 70 MHz capacitance probes exhibit noticeably larger EC attenuation above 4.5 mS/cm—precisely the generative salinity range targeted for winter-to-spring tomato trusses—compared with higher-frequency 1 GHz time-domain reflectometry (TDR) rods, because imaginary dielectric permittivity scales inversely with angular measurement frequency.</p>
+            <p>Meanwhile, reference evapotranspiration error propagates directly through the FAO-56 Penman-Monteith equation (and adapted Stanghellini greenhouse transpiration equation) whenever pyranometers accumulate dust or condensation, aspirated psychrometers drift in relative humidity, or net radiation inside a screened glasshouse is inferred from an outdoor weather mast rather than below-screen PAR and pyrgeometer sensors:</p>
+            <div class="formula-box">
+            ET<sub>0</sub> = [ 0.408·Δ·(R<sub>n</sub> − G) + γ·(900 / (T + 273))·u<sub>2</sub>·(e<sub>s</sub> − e<sub>a</sub>) ] / [ Δ + γ·(1 + 0.34·u<sub>2</sub>) ]<br>
+            σ<sub>ET0</sub><sup>2</sup> ≈ (∂ET<sub>0</sub>/∂R<sub>n</sub>)<sup>2</sup>·σ<sub>Rn</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂VPD)<sup>2</sup>·σ<sub>VPD</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂T)<sup>2</sup>·σ<sub>T</sub><sup>2</sup> + (∂ET<sub>0</sub>/∂u<sub>2</sub>)<sup>2</sup>·σ<sub>u2</sub><sup>2</sup>
+            </div>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>Disturbance Source</th>
+                  <th>Physical Mechanism in Venlo Glasshouse</th>
+                  <th>Typical Field Magnitude</th>
+                  <th>Failure Mode in Rule-Based Control</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>FD/TDR Installation Offset (b₀)</strong></td>
+                  <td>Micro air-pockets near stainless steel rods or non-uniform stonewool fiber density</td>
+                  <td>±1.5% to ±4.0% VWC</td>
+                  <td>Persistent over-leaching or chronic under-wetting of entire valve sector</td>
+                </tr>
+                <tr>
+                  <td><strong>Temperature Cross-Sensitivity (α<sub>T</sub>)</strong></td>
+                  <td>Dielectric permittivity of free water shifts ~−0.36 K⁻¹; bound-water release rises with T</td>
+                  <td>±0.10% to ±0.25% VWC/°C</td>
+                  <td>False diurnal dryback signature triggering late-afternoon over-watering</td>
+                </tr>
+                <tr>
+                  <td><strong>Pore-Water EC Drift (α<sub>EC</sub>)</strong></td>
+                  <td>Ionic conductivity inflates apparent bulk dielectric constant below 150 MHz</td>
+                  <td>+1% to +5% VWC (EC &gt; 5 dS/m)</td>
+                  <td>Controller overestimates moisture; hides osmotic + matric stress</td>
+                </tr>
+                <tr>
+                  <td><strong>ET₀ Estimation Error (δ<sub>rel</sub>)</strong></td>
+                  <td>Screen transmissivity shifts, dirty pyranometer dome, uncalibrated VPD sensor</td>
+                  <td>±8% to ±20% daily</td>
+                  <td>Radiation-sum trigger lags or leads actual canopy stomatal uptake</td>
+                </tr>
+                <tr>
+                  <td><strong>Actuator &amp; Hydraulic Jitter (η<sub>hyd</sub>)</strong></td>
+                  <td>Line pressure drop, partial biofilm clogging in 2.0 L/h PC-CNL drippers, valve latency</td>
+                  <td>±3% to ±8% volume/pulse</td>
+                  <td>Cumulative mass-balance divergence across multi-day open-loop tracking</td>
+                </tr>
+              </tbody>
+            </table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Mechanistic Coupling: AquaCrop Root-Zone Water Balance Under Uncertainty</h2>
+        <p>Pure model-free reinforcement learning trained directly inside a commercial greenhouse is physically and economically infeasible: an exploratory agent requires thousands of simulated crop cycles and would destroy millions of euros of tomato fruit through destructive trial-and-error actions. To bridge sample efficiency and agronomic realism, the WUR framework (Xu et al., 2026) embeds a physics-based <strong>AquaCrop</strong> simulation engine inside the reinforcement learning environment as a deterministic digital twin—while injecting randomized sensor, ET₀, and actuator disturbances strictly at the observation and actuation interfaces.</p>
+            <p>At each discrete daily or sub-daily step <em>t</em>, AquaCrop updates the true root-zone depletion <strong>D<sub>r,t</sub></strong> (mm) via strict water mass conservation, distinguishing productive canopy transpiration (T<sub>r</sub>) from unproductive substrate/soil surface evaporation (E), net effective irrigation (I<sub>actual</sub>), and deep percolation / drainage loss (DP):</p>
+            <div class="formula-box">
+            D<sub>r,t</sub> = D<sub>r,t−1</sub> − I<sub>actual,t</sub> − P<sub>eff,t</sub> + ET<sub>c,t</sub> + DP<sub>t</sub> + RO<sub>t</sub><br>
+            ET<sub>c,t</sub> = (K<sub>s,t</sub>·K<sub>cTr,x</sub>·CC<sup>*</sup><sub>t</sub> + K<sub>r,t</sub>·(1 − CC<sup>*</sup><sub>t</sub>)·K<sub>ex</sub>)·ET<sub>0,t</sub><br>
+            B<sub>t</sub> = WP<sup>*</sup> · Σ (T<sub>r,t</sub> / ET<sub>0,t</sub>) &nbsp;&nbsp;|&nbsp;&nbsp; Y = f<sub>HI</sub> · HI<sub>0</sub> · B<sub>final</sub>
+            </div>
+            <p>Where <strong>CC<sup>*</sup></strong> is canopy cover adjusted for micro-advective effects, <strong>K<sub>s,t</sub> ∈ [0, 1]</strong> is the nonlinear water-stress coefficient governing canopy expansion (p<sub>exp</sub>), stomatal closure (p<sub>sto</sub>), and early senescence (p<sub>sen</sub>), <strong>WP<sup>*</sup></strong> is normalized crop water productivity (g/m²), and <strong>HI<sub>0</sub></strong> is the reference harvest index adjusted by thermal and pollination multipliers <strong>f<sub>HI</sub></strong>. Crucially, the greenhouse roof eliminates uncontrolled rainfall (P<sub>eff,t</sub> = 0) and surface runoff (RO<sub>t</sub> = 0), focusing the controller strictly on balancing two competing constraints: keeping root-zone water depletion safely above the stomatal closure threshold so <strong>K<sub>s,sto</sub> ≈ 1.0</strong>, while preventing depletion from dropping below field capacity where every extra millimeter escapes as wasted drainage <strong>DP<sub>t</sub></strong>.</p>
+            <p>Because the agent never receives the hidden ground-truth variables <strong>(D<sub>r,t</sub>, K<sub>s,t</sub>, B<sub>t</sub>)</strong> directly, the greenhouse irrigation scheduling task becomes a <strong>Partially Observable Markov Decision Process (POMDP)</strong> defined by the tuple ⟨S, A, P, R, Ω, O, γ⟩. A single instantaneous snapshot o<sub>t</sub> ∈ Ω cannot distinguish whether a sudden dip in measured VWC reflects true rapid transpiration on a bright, low-humidity afternoon or a transient sensor spike. Only by tracking temporal consistency across multi-step histories of weather, applied irrigation, and observed moisture can a controller separate physical signal from measurement noise.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. History-Stacked LSTM-PPO (HS-LSTM-PPO): Architecture & Disturbance-Aware Training</h2>
+        <p>To solve the greenhouse POMDP reliably, Xu et al. (2026) evaluate <strong>History-Stacked Long Short-Term Memory Proximal Policy Optimization (HS-LSTM-PPO)</strong>. Rather than feeding a single noisy observation vector into a memoryless multilayer perceptron (MLP), HS-LSTM-PPO combines two complementary temporal mechanisms: (1) an explicit sliding-window history stack <strong>H<sub>t</sub> = [o<sub>t−L+1</sub>, a<sub>t−L+1</sub>, …, o<sub>t</sub>]</strong> encoding recent meteorological inputs, previous irrigation commands, and moisture readings, and (2) recurrent LSTM gating cells that preserve a compact latent belief state <strong>h<sub>t</sub></strong> summarizing slower cumulative phenomena such as multi-week sensor bias drift, phenological stage, and expanding canopy transpiration capacity.</p>
+            <p>Proximal Policy Optimization (PPO) stabilizes policy updates through a clipped surrogate objective that prevents catastrophic jumps in irrigation depth during training—especially when reward variance rises under heavy synthetic disturbance injection:</p>
+            <div class="formula-box">
+            r<sub>t</sub>(θ) = π<sub>θ</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>) / π<sub>θ_old</sub>(a<sub>t</sub> | H<sub>t</sub>, h<sub>t−1</sub>)<br>
+            L<sup>CLIP</sup>(θ) = E<sub>t</sub>[ min( r<sub>t</sub>(θ)·Â<sub>t</sub>, clip(r<sub>t</sub>(θ), 1 − ε, 1 + ε)·Â<sub>t</sub> ) ]<br>
+            R<sub>t</sub> = w<sub>Y</sub>·ΔY<sub>t</sub> − w<sub>I</sub>·I<sub>actual,t</sub> − w<sub>DP</sub>·DP<sub>t</sub> − w<sub>S</sub>·max(0, 1 − K<sub>s,t</sub>)
+            </div>
+            <p>During domain-randomized training, the policy experiences episodes perturbed by varying magnitudes of Gaussian measurement noise, persistent positive/negative offset drift, ET₀ forecast bias, and actuator execution errors. Because the critic and actor learn implicitly that <em>an isolated low moisture reading immediately after a cloudy day and a large irrigation pulse is physically inconsistent</em>, the recurrent network acts simultaneously as a nonlinear Bayesian state observer (analogous to an Unscented Kalman Filter) and a risk-averse optimal controller. It automatically expands its safety margin slightly when sensor variance spikes, yet trims superfluous irrigation millimeters whenever temporal evidence confirms stable root-zone storage.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Verified WUR December 2026 Benchmarks & Economic Impact on a 10-Hectare Venlo Facility</h2>
+        <p>In the published December 2026 WUR evaluation (<em>Smart Agricultural Technology</em>, Vol. 15), HS-LSTM-PPO was benchmarked directly against a calibrated rule-based AquaCrop reference scheduler under superimposed sensing and evapotranspiration disturbances. The quantitative results demonstrate substantial, reproducible water savings with zero statistically meaningful yield penalty:</p>
+            <table class="eng-table">
+              <thead>
+                <tr>
+                  <th>Performance Metric</th>
+                  <th>Rule-Based AquaCrop Baseline</th>
+                  <th>HS-LSTM-PPO (WUR Dec 2026)</th>
+                  <th>Verified Delta / Saving</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Mean Seasonal Irrigation Depth (Scenario 1)</strong></td>
+                  <td>453.58 mm (453.58 L/m²)</td>
+                  <td><strong>385.79 mm (385.79 L/m²)</strong></td>
+                  <td><strong>−67.79 mm (−14.95%)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Simulated Tomato Yield (Scenario 1)</strong></td>
+                  <td>Comparable reference yield</td>
+                  <td><strong>184.82 t/ha</strong></td>
+                  <td>Yield parity maintained (no drought loss)</td>
+                </tr>
+                <tr>
+                  <td><strong>Seasonal Irrigation Saving (Scenario 2)</strong></td>
+                  <td>Rule-based perturbed reference</td>
+                  <td>Disturbance-aware DRL policy</td>
+                  <td><strong>−62.13 mm (−15.81%)</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Water Stress Stability (K<sub>s</sub>)</strong></td>
+                  <td>Vulnerable to upward drift &amp; noise</td>
+                  <td><strong>Stable low-stress envelope</strong></td>
+                  <td>Maintained across sensing &amp; ET₀ errors</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>Translating the verified <strong>67.79 L/m²</strong> seasonal saving (677.9 m³/ha) to a commercial <strong>10-hectare (100,000 m²)</strong> Venlo tomato operation illustrates why growers treat fault-tolerant irrigation intelligence as a hard operational asset rather than an academic curiosity:</p>
+            <div class="formula-box">
+            ΔV<sub>10 ha</sub> = 67.79 L/m² × 100,000 m² = 6,779,000 L = 6,779 m³ / season<br>
+            (Scenario 2: 62.13 L/m² × 100,000 m² = 6,213 m³ / season)
+            </div>
+            <p>In an open or semi-closed system—or during summer drought periods when roof-captured rainwater basins run low and growers must switch to reverse-osmosis (RO) treated borehole water or municipal supply (typically €1.20 to €2.80/m³ including pumping, permeate recovery brine handling, and UV-C sterilization)—avoiding 6,213 to 6,779 m³ of unnecessary water throughput saves roughly <strong>€7,500 to €19,000 per year in direct water and treatment costs</strong> on 10 ha, before counting reduced fertilizer runoff in open-loop periods, lower recirculation pump runtime (kWh), and smaller required rainwater retention basin volume per hectare.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. Practical Commissioning Roadmap & Safety Envelopes for Commercial Growers</h2>
+        <p>A head grower or horticultural systems engineer should never surrender direct solenoid-valve authority to an unconstrained black-box neural network. Commercial deployment of DRL-assisted irrigation follows a strict <strong>Supervisory Control with Deterministic Safety Shield</strong> architecture running alongside an existing climate computer (such as Priva, Hoogendoorn, or Ridder):</p>
+            <ol>
+              <li><strong>Phase 1 — Shadow Mode &amp; Residual Monitoring (4–8 Weeks):</strong> Run the HS-LSTM-PPO policy read-only alongside existing radiation-sum rules. Log every divergence between recommended and applied irrigation depth, and simultaneously compute a cross-sensor residual comparing FD/TDR VWC, weigh-gutter mass change, and drain-meter volume to detect silent probe drift early.</li>
+              <li><strong>Phase 2 — Hard Deterministic Safety Shield:</strong> Wrap the neural action in non-negotiable physical clamps enforced in the PLC layer: (a) enforce minimum leaching fraction whenever slab drain EC exceeds the Na⁺ threshold (typically ≥ 6.0–8.0 mmol/L Na⁺ in recirculated tomato drain), (b) enforce maximum overnight dryback (e.g., 8%–12% VWC depending on vegetative vs. generative crop balance), (c) prohibit irrigation within 2 hours before sunset unless root-zone depletion breaches an emergency alarm, and (d) auto-fallback to standard radiation-sum control if telemetry stalls or drops out.</li>
+              <li><strong>Phase 3 — Hybrid Sensor-Fusion Calibration:</strong> Combine low-cost FD probes across representative rows with one high-precision TDR reference probe or electronic weigh gutter per climate compartment. Perform monthly gravimetric checks (weighing a fully saturated stonewool slab vs. current slab mass minus fresh shoot load) to anchor the LSTM belief state and prevent unbounded drift over a 45-week season.</li>
+              <li><strong>Phase 4 — German Financing &amp; Subsidy Alignment (Rentenbank):</strong> For German horticultural enterprises investing in intelligent irrigation upgrades, <strong>Landwirtschaftliche Rentenbank</strong> offers dedicated promotional loans under <em>Förderkredite Land- und Forstwirtschaft – Bereich Umwelt- und Ressourcenschutz (Gebäude, Anlagen und Bewässerungstechnik)</em>. Crucially, eligible capital expenditure explicitly covers not only drip, linear, and center-pivot hardware, but also <strong>precision sensor technology (Messtechnik) and software designed to increase the intelligence and digitalization of irrigation systems</strong>. Pairing fault-tolerant scheduling software with verified EC/VWC sensors and closed-loop rainwater retention basins aligns directly with resource-protection financing criteria and lowers payback risk.</li>
+            </ol>
+            <p>To cross-check your own greenhouse mass balance and sensor-driven leaching targets, explore the <a href="/tools/rockwool-substrate-tdr-moisture-drain-optimizer.html">Inwoovation Fertigation EC/pH Calculator</a>, the <a href="/tools/evapotranspiration-penman-monteith-calculator.html">VPD &amp; Transpiration Calculator</a>, and our <a href="/grants/">Global Agri-Subsidy Navigator</a> covering 260 active programs including Germany's Rentenbank, BAFA EEW, and BMLEH/GAK schemes.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Frequently Asked Engineering Questions (FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: How much water did the WUR December 2026 HS-LSTM-PPO study save compared with rule-based irrigation?</strong><br>In Scenario 1 under superimposed sensor and ET₀ disturbances, HS-LSTM-PPO reduced mean seasonal irrigation depth from 453.58 mm to 385.79 mm—saving 67.79 mm (67.79 L/m², or 14.95%) while maintaining comparable simulated tomato yield of 184.82 t/ha. In the second verification scenario, savings reached 62.13 mm (15.81%) at a stable water-stress level.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: Why does an LSTM outperform a standard rule-based or memoryless MLP controller under sensor drift?</strong><br>Because greenhouse irrigation under corrupted observations is a Partially Observable Markov Decision Process (POMDP). A memoryless rule reacts immediately to a single noisy or drifted VWC spike, whereas a history-stacked LSTM integrates multi-day sequences of weather, past irrigation volumes, and sensor outputs to distinguish genuine transpiration depletion from drift or transient noise.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: Does AI-controlled irrigation eliminate the need for a leaching (drain) fraction in closed-loop Venlo greenhouses?</strong><br>No. A targeted drain fraction remains essential to prevent uneven EC pockets across emitters and flush accumulating ballast ions such as sodium (Na⁺) and chloride (Cl⁻). Robust DRL trims the unnecessary safety over-irrigation added solely to hedge against sensor uncertainty, while a deterministic PLC safety shield must still enforce minimum salinity leaching targets.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: Which substrate sensors suffer least from EC and temperature cross-sensitivity?</strong><br>Higher-frequency time-domain reflectometry (TDR, ~1 GHz) sensors exhibit significantly lower imaginary-permittivity interference from elevated pore-water EC (> 4.5 mS/cm) than lower-frequency capacitance (FD, ~70 MHz) probes. Pairing FD probes with a weigh gutter or periodic gravimetric slab checks delivers high accuracy at practical commercial cost.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q5: Can German greenhouse growers finance smart irrigation sensors and control software through Rentenbank?</strong><br>Yes. Landwirtschaftliche Rentenbank's Förderkredite Land- und Forstwirtschaft (Umwelt- und Ressourcenschutz – Bewässerungstechnik) explicitly covers both efficient irrigation hardware and measurement technology/software that enhances the digitalization and intelligence of irrigation systems, subject to application through the grower's house bank (Hausbankprinzip).</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Scientific References & Engineering Standards</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Xu, Y. et al. (2026). Greenhouse irrigation scheduling under sensing disturbances via deep reinforcement learning and AquaCrop. <em>Smart Agricultural Technology</em>, Vol. 15, December 2026 (Wageningen University &amp; Research).</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Allen, R. G., Pereira, L. S., Raes, D., &amp; Smith, M. (1998). Crop evapotranspiration – Guidelines for computing crop water requirements. <em>FAO Irrigation and Drainage Paper 56</em>, Rome.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steduto, P., Hsiao, T. C., Raes, D., &amp; Fereres, E. (2009). AquaCrop—The FAO crop model to simulate yield response to water: I. Concepts and underlying principles. <em>Agronomy Journal</em>, 101(3), 426–437.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Schulman, J., Wolski, F., Dhariwal, P., Radford, A., &amp; Klimov, O. (2017). Proximal Policy Optimization Algorithms. <em>arXiv:1707.06347</em>.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Landwirtschaftliche Rentenbank (2026). <em>Förderkredite Land- und Forstwirtschaft – Umwelt- und Ressourcenschutz (Gebäude, Anlagen und Bewässerungstechnik)</em>. Frankfurt am Main.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., van 't Ooster, B., &amp; Heuvelink, E. (2019). <em>Greenhouse Horticulture: Technology for Optimal Crop Production</em>. Wageningen Academic Publishers.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">🧪 Interactive Hydroponic A/B Stock Tank & EC Blending Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Compute A/B stock tank injection liters and dissolved fertilizer salt mass to hit target root-zone EC from raw source water.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/fertigation-ec-widget.html" width="380" height="460" loading="lazy" title="🧪 Interactive Hydroponic A/B Stock Tank & EC Blending Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Validated Engineering Monographs, Crop Guides & Simulators</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Explore the governing physical derivations, crop-specific microclimate targets, and full-screen engineering solvers connected to this page:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/article-06-hydroponic-nutrient-formulation.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 06: Hydroponic A/B Nutrient Formulation & Electroneutrality →</a>
+    <a href="/articles/article-73-closed-loop-nutrient-recirculation-davies-ion-balance.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 73: Closed-Loop Recirculation & Davies Ion Speciation Physics →</a>
+    <a href="/articles/article-18-recirculating-nutrient-sterilization.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 18: Recirculating Drain UV-C & Ozone Pathogen Disinfection →</a>
+    <a href="/crops/greenhouse-sweet-pepper-climate-blossom-end-rot-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🫑 Sweet Pepper Calcium Transport & Blossom-End Rot Prevention Guide →</a>
+    <a href="/crops/greenhouse-cut-flower-rose-microclimate-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌹 Cut-Flower Rose Substrate EC & Recirculation Steering Guide →</a>
+    <a href="/tools/hydroponic-nutrient-solution-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🧪 A/B Tank Hydroponic Nutrient & Ion Balance Calculator →</a>
+    <a href="/tools/soil-matrix-water-potential-matric-suction-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🌱 Van Genuchten Substrate Water Potential & Dryback Calculator →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Horticultural & CEA Systems Engineer — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Specializing in commercial Venlo greenhouse thermodynamics (DIN V 18599), photobiology (DLI/PPFD), closed-loop fertigation chemistry, and deterministic crop modeling.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
