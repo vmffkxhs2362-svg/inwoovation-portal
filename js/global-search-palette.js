@@ -1606,12 +1606,12 @@
     "tags": "articles de article 95 ki bewaesserungssteuerung sensordrift et0 unsicherheit aquacrop venlo html robuste ki bewässerung im venlo gewächshaus ki bewässerungssteuerung bei sensordrift und et0"
   },
   {
-    "title": "LED-Zwischenbelichtung im Venlo-Gewaechshaus",
+    "title": "LED-Zwischenbelichtung im Venlo-Gewächshaus",
     "cat": "article",
     "url": "articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html",
     "icon": "🇩🇪",
-    "desc": "Ingenieurleitfaden zur LED-Zwischenbelichtung in Venlo-Hochdrahtkulturen: Beer-Lambert-Extinktion, FvCB-Saettigung, Thermikfahne.",
-    "tags": "articles de article 96 led zwischenbelichtung lichtverteilung hochdrahtkultur senkenstaerke venlo html led zwischenbelichtung im venlo gewaechshaus ingenieurleitfaden zur led zwischenbelicht"
+    "desc": "Ingenieurleitfaden zur LED-Zwischenbelichtung in Venlo-Hochdrahtkulturen: Beer-Lambert-Extinktion, FvCB-Sättigung, Thermikfahne, Senkenstärke und FNR-Förderung.",
+    "tags": "articles de article 96 led zwischenbelichtung lichtverteilung hochdrahtkultur senkenstaerke venlo html led zwischenbelichtung im venlo gewächshaus ingenieurleitfaden zur led zwischenbelichtu"
   },
   {
     "title": "Deutsche Gartenbau-Meister Fachartikel",

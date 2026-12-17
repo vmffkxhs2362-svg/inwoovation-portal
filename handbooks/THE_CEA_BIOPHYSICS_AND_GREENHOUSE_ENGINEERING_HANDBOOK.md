@@ -430,7 +430,7 @@ This open-access technical compendium organizes all **96 English engineering mon
 - **DE Edition**: [../articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html](../articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html)
 - **JA Edition**: [../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html](../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
-- **Synopsis**: Engineering guide to Venlo intra-canopy LED interlighting: Beer-Lambert extinction, FvCB light saturation, thermal plume clearance, sink strength, and FNR/EIA grants.
+- **Synopsis**: Engineering guide to Venlo intra-canopy LED interlighting: Beer-Lambert extinction, FvCB light saturation, thermal plume clearance, sink strength.
 
 ---
 
