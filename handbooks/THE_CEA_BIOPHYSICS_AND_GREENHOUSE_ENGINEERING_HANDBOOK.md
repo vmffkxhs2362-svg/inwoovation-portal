@@ -1,5 +1,5 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 95 Volumes (285 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 96 Volumes (288 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
@@ -8,7 +8,7 @@
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **95 English engineering monographs** (**285 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **96 English engineering monographs** (**288 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -55,6 +55,7 @@ This open-access technical compendium organizes all **95 English engineering mon
 - **Volume 82**: [Stratified Hot-Water Buffer Tank Physics in Venlo Greenhouses: Radial Diffuser Richardson Number (Ri > 10), Thermocline Exergy Preservation, and Coupled CHP / Heat Pump Peak-Shaving Dispatch](#chapter-82-article-82-thermal-buffer-tank-stratification-richardson-number-chp-heat-pump-dispatch)
 - **Volume 84**: [Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback](#chapter-84-article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue)
 - **Volume 95**: [Robust DRL Greenhouse Irrigation Under Sensor Drift and ET₀ Uncertainty: HS-LSTM-PPO Coupled with AquaCrop](#chapter-95-article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop)
+- **Volume 96**: [High-Wire Venlo Intra-Canopy LED Interlighting: Vertical Photon Partitioning, Thermal Plume Microclimate & Truss Sink Strength](#chapter-96-article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -422,6 +423,14 @@ This open-access technical compendium organizes all **95 English engineering mon
 - **JA Edition**: [../articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html](../articles/ja/article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Venlo greenhouse DRL irrigation under sensor drift and ET0 uncertainty: HS-LSTM-PPO + AquaCrop saves 14.95% water (67.79 L/m2) at 184.82 t/ha yield.
+
+## Volume 96: High-Wire Venlo Intra-Canopy LED Interlighting: Vertical Photon Partitioning, Thermal Plume Microclimate & Truss Sink Strength
+<a id="chapter-96-article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength"></a>
+- **EN Monograph**: [../articles/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength.html](../articles/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength.html)
+- **DE Edition**: [../articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html](../articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html)
+- **JA Edition**: [../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html](../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering guide to Venlo intra-canopy LED interlighting: Beer-Lambert extinction, FvCB light saturation, thermal plume clearance, sink strength, and FNR/EIA grants.
 
 ---
 

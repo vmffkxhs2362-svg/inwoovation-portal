@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Venlo 温室の株間 LED 補光工学：垂直光子配分と果房シンク強度 (Vol. 96)</title>
+  <meta name="description" content="ハイワイヤー栽培向け Venlo 株間 LED 補光 (Interlighting) の設計指針。Beer-Lambert 減衰、FvCB 光飽和回避、熱プルーム微気象、果房シンク強度、独蘭日補助金を詳説。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Venlo 温室の株間 LED 補光工学：垂直光子配分と果房シンク強度 (Vol. 96)">
+  <meta property="og:description" content="ハイワイヤー栽培向け Venlo 株間 LED 補光 (Interlighting) の設計指針。Beer-Lambert 減衰、FvCB 光飽和回避、熱プルーム微気象、果房シンク強度、独蘭日補助金を詳説。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Venlo 温室の株間 LED 補光工学：垂直光子配分と果房シンク強度 (Vol. 96)",
+      "description": "ハイワイヤー栽培向け Venlo 株間 LED 補光 (Interlighting) の設計指針。Beer-Lambert 減衰、FvCB 光飽和回避、熱プルーム微気象、果房シンク強度、独蘭日補助金を詳説。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 96: 株間 LED 補光",
+          "item": "https://inwoovation.com/articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Venlo トマト温室において頭上 LED 補光と株間 LED 補光の最適な出力比率はどれくらいですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "総設置 PPFD 200 から 260 マイクロモル毎平方メートル毎秒の成熟ハイワイヤートマト群落 (LAI 3.2 から 4.2) では、頭上 60〜70 % 対 株間 30〜40 % が商業実証で最も安定しています。代表的には頭上 65 % (140〜165 マイクロモル) と 1〜2 段の両面株間補光 35 % (70〜90 マイクロモル) です。株間比率が 45 % を超えると生長点や開花直後の花房が光不足となり、栄養生長過多や花梗の軟弱化を招く恐れがあります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "株間 LED 補光モジュールと隣接する葉やトマト果実の最小クリアランスは何 cm 必要ですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "トマトとパプリカでは水平方向に最低 12〜15 cm、葉の大きいハイワイヤーキュウリでは 15〜20 cm の離隔距離を確保してください。3.4〜3.5 マイクロモル毎ジュールの高効率自然空冷 LED でも投入電力の 32〜38 % は顕熱として放出されるため、3〜5 cm 以内に接近した葉では PPFD 450 マイクロモル超と +4〜+7 K の過熱が起き、葉焼け・白化、さらに果温が気温より +1.2 K を超えると尻腐れ果リスクの上昇につながります。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "株間 LED 補光はドイツの BMLEH/FNR や日本の MAFF 補助金の対象になりますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。ドイツでは現行の最低 PPE 基準 (通常 3.2〜3.6 マイクロモル毎ジュール以上) と CO2 削減効果を満たし、交付決定前の事前発注禁止を順守することで BMLEH/FNR エネルギー効率プログラムの最大 40 % 補助 (または認定生産者組織の EU-OP で最大 50 %) の対象となります。日本でも環境制御装置やヒートポンプと組み合わせた省エネ・スマート園芸設備として MAFF 関連事業で通常 30〜50 % の補助対象になり得ます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">Vol. 96 · 光生物学・施設園芸補光エンジニアリング</span>
+    <h1>ハイワイヤー Venlo 温室における株間 LED 補光 (Interlighting)：垂直光子配分・熱プルーム微気象・果房シンク強度の最適化</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 96 Editions:</span>
+  <a href="/articles/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-96-led-zwischenbelichtung-lichtverteilung-hochdrahtkultur-senkenstaerke-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 17, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 読了目安 16 分</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. なぜ頭上補光 (Toplighting) だけではハイワイヤー群落の限界に達するのか</h2>
+        <p>現代の商業用 Venlo 型連棟温室における吊り下げガター式ハイワイヤー栽培 — 大玉・房どりトマト (<em>Solanum lycopersicum</em>)、つる下ろしキュウリ (<em>Cucumis sativus</em>)、パプリカなど — では、草高が 3.2 〜 4.2 m、累積葉面積指数 (LAI) が 3.2 〜 4.5 m<sup>2</sup>&middot;m<sup>&minus;2</sup> に達します。冬季の収量低下を防ぐため、欧州および東アジアの先進施設では補光光合成有効光量子束密度 (PPFD) を 180 から 240 〜 280 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> へと引き上げていますが、群落上方からの頭上補光 (Toplighting) のみに依存する設計は、放射減衰と個葉の光飽和という明確な生物物理学的天井に突き当たります。</p>
+<p>すべての光子が群落頂部からのみ入射すると、上位 0.8 〜 1.0 m の葉群が入射放射の 65 % 〜 75 % を遮断します。これら上位葉では電子伝達系と RuBisCO カルボキシル化能が漸近的最大値 (<em>A</em><sub>max</sub>) に近づき、過剰な励起エネルギーは非光化学的消光 (NPQ) によって低品位の熱として散逸します。一方、中位・下位葉は依然として機能的なクロロフィルと気孔を保持し、肥大期にある第 3 〜 第 5 果房と最短の篩管経路で直結しているにもかかわらず、PPFD 40 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> 未満の深い陰に置かれます。20 &deg;C 付近の光補償点 (<em>I</em><sub>LCP</sub> &approx; 25 〜 35 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>) を下回ると、これらの葉は同化産物の供給源 (ソース) から呼吸消費器官 (シンク) へと転落し、早期老化、窒素再転流、果実乾物蓄積の停滞を引き起こします。</p>
+<p>株間 LED 補光 (Intra-Canopy LED Interlighting / 独語: <em>Zwischenbelichtung</em>) は、発熱の小さい両面配光リニア LED モジュールをダブルロウ (V 字二条誘引) の内部へ直接吊り下げることで、この幾何学的ボトルネックを解消します。アーク管が 350 &deg;C を超え強い長波赤外放射で 1.2 m 以内の葉を焼損させた従来の高圧ナトリウムランプ (HPS) とは異なり、光子効率 (PPE) 3.2 〜 3.6 &mu;mol&middot;J<sup>&minus;1</sup> で動作する園芸用 LED は、茎葉からわずか 12 〜 18 cm の近接設置が可能です。総導入電力の 25 % 〜 40 % を頭上トラスから群落中層へ移管することで垂直光強度勾配が平坦化され、より多くの葉層が光合成-光曲線の急峻な高効率領域で作動し、群落全体の光利用効率 (LUE) が投入光子 1 mol あたり 11 % 〜 18 % 向上します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>設計指標 (1.0 ha Venlo トマト)</th>
+      <th>頭上 LED のみ (240 &mu;mol)</th>
+      <th>ハイブリッド 1 段 (頭上 160 + 株間 80)</th>
+      <th>ハイブリッド 2 段 (頭上 140 + 株間 100)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>総設置 PPFD (&mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>)</td>
+      <td>240</td>
+      <td>240 (67 % / 33 % 配分)</td>
+      <td>240 (58 % / 42 % 配分)</td>
+    </tr>
+    <tr>
+      <td>上位葉層 PPFD (LAI 0.0&ndash;1.0)</td>
+      <td>240 &rarr; 118</td>
+      <td>160 &rarr; 79</td>
+      <td>140 &rarr; 69</td>
+    </tr>
+    <tr>
+      <td>中位葉層 PPFD (LAI 1.5&ndash;2.8)</td>
+      <td>82 &rarr; 32</td>
+      <td>105 &rarr; 68</td>
+      <td>112 &rarr; 84</td>
+    </tr>
+    <tr>
+      <td>下位葉層 PPFD (LAI 3.0&ndash;3.8)</td>
+      <td>28 &rarr; 15 (<em>I</em><sub>LCP</sub> 付近・以下)</td>
+      <td>46 &rarr; 29 (正の純同化)</td>
+      <td>62 &rarr; 39 (強いソース維持)</td>
+    </tr>
+    <tr>
+      <td>相対群落純光合成速度</td>
+      <td>1.00 (基準)</td>
+      <td>1.11 &ndash; 1.14 (+11 〜 14 %)</td>
+      <td>1.14 &ndash; 1.18 (+14 〜 18 %)</td>
+    </tr>
+    <tr>
+      <td>器具レベル PPE (&mu;mol&middot;J<sup>&minus;1</sup>)</td>
+      <td>3.5 &ndash; 3.8</td>
+      <td>3.4 &ndash; 3.6 (頭上) / 3.2 &ndash; 3.5 (株間)</td>
+      <td>3.4 &ndash; 3.6 (頭上) / 3.2 &ndash; 3.5 (株間)</td>
+    </tr>
+    <tr>
+      <td>群落受光捕捉効率 (%)</td>
+      <td>84 &ndash; 88 % (通路・壁面損失)</td>
+      <td>92 &ndash; 95 % (二条内で捕捉)</td>
+      <td>94 &ndash; 97 % (上方漏光最小)</td>
+    </tr>
+  </tbody>
+</table>
+<p>実務上見落とされがちなもう一つの利点が、光学捕捉効率と夜間光害規制への適合性です。床面から 4.5 〜 5.5 m 上方に配置された頭上器具は、葉に吸収される前に放出光子の 12 % 〜 16 % を通路床・側壁・屋根部材の反射で失います。これに対し、35 〜 50 cm 間隔で向かい合うダブルロウの葉壁に挟まれた株間モジュールは、受光捕捉効率が 93 % を超え、ガラス屋根から夜空へ漏れる上方迷光を大幅に削減します。ドイツの <em>BImSchG</em> 光害ガイドラインやオランダの 98 % 遮光カーテン義務などの厳しい環境規制への対応が格段に容易になります。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 双方向 Beer-Lambert-Monsi-Saeki 垂直光子減衰モデル</h2>
+        <p>ハイブリッド補光システムを定量設計するには、古典的な 1 次元門司-佐伯 (Monsi-Saeki) の指数減衰式を拡張し、群落内部に局所配置された光源を組み込む必要があります。頂部 (<em>L</em> = 0) から最下位葉 (<em>L</em> = LAI<sub>total</sub>) に向かう累積葉面積指数 <em>L</em> に対し、頭上補光単独の光子束密度 <em>I</em><sub>top</sub>(<em>L</em>) は、吸光係数 <em>k</em> と個葉散乱係数 &sigma; (トマト PAR 波長 400&ndash;700 nm で約 0.12 〜 0.15) を用いて次式で表されます。</p>
+<div class="formula-box">
+  I<sub>top</sub>(L) = (1 &minus; &rho;<sub>c</sub>) &middot; I<sub>0,top</sub> &middot; exp(&minus;k<sub>top</sub> &middot; L)<br>
+  I<sub>abs,top</sub>(L) = &minus;dI<sub>top</sub>/dL = (1 &minus; &rho;<sub>c</sub>) &middot; k<sub>top</sub> &middot; I<sub>0,top</sub> &middot; exp(&minus;k<sub>top</sub> &middot; L)
+</div>
+<p>ここで &rho;<sub>c</sub> は群落反射率 (赤青 LED で 0.04 〜 0.06、広帯域白色や遠赤色を含む場合で 0.07 〜 0.09)、<em>k</em><sub>top</sub> はハイワイヤートマトで 0.68 〜 0.78、大葉キュウリで 0.80 〜 0.88 です。累積深度 <em>L</em><sub>int,1</sub> および <em>L</em><sub>int,2</sub> に 1 段または 2 段の水平株間ラインを配置すると、半値角 110&deg; 〜 130&deg; の広配光光学系が両側の葉壁へ水平放射します。クロロフィル密度の高い葉の向軸面 (表面) へ効率的に当てるため、配光ピークを +10&deg; 〜 +15&deg; やや上向きに傾ける設計が一般的です。</p>
+<div class="formula-box">
+  I<sub>total</sub>(L) = (1 &minus; &rho;<sub>c</sub>) &middot; I<sub>0,top</sub> &middot; exp(&minus;k<sub>top</sub> &middot; L) + &Sigma;<sub>j=1..n</sub> [ &eta;<sub>cap,j</sub> &middot; I<sub>0,int,j</sub> &middot; exp(&minus;k<sub>int</sub> &middot; |L &minus; L<sub>int,j</sub>|) / (2 / k<sub>int</sub>) ]<br>
+  k<sub>eff</sub> = k<sub>black</sub> &middot; (1 &minus; &sigma;)<sup>0.5</sup> &nbsp;&nbsp;|&nbsp;&nbsp; &int;<sub>0</sub><sup>LAI</sup> I<sub>abs,total</sub>(L) dL = &eta;<sub>top</sub> &middot; I<sub>0,top</sub> + &Sigma; &eta;<sub>int,j</sub> &middot; I<sub>0,int,j</sub>
+</div>
+<p>標準的な Venlo ベイ (ガター間隔 1.60 m、LAI<sub>total</sub> = 3.6、&rho;<sub>c</sub> = 0.05、<em>k</em><sub>top</sub> = 0.72、<em>k</em><sub>int</sub> = 0.85、総 PPFD = 240 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>) で 2 案を比較計算してみましょう。頭上補光のみ (<em>I</em><sub>0,top</sub> = 240) では、<em>L</em> = 1.0 で 240 &times; 0.95 &times; exp(&minus;0.72 &times; 1.0) = 111.0 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>、<em>L</em> = 2.0 で 54.0、<em>L</em> = 3.0 では 26.3 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> まで落ち込み、光補償点ぎりぎりとなります。最下層 (<em>L</em> = 3.6) では 17.1 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> しか残らず、上下の光強度比は 13.3 : 1 に達します。</p>
+<p>次に 80 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> を頭上から <em>L</em><sub>int</sub> = 1.9 (生長点から約 1.65 m 下、第 4 〜 5 果房付近) の 1 段両面株間ラインへ移管し、頭上を <em>I</em><sub>0,top</sub> = 160 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> とします。頂部 (<em>L</em> = 0) は 228.0 から 152.0 へ適正化され、<em>L</em> = 1.0 では下向き 74.0 に株間からの上方散乱約 18.5 が加わり計約 92.5 となります。<em>L</em> = 2.0 では下向き 36.0 に株間直接照射約 52.0 が加わり計約 88.0、さらに <em>L</em> = 3.0 でも下向き 17.5 と株間下方拡散約 24.0 の合計約 41.5 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> を確保でき、<em>I</em><sub>LCP</sub> を余裕で上回ります。上下の光強度比は 13.3 : 1 から 4.8 : 1 へと劇的に圧縮されます。</p>
+<p>個葉の表裏非対称性も重要です。柵状組織が密な表面 (向軸面) は海綿状組織の裏面 (背軸面) より赤青 LED 下の量子収率が平均 6 % 〜 10 % 高いものの、ワーヘニンゲン大学 (WUR) の研究によれば、頭上光と株間光による両面同時照射は葉肉断面内の急峻な光勾配を緩和し、ポリカーボネート拡散板直近に 350 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> を超える局所ホットスポットを作らない限り、光阻害の抑制に寄与することが示されています。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 非直角双曲線 (FvCB) の凸性と群落 LUE 向上メカニズム</h2>
+        <p>個々の C<sub>3</sub> 植物の葉における吸収光量 <em>I</em><sub>abs</sub> に対する光合成応答曲線は厳密に上に凸 (凹関数) であるため、イェンセンの不等式 (Jensen's inequality) により、下位葉の最大光合成能 (<em>A</em><sub>max</sub>) が極端に低下していない限り、同一総光子数でも均一な配分の方が偏った配分より常に高い総炭素同化量をもたらします。実用モデルでは個葉純光合成速度 <em>A</em><sub>n</sub> (&mu;mol CO<sub>2</sub>&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>) は Thornley の非直角双曲線を用いて Farquhar-von Caemmerer-Berry (FvCB) 生化学モデルと接続されます。</p>
+<div class="formula-box">
+  &theta; &middot; A<sub>g</sub><sup>2</sup> &minus; (&alpha; &middot; I<sub>abs</sub> + A<sub>max</sub>(L)) &middot; A<sub>g</sub> + &alpha; &middot; I<sub>abs</sub> &middot; A<sub>max</sub>(L) = 0<br>
+  A<sub>g</sub>(L) = [ &alpha; &middot; I<sub>abs</sub> + A<sub>max</sub>(L) &minus; sqrt( (&alpha; &middot; I<sub>abs</sub> + A<sub>max</sub>(L))<sup>2</sup> &minus; 4 &middot; &theta; &middot; &alpha; &middot; I<sub>abs</sub> &middot; A<sub>max</sub>(L) ) ] / (2 &middot; &theta;)<br>
+  A<sub>n</sub>(L) = A<sub>g</sub>(L) &minus; R<sub>d</sub>(L)
+</div>
+<p>ここで <em>A</em><sub>g</sub> は総光合成速度、&alpha; は見かけの最大量子収率 (CO<sub>2</sub> 700&ndash;900 ppm・21 &deg;C で通常 0.062 〜 0.072 mol CO<sub>2</sub> / mol PAR)、&theta; は無次元凸度係数 (無ストレスのトマト葉で 0.70 〜 0.85)、<em>A</em><sub>max</sub>(L) は深度 <em>L</em> における光飽和総光合成速度、<em>R</em><sub>d</sub>(L) は明呼吸速度 (0.9 〜 1.6 &mu;mol CO<sub>2</sub>&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>) です。</p>
+<p>さらに長期的な生理的順化効果が株間補光のリターンを増幅します。頭上補光のみの群落では、下位葉が慢性的な弱光に順化して RuBisCO を分解し窒素を上位の新葉へ転流させるため、<em>L</em> = 2.5 における <em>V</em><sub>cmax</sub> や <em>J</em><sub>max</sub> は頂部葉の 35 % 〜 45 % まで低下します。一方、冬季から春季にかけて継続的に株間補光を行うと窒素分解が大幅に遅延し、<em>L</em> = 2.0 〜 3.0 の成熟葉 (葉齢 35 〜 55 日) でもピーク時 <em>A</em><sub>max</sub> の 65 % 〜 75 % を維持し、気孔コンダクタンス (<em>g</em><sub>s</sub>) も無補光対照葉より 40 % 〜 80 % 高く保たれます。その結果、適切な除湿・気流制御を併用すれば、摘葉前に 1 株あたり 1 〜 2 枚の機能葉を追加保持でき、有効 LAI を 3.2 から 3.7 へ拡大できます。</p>
+<p>光酸化ショックを防ぐため、弱光に順化した冬季群落へいきなり 100 % 出力の株間補光を点灯してはなりません。導入直後は 7 〜 10 日間のランプアップ期間を設け、出力 40 % 〜 50 % または点灯 6 時間/日から開始して段階的に 100 % / 14 〜 16 時間/日へ移行します。スペクトル構成は電気効率と気孔維持のバランスから、深赤色 (660 nm) 80 % 〜 88 %、ロイヤルブルー (450 nm) 6 % 〜 12 %、さらに任意で白色/緑色 (500&ndash;600 nm) 4 % 〜 6 % または遠赤色 (730 nm) 3 % 〜 5 % が標準的です。少量の白色光を含めることで、狭いダブルロウ内での摘葉・誘引・収穫作業時の視認性 (演色性) が飛躍的に向上し、病害虫や果実着色異常の早期発見につながります。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. スペクトル設計・120 度広配光光学系と設置高さの運用基準</h2>
+        <p>株間モジュールの最適な吊り下げ高さは、一度設置したら放置するのではなく毎週の栽培管理と連動させます。毎週 25 〜 35 cm ずつ茎をつる下ろすハイワイヤートマトでは、生長点の高さは誘引ワイヤー付近 (床面 3.8 〜 4.2 m) にほぼ固定され、果房が開花から収穫期へ下方移動します。そのため定植後 6 〜 8 週間の初期生育期に段階的に引き上げた後は、定常状態における目標層へ固定運用するのが基本です。</p>
+<p><strong>1 段株間システム</strong> (55 〜 85 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>、2.5 m モジュール 1 本あたり約 100 〜 130 W) の理想的な定常設置高さは、ロックウールスラブ上面から 0.90 〜 1.25 m です。これは下から第 2 〜 第 4 果房の肥大帯、すなわち頭上光が 60 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> を割り込む層に正確に一致します。<strong>2 段株間システム</strong> (計 90 〜 120 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>) では、下段を 0.85 〜 1.00 m、上段を 1.55 〜 1.75 m に配置し、照射帯が過度に重複して単一葉層を飽和させないよう上下 65 〜 75 cm 以上の間隔を確保します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>光学・設置パラメータ</th>
+      <th>トマト (房どり・ミディ)</th>
+      <th>ハイワイヤーキュウリ</th>
+      <th>パプリカ (ベルペッパー)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>推奨配分 (頭上 / 株間)</td>
+      <td>65 % 頭上 / 35 % 株間</td>
+      <td>60 % 頭上 / 40 % 株間</td>
+      <td>70 % 頭上 / 30 % 株間</td>
+    </tr>
+    <tr>
+      <td>株間目標 PPFD (&mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>)</td>
+      <td>60 &ndash; 105 (1 または 2 段)</td>
+      <td>75 &ndash; 110 (1 または 2 段)</td>
+      <td>45 &ndash; 70 (1 段)</td>
+    </tr>
+    <tr>
+      <td>スラブ上面からの設置高さ (定常)</td>
+      <td>1.0 &ndash; 1.2 m (1 段)</td>
+      <td>1.1 &ndash; 1.4 m (1 段)</td>
+      <td>0.85 &ndash; 1.05 m (1 段)</td>
+    </tr>
+    <tr>
+      <td>最小水平葉間クリアランス</td>
+      <td>&ge; 12 &ndash; 15 cm</td>
+      <td>&ge; 15 &ndash; 20 cm (大葉)</td>
+      <td>&ge; 12 &ndash; 15 cm</td>
+    </tr>
+    <tr>
+      <td>推奨スペクトル (R : B : G/W : FR %)</td>
+      <td>84 : 10 : 4 : 2</td>
+      <td>80 : 12 : 6 : 2</td>
+      <td>82 : 10 : 5 : 3</td>
+    </tr>
+    <tr>
+      <td>拡散板最大表面温度 (&deg;C)</td>
+      <td>&le; 42 &deg;C (アルミ自然空冷)</td>
+      <td>&le; 40 &deg;C (軟弱葉保護)</td>
+      <td>&le; 42 &deg;C</td>
+    </tr>
+    <tr>
+      <td>保護等級・洗浄耐性</td>
+      <td>IP66 (高圧洗浄対応)</td>
+      <td>IP66 (硫黄くん煙耐性)</td>
+      <td>IP66</td>
+    </tr>
+  </tbody>
+</table>
+<p>構造荷重と衛生管理も不可欠です。すべての株間モジュールは、細い誘引紐ではなく上部のクロップワイヤー支持架台からステンレス製調整チェーンまたはフックで吊り下げ、EN 13031-1 構造計算上 1.2 〜 2.2 kg&middot;m<sup>&minus;1</sup> の追加固定荷重を見込む必要があります。夏季 (自然光 DLI が 25 〜 35 mol&middot;m<sup>&minus;2</sup>&middot;d<sup>&minus;1</sup> を超える非点灯期) においても、幅 45 〜 60 mm 以下のスリムなアルミ押出筐体は頭上遮光率を 1.5 % 未満に抑えます。作型切替時には、IP66 密封構造と耐薬品性ガスケットにより、配線ハーネスを解体せずに高圧洗浄およびトマト褐色しわ果ウイルス (ToBRFV) 対策の消毒が実施可能です。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. 熱プルーム微気象・葉間クリアランスと果房シンク強度</h2>
+        <p>PPE = 3.5 &mu;mol&middot;J<sup>&minus;1</sup> という最先端 LED モジュールであっても、投入電力のうち PAR 放射エネルギーへ変換されるのは約 63 % 〜 72 % です (660 nm 光子 1 mol のエネルギーは約 0.181 MJ のため、ウォールプラグ効率 WPE = 3.5 &times; 0.181 &approx; 0.633)。残る 32 % 〜 38 % はアルミヒートシンクから主として顕熱の対流熱 (<em>Q</em><sub>conv</sub>) およびわずかな長波放射として放出されます。45 W&middot;m<sup>&minus;1</sup> のモジュールでは、約 16 W&middot;m<sup>&minus;1</sup> がダブルロウ内部の空気柱へ直接供給されます。</p>
+<div class="formula-box">
+  WPE = PPE &middot; E<sub>photon</sub> &nbsp;&nbsp;|&nbsp;&nbsp; E<sub>photon</sub>(&lambda;) = N<sub>A</sub> &middot; h &middot; c / &lambda; &approx; 0.181 MJ&middot;mol<sup>&minus;1</sup> (660 nm)<br>
+  Q<sub>heat,linear</sub> = P<sub>elec,linear</sub> &middot; (1 &minus; WPE) &nbsp;&nbsp;|&nbsp;&nbsp; u<sub>plume</sub> &approx; 0.25 &middot; (g &middot; &beta; &middot; Q<sub>conv,linear</sub> / (&rho; &middot; c<sub>p</sub>))<sup>1/3</sup><br>
+  &Delta;T<sub>leaf</sub> = (R<sub>abs</sub> &minus; &lambda;<sub>v</sub> &middot; E) / (2 &middot; &rho; &middot; c<sub>p</sub> / r<sub>a,H</sub>)
+</div>
+<p>この局所的な穏やか発熱は、ダブルロウ中心部に緩やかな上昇熱プルーム (<em>u</em><sub>plume</sub> &approx; 0.08 〜 0.18 m&middot;s<sup>&minus;1</sup>) を生み出します。ここは厳冬期の夜間、保温カーテン閉鎖時に最も空気が滞留し灰色かび病 (<em>Botrytis cinerea</em>) の結露リスクが高まる空間です。適切に制御すれば、株間 LED は低温成長管 (Grow Pipe) の代替として機能し、群落内気温を +0.6 〜 +1.4 K 上昇、局所相対湿度を 3 % 〜 6 % 低下させ、滞っていた VPD を 0.35 kPa から活発な 0.60 〜 0.85 kPa 帯へ引き上げます。過剰暖房を防ぐため、環境制御コンピュータ上で株間 LED 点灯時は温水成長管の設定温度を 5 〜 10 &deg;C 引き下げる連動制御を組み込むのが定石です。</p>
+<p>しかし最小クリアランス 12 〜 15 cm を下回ると、この恩恵は急性の生理障害へ反転します。葉がレンズから 3 cm 以内に接近すると局所 PPFD が 450 &mu;mol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> を突破し、境界層の滞留熱で葉温が室温より +4 〜 +7 K 急上昇して葉縁枯死や白化 (フォトブリーチング) を招きます。また赤外線サーモメータで未熟果の表面温度を監視し、果温-気温差 (&Delta;<em>T</em><sub>fruit</sub> = <em>T</em><sub>fruit</sub> &minus; <em>T</em><sub>air</sub>) を +1.2 K 以下に管理することが重要です。日中の道管カルシウム供給が追いつかないまま幼果が過熱すると、細胞肥大速度が Ca<sup>2+</sup> 到達速度を上回り、尻腐れ果 (BER) の発生率が急増します。</p>
+<p>炭水化物収支の観点では、株間補光は<strong>果房シンク強度 (Sink Strength)</strong> を直接強化します。トマト果実が受け取るスクロースの 60 % 〜 75 % は、篩管輸送抵抗が最小となる果房直近の 3 枚の葉から供給されます。これら隣接ソース葉を集中的に照射することで篩管ローディング量が増大し、同時に果皮が +0.5 〜 +1.0 K 穏やかに加温されてインベルターゼ活性が高まり、冬季の開花から収穫までの成熟日数が 2 〜 4 日短縮されます。さらに緑色果皮への弱光照射は果実自身の呼吸 CO<sub>2</sub> 再固定 (果実炭素獲得の 5 % 〜 10 %) を助け、頭上補光のみの対照果に比べて可溶性固形物 (&deg;Brix +0.2 〜 +0.5) とビタミン C 含量を 10 % 〜 16 % 高めます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 1.0 ha 投資採算性・EPEX SPOT 最適運用と独蘭日補助金</h2>
+        <p>商業施設投資 (ドイツの <em>GartMstrV Teil II</em> 経営・投資計算基準) の観点から見ると、同一総 PPFD で頭上＋株間ハイブリッド補光を導入する場合、初期設備投資 (CAPEX) は頭上 LED 単独比で 15 % 〜 22 % 増加します。主な要因は器具本数の増加 (ガター間隔 1.60 m で 1 ha あたり約 5,800 〜 6,250 m のダブルロウ長、2.5 m モジュール約 2,400 本 / 1 段)、防水ハーネス配線、および高さ調整機構です。しかし単価の高い冬春期の可販収量増 (+6 〜 +11 kg&middot;m<sup>&minus;2</sup>&middot;yr<sup>&minus;1</sup>、約 68 から 75.5 kg&middot;m<sup>&minus;2</sup>&middot;yr<sup>&minus;1</sup> へ向上) と動的電力運用によって、追加投資は迅速に回収可能です。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>財務指標 (1.0 ha Venlo, 240 &mu;mol, 3,200 h/年)</th>
+      <th>頭上 LED のみ (240 &mu;mol)</th>
+      <th>ハイブリッド (頭上 160 + 株間 80)</th>
+      <th>差分 (ハイブリッド vs 頭上)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>接続電力容量 (kW<sub>el</sub>/ha, 3.5 / 3.4 PPE)</td>
+      <td>686 kW</td>
+      <td>706 kW</td>
+      <td>+20 kW (+2.9 %)</td>
+    </tr>
+    <tr>
+      <td>年間消費電力量 (MWh/ha&middot;年)</td>
+      <td>2,195 MWh</td>
+      <td>2,259 MWh</td>
+      <td>+64 MWh (+2.9 %)</td>
+    </tr>
+    <tr>
+      <td>総 CAPEX (器具・配線・施工, EUR/ha)</td>
+      <td>390,000 EUR</td>
+      <td>465,000 EUR</td>
+      <td>+75,000 EUR (+19.2 %)</td>
+    </tr>
+    <tr>
+      <td>実質 CAPEX (独 BMLEH/FNR 40 % 補助後)</td>
+      <td>234,000 EUR</td>
+      <td>279,000 EUR</td>
+      <td>+45,000 EUR</td>
+    </tr>
+    <tr>
+      <td>年間可販トマト収量 (kg/m<sup>2</sup>&middot;年)</td>
+      <td>68.0 kg/m<sup>2</sup></td>
+      <td>75.5 kg/m<sup>2</sup></td>
+      <td>+7.5 kg/m<sup>2</sup> (+11.0 %)</td>
+    </tr>
+    <tr>
+      <td>増収分の粗売上増 (1.65 EUR/kg 庭先手取)</td>
+      <td>基準</td>
+      <td>+123,750 EUR/ha&middot;年</td>
+      <td>+123,750 EUR/ha&middot;年</td>
+    </tr>
+    <tr>
+      <td>追加電力・労務 OPEX (0.14 EUR/kWh + 作業)</td>
+      <td>基準</td>
+      <td>&minus;19,460 EUR/ha&middot;年</td>
+      <td>(&minus;8,960 電力 &minus;10,500 労務)</td>
+    </tr>
+    <tr>
+      <td>年間純増キャッシュフロー (EUR/ha&middot;年)</td>
+      <td>基準</td>
+      <td>+104,290 EUR/ha&middot;年</td>
+      <td>冬春高単価期の寄与大</td>
+    </tr>
+    <tr>
+      <td>追加 CAPEX 単純回収年数 (補助なし / 40 %)</td>
+      <td>&mdash;</td>
+      <td>0.72 年 / 0.43 年 (差分)</td>
+      <td>全体回収: 3.1&ndash;4.4 年</td>
+    </tr>
+  </tbody>
+</table>
+<p>試算には約 10,500 EUR&middot;ha<sup>&minus;1</sup>&middot;yr<sup>&minus;1</sup> の追加労務費 (つる下ろし・摘葉・期末洗浄で約 350 〜 450 時間/ha&middot;年) を明示的に織り込んでいます。さらに 0&ndash;10 V または DALI-2 調光ドライバを環境制御コンピュータ (Priva, Ridder, Hoogendoorn, RAM) と連携させ、<strong>EPEX SPOT</strong> や <strong>JEPX</strong> の卸電力価格に連動した動的ディスパッチを実装することが推奨されます。頭上と株間を独立制御できるため、電力単価が高い朝夕のピーク帯は消費電力の小さい株間ラインのみを点灯して下位葉の <em>I</em><sub>LCP</sub> 割れと果房蒸散を防ぎ、安価な夜間や再生可能エネルギー余剰帯 (マイナス電力価格帯を含む) に頭上 LED をフル稼働させることで、年間電力単価を大幅に圧縮できます。</p>
+<p>主要国の高効率 LED 補光向け公的支援制度は以下の通りです (いずれも発注前の正式申請・交付決定が原則です)。</p>
+<ul>
+  <li><strong>ドイツ (BMLEH / FNR エネルギー効率連邦プログラム・EU-OP):</strong> 最新の最低 PPE 要件 (通常 &ge; 3.2 〜 3.6 &mu;mol&middot;J<sup>&minus;1</sup>) と CO<sub>2</sub> 削減計画を満たす高効率 LED は、最大 <strong>40 % の直接補助金</strong> の対象となります (交付決定前の事前発注禁止 <em>vorzeitiger Massnahmenbeginn</em> に厳重注意)。認定生産者組織 (例: <em>Franken-Gem&uuml;se Knoblauchsland eG</em>) の組合員であれば <strong>50 % の EU 運用プログラム (OP)</strong> 補助も検討可能であり、残額は Rentenbank の低利融資で補完できます。</li>
+  <li><strong>オランダ (RVO EIA &mdash; エネルギー投資控除):</strong> 年次 <em>Energielijst</em> に登録された基準 PPE 達成 LED 補光設備は、課税所得に対する <strong>40 % の税額投資控除</strong> を受けられます。</li>
+  <li><strong>日本 (農林水産省 MAFF スマート農業・省エネ推進事業):</strong> 環境制御コンピュータやヒートポンプと連携した高効率株間 LED 補光システムは、MAFF の強い農業づくり総合支援交付金や産地生産基盤パワーアップ事業、および各自治体 (高知県・茨城県・愛知県など) の連携計画を通じて、通常 <strong>30 % 〜 50 %</strong> の補助対象となります。</li>
+</ul>
+<p><strong>試運転前チェックリスト:</strong> 通電前に (1) EN 13031-1 に基づく 2.0 kg&middot;m<sup>&minus;1</sup> 追加荷重のトラス余力確認、(2) 頭上・株間の独立調光回路と力率 0.95 以上の確認、(3) 変圧器フィーダの高調波歪率 (THD &lt; 10 %) 確認、(4) 毎週のつる下ろし後の葉間距離 12 〜 15 cm 維持、(5) LED 点灯時の温水成長管温度オフセット設定、(6) 冬季群落向け 7 〜 10 日間の段階的調光ランプアップを必ず実施してください。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: Venlo トマト温室において頭上 LED 補光と株間 LED 補光の最適な出力比率はどれくらいですか?</strong><br>総設置 PPFD 200 から 260 マイクロモル毎平方メートル毎秒の成熟ハイワイヤートマト群落 (LAI 3.2 から 4.2) では、頭上 60〜70 % 対 株間 30〜40 % が商業実証で最も安定しています。代表的には頭上 65 % (140〜165 マイクロモル) と 1〜2 段の両面株間補光 35 % (70〜90 マイクロモル) です。株間比率が 45 % を超えると生長点や開花直後の花房が光不足となり、栄養生長過多や花梗の軟弱化を招く恐れがあります。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: 株間 LED 補光モジュールと隣接する葉やトマト果実の最小クリアランスは何 cm 必要ですか?</strong><br>トマトとパプリカでは水平方向に最低 12〜15 cm、葉の大きいハイワイヤーキュウリでは 15〜20 cm の離隔距離を確保してください。3.4〜3.5 マイクロモル毎ジュールの高効率自然空冷 LED でも投入電力の 32〜38 % は顕熱として放出されるため、3〜5 cm 以内に接近した葉では PPFD 450 マイクロモル超と +4〜+7 K の過熱が起き、葉焼け・白化、さらに果温が気温より +1.2 K を超えると尻腐れ果リスクの上昇につながります。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: 株間 LED 補光はドイツの BMLEH/FNR や日本の MAFF 補助金の対象になりますか?</strong><br>はい。ドイツでは現行の最低 PPE 基準 (通常 3.2〜3.6 マイクロモル毎ジュール以上) と CO2 削減効果を満たし、交付決定前の事前発注禁止を順守することで BMLEH/FNR エネルギー効率プログラムの最大 40 % 補助 (または認定生産者組織の EU-OP で最大 50 %) の対象となります。日本でも環境制御装置やヒートポンプと組み合わせた省エネ・スマート園芸設備として MAFF 関連事業で通常 30〜50 % の補助対象になり得ます。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Gomez, C., &amp; Mitchell, C. A. (2016). Physiological and productivity responses of high-wire tomato as affected by supplemental light source and distribution within the canopy. Journal of the American Society for Horticultural Science, 141(2), 196-208.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Trouwborst, G., Oosterkamp, J., Hogewoning, S. W., Harbinson, J., &amp; van Ieperen, W. (2010). The responses of light interception, photosynthesis and fruit yield of cucumber to LED-lighting within the canopy. Physiologia Plantarum, 138(3), 289-300.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">de Visser, P. H. B., Buck-Sorlin, G. H., &amp; van der Heijden, G. W. A. M. (2014). Optimizing illumination in the greenhouse using a 3D model of tomato and a ray tracer. Frontiers in Plant Science, 5, 48.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Monsi, M., &amp; Saeki, T. (2005 / orig. 1953). On the factor light in plant communities and its importance for matter production. Annals of Botany, 95(3), 549-567.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">DIN EN 13031-1:2020. Gewaechshaeuser - Bemessung und Konstruktion - Teil 1: Kulturgewaechshaeuser fuer die Wirtschaftsproduktion. Beuth Verlag, Berlin.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR (2025/2026). Richtlinie zur Foerderung von Massnahmen zur Steigerung der Energieeffizienz und CO2-Einsparung in Landwirtschaft und Gartenbau (Bundesprogramm Energieeffizienz).</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">☀️ リアルタイム日積算光量 (DLI) & 光周期シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">光合成有効光量子束密度 (PPFD) と日長時間を調整し、1日あたりの積算光量 (mol·m⁻²·d⁻¹) を即座に算出します。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/dli-calculator.html" width="380" height="390" loading="lazy" title="☀️ リアルタイム日積算光量 (DLI) & 光周期シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-02-dli-vertical-farming-led-photobiology-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 02: 日積算光量 (DLI) と植物工場・温室LED補光の計算式：PPFD換算・作用スペクトル・電力ROI →</a>
+    <a href="/articles/ja/article-40-beer-lambert-canopy-light-extinction-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 40: 群落内光減衰（ランベルト・ベールの法則）と散乱光ガラス工学 →</a>
+    <a href="/articles/ja/article-21-chlorophyll-fluorescence-fvfm-pam-stress-diagnostics-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 21: クロロフィル蛍光診断（PAM）・最大量子収率 →</a>
+    <a href="/crops/commercial-strawberry-greenhouse-climate-dli-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍓 Commercial Strawberry Greenhouse DLI & Crown Temperature Guide →</a>
+    <a href="/crops/vertical-farm-lettuce-leafy-greens-tipburn-prevention-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥬 Vertical Farm Leafy Greens DLI & Tipburn Prevention Guide →</a>
+    <a href="/tools/dli-spectrum-photomorphogenesis-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">💡 DLI Spectrum & Photomorphogenesis Calculator →</a>
+    <a href="/tools/crop-yield-biomass-dli-forecaster.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">📈 Radiation Use Efficiency (RUE) & DLI Yield Forecaster →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
