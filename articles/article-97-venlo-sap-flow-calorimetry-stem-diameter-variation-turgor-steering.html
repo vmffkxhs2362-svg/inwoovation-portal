@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Venlo Plant-Based Crop Steering | Inwoovation</title>
+  <meta name="description" content="Engineering guide to stem heat-balance sap flow, LVDT maximum daily shrinkage, rootstock hydraulic conductance, and closed-loop irrigation in Venlo greenhouses.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Venlo Plant-Based Crop Steering: Sap-Flow Calorimetry, LVDT Stem-Diameter Variation & Turgor Hydraulics | Inwoovation Lab">
+  <meta property="og:description" content="Engineering guide to stem heat-balance sap flow, LVDT maximum daily shrinkage, rootstock hydraulic conductance, and closed-loop irrigation in Venlo greenhouses.">
+  <meta property="og:url" content="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Venlo Plant-Based Crop Steering: Sap-Flow Calorimetry, LVDT Stem-Diameter Variation & Turgor Hydraulics | Inwoovation Lab",
+      "description": "Engineering guide to stem heat-balance sap flow, LVDT maximum daily shrinkage, rootstock hydraulic conductance, and closed-loop irrigation in Venlo greenhouses.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 97: Sap-Flow & Turgor Steering",
+          "item": "https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should Stem Heat-Balance (SHB) collars be preferred over Granier needle probes in greenhouse tomatoes and cucumbers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Herbaceous greenhouse stems have diameters of 8 to 16 mm and fragile vascular bundles that rapidly form wound tyloses around invasive 20-30 mm Granier needles, degrading signal accuracy within days. Non-invasive SHB collars wrap externally around the intact epidermis, capturing total whole-stem mass sap flow without wounding while maintaining multi-week reliability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What causes automated nighttime zero-flow calibration (K_sh) errors in SHB sap-flow sensors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If high nighttime heating pipe temperatures or cracked energy screens keep nocturnal VPD above 0.40 kPa, plants continue transpiring 8 to 18 g/h overnight. If the controller assumes zero flow during these nights, it overestimates sheath conductance K_sh and under-reports daytime sap flux by 12 to 22 percent. Lock K_sh only during humid nights when VPD drops below 0.15 kPa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you distinguish an irrigation deficit from root-rot disease using paired sap-flow and LVDT dendrometers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a simple irrigation deficit, both MDS increases above 220 micrometers and substrate VWC/EC sensors show drying or high salinity, and recovery occurs immediately after additional drip shots. In root-rot (Pythium/Fusarium) or hypoxic slab collapse, substrate VWC stays high (>70%) and EC is normal, yet MDS rises day after day while midday sap flow per unit radiation declines by over 25 percent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often must sap-flow collars and LVDT stem dendrometers be moved on high-wire crops?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every 14 to 21 days. As the growing apex climbs 20 to 35 cm per week, older basal internodes lignify and lose elastic bark capacitance, damping LVDT shrinkage amplitude by over 60 percent. Relocating sensors to freshly matured internodes 30 to 45 cm below the head preserves sensitive turgor and daily growth tracking."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Back to Engineering Guides Archive</a>
+    </div>
+    <span class="badge-pill">VOL. 97 · PLANT-BASED SENSING & HYDRAULICS (HET NIEUWE TELEN)</span>
+    <h1>Venlo Plant-Based Crop Steering: Stem Heat-Balance Sap-Flow Calorimetry, LVDT Stem-Diameter Variation (MDS) &amp; Rootstock Vascular Hydraulics</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 97 Editions:</span>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇬🇧 English Edition (Active)</span>
+  <a href="/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <a href="/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 18, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 min read</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Why Ambient Climate Sensors Alone Miss Midday Hydraulic Bottlenecks</h2>
+        <p>Conventional Venlo greenhouse irrigation and climate controllers operate in an open-loop proxy regime: pyranometers integrate outside global radiation (J&middot;cm<sup>&minus;2</sup>), substrate dielectric sensors estimate rockwool volumetric water content (VWC), and aspirated psychrometers compute bulk air vapor pressure deficit (VPD). While radiation-sum irrigation and slab dryback steering form a reliable foundation, they cannot directly observe whether the crop's vascular architecture is actually keeping pace with atmospheric evaporative demand. Under high-radiation spring transitions in Northern Europe (49.5&deg;N Bavaria to 52.0&deg;N Westland), greenhouse air temperature and VPD can rise within 25 minutes after energy-screen retraction while root-zone temperature lags by 3 to 5 K. During this transient phase, aquaporin-mediated root hydraulic conductivity remains suppressed, creating an acute mismatch between stomatal transpiration flux and xylem water supply.</p>
+<p>By the time bulk substrate EC spikes or visible apical wilting appears, cell turgor pressure (&Psi;<sub>p</sub>) inside expanding fruit pericarp and young truss peduncles has already dropped below the Locker-type wall-yielding threshold (&Psi;<sub>p,min</sub> &approx; 0.30&ndash;0.45 MPa). In high-wire grafted tomatoes (<em>Solanum lycopersicum</em>), even 90 minutes of unrecognized midday xylem tension (&Psi;<sub>x</sub> &lt; &minus;0.95 MPa) redirects phloem-mobile calcium and photoassimilate partitioning away from distal fruit tissues, priming blossom-end rot (BER) 7 to 12 days later and truncating daily stem elongation. Plant-based sensing&mdash;specifically Stem Heat-Balance (SHB) sap-flow calorimetry coupled with Linear Variable Differential Transformer (LVDT) stem-diameter dendrometry&mdash;closes this observability gap by turning the living crop into a real-time physiological transducer inside the Priva, Hoogendoorn, or RAM climate computer.</p>
+<p>This monograph develops the complete biophysics and control engineering framework for plant-based crop steering in commercial Venlo greenhouses. We derive the Van den Honert soil-plant-atmosphere continuum (SPAC) hydraulic network, formulate the Sakuratani/Baker stem heat-balance energy equation with radial sheath calibration, decompose LVDT micro-variations into Maximum Daily Shrinkage (MDS) and irreversible Stem Growth rate (SG), quantify rootstock-scion graft union conductance across commercial cultivars, and benchmark 1.0 ha CAPEX/OPEX payback under German <em>GartMstrV Teil II</em>, BMLEH/FNR, Dutch EIA, and Japanese MAFF programs.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Soil-Plant-Atmosphere Continuum (SPAC) &amp; Rootstock-Scion Hydraulic Conductance</h2>
+        <p>Liquid water transport from the rockwool or coir slab through root cortical aquaporins, across the graft union callus, up the stem xylem vessels, and into leaf mesophyll cell walls obeys an electrical resistance analog formalized by Van den Honert (1948) and extended into dynamic capacitance models by Steppe et al. (2006). Under steady-state midday transpiration, volumetric sap flux <em>F</em><sub>sap</sub> (g&middot;h<sup>&minus;1</sup> or kg&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup>) scales linearly with the total water potential gradient divided by series hydraulic resistances:</p>
+<div class="formula-box">
+F<sub>sap</sub> = (&Psi;<sub>root,slab</sub> &minus; &Psi;<sub>leaf</sub>) / (R<sub>root</sub> + R<sub>graft</sub> + R<sub>xylem</sub>) = K<sub>plant</sub> &middot; (&Psi;<sub>root,slab</sub> &minus; &Psi;<sub>leaf</sub>)<br>
+&Psi;<sub>root,slab</sub> = &Psi;<sub>m</sub>(VWC) + &Psi;<sub>&pi;</sub>(EC<sub>slab</sub>), &nbsp;&nbsp; &Psi;<sub>&pi;</sub> &approx; &minus;0.036 &middot; EC<sub>slab</sub> (MPa, EC in mS&middot;cm<sup>&minus;1</sup>)
+</div>
+<p>Here &Psi;<sub>m</sub> is the slab matric potential (typically &minus;0.002 to &minus;0.015 MPa in well-watered rockwool at 55&ndash;75% VWC), while &Psi;<sub>&pi;</sub> is the osmotic potential of the root-zone solution. Notice a crucial engineering insight: at a generative rockwool slab EC of 5.5 mS&middot;cm<sup>&minus;1</sup>, the osmotic component alone depresses &Psi;<sub>root,slab</sub> to &minus;0.198 MPa&mdash;more than ten times larger in magnitude than the matric suction of rockwool! When combined with cool morning slab temperatures (16&ndash;17 &deg;C), root viscosity increases (water dynamic viscosity rises ~24% from 25 &deg;C to 15 &deg;C) and PIP-family aquaporin gating closes, elevating <em>R</em><sub>root</sub> by 35&ndash;55%.</p>
+<p>In grafted fruiting vegetables, the anatomical architecture of the rootstock dramatically shifts total whole-plant hydraulic conductance <em>K</em><sub>plant</sub>. Vigorous interspecific hybrid tomato rootstocks (such as <em>S. lycopersicum &times; S. habrochaites</em> types, e.g., Maxifort or DR0141TX class) develop wider metaxylem vessel diameters (<em>d</em><sub>v</sub> = 65&ndash;85 &mu;m vs. 48&ndash;60 &mu;m in ungrafted scions). Because Hagen-Poiseuille axial hydraulic conductivity scales with the fourth power of vessel radius (<em>k</em><sub>h</sub> &prop; <em>r</em><sup>4</sup>), a mere 20% increase in mean functional vessel diameter more than doubles axial hydraulic capacity (+107%), allowing sustained midday transpiration of 180&ndash;240 g&middot;plant<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup> without triggering stomatal closure. Conversely, misaligned splice grafts or early vascular tylosis add a localized constriction resistance <em>R</em><sub>graft</sub> that manifests immediately on paired sap-flow and dendrometer traces as high daytime stem shrinkage coupled with flat sap-flow ceilings.</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Crop &amp; Rootstock Configuration</th>
+      <th>Whole-Plant <em>K</em><sub>plant</sub> (mmol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>&middot;MPa<sup>&minus;1</sup>)</th>
+      <th>Peak Midday Sap Flux (g&middot;stem<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup>)</th>
+      <th>Target Midday &Psi;<sub>leaf</sub> Window (MPa)</th>
+      <th>Critical Cavitation / BER Risk Threshold</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ungrafted Beef / TOV Tomato</td>
+      <td>4.2 &ndash; 5.8</td>
+      <td>115 &ndash; 155</td>
+      <td>&minus;0.55 to &minus;0.80</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;0.95 MPa (MDS &gt; 240 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>Vigorous Grafted Tomato (2-Stem)</td>
+      <td>7.4 &ndash; 10.2</td>
+      <td>165 &ndash; 235 (per stem)</td>
+      <td>&minus;0.45 to &minus;0.70</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;1.05 MPa (MDS &gt; 210 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>High-Wire Greenhouse Cucumber</td>
+      <td>8.5 &ndash; 12.0</td>
+      <td>210 &ndash; 320</td>
+      <td>&minus;0.35 to &minus;0.60</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;0.75 MPa (MDS &gt; 190 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>Sweet Bell Pepper (<em>Capsicum annuum</em>)</td>
+      <td>3.1 &ndash; 4.6</td>
+      <td>75 &ndash; 120</td>
+      <td>&minus;0.60 to &minus;0.85</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;1.10 MPa (MDS &gt; 170 &mu;m)</td>
+    </tr>
+  </tbody>
+</table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Stem Heat-Balance (SHB) Calorimetry vs. Granier Thermal Dissipation Physics</h2>
+        <p>Measuring mass sap flow directly inside herbaceous greenhouse stems (diameter 8 to 16 mm) requires non-invasive energy balance sensing because invasive needle probes (Granier Thermal Dissipation Probes, TDP, 20&ndash;30 mm length) cause mechanical wound tylosis in hollow or thin-walled herbaceous stems. Therefore, commercial CEA deployments rely overwhelmingly on the constant-power Stem Heat-Balance (SHB) collar developed by Sakuratani (1981) and Baker &amp; Van Bavel (1987), or miniaturized external Heat-Field Deformation / Heat-Pulse sensors.</p>
+<p>In an SHB gauge, a flexible Kapton strip heater wraps snugly around a cleaned, cylindrical stem internode (typically 30&ndash;50 cm below the growing head or above the first active truss, shaded by foam insulation and a reflective aluminum weather shield). A known, stabilized DC electrical power <em>P</em><sub>in</sub> = <em>V</em><sup>2</sup> / <em>R</em><sub>heater</sub> (typically 0.15&ndash;0.45 W) is applied continuously. Under steady thermal equilibrium, all electrical heat splits into four exact physical pathways:</p>
+<div class="formula-box">
+P<sub>in</sub> = Q<sub>v</sub> + Q<sub>r</sub> + Q<sub>f</sub> + Q<sub>s</sub><br>
+Q<sub>v</sub> = K<sub>st</sub> &middot; A<sub>st</sub> &middot; (&Delta;T<sub>up</sub> / &Delta;x<sub>up</sub> + &Delta;T<sub>dn</sub> / &Delta;x<sub>dn</sub>)<br>
+Q<sub>r</sub> = K<sub>sh</sub> &middot; V<sub>thermopile</sub><br>
+F<sub>sap</sub> (g&middot;s<sup>&minus;1</sup>) = (P<sub>in</sub> &minus; Q<sub>v</sub> &minus; Q<sub>r</sub> &minus; Q<sub>s</sub>) / (c<sub>p,w</sub> &middot; &Delta;T<sub>sap</sub>)
+</div>
+<p>Where <em>Q</em><sub>v</sub> is bidirectional axial conductive heat loss along the stem tissue (<em>K</em><sub>st</sub> &approx; 0.54 W&middot;m<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup> for herbaceous tomato/cucumber stems, cross-sectional area <em>A</em><sub>st</sub> = &pi;<em>d</em><sup>2</sup>/4), <em>Q</em><sub>r</sub> is radial heat loss outward through the foam insulation measured by a multi-junction radial thermopile (<em>K</em><sub>sh</sub> is the gauge sheath conductance, W&middot;mV<sup>&minus;1</sup>), <em>Q</em><sub>s</sub> is transient stem heat storage (significant only during rapid morning warm-up), <em>c</em><sub>p,w</sub> = 4.186 J&middot;g<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup> is the specific heat capacity of water, and &Delta;T<sub>sap</sub> is the downstream-minus-upstream temperature differential carried convectively by the moving xylem stream.</p>
+<p><strong>Zero-Flow Nighttime Calibration of Sheath Conductance (<em>K</em><sub>sh</sub>):</strong> The single greatest source of commercial SHB measurement drift is incorrect <em>K</em><sub>sh</sub> calibration. When nocturnal VPD falls below 0.15 kPa between 02:00 and 04:30 (with energy screens closed and minimum pipe rail heat steady), true transpiration approaches zero (<em>F</em><sub>sap</sub> &rarr; 0, <em>Q</em><sub>f</sub> &rarr; 0). At this minimum-flow anchor, the controller automatically solves <em>K</em><sub>sh,eff</sub> = (<em>P</em><sub>in</sub> &minus; <em>Q</em><sub>v</sub>) / <em>V</em><sub>thermopile</sub>. Crucially, if the grower runs aggressive nocturnal pipe heating (e.g., 55 &deg;C rail pipe with open screens creating nocturnal VPD &gt; 0.45 kPa), nighttime transpiration never reaches zero (often 8&ndash;18 g&middot;h<sup>&minus;1</sup>), causing automated zero-flow algorithms to overestimate <em>K</em><sub>sh</sub> and systematically under-report daytime sap flux by 12&ndash;22%! Master growers prevent this error by locking <em>K</em><sub>sh</sub> only on humid calibration nights (VPD<sub>night</sub> &lt; 0.15 kPa) and enforcing a thermal-difference guard (&Delta;T<sub>sap</sub> &ge; 0.5 K) while capping heater overheating (&Delta;T<sub>max</sub> &le; 6.0 K) so delicate tomato epidermis never scorches.</p>
+<p><strong>Worked Numerical Calculation (Commercial High-Wire Tomato Stem):</strong> Consider a grafted tomato stem of diameter <em>d</em> = 12.0 mm (<em>A</em><sub>st</sub> = 1.131 &times; 10<sup>&minus;4</sup> m<sup>2</sup>) fitted with an SHB collar energized at <em>P</em><sub>in</sub> = 0.320 W. At 12:30 solar noon under 650 W&middot;m<sup>&minus;2</sup> global radiation and VPD = 1.15 kPa, sensor readings are: axial conduction <em>Q</em><sub>v</sub> = 0.018 W, radial thermopile output <em>V</em><sub>tp</sub> = 0.85 mV with calibrated <em>K</em><sub>sh</sub> = 0.062 W&middot;mV<sup>&minus;1</sup> (yielding <em>Q</em><sub>r</sub> = 0.0527 W), quasi-steady storage <em>Q</em><sub>s</sub> &approx; 0.002 W, and convective stem differential &Delta;T<sub>sap</sub> = 1.18 K. Net convective heat carried by sap is <em>Q</em><sub>f</sub> = 0.320 &minus; 0.018 &minus; 0.0527 &minus; 0.002 = 0.2473 W. Dividing by <em>c</em><sub>p,w</sub> &middot; &Delta;T<sub>sap</sub> = 4.186 &times; 1.18 = 4.9395 J&middot;g<sup>&minus;1</sup> yields <em>F</em><sub>sap</sub> = 0.05007 g&middot;s<sup>&minus;1</sup> = <strong>180.2 g&middot;stem<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup></strong>. At a commercial planting density of 3.2 stems&middot;m<sup>&minus;2</sup>, canopy transpiration is 0.577 kg&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup> (latent heat flux &lambda;<em>E</em> = 393 W&middot;m<sup>&minus;2</sup>), verifying full stomatal opening and healthy root hydraulic supply.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. LVDT Stem-Diameter Variation (SDV): Decomposing MDS, Turgor Capacitance &amp; Daily Growth</h2>
+        <p>While sap flow quantifies the <em>volumetric flux</em> moving through the xylem pipeline, it does not directly reveal tissue water balance or internal cell turgor. Pairing the SHB gauge with a high-resolution Linear Variable Differential Transformer (LVDT) dendrometer (resolution &le; 1 &mu;m, thermal expansion coefficient compensated via Invar/carbon-fiber mounting frame) on the exact same stem unlocks the capacitive hydraulics of the bark, phloem, and cambium tissues.</p>
+<p>Every 24-hour diurnal cycle exhibits a characteristic sinusoidal diameter waveform driven by two superimposed biophysical processes: (1) reversible elastic radial shrinkage and swelling governed by water exchange between xylem conduits and elastic storage parenchyma (bark/phloem), and (2) irreversible plastic radial cell expansion governed by Lockhart's equation whenever cell turgor &Psi;<sub>p</sub> exceeds the cell-wall yield threshold &Gamma;:</p>
+<div class="formula-box">
+MDS (&mu;m) = D<sub>max,morning</sub> &minus; D<sub>min,afternoon</sub> &nbsp;&nbsp; (Maximum Daily Shrinkage)<br>
+SG (&mu;m&middot;d<sup>&minus;1</sup>) = D<sub>max,day(n)</sub> &minus; D<sub>max,day(n&minus;1)</sub> &nbsp;&nbsp; (Net Daily Stem Growth Rate)<br>
+(1 / V) &middot; (dV / dt) = &phi; &middot; (&Psi;<sub>p</sub> &minus; &Gamma;) &nbsp;&nbsp; for &Psi;<sub>p</sub> &gt; &Gamma; &nbsp;&nbsp; (Lockhart Plastic Growth)
+</div>
+<p>De Swaef et al. (2009, 2015) demonstrated that the phase lag between sap flow rise after sunrise and stem contraction directly exposes internal stem hydraulic capacitance <em>C</em><sub>stem</sub>. In a well-hydrated tomato crop at morning dawn (05:30&ndash;07:00), stem diameter peaks (<em>D</em><sub>max</sub>) as root pressure refills xylem and phloem storage pools to full turgor. Once solar radiation opens stomata, transpiration temporarily outpaces root uptake; water withdraws radially from phloem and cortex cells into the xylem stream, causing stem diameter to contract smoothly to its afternoon trough (<em>D</em><sub>min</sub> around 14:00&ndash;15:30). As afternoon radiation declines and stomata partially narrow, water uptake refills the elastic reservoir and diameter recovers overnight.</p>
+<p><strong>The Four Diagnostic Signatures of Paired Sap-Flow + LVDT Traces:</strong></p>
+<ul>
+  <li><strong>Signature A — Balanced Generative-Vegetative Equilibrium:</strong> Sap flow tracks global radiation linearly (<em>R</em><sup>2</sup> &gt; 0.94); MDS remains within crop-specific target bounds (100&ndash;160 &mu;m for grafted tomato); net daily stem growth SG stays positive (+60 to +140 &mu;m&middot;d<sup>&minus;1</sup> in young upper internodes); full turgor recovery completes within 3.5 hours after sunset.</li>
+  <li><strong>Signature B — Acute Root-Zone Water Deficit or High-EC Osmotic Lock:</strong> Sap flow plateaus or drops sharply after 11:30 despite rising radiation and VPD (stomatal closure); MDS balloons past 220&ndash;300 &mu;m; stem recovery stalls overnight so <em>D</em><sub>max</sub> drops day-over-day (negative SG &lt; &minus;40 &mu;m&middot;d<sup>&minus;1</sup>). Immediate action: shorten irrigation interval, lower supply EC by 0.4&ndash;0.6 mS&middot;cm<sup>&minus;1</sup>, and increase drain fraction to flush accumulated Na<sup>+</sup>/Cl<sup>&minus;</sup>.</li>
+  <li><strong>Signature C — Excessive Vegetative Pressure / Root-Pressure Guttation Risk:</strong> MDS collapses below 50&ndash;70 &mu;m while sap flow remains sluggish under low VPD (&lt; 0.4 kPa); SG surges &gt; +220 &mu;m&middot;d<sup>&minus;1</sup> with soft, thick apical tissue; nighttime diameter continues rising aggressively after midnight, driving fruit micro-cracking (russeting) and <em>Botrytis</em> susceptibility. Action: initiate generative dryback (stop last irrigation 2.5&ndash;3.5 h before sunset), raise early-morning pre-dawn pipe heat to activate transpiration before sunrise, and widen DIF.</li>
+  <li><strong>Signature D — Root Pathogen (<em>Pythium</em> / <em>Fusarium</em>) or Hypoxic Slab Collapse:</strong> Substrate VWC remains high (&gt; 70%) and drain EC is normal, yet MDS spikes progressively over 3&ndash;5 consecutive days while peak midday sap flow per unit radiation (<em>F</em><sub>sap</sub> / <em>R</em><sub>glob</sub>) decays by &gt; 25%. This early hydraulic signature detects root-rot or anaerobic slab hypoxia 4 to 7 days before foliar yellowing appears, enabling targeted H<sub>2</sub>O<sub>2</sub>/oxygenation or UV-C sanitation intervention.</li>
+</ul>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Closed-Loop Control Integration with Priva, Hoogendoorn &amp; RAM Climate Computers</h2>
+        <p>Translating plant-sensor telemetry into automated actuator commands requires strict signal filtering and multi-plant spatial averaging. Individual plants exhibit natural biological variability of &plusmn;15&ndash;20% in absolute sap flow due to leaf-area differences and microclimate gradients near greenhouse gables or heating headers. Therefore, engineering best practice under <em>Het Nieuwe Telen</em> (Plant Empowerment) installs 3 to 4 paired SHB + LVDT sensor stations per 1.0 ha climate compartment (mounted on representative plants in the middle third of the bay, away from end-wall drafts) and feeds the normalized ensemble index&mdash;rather than raw single-plant microns&mdash;into the supervisory controller via Modbus TCP, LoRaWAN, or OPC-UA.</p>
+<p>Three closed-loop control loops deliver the highest commercial return:</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Control Loop</th>
+      <th>Primary Plant-Sensor Input</th>
+      <th>Trigger Condition / Setpoint</th>
+      <th>Automated Actuator Response</th>
+      <th>Agronomic Outcome</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. Morning Irrigation Start</strong></td>
+      <td>LVDT contraction onset (<em>dD/dt</em> &lt; &minus;12 &mu;m&middot;h<sup>&minus;1</sup>) + <em>F</em><sub>sap</sub> &gt; 15% peak</td>
+      <td>Replaces fixed sunrise+2h clock when cloudiness varies</td>
+      <td>Triggers first 100&ndash;120 mL drip shot exactly as xylem tension initiates</td>
+      <td>Prevents premature slab saturation on cloudy days &amp; root shock on bright mornings</td>
+    </tr>
+    <tr>
+      <td><strong>2. Midday Stress Shield (Fog / Screen)</strong></td>
+      <td>Normalized Sap-Flow / Radiation ratio drops &gt; 15% while MDS &gt; 180 &mu;m</td>
+      <td>Indicates stomatal limitation despite wet slab</td>
+      <td>Activates 70-bar high-pressure fogging (VPD cap 1.3 kPa) or closes diffuse shade screen 35%</td>
+      <td>Preserves stomatal conductance (<em>g</em><sub>s</sub>) &amp; CO<sub>2</sub> assimilation; cuts BER by 45&ndash;70%</td>
+    </tr>
+    <tr>
+      <td><strong>3. Evening Irrigation Cutoff (Dryback)</strong></td>
+      <td>Afternoon LVDT inflection point (<em>dD/dt</em> crosses 0 &rarr; positive refill)</td>
+      <td>Stops irrigation once refill slope exceeds +15 &mu;m&middot;h<sup>&minus;1</sup></td>
+      <td>Locks last drip shot 2.5&ndash;3.5 h pre-sunset for target 8&ndash;12% overnight dryback</td>
+      <td>Eliminates nocturnal fruit cracking &amp; improves root-zone O<sub>2</sub> replenishment</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Hardware Maintenance &amp; Relocation Discipline:</strong> Because high-wire tomato and cucumber crops grow 20&ndash;35 cm per week and undergo weekly lowering (<em>Absenken</em>), SHB collars and LVDT clamps must be relocated upward every 14 to 21 days onto newly matured stem internodes (diameter 9&ndash;13 mm, 30&ndash;45 cm below the apex) to avoid measuring senescent woody base tissue whose elastic bark shrinkage damps out by &gt; 60%. Always apply a thin film of non-phytotoxic silicone dielectric grease (without solvents) under SHB thermocouples to maintain uniform thermal contact, verify zero-flow baseline stability after every relocation, and shield the entire assembly with double-layer reflective foil to block direct solar radiation artifacts (&gt; 0.3 K extraneous bias).</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. Commercial 1.0 ha Venlo Economics, ROI &amp; German/EU/Japanese Subsidy Alignment</h2>
+        <p>Under German <em>GartMstrV &sect; 2 Teil II</em> (Betriebs- und Unternehmensführung) investment appraisal, plant-based sensor fleets must justify their capital and labor maintenance costs through measurable yield stability, Class-I marketable fraction gains, and water/energy efficiency. Below is a verified 1.0 ha commercial Venlo high-wire tomato (32,000 stems&middot;ha<sup>&minus;1</sup>, baseline yield 68 kg&middot;m<sup>&minus;2</sup>&middot;yr<sup>&minus;1</sup>, wholesale price 1.65 EUR&middot;kg<sup>&minus;1</sup>) investment model deploying a 4-station industrial wireless SHB + LVDT + slab-weight/TDR telemetry suite integrated via OPC-UA into the existing Priva/RAM climate computer:</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Financial Line Item (1.0 ha Venlo Compartment)</th>
+      <th>Unassisted Baseline (EUR)</th>
+      <th>With 40% Subsidy (BMLEH/FNR / EIA / MAFF)</th>
+      <th>Engineering Basis &amp; Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>4&times; Paired SHB Sap-Flow + LVDT Dendrometer Nodes</td>
+      <td>8,400</td>
+      <td>5,040</td>
+      <td>Industrial IP65 collars, Invar LVDT frames, radiation shields</td>
+    </tr>
+    <tr>
+      <td>LoRaWAN / OPC-UA Gateway, Climate Interface &amp; Commissioning</td>
+      <td>4,200</td>
+      <td>2,520</td>
+      <td>Priva/Hoogendoorn/RAM API bridge &amp; dashboard integration</td>
+    </tr>
+    <tr>
+      <td><strong>Total Initial CAPEX</strong></td>
+      <td><strong>12,600</strong></td>
+      <td><strong>7,560</strong></td>
+      <td>Eligible under German BMLEH/FNR Digital MSR &amp; Dutch EIA</td>
+    </tr>
+    <tr>
+      <td>Annual Maintenance, Relocation Labor &amp; Cloud/API License</td>
+      <td>&minus;1,650 / yr</td>
+      <td>&minus;1,650 / yr</td>
+      <td>25 min bi-weekly stem relocation + 1 replacement collar/yr</td>
+    </tr>
+    <tr>
+      <td>Class-I Yield &amp; BER/Cracking Reduction (+1.8% marketable)</td>
+      <td>+20,196 / yr</td>
+      <td>+20,196 / yr</td>
+      <td>+1.22 kg&middot;m<sup>&minus;2</sup> &times; 10,000 m<sup>2</sup> &times; 1.65 EUR&middot;kg<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td>Water, Fertilizer &amp; Early-Heat Energy Optimization</td>
+      <td>+2,450 / yr</td>
+      <td>+2,450 / yr</td>
+      <td>&minus;7% unnecessary drain &amp; avoided excessive morning pipe heat</td>
+    </tr>
+    <tr>
+      <td><strong>Net Annual Operating Cash Flow (EBITDA Delta)</strong></td>
+      <td><strong>+20,996 / yr</strong></td>
+      <td><strong>+20,996 / yr</strong></td>
+      <td>100% attributable to prevented midday hydraulic stress episodes</td>
+    </tr>
+    <tr>
+      <td><strong>Simple Payback Period</strong></td>
+      <td><strong>0.60 yr (7.2 mo)</strong></td>
+      <td><strong>0.36 yr (4.3 mo)</strong></td>
+      <td>Robust even at conservative +0.8% yield gain (payback 1.4 yr)</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Subsidy &amp; Policy Stacking Across Key CEA Regions:</strong> In Germany, precision plant-feedback climate and irrigation sensor modules that demonstrably cut heating energy demand (via plant-verified minimum-pipe reduction under <em>Het Nieuwe Telen</em>) qualify under the federal <strong>BMLEH/FNR Bundesprogramm Energieeffizienz</strong> (40% grant on MSR &amp; sensor upgrades, subject to CO<sub>2</sub>-savings audit) or regional <strong>BaySL / AFP / EU-OP (Erzeugerorganisationen 50% operational fund)</strong> for cooperative members such as Franken-Gem&uuml;se Knoblauchsland eG. In the Netherlands, smart plant-sensing platforms linked to low-energy climate steering qualify under <strong>RVO EIA (Energie-investeringsaftrek, 40% fiscal deduction)</strong>. In Japan, smart-greenhouse physiological telemetry and autonomous irrigation retrofits align with <strong>MAFF Smart Agriculture / Strong Agriculture Support Grants (up to 50% CAPEX)</strong>.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Frequently Asked Engineering Questions (FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: Why should Stem Heat-Balance (SHB) collars be preferred over Granier needle probes in greenhouse tomatoes and cucumbers?</strong><br>Herbaceous greenhouse stems have diameters of 8 to 16 mm and fragile vascular bundles that rapidly form wound tyloses around invasive 20-30 mm Granier needles, degrading signal accuracy within days. Non-invasive SHB collars wrap externally around the intact epidermis, capturing total whole-stem mass sap flow without wounding while maintaining multi-week reliability.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: What causes automated nighttime zero-flow calibration (K_sh) errors in SHB sap-flow sensors?</strong><br>If high nighttime heating pipe temperatures or cracked energy screens keep nocturnal VPD above 0.40 kPa, plants continue transpiring 8 to 18 g/h overnight. If the controller assumes zero flow during these nights, it overestimates sheath conductance K_sh and under-reports daytime sap flux by 12 to 22 percent. Lock K_sh only during humid nights when VPD drops below 0.15 kPa.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: How do you distinguish an irrigation deficit from root-rot disease using paired sap-flow and LVDT dendrometers?</strong><br>In a simple irrigation deficit, both MDS increases above 220 micrometers and substrate VWC/EC sensors show drying or high salinity, and recovery occurs immediately after additional drip shots. In root-rot (Pythium/Fusarium) or hypoxic slab collapse, substrate VWC stays high (>70%) and EC is normal, yet MDS rises day after day while midday sap flow per unit radiation declines by over 25 percent.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: How often must sap-flow collars and LVDT stem dendrometers be moved on high-wire crops?</strong><br>Every 14 to 21 days. As the growing apex climbs 20 to 35 cm per week, older basal internodes lignify and lose elastic bark capacitance, damping LVDT shrinkage amplitude by over 60 percent. Relocating sensors to freshly matured internodes 30 to 45 cm below the head preserves sensitive turgor and daily growth tracking.</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Scientific References & Engineering Standards</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Sakuratani, T. (1981). A heat balance method for measuring water flux in the stem of intact plants. <em>Journal of Agricultural Meteorology</em>, 37(1), 9-17.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Baker, J. M., &amp; Van Bavel, C. H. M. (1987). Measurement of mass flow of water in the stems of herbaceous plants. <em>Plant, Cell &amp; Environment</em>, 10(9), 777-782.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steppe, K., De Pauw, D. J. W., Lemeur, R., &amp; Vanrolleghem, P. A. (2006). A mathematical model linking tree sap flow dynamics to daily stem diameter fluctuations and radial stem growth. <em>Tree Physiology</em>, 26(3), 257-273.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">De Swaef, T., Steppe, K., &amp; Lemeur, R. (2009). Determining reference values for stem water potential and maximum daily trunk shrinkage in young apple and greenhouse tomato trees. <em>Agricultural Water Management</em>, 96(4), 541-550.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">De Swaef, T., De Schepper, V., Vandegehuchte, M. W., &amp; Steppe, K. (2015). Stem diameter variations as a versatile research tool in ecophysiology. <em>Tree Physiology</em>, 35(10), 1047-1061.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Van den Honert, T. H. (1948). Water transport in plants as a catenary process. <em>Discussions of the Faraday Society</em>, 3, 146-153.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., van 't Ooster, B., &amp; Heuvelink, E. (2019). <em>Greenhouse Horticulture: Technology for Optimal Crop Production</em>. Wageningen Academic Publishers.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR (2026). Bundesprogramm zur Steigerung der Energieeffizienz und CO2-Einsparung in Landwirtschaft und Gartenbau (MSR &amp; Klimasensorik); GartMstrV &sect;&sect; 2-4.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 Interactive Live VPD & Canopy Transpiration Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Adjust air temperature, relative humidity, and leaf-to-air ΔT below to compute real-time Vapor Pressure Deficit (kPa) and stomatal stress.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 Interactive Live VPD & Canopy Transpiration Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Validated Engineering Monographs, Crop Guides & Simulators</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Explore the governing physical derivations, crop-specific microclimate targets, and full-screen engineering solvers connected to this page:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/article-01-vpd-master-class.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 01: Penman-Monteith Transpiration & VPD Masterclass →</a>
+    <a href="/articles/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 72: Semi-Closed Greenhouse Mollier h-x Psychrometrics & Latent Heat →</a>
+    <a href="/articles/article-20-leaf-temperature-infrared-thermometry.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">Vol. 20: Radiometric Leaf-to-Air ΔT & Stomatal Conductance Physics →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Horticultural & CEA Systems Engineer — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Specializing in commercial Venlo greenhouse thermodynamics (DIN V 18599), photobiology (DLI/PPFD), closed-loop fertigation chemistry, and deterministic crop modeling.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

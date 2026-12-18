@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>フェンロー型温室の植物生体情報ベース環境制御：茎熱収支法（SHB）樹液流・LVDT茎径変動（MDS） | Inwoovation</title>
+  <meta name="description" content="フェンロー型温室における非破壊茎熱収支法（SHB）樹液流計測、LVDT最大日収縮量（MDS）、台木通水コンダクタンスおよび閉ループ灌水制御の工学ガイド。">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="フェンロー型温室の植物生体情報ベース環境制御：茎熱収支法（SHB）樹液流・LVDT茎径変動（MDS）・接ぎ木台木水力学 | Inwoovation Lab">
+  <meta property="og:description" content="フェンロー型温室における非破壊茎熱収支法（SHB）樹液流計測、LVDT最大日収縮量（MDS）、台木通水コンダクタンスおよび閉ループ灌水制御の工学ガイド。">
+  <meta property="og:url" content="https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "フェンロー型温室の植物生体情報ベース環境制御：茎熱収支法（SHB）樹液流・LVDT茎径変動（MDS）・接ぎ木台木水力学 | Inwoovation Lab",
+      "description": "フェンロー型温室における非破壊茎熱収支法（SHB）樹液流計測、LVDT最大日収縮量（MDS）、台木通水コンダクタンスおよび閉ループ灌水制御の工学ガイド。",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Vol. 97: 樹液流・LVDT膨圧制御",
+          "item": "https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "なぜ施設トマトやキュウリでは穿刺型 Granier 針ではなく非破壊 SHB 樹液流カラーが推奨されるのですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "茎径 8〜16 mm の草本性野菜に長さ 20〜30 mm の金属針を刺すと維管束が損傷し、数日以内に傷口チロース閉塞が生じて計測精度が急落するためです。非破壊の SHB カラーは表皮を傷つけず外周から茎全体の質量樹液流を数週間安定計測できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SHB 樹液流計の夜間ゼロフロー校正（K_sh）で系統誤差が生じる主な原因は何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "夜間の高温暖房パイプ運転やカーテン開放により夜間 VPD が 0.40 kPa を超えると、植物は夜間も 8〜18 g/h 蒸散し続けます。この状態でゼロ流量と仮定して自動校正するとシース熱コンダクタンス K_sh が過大評価され、日中の樹液流量が 12〜22% 低く出力されます。VPD が 0.15 kPa 未満の高湿夜のみ校正を許可してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "樹液流計と LVDT デンドロメータの併用で、単純な灌水不足と根腐病をどう見分けますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "灌水不足では MDS の 220 マイクロメートル超への増大と同時に培地 VWC の低下や EC 上昇が観測され、追加灌水で即座に回復します。一方、Pythium 等の根腐病や培地酸欠では培地 VWC が 70% 以上かつ EC 正常であるにもかかわらず、数日連続で MDS が悪化し日射あたりの日中樹液流が 25% 以上低下します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ハイワイヤー誘引作物では SHB カラーと LVDT 茎径計をどの頻度で移設すべきですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "14〜21 日ごとに生長点の下 30〜45 cm にある新しく成熟した節間（茎径 9〜13 mm）へ上方移設するのが原則です。下部の木化した節間では皮層の弾性収縮幅が 60% 以上減衰し、膨圧や日肥大変化への応答感度が大幅に低下します。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← 技術モノグラフ一覧（Engineering Guides）へ戻る</a>
+    </div>
+    <span class="badge-pill">VOL. 97 · 植物生体情報センシング・水力学（HET NIEUWE TELEN）</span>
+    <h1>フェンロー型温室の植物生体情報ベース環境制御：茎熱収支法（SHB）樹液流・LVDT茎径変動（MDS）・接ぎ木台木水力学</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 97 Editions:</span>
+  <a href="/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <a href="/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇩🇪 Deutsche Ausgabe →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇯🇵 日本語版 (JA) (Active)</span>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 18, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 15分で読了</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. なぜ環境センサのみでは日中の植物水力学ボトルネックを見落とすのか</h2>
+        <p>従来のフェンロー型連棟温室における環境・灌水制御は、屋外日射センサによる積算日射量（J&middot;cm<sup>&minus;2</sup>）、ロックウール培地の誘電率水分センサ（VWC）、および通風乾湿計から算出する飽差（VPD）といった「外部代理指標」に依存する開ループ制御が中心でした。積算日射比例灌水やスラブ・ドライバック管理は優れた基盤技術ですが、作物自身の維管束（木部導管）が実際に大気の蒸散要求へ追従できているかを直接観測することはできません。特に春先の急激な晴天移行期（ドイツ・バイエルン州 49.5&deg;N やオランダ・ウェストラント 52.0&deg;N、日本の太平洋側施設産地など）には、保温カーテンの開放後わずか 25 分で温室気温と VPD が急上昇する一方、根圏培地温度の上昇は 3〜5 K 遅れます。この過渡期にはアクアポリンを介した根の通水コンダクタンスが低下したままであり、気孔蒸散流と木部吸水供給の間に深刻なミスマッチが生じます。</p>
+<p>培地 EC の急上昇や生長点の目視しおれが確認される時点では、肥大中の果実果皮や若齢花房の細胞膨圧（&Psi;<sub>p</sub>）はすでに Lockhart 型の細胞壁降伏閾値（&Psi;<sub>p,min</sub> &approx; 0.30&ndash;0.45 MPa）を下回っています。ハイワイヤー誘引の接ぎ木トマト（<em>Solanum lycopersicum</em>）では、日中わずか 90 分間の未検知木部負圧（&Psi;<sub>x</sub> &lt; &minus;0.95 MPa）であっても、果頂部へのカルシウムおよび同化産物分配が阻害され、7〜12 日後の尻腐れ果（BER）発生や日当たり茎伸長量の低下を引き起こします。非破壊の茎熱収支法（SHB: Stem Heat-Balance）樹液流計と、高精度な差動変圧器式（LVDT）茎径変位計（デンドロメータ）を併用する植物生体情報センシングは、生きた作物そのものを Priva・Hoogendoorn・RAM 統合環境制御盤のリアルタイム生理センサへと転換します。</p>
+<p>本技術モノグラフでは、オランダの次世代施設園芸理論（Het Nieuwe Telen / Plant Empowerment）およびドイツ園芸マイスター試験（<em>GartMstrV &sect;&sect; 2&ndash;4</em>）に基づき、Van den Honert の土壌-植物-大気連続体（SPAC）水力学、Sakuratani/Baker の茎熱収支方程式と夜間ゼロフロー校正、LVDT 微小変位の最大日収縮量（MDS）および不可逆茎成長速度（SG）への分解、接ぎ木台木の導管通水特性、さらに 1.0 ha 商業フェンロー温室での投資回収（ROI）と日独蘭補助金制度を体系的に解説します。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. 土壌-植物-大気連続体（SPAC）と接ぎ木台木・穂木の水力学コンダクタンス</h2>
+        <p>ロックウールまたはヤシガラ培地から根皮層アクアポリン、接ぎ木癒合部、茎木部導管を経て葉肉細胞壁へ至る液相水輸送は、Van den Honert（1948）の電気抵抗アナロジーと Steppe et al.（2006）の動的静電容量モデルで記述されます。日中の準定常蒸散下において、体積樹液流量 <em>F</em><sub>sap</sub>（g&middot;h<sup>&minus;1</sup>）は総水ポテンシャル勾配を直列通水抵抗の和で除した値に比例します。</p>
+<div class="formula-box">
+F<sub>sap</sub> = (&Psi;<sub>root,slab</sub> &minus; &Psi;<sub>leaf</sub>) / (R<sub>root</sub> + R<sub>graft</sub> + R<sub>xylem</sub>) = K<sub>plant</sub> &middot; (&Psi;<sub>root,slab</sub> &minus; &Psi;<sub>leaf</sub>)<br>
+&Psi;<sub>root,slab</sub> = &Psi;<sub>m</sub>(VWC) + &Psi;<sub>&pi;</sub>(EC<sub>slab</sub>), &nbsp;&nbsp; &Psi;<sub>&pi;</sub> &approx; &minus;0.036 &middot; EC<sub>slab</sub> (MPa, EC: mS&middot;cm<sup>&minus;1</sup>)
+</div>
+<p>ここで &Psi;<sub>m</sub> は培地マトリックポテンシャル（VWC 55&ndash;75% のロックウールでは &minus;0.002〜&minus;0.015 MPa 程度）、&Psi;<sub>&pi;</sub> は根圏培養液の浸透ポテンシャルです。生殖成長誘導のため培地 EC を 5.5 mS&middot;cm<sup>&minus;1</sup> に維持した場合、浸透ポテンシャルのみで &Psi;<sub>root,slab</sub> は &minus;0.198 MPa まで低下し、ロックウールのマトリック吸引圧の 10 倍以上の負荷となります。ここに早朝の低温スラブ（16&ndash;17 &deg;C）が重なると、水の粘性係数が 25 &deg;C 比で約 24% 上昇し PIP アクアポリンも閉じるため、根抵抗 <em>R</em><sub>root</sub> は 35&ndash;55% 増大します。</p>
+<p>接ぎ木果菜類では台木の維管束構造が個体全体の通水コンダクタンス <em>K</em><sub>plant</sub> を大きく左右します。強勢な種間雑種トマト台木（<em>S. lycopersicum &times; S. habrochaites</em>、Maxifort・DR0141TX 系統など）は、自根株（48&ndash;60 &mu;m）より太い後生木部導管（<em>d</em><sub>v</sub> = 65&ndash;85 &mu;m）を形成します。Hagen-Poiseuille の法則により軸方向通水能力は導管半径の 4 乗に比例する（<em>k</em><sub>h</sub> &prop; <em>r</em><sup>4</sup>）ため、平均導管径がわずか 20% 増加するだけで軸方向輸送容量は +107% と 2 倍以上に拡大し、日中ピーク 180&ndash;240 g&middot;stem<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup> の蒸散を気孔閉鎖なしで維持できます。逆に接ぎ木癒合不良や早期チロース閉塞がある株では局所抵抗 <em>R</em><sub>graft</sub> が増大し、樹液流頭打ちと過大な MDS が同時発生します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>作物・台木構成</th>
+      <th>個体通水コンダクタンス <em>K</em><sub>plant</sub> (mmol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>&middot;MPa<sup>&minus;1</sup>)</th>
+      <th>日中ピーク樹液流 (g&middot;stem<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup>)</th>
+      <th>日中適正 &Psi;<sub>leaf</sub> 範囲 (MPa)</th>
+      <th>キャビテーション / 尻腐れ警戒閾値</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>自根大玉・房どりトマト</td>
+      <td>4.2 &ndash; 5.8</td>
+      <td>115 &ndash; 155</td>
+      <td>&minus;0.55 &sim; &minus;0.80</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;0.95 MPa (MDS &gt; 240 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>強勢台木接ぎ木トマト（2本仕立て）</td>
+      <td>7.4 &ndash; 10.2</td>
+      <td>165 &ndash; 235 (1茎あたり)</td>
+      <td>&minus;0.45 &sim; &minus;0.70</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;1.05 MPa (MDS &gt; 210 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>ハイワイヤー温室キュウリ</td>
+      <td>8.5 &ndash; 12.0</td>
+      <td>210 &ndash; 320</td>
+      <td>&minus;0.35 &sim; &minus;0.60</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;0.75 MPa (MDS &gt; 190 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>パプリカ（<em>Capsicum annuum</em>）</td>
+      <td>3.1 &ndash; 4.6</td>
+      <td>75 &ndash; 120</td>
+      <td>&minus;0.60 &sim; &minus;0.85</td>
+      <td>&Psi;<sub>leaf</sub> &lt; &minus;1.10 MPa (MDS &gt; 170 &mu;m)</td>
+    </tr>
+  </tbody>
+</table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. 茎熱収支法（SHB）樹液流熱量測定の物理と夜間ゼロフロー校正</h2>
+        <p>茎径 8〜16 mm の草本性温室作物では、林業用の穿刺型 Granier 熱散逸プローブ（TDP、針長 20〜30 mm）を挿入すると機械的損傷と傷口チロース閉塞が数日で進行するため実運用に適しません。そのため商業施設園芸では、Sakuratani（1981）および Baker &amp; Van Bavel（1987）が確立した非破壊・定電力型の茎熱収支（SHB）カラーセンサが標準採用されています。</p>
+<p>SHB センサは清浄な茎節間（生長点の下 30〜50 cm）に柔軟な Kapton ヒータを密着させ、断熱フォームとアルミ反射シールドで外気・直射光を遮断した状態で既知の直流電力 <em>P</em><sub>in</sub> = <em>V</em><sup>2</sup> / <em>R</em><sub>heater</sub>（0.15〜0.45 W）を連続供給します。熱平衡下では全入力熱量が 4 つの熱流成分へ厳密に分配されます。</p>
+<div class="formula-box">
+P<sub>in</sub> = Q<sub>v</sub> + Q<sub>r</sub> + Q<sub>f</sub> + Q<sub>s</sub><br>
+Q<sub>v</sub> = K<sub>st</sub> &middot; A<sub>st</sub> &middot; (&Delta;T<sub>up</sub> / &Delta;x<sub>up</sub> + &Delta;T<sub>dn</sub> / &Delta;x<sub>dn</sub>)<br>
+Q<sub>r</sub> = K<sub>sh</sub> &middot; V<sub>thermopile</sub><br>
+F<sub>sap</sub> (g&middot;s<sup>&minus;1</sup>) = (P<sub>in</sub> &minus; Q<sub>v</sub> &minus; Q<sub>r</sub> &minus; Q<sub>s</sub>) / (c<sub>p,w</sub> &middot; &Delta;T<sub>sap</sub>)
+</div>
+<p>ここで <em>Q</em><sub>v</sub> は茎組織上下方向への軸伝導熱損失（草本茎熱伝導率 <em>K</em><sub>st</sub> &approx; 0.54 W&middot;m<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>、断面積 <em>A</em><sub>st</sub> = &pi;<em>d</em><sup>2</sup>/4）、<em>Q</em><sub>r</sub> は径方向サーモパイル出力とシース熱コンダクタンス <em>K</em><sub>sh</sub>（W&middot;mV<sup>&minus;1</sup>）から求まる径方向放熱損失、<em>Q</em><sub>s</sub> は茎蓄熱項、<em>c</em><sub>p,w</sub> = 4.186 J&middot;g<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup> は水の比熱、&Delta;T<sub>sap</sub> は樹液流により下流へ運ばれる対流温度差です。</p>
+<p><strong>夜間ゼロフロー <em>K</em><sub>sh</sub> 校正の落とし穴と対策：</strong> 商業運用で最も多い計測ドリフトは <em>K</em><sub>sh</sub> の誤校正です。本来は深夜 02:00〜04:30 に保温カーテン閉鎖下で VPD &lt; 0.15 kPa（<em>F</em><sub>sap</sub> &rarr; 0）となる条件で <em>K</em><sub>sh,eff</sub> = (<em>P</em><sub>in</sub> &minus; <em>Q</em><sub>v</sub>) / <em>V</em><sub>thermopile</sub> を算出します。しかし夜間も 55 &deg;C の高温温湯管を稼働させ VPD<sub>night</sub> &gt; 0.45 kPa となると、夜間蒸散が 8〜18 g&middot;h<sup>&minus;1</sup> 残存するため、自動ゼロ校正が <em>K</em><sub>sh</sub> を過大評価し、日中の樹液流量を 12〜22% 系統的に過小評価してしまいます。したがって <em>K</em><sub>sh</sub> 更新は VPD<sub>night</sub> &lt; 0.15 kPa の高湿夜のみにロックし、表皮熱障害防止のため過熱上限 &Delta;T<sub>max</sub> &le; 6.0 K を制御盤側で厳守する必要があります。</p>
+<p><strong>商業ハイワイヤートマト数値計算例：</strong> 茎径 <em>d</em> = 12.0 mm（<em>A</em><sub>st</sub> = 1.131 &times; 10<sup>&minus;4</sup> m<sup>2</sup>）、入力電力 <em>P</em><sub>in</sub> = 0.320 W、正午日射 650 W&middot;m<sup>&minus;2</sup>・VPD 1.15 kPa の条件で、<em>Q</em><sub>v</sub> = 0.018 W、サーモパイル出力 <em>V</em><sub>tp</sub> = 0.85 mV（<em>K</em><sub>sh</sub> = 0.062 W&middot;mV<sup>&minus;1</sup> より <em>Q</em><sub>r</sub> = 0.0527 W）、<em>Q</em><sub>s</sub> &approx; 0.002 W、&Delta;T<sub>sap</sub> = 1.18 K が得られたとします。対流熱流 <em>Q</em><sub>f</sub> = 0.320 &minus; 0.018 &minus; 0.0527 &minus; 0.002 = 0.2473 W を <em>c</em><sub>p,w</sub> &middot; &Delta;T<sub>sap</sub> = 4.9395 J&middot;g<sup>&minus;1</sup> で除すると、<em>F</em><sub>sap</sub> = 0.05007 g&middot;s<sup>&minus;1</sup> = <strong>180.2 g&middot;stem<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup></strong> となります。栽植密度 3.2 stems&middot;m<sup>&minus;2</sup> では群落蒸散速度 0.577 kg&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup>（潜熱フラックス &lambda;<em>E</em> = 393 W&middot;m<sup>&minus;2</sup>）となり、健全な気孔開放と根系通水が定量検証されます。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. LVDT 茎径変動（SDV）：最大日収縮量（MDS）・膨圧キャパシタンス・日肥大の分解</h2>
+        <p>樹液流センサが木部の「流量」を捉える一方、組織内の水分収支や細胞膨圧そのものは示しません。同一茎に分解能 &le; 1 &mu;m の LVDT 茎径変位計（熱膨張補正済みインバー／カーボンフレーム装着）を併設することで、師部・皮層柔組織・形成層の容量水力学を直接可視化できます。</p>
+<div class="formula-box">
+MDS (&mu;m) = D<sub>max,morning</sub> &minus; D<sub>min,afternoon</sub> &nbsp;&nbsp; (最大日収縮量: Maximum Daily Shrinkage)<br>
+SG (&mu;m&middot;d<sup>&minus;1</sup>) = D<sub>max,day(n)</sub> &minus; D<sub>max,day(n&minus;1)</sub> &nbsp;&nbsp; (日当たり不可逆茎肥大速度)<br>
+(1 / V) &middot; (dV / dt) = &phi; &middot; (&Psi;<sub>p</sub> &minus; &Gamma;) &nbsp;&nbsp; (&Psi;<sub>p</sub> &gt; &Gamma;, Lockhart 塑性成長式)
+</div>
+<p>De Swaef et al.（2009, 2015）が実証した通り、日の出後の樹液流立ち上がりと茎収縮開始の位相差は茎内部の水分貯留容量 <em>C</em><sub>stem</sub> を直接反映します。ペア計測から識別できる 4 大診断シグネチャは以下の通りです。</p>
+<ul>
+  <li><strong>シグネチャ A（栄養・生殖バランス適正）：</strong> 樹液流が日射と線形相関（<em>R</em><sup>2</sup> &gt; 0.94）を維持し、接ぎ木トマトの MDS が 100〜160 &mu;m、上部若齢節間の SG が +60〜+140 &mu;m&middot;d<sup>&minus;1</sup> で推移し、日没後 3.5 時間以内に完全膨圧回復します。</li>
+  <li><strong>シグネチャ B（急性灌水不足・高 EC 浸透圧ストレス）：</strong> 日射と VPD が上昇しているにもかかわらず 11:30 以降に樹液流が頭打ち・低下（気孔閉鎖）し、MDS が 220〜300 &mu;m 超へ拡大、翌朝の <em>D</em><sub>max</sub> が前日を下回ります（SG &lt; &minus;40 &mu;m&middot;d<sup>&minus;1</sup>）。直ちに灌水間隔短縮・給液 EC 0.4〜0.6 mS&middot;cm<sup>&minus;1</sup> 引き下げ・排液率増加で Na<sup>+</sup>/Cl<sup>&minus;</sup> を洗浄します。</li>
+  <li><strong>シグネチャ C（過湿・過度な根圧による栄養過多・裂果リスク）：</strong> 低 VPD（&lt; 0.4 kPa）下で MDS が 50〜70 &mu;m 未満に縮小し、SG が +220 &mu;m&middot;d<sup>&minus;1</sup> 超へ急増、深夜以降も茎径が膨張し続けます。果実微細裂果や灰色かび病（<em>Botrytis</em>）の温床となるため、日没 2.5〜3.5 時間前の最終灌水停止（ドライバック）と早朝予熱パイプ稼働へ切り替えます。</li>
+  <li><strong>シグネチャ D（根腐病 <em>Pythium</em>/<em>Fusarium</em> または培地酸欠の早期検知）：</strong> 培地 VWC が 70% 以上かつ EC 正常であるにもかかわらず、3〜5 日連続で MDS が悪化し、日射正規化樹液流（<em>F</em><sub>sap</sub> / <em>R</em><sub>glob</sub>）が 25% 以上低下します。地上部の黄化・萎凋より 4〜7 日早く根系障害を検知でき、H<sub>2</sub>O<sub>2</sub>・酸素富化・UV-C 殺菌による早期救済が可能です。</li>
+</ul>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Priva・Hoogendoorn・RAM 統合環境制御盤との閉ループ自動連携</h2>
+        <p>個体ごとの葉面積差や温室妻面付近の微気象勾配により、単一株の絶対樹液流量には &plusmn;15〜20% の生物学的ばらつきが存在します。したがって <em>Het Nieuwe Telen</em> の実務標準では、1.0 ha 気候区画あたり代表株 3〜4 地点に SHB + LVDT ペアステーションを設置し、Modbus TCP・LoRaWAN・OPC-UA 経由で正規化群落インデックスを制御盤へ入力します。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>閉ループ制御項目</th>
+      <th>生体センサ入力指標</th>
+      <th>トリガー条件・設定値</th>
+      <th>自動アクチュエータ動作</th>
+      <th>栽培・省エネ効果</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. 早朝初回灌水開始</strong></td>
+      <td>LVDT 収縮開始 (<em>dD/dt</em> &lt; &minus;12 &mu;m&middot;h<sup>&minus;1</sup>) + <em>F</em><sub>sap</sub> &gt; 15%</td>
+      <td>曇天・晴天で変動する固定時刻制御を置換</td>
+      <td>木部張力立ち上がりと同時に初回 100〜120 mL 滴下開始</td>
+      <td>曇天時の過湿防止と急晴時の吸水ショック回避</td>
+    </tr>
+    <tr>
+      <td><strong>2. 日中ストレス防御（細霧・遮光）</strong></td>
+      <td>正規化樹液流/日射比が 15% 超低下かつ MDS &gt; 180 &mu;m</td>
+      <td>培地湿潤下での気孔制限を直接検知</td>
+      <td>70 bar 高圧細霧（VPD 上限 1.3 kPa）または拡散遮光カーテン 35% 展開</td>
+      <td>気孔コンダクタンス・CO<sub>2</sub> 同化維持、尻腐れ 45〜70% 削減</td>
+    </tr>
+    <tr>
+      <td><strong>3. 夕方最終灌水停止（ドライバック）</strong></td>
+      <td>午後の LVDT 変曲点（<em>dD/dt</em> が 0 を超え膨圧回復へ転換）</td>
+      <td>回復速度 &gt; +15 &mu;m&middot;h<sup>&minus;1</sup> 到達で終了</td>
+      <td>日没 2.5〜3.5 h 前に最終灌水固定（夜間 8〜12% ドライバック）</td>
+      <td>夜間裂果防止および根圏溶存酸素回復の促進</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>ハイワイヤー誘引におけるセンサ移設管理：</strong> トマト・キュウリは週 20〜35 cm 伸長し毎週つる下ろしを行うため、SHB カラーおよび LVDT クランプは 14〜21 日ごとに生長点下 30〜45 cm の新成熟節間（茎径 9〜13 mm）へ上方移設する必要があります。木化した下部節間では皮層の弾性収縮幅が 60% 以上減衰するためです。熱電対接触部には無溶剤シリコーングリースを薄く塗布し、二重アルミ反射シールドで直射光誤差（&gt; 0.3 K）を確実に遮断します。</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. 1.0 ha 商業フェンロー温室の経済性評価（ROI）および日・独・蘭補助金比較</h2>
+        <p>商業施設園芸（1.0 ha ハイワイヤートマト、32,000 本&middot;ha<sup>&minus;1</sup>、基準収量 68 kg&middot;m<sup>&minus;2</sup>&middot;yr<sup>&minus;1</sup>、卸売単価 1.65 EUR&middot;kg<sup>&minus;1</sup>）における 4 ステーション無線 SHB + LVDT + OPC-UA 統合システムの投資採算モデル（<em>GartMstrV Teil II</em> 基準）は以下の通りです。</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>財務項目（1.0 ha フェンロー温室区画）</th>
+      <th>補助なし（EUR）</th>
+      <th>40% 補助適用（BMLEH/FNR・EIA・MAFF）</th>
+      <th>工学根拠・積算備考</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SHB 樹液流 + LVDT デンドロメータ 4 ステーション</td>
+      <td>8,400</td>
+      <td>5,040</td>
+      <td>IP65 カラー、インバーフレーム、二重遮熱シールド</td>
+    </tr>
+    <tr>
+      <td>LoRaWAN / OPC-UA ゲートウェイ・制御盤連携工事</td>
+      <td>4,200</td>
+      <td>2,520</td>
+      <td>Priva / Hoogendoorn / RAM API 接続・監視画面構築</td>
+    </tr>
+    <tr>
+      <td><strong>初期設備投資合計（CAPEX）</strong></td>
+      <td><strong>12,600</strong></td>
+      <td><strong>7,560</strong></td>
+      <td>独 BMLEH/FNR、蘭 EIA、日 MAFF スマート農業対象</td>
+    </tr>
+    <tr>
+      <td>年間保守・隔週センサ移設労務・API 維持費</td>
+      <td>&minus;1,650 / 年</td>
+      <td>&minus;1,650 / 年</td>
+      <td>隔週 25 分移設 + 年 1 本消耗カラー交換計上</td>
+    </tr>
+    <tr>
+      <td>A 品率向上・尻腐れ／裂果削減増収効果（+1.8%）</td>
+      <td>+20,196 / 年</td>
+      <td>+20,196 / 年</td>
+      <td>+1.22 kg&middot;m<sup>&minus;2</sup> &times; 10,000 m<sup>2</sup> &times; 1.65 EUR&middot;kg<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td>灌水・肥料および不要な早朝暖房パイプ熱削減</td>
+      <td>+2,450 / 年</td>
+      <td>+2,450 / 年</td>
+      <td>過剰排液 &minus;7%・無駄な最低パイプ加熱の回避</td>
+    </tr>
+    <tr>
+      <td><strong>年間純キャッシュフロー改善（EBITDA 増分）</strong></td>
+      <td><strong>+20,996 / 年</strong></td>
+      <td><strong>+20,996 / 年</strong></td>
+      <td>日中水力学ボトルネック回避による品質・収量安定</td>
+    </tr>
+    <tr>
+      <td><strong>単純投資回収期間（Payback）</strong></td>
+      <td><strong>0.60 年（7.2 ヶ月）</strong></td>
+      <td><strong>0.36 年（4.3 ヶ月）</strong></td>
+      <td>保守的な +0.8% 増収試算でも 1.4 年で回収完了</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>主要施設園芸国の補助金活用：</strong> ドイツでは植物生体フィードバックによる最低パイプ暖房削減（CO<sub>2</sub> 削減実証）が連邦 <strong>BMLEH/FNR エネルギー効率促進プログラム（40% 補助）</strong> や生産者団体 <strong>EU-OP（50% 事業基金）</strong>、バイエルン州 <strong>BaySL/AFP</strong> の対象となります。オランダでは省エネ環境制御連動のスマートセンサ投資が <strong>RVO EIA（40% 税額控除）</strong> に適合し、日本では <strong>農林水産省（MAFF）スマート農業・強い農業づくり総合支援交付金（最大 50%）</strong> を活用することで 4〜5 ヶ月規模の短期投資回収が実現します。</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">施設園芸エンジニアリング 実践FAQ</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q1: なぜ施設トマトやキュウリでは穿刺型 Granier 針ではなく非破壊 SHB 樹液流カラーが推奨されるのですか？</strong><br>茎径 8〜16 mm の草本性野菜に長さ 20〜30 mm の金属針を刺すと維管束が損傷し、数日以内に傷口チロース閉塞が生じて計測精度が急落するためです。非破壊の SHB カラーは表皮を傷つけず外周から茎全体の質量樹液流を数週間安定計測できます。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q2: SHB 樹液流計の夜間ゼロフロー校正（K_sh）で系統誤差が生じる主な原因は何ですか？</strong><br>夜間の高温暖房パイプ運転やカーテン開放により夜間 VPD が 0.40 kPa を超えると、植物は夜間も 8〜18 g/h 蒸散し続けます。この状態でゼロ流量と仮定して自動校正するとシース熱コンダクタンス K_sh が過大評価され、日中の樹液流量が 12〜22% 低く出力されます。VPD が 0.15 kPa 未満の高湿夜のみ校正を許可してください。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q3: 樹液流計と LVDT デンドロメータの併用で、単純な灌水不足と根腐病をどう見分けますか？</strong><br>灌水不足では MDS の 220 マイクロメートル超への増大と同時に培地 VWC の低下や EC 上昇が観測され、追加灌水で即座に回復します。一方、Pythium 等の根腐病や培地酸欠では培地 VWC が 70% 以上かつ EC 正常であるにもかかわらず、数日連続で MDS が悪化し日射あたりの日中樹液流が 25% 以上低下します。</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>Q4: ハイワイヤー誘引作物では SHB カラーと LVDT 茎径計をどの頻度で移設すべきですか？</strong><br>14〜21 日ごとに生長点の下 30〜45 cm にある新しく成熟した節間（茎径 9〜13 mm）へ上方移設するのが原則です。下部の木化した節間では皮層の弾性収縮幅が 60% 以上減衰し、膨圧や日肥大変化への応答感度が大幅に低下します。</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">参考文献・国際規格 (References & Standards)</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Sakuratani, T. (1981). A heat balance method for measuring water flux in the stem of intact plants. <em>Journal of Agricultural Meteorology</em>, 37(1), 9-17.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Baker, J. M., &amp; Van Bavel, C. H. M. (1987). Measurement of mass flow of water in the stems of herbaceous plants. <em>Plant, Cell &amp; Environment</em>, 10(9), 777-782.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steppe, K., De Pauw, D. J. W., Lemeur, R., &amp; Vanrolleghem, P. A. (2006). A mathematical model linking tree sap flow dynamics to daily stem diameter fluctuations and radial stem growth. <em>Tree Physiology</em>, 26(3), 257-273.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">De Swaef, T., De Schepper, V., Vandegehuchte, M. W., &amp; Steppe, K. (2015). Stem diameter variations as a versatile research tool in ecophysiology. <em>Tree Physiology</em>, 35(10), 1047-1061.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Van den Honert, T. H. (1948). Water transport in plants as a catenary process. <em>Discussions of the Faraday Society</em>, 3, 146-153.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., van 't Ooster, B., &amp; Heuvelink, E. (2019). <em>Greenhouse Horticulture: Technology for Optimal Crop Production</em>. Wageningen Academic Publishers.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR (2026) Bundesprogramm Energieeffizienz; MAFF Japan Smart Agriculture Support Guidelines; GartMstrV &sect;&sect; 2-4.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">気温・相対湿度・葉温オフセットを調整し、群落の飽差 (kPa) と蒸散ストレスをリアルタイムに検証できます。</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 リアルタイム飽差 (VPD) & 葉面微気象シミュレーター" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 関連する技術論文・作物別環境制御ガイド・シミュレーター</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">本ページの物理モデルおよび設計計算をさらに深く検証するための技術モノグラフと専用計算ツール：</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/ja/article-01-vpd-masterclass-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 01: 施設園芸・スマート農業のための飽差（VPD）最適化マスタークラス →</a>
+    <a href="/articles/ja/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 72: 半閉鎖型フェンロー温室の熱力学最適化：モリエル (h-x) 湿り空気線図・70 bar →</a>
+    <a href="/articles/ja/article-20-leaf-temperature-infrared-thermometry-energy-balance-jp.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇯🇵 JA Vol. 20: 非接触赤外線葉温計測と葉面エネルギー収支 →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">施設園芸・環境制御システムエンジニア — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">フェンロー型連棟温室の熱力学設計 (DIN V 18599)、光生物学 (DLI・PPFD・作用スペクトル)、閉鎖型養液栽培および精密環境制御モデルの構築に従事。</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>

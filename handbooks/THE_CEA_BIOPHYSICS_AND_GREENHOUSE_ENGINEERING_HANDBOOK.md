@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 96 Volumes (288 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 97 Volumes (291 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-17`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-18`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **96 English engineering monographs** (**288 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **97 English engineering monographs** (**291 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -80,6 +80,7 @@ This open-access technical compendium organizes all **96 English engineering mon
 - **Volume 86**: [Pressure-Compensating Drip Emitter Labyrinth Hydraulics, ISO 9261 Emission Uniformity, and Biofilm Prevention in Venlo Rockwool Fertigation](#chapter-86-article-86-pc-drip-emitter-labyrinth-hydraulics-iso9261-emission-uniformity-biofilm-venlo)
 - **Volume 90**: [Venlo Hanging-Gutter Rockwool Water-Content (WC%), Matric Potential & Dry-Back Steering Physics: Hilhorst FDR Sensing, Osmotic Pressure, and 4-Phase Irrigation](#chapter-90-article-90-venlo-hanging-gutter-rockwool-water-content-dryback-matric-potential-steering)
 - **Volume 93**: [Venlo Closed-Loop Drainwater UV-C Disinfection Physics, Beer-Lambert UVT254 Attenuation & Iron-Chelate Photolysis](#chapter-93-article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis)
+- **Volume 97**: [Venlo Plant-Based Crop Steering: Stem Heat-Balance Sap-Flow Calorimetry, LVDT Stem-Diameter Variation (MDS) & Rootstock Vascular Hydraulics](#chapter-97-article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering)
 
 ### Part IV: Biosecurity, IPM Pollination, Sensors & Autonomous AI MPC
 *Bombus terrestris REI protection, UV-C recirculating drain disinfection, NDIR/TDR sensor calibration, computer vision diagnostics, MQTT edge fleets, and reinforcement-learning climate MPC.*
@@ -603,6 +604,14 @@ This open-access technical compendium organizes all **96 English engineering mon
 - **JA Edition**: [../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html](../articles/ja/article-93-venlo-drainwater-uvc-disinfection-beer-lambert-iron-chelate-photolysis-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to Venlo closed-loop drainwater UV-C disinfection (250 mJ/cm2 ToBRFV), Beer-Lambert UVT254 transmittance, and Fe-DTPA photolysis.
+
+## Volume 97: Venlo Plant-Based Crop Steering: Stem Heat-Balance Sap-Flow Calorimetry, LVDT Stem-Diameter Variation (MDS) & Rootstock Vascular Hydraulics
+<a id="chapter-97-article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering"></a>
+- **EN Monograph**: [../articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html](../articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html)
+- **DE Edition**: [../articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html](../articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html)
+- **JA Edition**: [../articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html](../articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering guide to stem heat-balance sap flow, LVDT maximum daily shrinkage, rootstock hydraulic conductance, and closed-loop irrigation in Venlo greenhouses.
 
 ---
 

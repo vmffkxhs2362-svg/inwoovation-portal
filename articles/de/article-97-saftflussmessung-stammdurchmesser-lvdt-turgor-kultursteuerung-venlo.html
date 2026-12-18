@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta name="google-adsense-account" content="ca-pub-8597809158257497">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Pflanzenbasierte Kultursteuerung | Inwoovation</title>
+  <meta name="description" content="Praxisleitfaden für Gärtnermeister zu Stamm-Wärmebilanz-Saftflusssensoren, LVDT-Tageskontraktion (MDS), Unterlagen-Hydraulik und automatischer Bewässerung.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html">
+  <link rel="alternate" hreflang="en" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="x-default" href="https://inwoovation.com/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html">
+  <link rel="alternate" hreflang="de" href="https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html">
+  <link rel="alternate" hreflang="ja" href="https://inwoovation.com/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Pflanzenbasierte Kultursteuerung im Venlo-Gewächshaus: Saftfluss-Kalorimetrie, LVDT-Stammdurchmesser & Turgorhydraulik | Inwoovation Lab">
+  <meta property="og:description" content="Praxisleitfaden für Gärtnermeister zu Stamm-Wärmebilanz-Saftflusssensoren, LVDT-Tageskontraktion (MDS), Unterlagen-Hydraulik und automatischer Bewässerung.">
+  <meta property="og:url" content="https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html">
+  <meta property="og:image" content="https://inwoovation.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4RYJBMEDE"></script>
+  <script>
+    if ((function(){try{if(navigator.webdriver||/HeadlessChrome|PhantomJS|Lighthouse|PTST|bot|crawler|spider|slurp|facebookexternalhit|Bytespider|GPTBot|ClaudeBot/i.test(navigator.userAgent)||location.hostname==='localhost'||location.hostname==='127.0.0.1'||(window.outerWidth===0&&window.outerHeight===0)||window.innerHeight>=4000||screen.height>=4000||(screen.width===1366&&screen.height===1366)||(screen.width===800&&screen.height===600)||(/iPhone|iPod/i.test(navigator.userAgent)&&Math.max(screen.width,screen.height)>=1400)||(/Chrome\//i.test(navigator.userAgent)&&!window.chrome)||(!navigator.languages||navigator.languages.length===0))return true;if(/X11;\s*Linux/i.test(navigator.userAgent)&&!/Android/i.test(navigator.userAgent)){var c=document.createElement('canvas'),g=c.getContext('webgl')||c.getContext('experimental-webgl');if(g){var d=g.getExtension('WEBGL_debug_renderer_info');if(d&&/SwiftShader|llvmpipe|Mesa OffScreen|Software Rasterizer/i.test(String(g.getParameter(d.UNMASKED_RENDERER_WEBGL)||'')))return true;}}}catch(_e){}return false;})()) { window['ga-disable-G-V4RYJBMEDE'] = true; }
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500,'region':['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});try{var _c=localStorage.getItem('inw_gdpr_consent_v2');if(_c==='granted')gtag('consent','update',{'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});}catch(_e){}
+       gtag('js', new Date());
+    gtag('config', 'G-V4RYJBMEDE');
+  </script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8597809158257497" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/global-ui-enhancements.css?v=20261108">
+  <script src="/js/global-search-palette.js?v=20261108" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "Pflanzenbasierte Kultursteuerung im Venlo-Gewächshaus: Saftfluss-Kalorimetrie, LVDT-Stammdurchmesser & Turgorhydraulik | Inwoovation Lab",
+      "description": "Praxisleitfaden für Gärtnermeister zu Stamm-Wärmebilanz-Saftflusssensoren, LVDT-Tageskontraktion (MDS), Unterlagen-Hydraulik und automatischer Bewässerung.",
+      "inLanguage": "de",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "mainEntityOfPage": "https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html",
+      "image": "https://inwoovation.com/og-cover.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Inwoo Hwang",
+        "jobTitle": "Horticultural & CEA Systems Engineer",
+        "url": "https://inwoovation.com/about.html"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Inwoovation Lab",
+        "url": "https://inwoovation.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://inwoovation.com/og-cover.jpg"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inwoovation Lab",
+          "item": "https://inwoovation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://inwoovation.com/guides.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Band 97: Saftfluss & Turgorsteuerung",
+          "item": "https://inwoovation.com/articles/de/article-97-saftflussmessung-stammdurchmesser-lvdt-turgor-kultursteuerung-venlo.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Warum sind Stamm-Wärmebilanz-Manschetten (SHB) im Gemüsebau besser als Granier-Nadelsonden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Krautige Tomaten- und Gurkenstängel messen nur 8 bis 16 mm im Durchmesser und reagieren auf invasive 20-30 mm Granier-Nadeln innerhalb weniger Tage mit Wundthyllen und Gewebeverletzungen. Nicht-invasive SHB-Manschetten umschließen die intakte Epidermis von außen und erfassen den gesamten Trieb-Saftfluss ohne Verwundung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wodurch entstehen Fehler bei der automatischen Nacht-Nullflusskalibrierung (K_sh) von Saftflusssensoren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bleibt das nächtliche VPD durch hohe Rohrheizung oder geöffnete Energieschirme über 0,40 kPa, transpirieren Pflanzen nachts weiter 8 bis 18 g/h. Setzt der Regler diese Nächte fälschlich als Nullfluss an, überschätzt er den Mantelleitwert K_sh und weist tagsüber 12 bis 22 Prozent zu wenig Saftfluss aus. K_sh darf nur in feuchten Nächten mit VPD unter 0,15 kPa kalibriert werden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie unterscheidet man Bewässerungsmangel von Wurzelfäule anhand von Saftfluss und LVDT-Dendrometer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bei reinem Bewässerungsmangel steigen MDS (>220 Mikrometer) und Substrat-EC gemeinsam an, während der Matten-Wassergehalt fällt und zusätzliche Gießgaben sofortige Erholung bringen. Bei Wurzelfäule (Pythium/Fusarium) oder Sauerstoffmangel bleibt der Substrat-VWC hoch (>70 Prozent), dennoch klettert die MDS über mehrere Tage an und der strahlungsnormierte Mittagssaftfluss bricht um über 25 Prozent ein."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie häufig müssen SHB-Manschetten und LVDT-Dendrometer bei Hochdrahtkulturen umgesetzt werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alle 14 bis 21 Tage auf frisch ausgereifte Internodien 30 bis 45 cm unterhalb des Triebkopfes. Verholzendes unteres Stängelgewebe verliert über 60 Prozent seiner elastischen Rindenkontraktion, wodurch die Empfindlichkeit für Turgor- und Wachstumsänderungen stark nachlässt."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    body { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; background: #090d16; color: #e2e8f0; line-height: 1.8; }
+    .article-shell { max-width: 920px; margin: 0 auto; padding: 36px 22px 60px; }
+    .badge-pill { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-family: 'Outfit', sans-serif; font-size: 2.25rem; line-height: 1.25; color: #f8fafc; margin: 0 0 14px 0; }
+    .meta-bar { color: #94a3b8; font-size: 0.9rem; margin-bottom: 28px; padding-bottom: 18px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .formula-box { background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 12px; padding: 18px 22px; margin: 20px 0; font-family: 'JetBrains Mono', monospace; color: #38bdf8; overflow-x: auto; }
+    table.eng-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: rgba(15, 23, 42, 0.75); border-radius: 12px; overflow: hidden; }
+    table.eng-table th, table.eng-table td { padding: 12px 14px; border: 1px solid rgba(148, 163, 184, 0.2); text-align: left; font-size: 0.92rem; }
+    table.eng-table th { background: rgba(30, 41, 59, 0.9); color: #38bdf8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<!-- INW-STD-NAV-START -->
+<nav class="inw-top-nav" aria-label="Main Navigation" style="background: #0f172a; border-bottom: 1px solid #1e293b; padding: 12px 20px; font-family: system-ui, -apple-system, sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+    <a href="/" style="color: #10b981; font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.02em;">Inwoovation Lab</a>
+    <div style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.9rem;">
+      <a href="/" style="color: #e2e8f0; text-decoration: none;">Home</a>
+      <a href="/tools/" style="color: #e2e8f0; text-decoration: none;">Calculators</a>
+      <a href="/grants/" style="color: #34d399; font-weight: 600; text-decoration: none;">Grants</a>
+      <a href="/articles/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Articles</a>
+      <a href="/wiki/" style="color: #e2e8f0; text-decoration: none;">Wiki</a>
+      <a href="/climate/" style="color: #e2e8f0; text-decoration: none;">Climate Hub</a>
+      <a href="/crops/" style="color: #e2e8f0; text-decoration: none;">Crops</a>
+      <a href="/tools/venlocad-3d.html" style="color: #10b981; font-weight: 600; text-decoration: none;">VenloCAD 3D</a>
+      <button type="button" onclick="window.InwooPalette && window.InwooPalette.open()" style="background: rgba(15, 23, 42, 0.9); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); padding: 6px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">🔍 Search <kbd style="background: rgba(255,255,255,0.1); padding: 1px 5px; border-radius: 4px; font-size: 0.72rem;">Ctrl+K</kbd></button>
+      <a href="/about.html" style="color: #e2e8f0; text-decoration: none;">About</a>
+    </div>
+  </div>
+</nav>
+<!-- INW-STD-NAV-END -->
+  <main class="article-shell">
+    <div style="margin-bottom: 20px;">
+      <a href="/guides.html" style="color: #38bdf8; text-decoration: none; font-weight: 700; font-size: 0.92rem;">← Zurück zum Engineering-Archiv (Alle Fachartikel)</a>
+    </div>
+    <span class="badge-pill">BAND 97 · PFLANZENBASIERTE SENSORIK & HYDRAULIK (HET NIEUWE TELEN)</span>
+    <h1>Pflanzenbasierte Kultursteuerung im Venlo-Gewächshaus: Stamm-Wärmebilanz-Saftflussmessung, LVDT-Stammdurchmesser (MDS) &amp; Unterlagen-Hydraulik</h1>
+<!-- INW-LANG-SWITCHER-START -->
+<div class="inw-lang-switcher-bar" style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 20px 0; padding:10px 14px; background:rgba(15,23,42,0.75); border:1px solid rgba(148,163,184,0.2); border-radius:12px;">
+  <span style="font-size:0.8rem; color:#94a3b8; font-weight:700; margin-right:4px;">🌐 Vol. 97 Editions:</span>
+  <a href="/articles/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇬🇧 English Edition →</a>
+  <span style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(16,185,129,0.22); border:1px solid #10b981; color:#34d399; font-size:0.8rem; font-weight:700;">🇩🇪 Deutsche Ausgabe (Active)</span>
+  <a href="/articles/ja/article-97-venlo-sap-flow-calorimetry-stem-diameter-variation-turgor-steering-jp.html" style="display:inline-flex; align-items:center; padding:5px 12px; border-radius:999px; background:rgba(30,41,59,0.8); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; text-decoration:none; font-size:0.8rem; font-weight:600;">🇯🇵 日本語版 (JA) →</a>
+</div>
+<!-- INW-LANG-SWITCHER-END -->
+    <div class="meta-bar">
+      <span>👨‍🔬 <strong>Inwoo Hwang</strong> (Inwoovation Lab)</span> &nbsp;|&nbsp;
+      <span>📅 Last Updated: December 18, 2026</span> &nbsp;|&nbsp;
+      <span>⏱️ 16 Min. Lesezeit</span>
+    </div>
+
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">1. Warum reine Klimasensoren mittägliche Hydraulik-Engpässe im Bestand übersehen</h2>
+        <p>Klassische Venlo-Klimacomputer steuern Bewässerung und Heizung fast ausschließlich über indirekte Umgebungsgrößen: Globalstrahlungsmesser summieren die Außenstrahlung (J&middot;cm<sup>&minus;2</sup>), dielektrische Substratsensoren bestimmen den volumetrischen Wassergehalt (VWC) in Steinwolle oder Kokos, und aspirierte Psychrometer berechnen das Sättigungsdefizit der Gewächshausluft (VPD). Obwohl Strahlungssummen-Bewässerung und Substrat-Dryback-Steuerung eine unverzichtbare Basis bilden, erfassen sie nicht unmittelbar, ob das Gefäßsystem der Kulturpflanze den atmosphärischen Verdunstungsanspruch tatsächlich decken kann. Gerade an klaren Frühjahrstagen im Knoblauchsland (49,5&deg;N) oder Westland (52,0&deg;N) steigen Lufttemperatur und VPD nach dem Öffnen der Energieschirme innerhalb von 25 Minuten steil an, während die Wurzelraumtemperatur um 3 bis 5 K nachhinkt. In diesem instationären Zeitfenster bleibt die Aquaporin-vermittelte Wurzelleitfähigkeit gedrosselt, wodurch Transpirationssog und Xylem-Nachlieferung auseinanderdriften.</p>
+<p>Sobald steigender Substrat-EC oder sichtbares Welken der Triebspitze auffallen, ist der Zellturgor (&Psi;<sub>p</sub>) im wachsenden Fruchtperikarp und in jungen Blütenstielen längst unter die plastische Streckungsschwelle nach Lockhart (&Psi;<sub>p,min</sub> &approx; 0,30&ndash;0,45 MPa) abgefallen. Bei veredelten Hochdraht-Tomaten (<em>Solanum lycopersicum</em>) genügen bereits 90 Minuten unerkannter mittäglicher Xylemspannung (&Psi;<sub>x</sub> &lt; &minus;0,95 MPa), um die Kalzium- und Assimilatverteilung weg von der Fruchtspitze zu verschieben &ndash; die physiologische Ursache für Blütenendfäule (BER) 7 bis 12 Tage später sowie für gebremstes Längenwachstum. Pflanzenbasierte Sensorik &ndash; namentlich die nicht-invasive Stamm-Wärmebilanz-Kalorimetrie (SHB) kombiniert mit hochauflösenden LVDT-Stammdurchmesser-Dendrometern &ndash; schließt diese Beobachtungslücke und verwandelt die lebende Pflanze in einen Echtzeit-Messfühler für Priva-, Hoogendoorn- oder RAM-Klimacomputer.</p>
+<p>Dieser Fachbeitrag für angehende Gärtnermeister (<em>GartMstrV &sect;&sect; 2&ndash;4</em>) und Betriebsleiter leitet das hydraulische SPAC-Widerstandsnetzwerk nach Van den Honert ab, formuliert die exakte Wärmebilanzgleichung nach Sakuratani/Baker samt Nacht-Nullflusskalibrierung, zerlegt LVDT-Mikroschwankungen in maximale Tageskontraktion (MDS) und irreversibles Dickenwachstum (SG), quantifiziert die Gefäßleitfähigkeit veredelter Unterlagen und bewertet die Investitionsrechnung auf 1,0 ha Venlo-Produktionsfläche unter Berücksichtigung von BMLEH/FNR-, EU-OP- und EIA-Förderprogrammen.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">2. Boden-Pflanze-Atmosphäre-Kontinuum (SPAC) &amp; Hydraulik veredelter Unterlagen</h2>
+        <p>Der flüssige Wassertransport aus der Steinwollmatte über die Wurzelrinde und die Veredelungsstelle bis in die Leitgefäße des Stängels und die Blattmesophyll-Zellwände folgt dem elektrischen Widerstandsanalogon nach Van den Honert (1948), das durch Steppe et al. (2006) um elastische Speicherkapazitäten erweitert wurde. Im quasistationären Mittagsbetrieb ist der Massen-Saftfluss <em>F</em><sub>sap</sub> (g&middot;h<sup>&minus;1</sup>) direkt proportional zum Wasserpotenzialgefälle geteilt durch die in Reihe geschalteten hydraulischen Widerstände:</p>
+<div class="formula-box">
+F<sub>sap</sub> = (&Psi;<sub>Wurzel,Matte</sub> &minus; &Psi;<sub>Blatt</sub>) / (R<sub>Wurzel</sub> + R<sub>Veredelung</sub> + R<sub>Xylem</sub>) = K<sub>Pflanze</sub> &middot; (&Psi;<sub>Wurzel,Matte</sub> &minus; &Psi;<sub>Blatt</sub>)<br>
+&Psi;<sub>Wurzel,Matte</sub> = &Psi;<sub>m</sub>(VWC) + &Psi;<sub>&pi;</sub>(EC<sub>Matte</sub>), &nbsp;&nbsp; &Psi;<sub>&pi;</sub> &approx; &minus;0,036 &middot; EC<sub>Matte</sub> (MPa, EC in mS&middot;cm<sup>&minus;1</sup>)
+</div>
+<p>Dabei bezeichnet &Psi;<sub>m</sub> das Matrixpotenzial der Matte (bei gut gesättigter Steinwolle mit 55&ndash;75 % VWC lediglich &minus;0,002 bis &minus;0,015 MPa) und &Psi;<sub>&pi;</sub> das osmotische Potenzial der Nährlösung. Für die Kulturführung folgt daraus eine entscheidende Konsequenz: Bei einem generativen Matten-EC von 5,5 mS&middot;cm<sup>&minus;1</sup> senkt allein der osmotische Druck &Psi;<sub>Wurzel,Matte</sub> auf &minus;0,198 MPa &ndash; mehr als das Zehnfache der reinen Steinwoll-Saugspannung! Trifft hoher Matten-EC morgens auf eine abgekühlte Matte (16&ndash;17 &deg;C), steigt zusätzlich die dynamische Viskosität des Wassers (ca. +24 % zwischen 25 &deg;C und 15 &deg;C) und PIP-Aquaporine schließen teilweise, wodurch <em>R</em><sub>Wurzel</sub> um 35&ndash;55 % ansteigt.</p>
+<p>Bei veredelten Fruchtgemüsen verschiebt die Anatomie der Unterlage die Gesamtleitfähigkeit <em>K</em><sub>Pflanze</sub> dramatisch. Wüchsige interspezifische Tomatenunterlagen (<em>S. lycopersicum &times; S. habrochaites</em>, etwa Maxifort- oder DR0141TX-Klasse) bilden deutlich größere Metaxylem-Gefäßdurchmesser aus (<em>d</em><sub>v</sub> = 65&ndash;85 &mu;m gegenüber 48&ndash;60 &mu;m bei wurzelechten Sorten). Da die axiale hydraulische Leitfähigkeit nach dem Gesetz von Hagen-Poiseuille mit der vierten Potenz des Gefäßradius skaliert (<em>k</em><sub>h</sub> &prop; <em>r</em><sup>4</sup>), verdoppelt bereits ein um 20 % größerer mittlerer Gefäßdurchmesser die axiale Förderleistung (+107 %). So bleiben mittägliche Saftflüsse von 180&ndash;240 g&middot;Trieb<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup> ohne Stomataschluss möglich. Umgekehrt erzeugt eine unvollständig verwachsene Veredelungsstelle einen lokalen Engpasswiderstand <em>R</em><sub>Veredelung</sub>, der sich auf kombinierten Sensorgraphen sofort durch hohe Tageskontraktion (MDS) bei abgeflachter Saftfluss-Decke verrät.</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Kultur &amp; Unterlagen-Konfiguration</th>
+      <th>Gesamtleitfähigkeit <em>K</em><sub>Pflanze</sub> (mmol&middot;m<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>&middot;MPa<sup>&minus;1</sup>)</th>
+      <th>Spitzen-Saftfluss mittags (g&middot;Trieb<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup>)</th>
+      <th>Zielbereich &Psi;<sub>Blatt</sub> mittags (MPa)</th>
+      <th>Kritische Stress- / BER-Warnschwelle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Wurzelechte Rispen- / Fleischtomate</td>
+      <td>4,2 &ndash; 5,8</td>
+      <td>115 &ndash; 155</td>
+      <td>&minus;0,55 bis &minus;0,80</td>
+      <td>&Psi;<sub>Blatt</sub> &lt; &minus;0,95 MPa (MDS &gt; 240 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>Wüchsige veredelte Tomate (2-triebig)</td>
+      <td>7,4 &ndash; 10,2</td>
+      <td>165 &ndash; 235 (je Trieb)</td>
+      <td>&minus;0,45 bis &minus;0,70</td>
+      <td>&Psi;<sub>Blatt</sub> &lt; &minus;1,05 MPa (MDS &gt; 210 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>Hochdraht-Schlangengurke</td>
+      <td>8,5 &ndash; 12,0</td>
+      <td>210 &ndash; 320</td>
+      <td>&minus;0,35 bis &minus;0,60</td>
+      <td>&Psi;<sub>Blatt</sub> &lt; &minus;0,75 MPa (MDS &gt; 190 &mu;m)</td>
+    </tr>
+    <tr>
+      <td>Gemüsepaprika (<em>Capsicum annuum</em>)</td>
+      <td>3,1 &ndash; 4,6</td>
+      <td>75 &ndash; 120</td>
+      <td>&minus;0,60 bis &minus;0,85</td>
+      <td>&Psi;<sub>Blatt</sub> &lt; &minus;1,10 MPa (MDS &gt; 170 &mu;m)</td>
+    </tr>
+  </tbody>
+</table>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">3. Stamm-Wärmebilanz-Kalorimetrie (SHB) vs. Granier-Nadelsonden im Unterglasbau</h2>
+        <p>Für die direkte Saftflussmessung an krautigen Gemüsestängeln (8 bis 16 mm Durchmesser) eignen sich invasive Granier-Wärmedissipationsnadeln (TDP, 20&ndash;30 mm Einstichtiefe) aus dem Forstbereich kaum, da sie dünnwandige, teilweise markhohle Stängel mechanisch verletzen und rasch Wundthyllen auslösen. Im professionellen Unterglas-Gemüsebau dominiert daher die nicht-invasive Stamm-Wärmebilanz-Manschette (SHB) nach Sakuratani (1981) und Baker &amp; Van Bavel (1987) sowie miniaturisierte externe Wärmepuls-Sensoren.</p>
+<p>Bei einer SHB-Manschette umschließt eine flexible Kapton-Heizfolie ein glattes, unbeschädigtes Stängelinternodium (typischerweise 30&ndash;50 cm unterhalb des Vegetationspunktes, geschützt durch Schaumstoffisolierung und doppelte Aluminium-Strahlungsfolie). Eine präzise geregelte Gleichstrom-Heizleistung <em>P</em><sub>in</sub> = <em>V</em><sup>2</sup> / <em>R</em><sub>Heiz</sub> (meist 0,15&ndash;0,45 W) wird kontinuierlich zugeführt. Im thermischen Gleichgewicht verteilt sich diese Leistung vollständig auf vier physikalische Wärmeströme:</p>
+<div class="formula-box">
+P<sub>in</sub> = Q<sub>v</sub> + Q<sub>r</sub> + Q<sub>f</sub> + Q<sub>s</sub><br>
+Q<sub>v</sub> = K<sub>st</sub> &middot; A<sub>st</sub> &middot; (&Delta;T<sub>oben</sub> / &Delta;x<sub>oben</sub> + &Delta;T<sub>unten</sub> / &Delta;x<sub>unten</sub>)<br>
+Q<sub>r</sub> = K<sub>sh</sub> &middot; V<sub>Thermosäule</sub><br>
+F<sub>sap</sub> (g&middot;s<sup>&minus;1</sup>) = (P<sub>in</sub> &minus; Q<sub>v</sub> &minus; Q<sub>r</sub> &minus; Q<sub>s</sub>) / (c<sub>p,w</sub> &middot; &Delta;T<sub>sap</sub>)
+</div>
+<p>Hierbei beschreibt <em>Q</em><sub>v</sub> die axiale Wärmeleitung im Stängelgewebe nach oben und unten (<em>K</em><sub>st</sub> &approx; 0,54 W&middot;m<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup> für krautige Tomaten- und Gurkenstängel, Querschnittsfläche <em>A</em><sub>st</sub> = &pi;<em>d</em><sup>2</sup>/4), <em>Q</em><sub>r</sub> den radialen Wärmeverlust durch die Isoliermanschette (gemessen mittels radialer Thermosäule und Mantel-Leitwert <em>K</em><sub>sh</sub> in W&middot;mV<sup>&minus;1</sup>), <em>Q</em><sub>s</sub> die Wärmespeicherung im Gewebe, <em>c</em><sub>p,w</sub> = 4,186 J&middot;g<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup> die spezifische Wärmekapazität von Wasser und &Delta;T<sub>sap</sub> die konvektive Temperaturdifferenz zwischen oberem und unterem Thermoelement.</p>
+<p><strong>Nächtliche Nullfluss-Kalibrierung des Mantelleitwerts (<em>K</em><sub>sh</sub>):</strong> Die häufigste Fehlerquelle in Praxisbetrieben ist eine verfälschte <em>K</em><sub>sh</sub>-Bestimmung. Sinkt das nächtliche VPD zwischen 02:00 und 04:30 Uhr bei geschlossenen Energieschirmen unter 0,15 kPa, geht die Transpiration gegen null (<em>F</em><sub>sap</sub> &rarr; 0) und der Regler bestimmt automatisch <em>K</em><sub>sh,eff</sub> = (<em>P</em><sub>in</sub> &minus; <em>Q</em><sub>v</sub>) / <em>V</em><sub>Thermosäule</sub>. Fährt der Betrieb jedoch nachts dauerhaft hohe Rohrschienen-Temperaturen (z. B. 55 &deg;C bei geöffnetem Schirm, VPD<sub>Nacht</sub> &gt; 0,45 kPa), bleibt eine Resttranspiration von 8&ndash;18 g&middot;h<sup>&minus;1</sup> aktiv. Ein blinder Nullfluss-Algorithmus überschätzt dann <em>K</em><sub>sh</sub> und unterschlägt tagsüber systematisch 12&ndash;22 % des realen Saftflusses! Gärtnermeister sperren die <em>K</em><sub>sh</sub>-Nachführung deshalb für trockene Nächte und begrenzen die maximale Heizübertemperatur auf &Delta;T<sub>max</sub> &le; 6,0 K, um Verbrennungen der empfindlichen Stängelepidermis sicher auszuschließen.</p>
+<p><strong>Praxis-Rechenbeispiel (Veredelte Hochdraht-Tomate):</strong> Ein Stängel mit Durchmesser <em>d</em> = 12,0 mm (<em>A</em><sub>st</sub> = 1,131 &times; 10<sup>&minus;4</sup> m<sup>2</sup>) trägt eine SHB-Manschette mit <em>P</em><sub>in</sub> = 0,320 W. Um 12:30 Uhr bei 650 W&middot;m<sup>&minus;2</sup> Globalstrahlung und VPD = 1,15 kPa misst das System: axiale Leitung <em>Q</em><sub>v</sub> = 0,018 W, Thermosäule <em>V</em><sub>tp</sub> = 0,85 mV bei <em>K</em><sub>sh</sub> = 0,062 W&middot;mV<sup>&minus;1</sup> (<em>Q</em><sub>r</sub> = 0,0527 W), Speicherterm <em>Q</em><sub>s</sub> &approx; 0,002 W sowie &Delta;T<sub>sap</sub> = 1,18 K. Die konvektiv transportierte Wärmeleistung beträgt <em>Q</em><sub>f</sub> = 0,320 &minus; 0,018 &minus; 0,0527 &minus; 0,002 = 0,2473 W. Geteilt durch <em>c</em><sub>p,w</sub> &middot; &Delta;T<sub>sap</sub> = 4,9395 J&middot;g<sup>&minus;1</sup> ergibt sich <em>F</em><sub>sap</sub> = 0,05007 g&middot;s<sup>&minus;1</sup> = <strong>180,2 g&middot;Trieb<sup>&minus;1</sup>&middot;h<sup>&minus;1</sup></strong>. Bei 3,2 Trieben&middot;m<sup>&minus;2</sup> entspricht dies einer Bestandstranspiration von 0,577 kg&middot;m<sup>&minus;2</sup>&middot;h<sup>&minus;1</sup> (latenter Wärmestrom &lambda;<em>E</em> = 393 W&middot;m<sup>&minus;2</sup>) &ndash; der quantitative Nachweis voll geöffneter Stomata und gesunder Wurzelhydraulik.</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">4. LVDT-Stammdurchmesser-Variation (SDV): Zerlegung in MDS, Turgor-Kapazität &amp; Wachstum</h2>
+        <p>Während der Saftfluss den <em>Volumenstrom</em> durch das Xylem misst, zeigt er allein nicht an, ob die Pflanze ihre internen Wasserspeicher entleert oder an Turgor verliert. Erst die Kopplung mit einem hochauflösenden LVDT-Stammdendrometer (Auflösung &le; 1 &mu;m, temperaturkompensierter Invar- oder Carbon-Messbügel) am selben Trieb erschließt die kapazitive Hydraulik von Phloem, Rindenparenchym und Kambium.</p>
+<p>Jeder 24-Stunden-Zyklus bildet eine charakteristische Kurve aus zwei überlagerten Prozessen: (1) reversibler elastischer Schrumpfung und Schwellung durch radialen Wasseraustausch zwischen Xylem und elastischem Rindengewebe sowie (2) irreversiblem plastischem Zellwachstum gemäß der Lockhart-Gleichung, sobald der Turgor &Psi;<sub>p</sub> die Zellwand-Streckungsschwelle &Gamma; übersteigt:</p>
+<div class="formula-box">
+MDS (&mu;m) = D<sub>max,Morgen</sub> &minus; D<sub>min,Nachmittag</sub> &nbsp;&nbsp; (Maximale tägliche Stammkontraktion)<br>
+SG (&mu;m&middot;d<sup>&minus;1</sup>) = D<sub>max,Tag(n)</sub> &minus; D<sub>max,Tag(n&minus;1)</sub> &nbsp;&nbsp; (Tägliches Netto-Dickenwachstum)<br>
+(1 / V) &middot; (dV / dt) = &phi; &middot; (&Psi;<sub>p</sub> &minus; &Gamma;) &nbsp;&nbsp; für &Psi;<sub>p</sub> &gt; &Gamma; &nbsp;&nbsp; (Plastisches Wachstum nach Lockhart)
+</div>
+<p>De Swaef et al. (2009, 2015) zeigten, dass die Phasenverschiebung zwischen morgendlichem Saftflussanstieg und beginnender Stammkontraktion direkt die interne hydraulische Speicherkapazität <em>C</em><sub>Stamm</sub> offenlegt. Im optimal versorgten Tomatenbestand erreicht der Stammdurchmesser bei Sonnenaufgang (05:30&ndash;07:00 Uhr) sein Maximum (<em>D</em><sub>max</sub>). Öffnen die Stomata unter Strahlung, eilt die Transpiration der Wurzelaufnahme kurzfristig voraus; Wasser strömt radial aus Phloem und Rinde ins Xylem, bis das Nachmittagsminimum (<em>D</em><sub>min</sub> gegen 14:00&ndash;15:30 Uhr) erreicht ist. Mit abklingender Einstrahlung füllen sich die elastischen Speicher wieder auf.</p>
+<p><strong>Die vier diagnostischen Betriebsmuster aus Saftfluss + LVDT-Signal:</strong></p>
+<ul>
+  <li><strong>Muster A &ndash; Ausbalanciertes generativ-vegetatives Gleichgewicht:</strong> Der Saftfluss folgt der Globalstrahlung linear (<em>R</em><sup>2</sup> &gt; 0,94); die MDS bleibt im Zielkorridor (100&ndash;160 &mu;m bei veredelter Tomate); das tägliche Netto-Wachstum SG liegt im jungen oberen Internodium bei +60 bis +140 &mu;m&middot;d<sup>&minus;1</sup>; die volle Turgor-Erholung gelingt innerhalb von 3,5 Stunden nach Sonnenuntergang.</li>
+  <li><strong>Muster B &ndash; Akuter Bewässerungsmangel oder osmotische Hoch-EC-Blockade:</strong> Der Saftfluss knickt ab 11:30 Uhr trotz steigender Einstrahlung ab (Stomataschluss); die MDS überschreitet 220&ndash;300 &mu;m; der Stamm erholt sich nachts nicht mehr vollständig, sodass <em>D</em><sub>max</sub> von Tag zu Tag absinkt (negatives SG &lt; &minus;40 &mu;m&middot;d<sup>&minus;1</sup>). Sofortmaßnahme: Gießintervall verkürzen, Tropf-EC um 0,4&ndash;0,6 mS&middot;cm<sup>&minus;1</sup> senken und Drainanteil zur Na<sup>+</sup>/Cl<sup>&minus;</sup>-Ausspülung anheben.</li>
+  <li><strong>Muster C &ndash; Überschüssiger Wurzeldruck / Vegetative Übersteuerung:</strong> Die MDS fällt unter 50&ndash;70 &mu;m bei trägem Saftfluss und niedrigem VPD (&lt; 0,4 kPa); SG schießt über +220 &mu;m&middot;d<sup>&minus;1</sup> hinaus; der Durchmesser steigt nach Mitternacht weiter stark an, was Fruchtrisse (Mikrorisse) und <em>Botrytis</em> begünstigt. Maßnahme: Letzte Bewässerungsgabe 2,5&ndash;3,5 h vor Sonnenuntergang stoppen (generativer Dryback), Vor-Sonnenaufgang-Rohrheizung aktivieren und DIF vergrößern.</li>
+  <li><strong>Muster D &ndash; Wurzelpathogene (<em>Pythium</em> / <em>Fusarium</em>) oder Sauerstoffmangel in der Matte:</strong> Trotz hohem Substrat-VWC (&gt; 70 %) und normalem Drain-EC steigt die MDS über 3&ndash;5 Folgetage kontinuierlich an, während der strahlungsnormierte Mittagssaftfluss (<em>F</em><sub>sap</sub> / <em>R</em><sub>glob</sub>) um mehr als 25 % einbricht. Dieses hydraulische Frühwarnsignal erkennt Wurzelfäule oder Hypoxie 4 bis 7 Tage vor sichtbarer Blattvergilbung und erlaubt rechtzeitige H<sub>2</sub>O<sub>2</sub>-/Sauerstoff- oder UV-C-Gegenmaßnahmen.</li>
+</ul>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">5. Geschlossene Regelkreise mit Priva-, Hoogendoorn- und RAM-Klimacomputern</h2>
+        <p>Um physiologische Rohdaten betriebssicher in Stellgrößen zu übersetzen, sind Signalglättung und räumliche Mittelung unverzichtbar. Einzelpflanzen streuen im absoluten Saftfluss biologisch um &plusmn;15&ndash;20 % je nach Blattfläche und Position im Schiff. Nach den Leitlinien von <em>Het Nieuwe Telen</em> (Plant Empowerment) werden daher 3 bis 4 kombinierte SHB- + LVDT-Messstationen pro 1,0 ha Klimaabteilung im repräsentativen Mittelbereich installiert und als normierter Bestandsindex über Modbus TCP, LoRaWAN oder OPC-UA an den Klimacomputer übergeben.</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Regelkreis</th>
+      <th>Pflanzen-Eingangssignal</th>
+      <th>Auslöseschwelle / Sollwert</th>
+      <th>Automatische Aktor-Reaktion</th>
+      <th>Kulturbaulicher Nutzen</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>1. Morgendlicher Gießstart</strong></td>
+      <td>Beginnende LVDT-Kontraktion (<em>dD/dt</em> &lt; &minus;12 &mu;m&middot;h<sup>&minus;1</sup>) + <em>F</em><sub>sap</sub> &gt; 15 % Peak</td>
+      <td>Ersetzt starre Sonnenaufgang+2h-Uhrzeit bei Wechselbewölkung</td>
+      <td>Startet ersten 100&ndash;120 mL-Tropfzyklus exakt bei einsetzendem Xylemsog</td>
+      <td>Vermeidet vernässte Matten an trüben Tagen &amp; Trockenschock bei plötzlicher Sonne</td>
+    </tr>
+    <tr>
+      <td><strong>2. Mittags-Stressschutz (Nebel / Schirm)</strong></td>
+      <td>Normierter Saftfluss/Strahlung sinkt &gt; 15 % bei MDS &gt; 180 &mu;m</td>
+      <td>Signalisiert stomatäre Limitierung trotz feuchter Matte</td>
+      <td>Aktiviert 70-bar-Hochdrucknebel (VPD-Deckel 1,3 kPa) oder schließt Diffusschirm 35 %</td>
+      <td>Sichert Stomataöffnung &amp; CO<sub>2</sub>-Assimilation; senkt BER um 45&ndash;70 %</td>
+    </tr>
+    <tr>
+      <td><strong>3. Abendschluss Bewässerung (Dryback)</strong></td>
+      <td>Nachmittäglicher LVDT-Wendepunkt (<em>dD/dt</em> wechselt von &minus; auf +)</td>
+      <td>Gießstopp ab Wiederauffüllrate &gt; +15 &mu;m&middot;h<sup>&minus;1</sup></td>
+      <td>Fixiert letzte Gabe 2,5&ndash;3,5 h vor Sonnenuntergang für 8&ndash;12 % Nacht-Dryback</td>
+      <td>Verhindert nächtliche Fruchtrisse &amp; verbessert Wurzelraum-Durchlüftung</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Wartung &amp; Umsetzdisziplin im Hochdraht-Alltag:</strong> Da Tomaten und Gurken wöchentlich 20&ndash;35 cm wachsen und regelmäßig abgesenkt werden, müssen SHB-Manschetten und LVDT-Bügel alle 14 bis 21 Tage auf frisch ausgereifte obere Internodien (9&ndash;13 mm Durchmesser, 30&ndash;45 cm unter dem Kopf) umgesetzt werden. Verholztes Basalgewebe dämpft die elastische Rindenschrumpfung um über 60 % und macht das Dendrometer blind. Ein hauchdünner Film pflanzenverträglicher Silikon-Wärmeleitpaste (lösemittelfrei) unter den Thermoelementen sowie eine doppelte Aluminium-Strahlungsabschirmung verhindern Messfehler durch direkte Sonnenstrahlung (&gt; 0,3 K Störsignal).</p>
+      </section>
+      <section style="margin-bottom: 34px;">
+        <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #38bdf8; border-bottom: 1px solid rgba(56, 189, 248, 0.25); padding-bottom: 10px; margin-bottom: 16px;">6. Wirtschaftlichkeit auf 1,0 ha Venlo-Fläche, Amortisation &amp; Förderfähigkeit (GartMstrV)</h2>
+        <p>In der betriebswirtschaftlichen Investitionsrechnung nach <em>GartMstrV &sect; 2 Teil II</em> müssen Pflanzensensor-Flotten ihren Kapital- und Wartungsaufwand durch nachweisbare Ertragsstabilität, höheren Klasse-I-Anteil sowie Wasser- und Heizenergieeinsparungen rechtfertigen. Die folgende Kalkulation betrachtet eine 1,0 ha Venlo-Hochdraht-Tomatenanlage (32.000 Triebe&middot;ha<sup>&minus;1</sup>, Basisertrag 68 kg&middot;m<sup>&minus;2</sup>&middot;a<sup>&minus;1</sup>, Großhandelspreis 1,65 EUR&middot;kg<sup>&minus;1</sup>) mit 4 drahtlosen SHB- + LVDT-Messstationen inkl. OPC-UA-Anbindung:</p>
+<table class="eng-table">
+  <thead>
+    <tr>
+      <th>Wirtschaftlichkeitsposition (1,0 ha Venlo-Abteilung)</th>
+      <th>Ohne Förderung (EUR)</th>
+      <th>Mit 40 % Zuschuss (BMLEH/FNR / EIA / MAFF)</th>
+      <th>Ingenieur- &amp; Kalkulationsgrundlage</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>4&times; Kombi-Messstation SHB-Saftfluss + LVDT-Dendrometer</td>
+      <td>8.400</td>
+      <td>5.040</td>
+      <td>Industrie-IP65-Manschetten, Invar-Messbügel, Strahlungsschutz</td>
+    </tr>
+    <tr>
+      <td>LoRaWAN-/OPC-UA-Gateway, Klimacomputer-Lizenz &amp; Einrichtung</td>
+      <td>4.200</td>
+      <td>2.520</td>
+      <td>Priva-/Hoogendoorn-/RAM-Schnittstelle &amp; Alarm-Dashboard</td>
+    </tr>
+    <tr>
+      <td><strong>Gesamtinvestition (CAPEX)</strong></td>
+      <td><strong>12.600</strong></td>
+      <td><strong>7.560</strong></td>
+      <td>Förderfähig über BMLEH/FNR Digital-MSR, EU-OP oder EIA</td>
+    </tr>
+    <tr>
+      <td>Laufende Wartung, Umsetzarbeit &amp; Daten-Lizenz</td>
+      <td>&minus;1.650 / Jahr</td>
+      <td>&minus;1.650 / Jahr</td>
+      <td>25 Min. alle 14 Tage Umsetzen + 1 Ersatzmanschette/Jahr</td>
+    </tr>
+    <tr>
+      <td>Mehrerlös durch Klasse-I-Anteil &amp; weniger BER/Risse (+1,8 %)</td>
+      <td>+20.196 / Jahr</td>
+      <td>+20.196 / Jahr</td>
+      <td>+1,22 kg&middot;m<sup>&minus;2</sup> &times; 10.000 m<sup>2</sup> &times; 1,65 EUR&middot;kg<sup>&minus;1</sup></td>
+    </tr>
+    <tr>
+      <td>Einsparung Wasser, Dünger &amp; reduzierte Minimalrohr-Heizung</td>
+      <td>+2.450 / Jahr</td>
+      <td>+2.450 / Jahr</td>
+      <td>&minus;7 % Überdrainage &amp; Vermeidung unnötiger Morgen-Heizspitzen</td>
+    </tr>
+    <tr>
+      <td><strong>Jährlicher Netto-Rückfluss (Cashflow-Delta)</strong></td>
+      <td><strong>+20.996 / Jahr</strong></td>
+      <td><strong>+20.996 / Jahr</strong></td>
+      <td>Primär durch Vermeidung mittäglicher Hydraulik-Engpässe</td>
+    </tr>
+    <tr>
+      <td><strong>Statische Amortisationszeit</strong></td>
+      <td><strong>0,60 Jahre (7,2 Mon.)</strong></td>
+      <td><strong>0,36 Jahre (4,3 Mon.)</strong></td>
+      <td>Selbst bei konservativem +0,8 %-Ertragseffekt nur 1,4 Jahre</td>
+    </tr>
+  </tbody>
+</table>
+<p><strong>Förderlandschaft im internationalen Vergleich:</strong> In Deutschland sind intelligente Pflanzensensor- und MSR-Module, die im Rahmen von <em>Het Nieuwe Telen</em> den Heizenergiebedarf über bedarfsgerechte Minimalrohr-Absenkung messbar reduzieren, im <strong>BMLEH/FNR-Bundesprogramm Energieeffizienz</strong> (40 % Zuschuss nach CO<sub>2</sub>-Einsparnachweis) oder über die <strong>EU-Erzeugerorganisationen (50 % Operationelle Programme, z. B. Franken-Gem&uuml;se Knoblauchsland eG)</strong> sowie regionale Agrarinvestitionsprogramme (BaySL/AFP) förderfähig. In den Niederlanden greift die steuerliche <strong>RVO-EIA-Absetzung (40 %)</strong>; in Japan unterstützen <strong>MAFF-Smart-Agriculture-Programme</strong> bis zu 50 % der Sensorik- und Automatisierungs-CAPEX.</p>
+      </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.55rem; color: #10b981; border-bottom: 1px solid rgba(16, 185, 129, 0.25); padding-bottom: 10px; margin-bottom: 16px;">Häufig gestellte Ingenieurfragen (Praxis-FAQ)</h2>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F1: Warum sind Stamm-Wärmebilanz-Manschetten (SHB) im Gemüsebau besser als Granier-Nadelsonden?</strong><br>Krautige Tomaten- und Gurkenstängel messen nur 8 bis 16 mm im Durchmesser und reagieren auf invasive 20-30 mm Granier-Nadeln innerhalb weniger Tage mit Wundthyllen und Gewebeverletzungen. Nicht-invasive SHB-Manschetten umschließen die intakte Epidermis von außen und erfassen den gesamten Trieb-Saftfluss ohne Verwundung.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F2: Wodurch entstehen Fehler bei der automatischen Nacht-Nullflusskalibrierung (K_sh) von Saftflusssensoren?</strong><br>Bleibt das nächtliche VPD durch hohe Rohrheizung oder geöffnete Energieschirme über 0,40 kPa, transpirieren Pflanzen nachts weiter 8 bis 18 g/h. Setzt der Regler diese Nächte fälschlich als Nullfluss an, überschätzt er den Mantelleitwert K_sh und weist tagsüber 12 bis 22 Prozent zu wenig Saftfluss aus. K_sh darf nur in feuchten Nächten mit VPD unter 0,15 kPa kalibriert werden.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F3: Wie unterscheidet man Bewässerungsmangel von Wurzelfäule anhand von Saftfluss und LVDT-Dendrometer?</strong><br>Bei reinem Bewässerungsmangel steigen MDS (>220 Mikrometer) und Substrat-EC gemeinsam an, während der Matten-Wassergehalt fällt und zusätzliche Gießgaben sofortige Erholung bringen. Bei Wurzelfäule (Pythium/Fusarium) oder Sauerstoffmangel bleibt der Substrat-VWC hoch (>70 Prozent), dennoch klettert die MDS über mehrere Tage an und der strahlungsnormierte Mittagssaftfluss bricht um über 25 Prozent ein.</p>
+        </div>
+        <div style="background: rgba(15, 23, 42, 0.7); border-left: 4px solid #10b981; padding: 18px 20px; border-radius: 10px; margin-bottom: 14px;">
+          <p style="margin: 0;"><strong>F4: Wie häufig müssen SHB-Manschetten und LVDT-Dendrometer bei Hochdrahtkulturen umgesetzt werden?</strong><br>Alle 14 bis 21 Tage auf frisch ausgereifte Internodien 30 bis 45 cm unterhalb des Triebkopfes. Verholzendes unteres Stängelgewebe verliert über 60 Prozent seiner elastischen Rindenkontraktion, wodurch die Empfindlichkeit für Turgor- und Wachstumsänderungen stark nachlässt.</p>
+        </div>
+    </section>
+
+    <section style="margin-bottom: 34px;">
+      <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.35rem; color: #cbd5e1; margin-bottom: 12px;">Wissenschaftliche Literatur & Normen</h2>
+      <ul style="padding-left: 20px;">
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Sakuratani, T. (1981). A heat balance method for measuring water flux in the stem of intact plants. <em>Journal of Agricultural Meteorology</em>, 37(1), 9-17.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Baker, J. M., &amp; Van Bavel, C. H. M. (1987). Measurement of mass flow of water in the stems of herbaceous plants. <em>Plant, Cell &amp; Environment</em>, 10(9), 777-782.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Steppe, K., De Pauw, D. J. W., Lemeur, R., &amp; Vanrolleghem, P. A. (2006). A mathematical model linking tree sap flow dynamics to daily stem diameter fluctuations and radial stem growth. <em>Tree Physiology</em>, 26(3), 257-273.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">De Swaef, T., De Schepper, V., Vandegehuchte, M. W., &amp; Steppe, K. (2015). Stem diameter variations as a versatile research tool in ecophysiology. <em>Tree Physiology</em>, 35(10), 1047-1061.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Van den Honert, T. H. (1948). Water transport in plants as a catenary process. <em>Discussions of the Faraday Society</em>, 3, 146-153.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">Stanghellini, C., van 't Ooster, B., &amp; Heuvelink, E. (2019). <em>Greenhouse Horticulture: Technology for Optimal Crop Production</em>. Wageningen Academic Publishers.</li>
+          <li style="margin-bottom: 8px; color: #94a3b8; font-size: 0.92rem;">BMLEH / FNR (2026). Bundesprogramm Energieeffizienz in Landwirtschaft und Gartenbau (MSR &amp; Klimasensorik); GartMstrV &sect;&sect; 2-4.</li>
+      </ul>
+    </section>
+
+
+<!-- INW-LIVE-WIDGET-START -->
+<section class="inw-live-widget-sandbox" style="margin: 32px 0; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(56, 189, 248, 0.35); border-radius: 16px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #38bdf8; font-weight: 800;">💧 Interaktiver Echtzeit-VPD- & Mikroklima-Simulator</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Passen Sie Lufttemperatur, relative Luftfeuchtigkeit und Blatttemperatur-Differenz an, um das Dampfdruckdefizit (kPa) live zu berechnen.</p>
+  <div style="display: flex; justify-content: center; width: 100%; overflow: hidden;">
+    <iframe src="/embed/vpd-gauge.html" width="380" height="390" loading="lazy" title="💧 Interaktiver Echtzeit-VPD- & Mikroklima-Simulator" style="border: none; border-radius: 14px; max-width: 100%;"></iframe>
+  </div>
+</section>
+<!-- INW-LIVE-WIDGET-END -->
+
+<!-- INW-TSUKUBA-FUNNEL-START -->
+<section class="inw-tsukuba-funnel-bridge" style="max-width: 1060px; margin: 32px auto; padding: 26px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 16px; text-align: left; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.3);">
+  <h3 style="margin: 0 0 8px 0; font-size: 1.2rem; color: #10b981; font-weight: 800;">🔬 Weiterführende Fachartikel, Kulturleitfäden & Simulatoren (Tsukuba-Funnel)</h3>
+  <p style="margin: 0 0 16px 0; font-size: 0.92rem; color: #94a3b8; line-height: 1.6;">Vertiefen Sie die physikalischen Gleichungen dieser Seite mit unseren validierten Ingenieur-Monographien und interaktiven Echtzeit-Rechnern:</p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px;">
+    <a href="/articles/de/article-01-vpd-meisterklasse.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 01: VPD-Meisterklasse im Gewächshaus →</a>
+    <a href="/articles/de/article-72-semi-closed-greenhouse-mollier-psychrometrics-latent-heat.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 72: Thermodynamische Optimierung halbgeschlossener →</a>
+    <a href="/articles/de/article-20-blatttemperatur-infrarot-thermometrie-emissionsgrad-energiebilanz.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🇩🇪 DE Vol. 20: Blatttemperatur-Infrarot-Thermometrie →</a>
+    <a href="/crops/greenhouse-tomato-microclimate-vpd-steering-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍅 High-Wire Tomato VPD & Generative Steering Guide →</a>
+    <a href="/crops/greenhouse-cucumber-high-humidity-transpiration-guide.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🥒 Greenhouse Cucumber High-Humidity Transpiration Guide →</a>
+    <a href="/tools/psychrometric-mollier-greenhouse-dehumidifier.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">⚡ Mollier h-x Dehumidification & Latent Load Sizer →</a>
+    <a href="/tools/evapotranspiration-penman-monteith-calculator.html" style="display:block; padding:12px 16px; background:rgba(30,41,59,0.75); border:1px solid rgba(56,189,248,0.25); border-radius:10px; color:#f8fafc; text-decoration:none; font-weight:600; font-size:0.92rem; transition:border-color 0.2s;">🍃 FAO-56 Penman-Monteith Evapotranspiration Solver →</a>
+  </div>
+</section>
+<!-- INW-TSUKUBA-FUNNEL-END -->
+
+    <!-- INW-EEAT-BOX-START -->
+    <section class="inw-eeat-box" style="margin-top: 36px; padding: 24px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 16px;">
+      <div style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; font-weight: 800; margin-bottom: 6px;">Gärtnermeister-Kandidat & CEA-Systemingenieur — Inwoovation Lab</div>
+      <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; color: #f8fafc;">Inwoo Hwang</h3>
+      <p style="margin: 0; font-size: 0.92rem; color: #cbd5e1; line-height: 1.65;">Spezialisiert auf Venlo-Gewächshausthermodynamik (DIN V 18599), Photobiologie (DLI/PPFD), geschlossene Hydroponik-Kreisläufe und präzise Kultursteuerung.</p>
+    </section>
+    <!-- INW-EEAT-BOX-END -->
+  </main>
+
+  <!-- INW-STD-FOOTER-START -->
+  <footer class="inw-site-footer" style="margin-top: 48px; padding: 28px 20px; background: #0f172a; color: #94a3b8; text-align: center; border-top: 1px solid rgba(148, 163, 184, 0.15);">
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <p style="margin: 0 0 10px 0;">&copy; 2026 Inwoovation Lab. Precision Controlled Environment Agriculture &amp; Biophysical Engineering.</p>
+      <p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
+        <a href="/" style="color: #cbd5e1; text-decoration: none;">Home</a>
+        <a href="/guides.html" style="color: #cbd5e1; text-decoration: none;">Engineering Guides</a>
+        <a href="/privacy-policy.html" style="color: #cbd5e1; text-decoration: none;">Privacy Policy</a>
+        <a href="/terms-of-service.html" style="color: #cbd5e1; text-decoration: none;">Terms of Service</a>
+        <a href="/about.html" style="color: #cbd5e1; text-decoration: none;">About</a>
+        <a href="/contact.html" style="color: #cbd5e1; text-decoration: none;">Contact</a>
+      </p>
+    </div>
+  </footer>
+  <!-- INW-STD-FOOTER-END -->
+</body>
+</html>
