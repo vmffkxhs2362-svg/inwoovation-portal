@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 97 Volumes (291 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 98 Volumes (294 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-18`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-19`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **97 English engineering monographs** (**291 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **98 English engineering monographs** (**294 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -56,6 +56,7 @@ This open-access technical compendium organizes all **97 English engineering mon
 - **Volume 84**: [Diffuse Anti-Reflective Low-Iron Glazing in Venlo Greenhouses: NEN 2675 Hemispherical PAR Transmission, Haze 50–75% Scattering, Beer-Lambert Canopy Extinction & CAPEX Payback](#chapter-84-article-84-venlo-diffuse-anti-reflective-glass-haze-hemispherical-transmission-canopy-lue)
 - **Volume 95**: [Robust DRL Greenhouse Irrigation Under Sensor Drift and ET₀ Uncertainty: HS-LSTM-PPO Coupled with AquaCrop](#chapter-95-article-95-venlo-drl-irrigation-sensor-drift-et0-uncertainty-aquacrop)
 - **Volume 96**: [High-Wire Venlo Intra-Canopy LED Interlighting: Vertical Photon Partitioning, Thermal Plume Microclimate & Truss Sink Strength](#chapter-96-article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength)
+- **Volume 98**: [Far-Red (730 nm) & End-of-Day Phytochrome Photostationary State (PSS) Engineering in Venlo Greenhouses: Emerson Enhancement, Canopy Architecture & Fruit Sink Partitioning](#chapter-98-article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning)
 
 ### Part III: Closed-Loop Hydroponics, Ion Speciation & Substrates
 *Extended Debye-Hückel & Davies aqueous speciation, A/B stock formulation, nanobubble dissolved oxygen, TDR substrate moisture, Van Genuchten pF curves, RO desalination, and ISE sensing.*
@@ -432,6 +433,14 @@ This open-access technical compendium organizes all **97 English engineering mon
 - **JA Edition**: [../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html](../articles/ja/article-96-venlo-intra-canopy-led-interlighting-photon-partitioning-sink-strength-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to Venlo intra-canopy LED interlighting: Beer-Lambert extinction, FvCB light saturation, thermal plume clearance, sink strength.
+
+## Volume 98: Far-Red (730 nm) & End-of-Day Phytochrome Photostationary State (PSS) Engineering in Venlo Greenhouses: Emerson Enhancement, Canopy Architecture & Fruit Sink Partitioning
+<a id="chapter-98-article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning"></a>
+- **EN Monograph**: [../articles/article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning.html](../articles/article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning.html)
+- **DE Edition**: [../articles/de/article-98-fernrot-730nm-phytochrom-pss-emerson-effekt-assimilatverteilung-venlo.html](../articles/de/article-98-fernrot-730nm-phytochrom-pss-emerson-effekt-assimilatverteilung-venlo.html)
+- **JA Edition**: [../articles/ja/article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning-jp.html](../articles/ja/article-98-venlo-far-red-phytochrome-pss-emerson-enhancement-assimilate-partitioning-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering guide to 730 nm far-red LEDs, Sager phytochrome PSS equilibria, Emerson enhancement, EOD-FR dosing, DIN 5031-10 ePAR metering.
 
 ---
 
