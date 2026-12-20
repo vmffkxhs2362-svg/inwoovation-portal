@@ -1,14 +1,14 @@
 # 📘 The CEA Biophysics & Greenhouse Engineering Handbook
-## OpenCEA Compendium: 98 Volumes (294 Multilingual Editions) & 43 Live Simulators
+## OpenCEA Compendium: 99 Volumes (297 Multilingual Editions) & 43 Live Simulators
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-19`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-20`)  
 
 ---
 
 ## 📌 Executive Abstract & Compendium Profile
-This open-access technical compendium organizes all **98 English engineering monographs** (**294 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
+This open-access technical compendium organizes all **99 English engineering monographs** (**297 total EN/DE/JA editions**) alongside **43 client-side biophysical simulators** and **260 hyper-local agricultural grant programs** into six engineering domains.
 
 ---
 
@@ -38,6 +38,7 @@ This open-access technical compendium organizes all **98 English engineering mon
 - **Volume 89**: [Venlo Rail-Pipe vs. Growth-Pipe Radiative-Convective Heat Split: Stefan-Boltzmann View Factors, Churchill-Chu Plumes, and Botrytis Dewpoint Physics](#chapter-89-article-89-venlo-rail-pipe-growth-pipe-radiative-convective-heat-split-botrytis-dewpoint-physics)
 - **Volume 91**: [Venlo Greenhouse Active Dehumidification & Latent Heat Recovery Physics: Mollier Enthalpy Loops, R290 Heat-Pump SMER, Spark-Spread Economics, and 2027 Policy Gates](#chapter-91-article-91-venlo-active-dehumidification-latent-heat-recovery-cop-mollier-knoblauchsland)
 - **Volume 94**: [Biological IPM Engineering in Venlo Greenhouses: Predator–Prey Degree-Days, VPD Envelopes, Banker Plants & Insect Screen Aerodynamics](#chapter-94-article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics)
+- **Volume 99**: [Venlo Greenhouse LED Assimilation Light Abatement, Blackout Screen Thermodynamics & BImSchG Skyglow Compliance](#chapter-99-article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping)
 
 ### Part II: Photobiology, LED Quantum Spectra & Crop Steering
 *McCree photosynthetic action spectra, ePAR far-red phytochrome equilibrium, Farquhar-von Caemmerer-Berry carbon assimilation, Beer-Lambert canopy extinction, and DIF crop steering.*
@@ -309,6 +310,14 @@ This open-access technical compendium organizes all **98 English engineering mon
 - **JA Edition**: [../articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html](../articles/ja/article-94-venlo-biological-ipm-predator-prey-degree-day-vpd-insect-screen-aerodynamics-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
 - **Synopsis**: Engineering guide to Venlo biological IPM: Encarsia, Phytoseiulus & Macrolophus degree-days, VPD egg-hatch envelopes, banker plants, and 50-mesh screen airflow.
+
+## Volume 99: Venlo Greenhouse LED Assimilation Light Abatement, Blackout Screen Thermodynamics & BImSchG Skyglow Compliance
+<a id="chapter-99-article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping"></a>
+- **EN Monograph**: [../articles/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping.html](../articles/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping.html)
+- **DE Edition**: [../articles/de/article-99-led-assimilationslicht-lichtemission-verdunkelungsschirm-bimschg-entfeuchtung-venlo.html](../articles/de/article-99-led-assimilationslicht-lichtemission-verdunkelungsschirm-bimschg-entfeuchtung-venlo.html)
+- **JA Edition**: [../articles/ja/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping-jp.html](../articles/ja/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping-jp.html)
+- **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
+- **Synopsis**: Engineering guide to commercial Venlo LED light-emission abatement, 99.5% blackout screen thermodynamics, BImSchG/LAI skyglow compliance, moisture gapping, and PLC fail-safe interlocks.
 
 ---
 
