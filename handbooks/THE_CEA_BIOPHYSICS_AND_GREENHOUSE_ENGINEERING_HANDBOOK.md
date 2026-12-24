@@ -3,7 +3,7 @@
 
 > **Author**: Inwoovation Lab (Inwoo Hwang)  
 > **Target Audience**: Commercial Greenhouse Operators, Plant Factory Systems Engineers, Gärtnermeister Candidates, Agronomists  
-> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-20`)  
+> **Publication Standard**: Verified Biophysical Equations (Magnus-Tetens, Penman-Monteith, Farquhar FvCB, DIN V 18599, Debye-Hückel), Interactive Simulator Synchronized (`2026-12-24`)  
 
 ---
 
@@ -317,7 +317,7 @@ This open-access technical compendium organizes all **99 English engineering mon
 - **DE Edition**: [../articles/de/article-99-led-assimilationslicht-lichtemission-verdunkelungsschirm-bimschg-entfeuchtung-venlo.html](../articles/de/article-99-led-assimilationslicht-lichtemission-verdunkelungsschirm-bimschg-entfeuchtung-venlo.html)
 - **JA Edition**: [../articles/ja/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping-jp.html](../articles/ja/article-99-venlo-led-assimilation-light-abatement-blackout-screen-bimschg-moisture-gapping-jp.html)
 - **Paired Live Simulator**: [`tools/venlocad-3d.html`](../tools/venlocad-3d.html)
-- **Synopsis**: Engineering guide to commercial Venlo LED light-emission abatement, 99.5% blackout screen thermodynamics, BImSchG/LAI skyglow compliance, moisture gapping, and PLC fail-safe interlocks.
+- **Synopsis**: Engineering guide to commercial Venlo LED light-emission abatement, 99.5% blackout screen thermodynamics, BImSchG/LAI skyglow compliance, moisture gapping.
 
 ---
 
